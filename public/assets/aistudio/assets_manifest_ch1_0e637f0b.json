@@ -1,0 +1,276 @@
+{
+  "schemaVersion": "1.1.0",
+  "assetBaseDir": "/assets",
+  "fallbackMode": "auto_css_placeholder_if_missing",
+  "backgrounds": {
+    "BLACK": {
+      "path": null,
+      "fallbackGradient": "linear-gradient(180deg, #050507 0%, #0d0b0e 100%)",
+      "label": "黑幕"
+    },
+    "BG-20_throne_burning": {
+      "path": "/assets/bg/BG-20_throne_burning.webp",
+      "fallbackGradient": "linear-gradient(135deg, #2b0909 0%, #7a1c14 55%, #d96b27 100%)",
+      "label": "燃烧的黄金王座大殿"
+    },
+    "BG-19_white_skyway": {
+      "path": "/assets/bg/BG-19_white_skyway.webp",
+      "fallbackGradient": "linear-gradient(180deg, #dbeafe 0%, #f8f4ec 65%, #e5d8b8 100%)",
+      "label": "纯白天街大道"
+    },
+    "BG-24_capital_cliff_overview": {
+      "path": "/assets/bg/BG-24_capital_cliff_overview.webp",
+      "fallbackGradient": "linear-gradient(180deg, #f3efe6 0%, #6b7280 50%, #1f2428 100%)",
+      "label": "王都断崖俯瞰"
+    },
+    "BG-02_slum_street": {
+      "path": "/assets/bg/BG-02_slum_street.webp",
+      "fallbackGradient": "linear-gradient(180deg, #263238 0%, #37474f 60%, #1b2226 100%)",
+      "label": "贫民窟主街"
+    },
+    "BG-01_slum_alley_rain": {
+      "path": "/assets/bg/BG-01_slum_alley_rain.webp",
+      "fallbackGradient": "linear-gradient(180deg, #111827 0%, #1e293b 55%, #0f172a 100%)",
+      "label": "雨夜垃圾暗巷"
+    },
+    "BG-05_safehouse_attic": {
+      "path": "/assets/bg/BG-05_safehouse_attic.webp",
+      "fallbackGradient": "linear-gradient(135deg, #2c1e16 0%, #5c3a21 60%, #a86432 100%)",
+      "label": "隐蔽安全屋阁楼"
+    },
+    "BG-03_clinic_interior": {
+      "path": "/assets/bg/BG-03_clinic_interior.webp",
+      "fallbackGradient": "linear-gradient(135deg, #1f2e24 0%, #3b5241 55%, #6b705c 100%)",
+      "label": "贫民窟地下医馆"
+    },
+    "BG-04_orphanage": {
+      "path": "/assets/bg/BG-04_orphanage.webp",
+      "fallbackGradient": "linear-gradient(180deg, #4b5563 0%, #78716c 55%, #d6c7b2 100%)",
+      "label": "贫民窟破旧孤儿院"
+    },
+    "BG-06_blackmarket_alley": {
+      "path": "/assets/bg/BG-06_blackmarket_alley.webp",
+      "fallbackGradient": "linear-gradient(135deg, #1c1018 0%, #4a1d24 55%, #7c2d12 100%)",
+      "label": "黑夜集市石巷与仓库"
+    },
+    "BG-07_tavern_hall": {
+      "path": "/assets/bg/BG-07_tavern_hall.webp",
+      "fallbackGradient": "linear-gradient(135deg, #2b0f18 0%, #6b1d2f 55%, #b45309 100%)",
+      "label": "伊芙蕾丝地下酒馆大厅"
+    },
+    "BG-25_wild_camp": {
+      "path": "/assets/bg/BG-25_wild_camp.webp",
+      "fallbackGradient": "radial-gradient(circle at 50% 75%, #ea580c 0%, #431407 50%, #0f172a 100%)",
+      "label": "黑市边缘夜营篝火"
+    }
+  },
+  "cgs": {
+    "CG-M01": {
+      "path": "/assets/cg/main/CG-M01.webp",
+      "fallbackGradient": "radial-gradient(circle at 70% 30%, #ff7b29 0%, #6b1111 55%, #1a0606 100%)",
+      "label": "CG-M01：燃烧王座厅与肥王授命"
+    },
+    "CG-M03_FILTER": {
+      "path": "/assets/cg/main/CG-M03_filter.webp",
+      "fallbackGradient": "linear-gradient(135deg, #1b1124 0%, #3b1d4a 50%, #141a21 100%)",
+      "label": "CG-M03（滤镜版）：魔影劫粮"
+    },
+    "CG-M04_CRY": {
+      "path": "/assets/cg/main/CG-M04_cry.webp",
+      "fallbackGradient": "radial-gradient(circle at 50% 45%, #3b4d70 0%, #1a2438 60%, #0b0f19 100%)",
+      "label": "CG-M04：雨夜巷口幼年米蕾"
+    },
+    "CG-M04_STUNNED": {
+      "path": "/assets/cg/main/CG-M04_stunned.webp",
+      "fallbackGradient": "radial-gradient(circle at 50% 45%, #7c3b3b 0%, #2a2438 60%, #111622 100%)",
+      "label": "CG-M04（差分）：裹红披风米蕾"
+    },
+    "CG-M04_WARN": {
+      "path": "/assets/cg/main/CG-M04_warn.webp",
+      "fallbackGradient": "radial-gradient(circle at 50% 50%, #590d0d 0%, #1c0505 70%, #000000 100%)",
+      "label": "CG-M04（暗红警告）"
+    },
+    "CG-M05": {
+      "path": "/assets/cg/main/CG-M05.webp",
+      "fallbackGradient": "radial-gradient(circle at 55% 40%, #dc2626 0%, #450a0a 55%, #09090b 100%)",
+      "label": "CG-M05：黑牙帮粮库夜战与破盾连携"
+    },
+    "CG-H07-A": {
+      "path": "/assets/cg/heroines/CG-H07-A.webp",
+      "fallbackGradient": "radial-gradient(circle at 50% 65%, #f97316 0%, #7c2d12 55%, #1c1917 100%)",
+      "label": "CG-H07-A：篝火旁的半块热肉饼（卡莲）"
+    },
+    "CG-E01": {
+      "path": "/assets/cg/ending/CG-E01.webp",
+      "fallbackGradient": "radial-gradient(circle at 60% 35%, #ef4444 0%, #7f1d1d 55%, #120404 100%)",
+      "label": "CG-E01：换皮的火海"
+    },
+    "CG-UI03": {
+      "path": "/assets/cg/ui/CG-UI03_snow_glitch.png",
+      "fallbackGradient": "repeating-linear-gradient(0deg, rgba(255,255,255,0.22) 0px, rgba(0,0,0,0.4) 2px, rgba(220,38,38,0.25) 4px)",
+      "label": "二周目 0.2s 雪花噪点覆层"
+    },
+    "CUTIN_REVEN_FIDELIA": {
+      "path": "/assets/cg/ui/CUTIN_reven_fidelia.png",
+      "fallbackGradient": "linear-gradient(105deg, #991b1b 0%, #dc2626 48%, #e2e8f0 52%, #1e3a8a 100%)",
+      "label": "双人合体追击横幅：绯红贯阵"
+    }
+  },
+  "sprites": {
+    "SPR_REVEN_KNEEL": {
+      "path": "/assets/sprites/reven_kneel.png",
+      "label": "雷文（跪地）",
+      "color": "#b22222"
+    },
+    "SPR_REVEN_SERIOUS": {
+      "path": "/assets/sprites/reven_serious.png",
+      "label": "雷文（凝重）",
+      "color": "#b22222"
+    },
+    "SPR_REVEN_NORMAL": {
+      "path": "/assets/sprites/reven_normal.png",
+      "label": "雷文（常态）",
+      "color": "#b22222"
+    },
+    "SPR_REVEN_FROWN": {
+      "path": "/assets/sprites/reven_frown.png",
+      "label": "雷文（皱眉）",
+      "color": "#b22222"
+    },
+    "SPR_REVEN_SOFT": {
+      "path": "/assets/sprites/reven_soft.png",
+      "label": "雷文（温和）",
+      "color": "#b22222"
+    },
+    "SPR_REVEN_BATTLE": {
+      "path": "/assets/battle/allies/reven_battle.png",
+      "label": "雷文（战斗）",
+      "color": "#dc2626"
+    },
+    "SPR_REX_SNEER": {
+      "path": "/assets/sprites/rex_sneer.png",
+      "label": "胖国王雷克斯",
+      "color": "#ca8a04"
+    },
+    "SPR_GUARD_SERIOUS": {
+      "path": "/assets/sprites/guard_serious.png",
+      "label": "王城近卫",
+      "color": "#64748b"
+    },
+    "SPR_MARTHA_NOAH": {
+      "path": "/assets/sprites/martha_noah.png",
+      "label": "玛莎与诺亚母子",
+      "color": "#475569"
+    },
+    "SPR_MILIA_CHILD_CLOAK": {
+      "path": "/assets/sprites/milia_child_cloak.png",
+      "label": "幼年米蕾（红披风）",
+      "color": "#6366f1"
+    },
+    "SPR_FIDELIA_STRICT": {
+      "path": "/assets/sprites/fidelia_strict.png",
+      "label": "菲德莉娅（严肃）",
+      "color": "#60a5fa"
+    },
+    "SPR_FIDELIA_FLUSTERED": {
+      "path": "/assets/sprites/fidelia_flustered.png",
+      "label": "菲德莉娅（纯情害羞）",
+      "color": "#93c5fd"
+    },
+    "SPR_FIDELIA_BATTLE": {
+      "path": "/assets/battle/allies/fidelia_battle.png",
+      "label": "菲德莉娅（战斗）",
+      "color": "#3b82f6"
+    },
+    "SPR_ANIMA_GENTLE": {
+      "path": "/assets/sprites/anima_gentle.png",
+      "label": "安妮玛（温柔修女）",
+      "color": "#34d399"
+    },
+    "SPR_IVRESSE_SMILE": {
+      "path": "/assets/sprites/ivresse_smile.png",
+      "label": "伊芙蕾丝（酒馆老板娘）",
+      "color": "#9f1239"
+    },
+    "SPR_FELIS_CAUGHT": {
+      "path": "/assets/sprites/felis_caught.png",
+      "label": "菲莉丝（贼猫）",
+      "color": "#f97316"
+    },
+    "SPR_KAREN_ANGRY": {
+      "path": "/assets/sprites/karen_angry.png",
+      "label": "卡莲（气势汹汹）",
+      "color": "#ef4444"
+    },
+    "SPR_KAREN_POUT": {
+      "path": "/assets/sprites/karen_pout.png",
+      "label": "卡莲（傲娇撇嘴）",
+      "color": "#f87171"
+    },
+    "SPR_KAREN_BATTLE": {
+      "path": "/assets/battle/allies/karen_battle.png",
+      "label": "卡莲（战斗）",
+      "color": "#dc2626"
+    },
+    "SPR_GRETA_KIND": {
+      "path": "/assets/sprites/greta_kind.png",
+      "label": "格蕾塔婆婆",
+      "color": "#a8a29e"
+    },
+    "SPR_GARETH_GRUFF": {
+      "path": "/assets/sprites/gareth_gruff.png",
+      "label": "断袖老兵加雷斯",
+      "color": "#78716c"
+    },
+    "SPR_SKAR_BOSS": {
+      "path": "/assets/sprites/skar_boss.png",
+      "label": "黑牙帮老大斯卡尔",
+      "color": "#7f1d1d"
+    },
+    "ENEMY_MONSTER_SHADOW": {
+      "path": "/assets/battle/enemies_monster/shadow_raider.png",
+      "label": "低阶劫粮魔影",
+      "color": "#581c87"
+    },
+    "ENEMY_HUMAN_REFUGEE": {
+      "path": "/assets/battle/enemies_human/shadow_raider.png",
+      "label": "衣衫褴褛的流民",
+      "color": "#78716c"
+    },
+    "ENEMY_KAREN_BATTLE": {
+      "path": "/assets/battle/enemies_human/karen_rival.png",
+      "label": "饥肠辘辘的卡莲",
+      "color": "#ef4444"
+    },
+    "ENEMY_MONSTER_SKAR": {
+      "path": "/assets/battle/enemies_monster/skar_boss.png",
+      "label": "魔化狂徒·斯卡尔",
+      "color": "#4c1d95"
+    },
+    "ENEMY_HUMAN_SKAR": {
+      "path": "/assets/battle/enemies_human/skar_boss.png",
+      "label": "横肉帮主·斯卡尔（二周目闪现）",
+      "color": "#7f1d1d"
+    },
+    "ENEMY_MONSTER_THUG": {
+      "path": "/assets/battle/enemies_monster/blackfang_thug.png",
+      "label": "魔化黑牙打手",
+      "color": "#3b0764"
+    },
+    "ENEMY_HUMAN_THUG": {
+      "path": "/assets/battle/enemies_human/blackfang_thug.png",
+      "label": "黑牙帮流氓（二周目闪现）",
+      "color": "#57534e"
+    }
+  },
+  "audio": {
+    "BGM-01": "/assets/audio/bgm/01_throne_of_lies.mp3",
+    "BGM-02": "/assets/audio/bgm/02_daylight_capital.mp3",
+    "BGM-04": "/assets/audio/bgm/04_midnight_tipsy.mp3",
+    "BGM-05": "/assets/audio/bgm/05_warmth_under_crimson.mp3",
+    "BGM-06": "/assets/audio/bgm/06_crimson_crusade.mp3",
+    "BGM-08": "/assets/audio/bgm/08_iron_wall_of_tower.mp3",
+    "BGM-10": "/assets/audio/bgm/10_hollow_coronation.mp3",
+    "BGM-12": "/assets/audio/bgm/12_unheard_cries.mp3"
+  }
+}

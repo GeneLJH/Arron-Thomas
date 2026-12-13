@@ -1,0 +1,218 @@
+{
+  "schemaVersion": "1.1.0",
+  "chapterId": "CHAPTER_01",
+  "title": "王都六区战略沙盘（第一章：霜月篇）",
+  "defaultMetaState": {
+    "version": "1.1.0",
+    "loop_count": 1,
+    "ng_plus_active": false,
+    "awakening_floor": 0,
+    "inherited_clues": [],
+    "endings_unlocked": [],
+    "gallery_unlocked": []
+  },
+  "chapter1InitialRunState": {
+    "uiTheme": "royal_illusion",
+    "timeline": {
+      "year": 1,
+      "season_month": "霜月（深秋）",
+      "turn": 1,
+      "time_of_day": "清晨",
+      "ap": 2,
+      "max_ap": 2
+    },
+    "macro": {
+      "funds": 30,
+      "currency_unit": "银币",
+      "currency_lore": "1 金币 = 100 银币",
+      "royal_alert": 5,
+      "slum_morale": 10,
+      "district_intel": {
+        "slums": 10,
+        "black_market": 0,
+        "merchant_guild": 0,
+        "old_nobility": 0,
+        "cathedral": 0,
+        "royal_castle": 0
+      }
+    },
+    "protagonist": {
+      "soul_wear": 0,
+      "corruption": 0,
+      "awakening": 0,
+      "loyal_tendency": 0
+    },
+    "party": {
+      "frontline": [
+        "reven"
+      ],
+      "support": [
+        "milia"
+      ],
+      "weapon_atk_bonus_pct": 0,
+      "milia_heal_upgraded": false
+    },
+    "heroines": {
+      "milia": {
+        "name": "米蕾·桑德尔",
+        "title": "幼年魔王",
+        "affection": 15,
+        "trust": 10,
+        "recruited": true,
+        "era": "child_11"
+      },
+      "fidelia": {
+        "name": "菲德莉娅·冯·凯特",
+        "title": "皇家近卫骑士长",
+        "affection": 5,
+        "trust": 15,
+        "recruited": false
+      },
+      "anima": {
+        "name": "安妮玛·萨尔维",
+        "title": "地下医馆修女",
+        "affection": 0,
+        "trust": 0,
+        "recruited": false
+      },
+      "ivresse": {
+        "name": "伊芙蕾丝·米努伊",
+        "title": "地下酒馆老板娘",
+        "affection": 0,
+        "trust": 0,
+        "recruited": false
+      },
+      "felis": {
+        "name": "菲莉丝·克莱",
+        "title": "贫民窟贼猫",
+        "affection": 0,
+        "trust": 0,
+        "recruited": false
+      },
+      "karen": {
+        "name": "卡莲·菲尔",
+        "title": "傲娇流浪剑士",
+        "affection": 0,
+        "trust": 0,
+        "recruited": false
+      }
+    },
+    "assignmentsUnlocked": false,
+    "assignments": {
+      "slums": null,
+      "black_market": null,
+      "merchant_guild": null,
+      "old_nobility": null,
+      "cathedral": null,
+      "royal_castle": null
+    },
+    "clues": [],
+    "inventory": {},
+    "visitedSpots": []
+  },
+  "districts": [
+    {
+      "id": "slums",
+      "name": "贫民窟",
+      "unlockedInChapter1": true,
+      "themeNote": "低矮泥泞屋檐、地下医馆、孤儿院与安全屋阁楼"
+    },
+    {
+      "id": "black_market",
+      "name": "黑市与酒馆",
+      "unlockedInChapter1": true,
+      "themeNote": "午夜酒馆、铁匠摊与黑牙帮西头废料粮库"
+    },
+    {
+      "id": "merchant_guild",
+      "name": "商会区",
+      "unlockedInChapter1": false,
+      "unlockNote": "第一章通关解锁（第二章开放）"
+    },
+    {
+      "id": "old_nobility",
+      "name": "旧贵族区",
+      "unlockedInChapter1": false,
+      "unlockNote": "第一章通关解锁（第二章开放）"
+    },
+    {
+      "id": "cathedral",
+      "name": "圣殿教廷",
+      "unlockedInChapter1": false,
+      "unlockNote": "第三章开放"
+    },
+    {
+      "id": "royal_castle",
+      "name": "皇家王城",
+      "unlockedInChapter1": false,
+      "unlockNote": "终章决战区域"
+    }
+  ],
+  "sandboxTurns": {
+    "turn_1": {
+      "id": "SANDBOX_CH01_T1",
+      "title": "第 1 年 · 霜月（深秋）第 1 回合 · 白昼探索",
+      "subtitle": "自由分配 2 点行动点数（AP 2/2），从以下 3 个下城区踩点中任选 2 处展开深度小剧场；AP 归零后自动推进至黄昏主线。",
+      "apBudget": 2,
+      "onApDepletedNext": "c1_s3_001",
+      "spots": [
+        {
+          "id": "spot_clinic",
+          "district": "slums",
+          "name": "贫民窟 · 地下医馆",
+          "apCost": 1,
+          "tag": "结识安妮玛 / 伤情线索",
+          "desc": "挂着褪色白十字木牌的半地下室，空气里飘着淡淡草药香，或许能看到下城区最真实的伤情。",
+          "entryNode": "c1_s2_a_001"
+        },
+        {
+          "id": "spot_tavern",
+          "district": "black_market",
+          "name": "黑市与酒馆 · 地下酒馆大厅",
+          "apCost": 1,
+          "tag": "结识伊芙蕾丝与菲莉丝 / 关键道具热肉饼",
+          "desc": "鱼龙混杂的地下情报枢纽，据说红衣老板娘什么消息都卖。",
+          "entryNode": "c1_s2_b_001"
+        },
+        {
+          "id": "spot_attic",
+          "district": "slums",
+          "name": "贫民窟 · 安全屋阁楼",
+          "apCost": 1,
+          "tag": "照看幼年米蕾 / 压低灵魂磨损",
+          "desc": "趁中午带碗热麦粥回去照看独自躲在暗格里的小米蕾。",
+          "entryNode": "c1_s2_c_001"
+        }
+      ]
+    },
+    "turn_2": {
+      "id": "SANDBOX_CH01_T2",
+      "title": "第 1 年 · 霜月（深秋）第 2 回合 · 战前摸排",
+      "subtitle": "自由分配 2 点行动点数（AP 2/2）完成战前准备，也可随时在准备完毕后于深夜突袭黑牙帮西头仓库。",
+      "apBudget": 2,
+      "onApDepletedNext": "c1_s5_route_check",
+      "allowEarlyProceed": true,
+      "earlyProceedLabel": "直接等到深夜，突袭【黑牙帮西头仓库】（进入第五节高潮 BOSS 战）",
+      "spots": [
+        {
+          "id": "spot_orphanage",
+          "district": "slums",
+          "name": "贫民窟 · 破旧孤儿院",
+          "apCost": 1,
+          "tag": "收编贼猫菲莉丝 / 获取仓库后门钥匙",
+          "desc": "格蕾塔婆婆的孤儿院刚被黑牙帮抢空过冬麦粉，去看看情况或许能摸到后门突破口。",
+          "entryNode": "c1_s4_o_001"
+        },
+        {
+          "id": "spot_blacksmith",
+          "district": "black_market",
+          "name": "黑市 · 退役老兵加雷斯的铁匠摊",
+          "apCost": 1,
+          "tag": "武器重锻(+15%攻) / 上城粮商暗线",
+          "desc": "巷尾破油布棚下的断袖老汉，手艺老辣，对黑市和王城内幕似乎门儿清。",
+          "entryNode": "c1_s4_b_001"
+        }
+      ]
+    }
+  }
+}

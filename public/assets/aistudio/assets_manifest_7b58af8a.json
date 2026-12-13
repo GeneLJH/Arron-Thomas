@@ -1,0 +1,44 @@
+{
+  "assetBaseDir": "/assets",
+  "fallbackMode": "auto_css_placeholder_if_missing",
+  "backgrounds": {
+    "BLACK": { "path": null, "fallbackGradient": "linear-gradient(180deg, #050507 0%, #0d0b0e 100%)", "label": "黑幕" },
+    "BG-20_throne_burning": { "path": "/assets/bg/BG-20_throne_burning.webp", "fallbackGradient": "linear-gradient(135deg, #2b0909 0%, #7a1c14 55%, #d96b27 100%)", "label": "燃烧的黄金王座大殿" },
+    "BG-19_white_skyway": { "path": "/assets/bg/BG-19_white_skyway.webp", "fallbackGradient": "linear-gradient(180deg, #dbeafe 0%, #f8f4ec 65%, #e5d8b8 100%)", "label": "纯白天街大道（七年前）" },
+    "BG-24_capital_cliff_overview": { "path": "/assets/bg/BG-24_capital_cliff_overview.webp", "fallbackGradient": "linear-gradient(180deg, #f3efe6 0%, #6b7280 50%, #1f2428 100%)", "label": "王都断崖俯瞰（白城 vs 贫民窟）" },
+    "BG-02_slum_street": { "path": "/assets/bg/BG-02_slum_street.webp", "fallbackGradient": "linear-gradient(180deg, #263238 0%, #37474f 60%, #1b2226 100%)", "label": "贫民窟雨夜主街" },
+    "BG-01_slum_alley_rain": { "path": "/assets/bg/BG-01_slum_alley_rain.webp", "fallbackGradient": "linear-gradient(180deg, #111827 0%, #1e293b 55%, #0f172a 100%)", "label": "雨夜垃圾暗巷" },
+    "BG-05_safehouse_attic": { "path": "/assets/bg/BG-05_safehouse_attic.webp", "fallbackGradient": "linear-gradient(135deg, #2c1e16 0%, #5c3a21 60%, #a86432 100%)", "label": "隐蔽安全屋阁楼（暖炭火）" }
+  },
+  "cgs": {
+    "CG-M01": { "path": "/assets/cg/main/CG-M01.webp", "fallbackGradient": "radial-gradient(circle at 70% 30%, #ff7b29 0%, #6b1111 55%, #1a0606 100%)", "label": "CG-M01：燃烧王座厅与肥王授命" },
+    "CG-M03_FILTER": { "path": "/assets/cg/main/CG-M03_filter.webp", "fallbackGradient": "linear-gradient(135deg, #1b1124 0%, #3b1d4a 50%, #141a21 100%)", "label": "CG-M03（滤镜版）：魔影劫粮与墙角母子" },
+    "CG-M04_CRY": { "path": "/assets/cg/main/CG-M04_cry.webp", "fallbackGradient": "radial-gradient(circle at 50% 45%, #3b4d70 0%, #1a2438 60%, #0b0f19 100%)", "label": "CG-M04：雨夜巷口发抖的幼年米蕾与发霉面包" },
+    "CG-M04_STUNNED": { "path": "/assets/cg/main/CG-M04_stunned.webp", "fallbackGradient": "radial-gradient(circle at 50% 45%, #7c3b3b 0%, #2a2438 60%, #111622 100%)", "label": "CG-M04（差分）：裹上红披风抬头怔住的米蕾" },
+    "CG-M04_WARN": { "path": "/assets/cg/main/CG-M04_warn.webp", "fallbackGradient": "radial-gradient(circle at 50% 50%, #590d0d 0%, #1c0505 70%, #000000 100%)", "label": "CG-M04（暗红警告）：举剑瞬间" },
+    "CG-E01": { "path": "/assets/cg/ending/CG-E01.webp", "fallbackGradient": "radial-gradient(circle at 60% 35%, #ef4444 0%, #7f1d1d 55%, #120404 100%)", "label": "CG-E01：换皮的火海（16岁少年魔王诺亚）" },
+    "CG-UI03": { "path": "/assets/cg/ui/CG-UI03_snow_glitch.png", "fallbackGradient": "repeating-linear-gradient(0deg, rgba(255,255,255,0.22) 0px, rgba(0,0,0,0.4) 2px, rgba(220,38,38,0.25) 4px)", "label": "二周目 0.2s 劣质雪花噪点覆层" }
+  },
+  "sprites": {
+    "SPR_REVEN_KNEEL": { "path": "/assets/sprites/reven_kneel.png", "label": "雷文（战损跪地）", "color": "#b22222" },
+    "SPR_REVEN_SERIOUS": { "path": "/assets/sprites/reven_serious.png", "label": "雷文（凝重）", "color": "#b22222" },
+    "SPR_REVEN_NORMAL": { "path": "/assets/sprites/reven_normal.png", "label": "雷文（常态）", "color": "#b22222" },
+    "SPR_REVEN_FROWN": { "path": "/assets/sprites/reven_frown.png", "label": "雷文（皱眉）", "color": "#b22222" },
+    "SPR_REVEN_SOFT": { "path": "/assets/sprites/reven_soft.png", "label": "雷文（温和）", "color": "#b22222" },
+    "SPR_REVEN_BATTLE": { "path": "/assets/battle/allies/reven_battle.png", "label": "雷文（横版战斗）", "color": "#dc2626" },
+    "SPR_REX_SNEER": { "path": "/assets/sprites/rex_sneer.png", "label": "胖国王雷克斯", "color": "#ca8a04" },
+    "SPR_GUARD_SERIOUS": { "path": "/assets/sprites/guard_serious.png", "label": "王城近卫", "color": "#64748b" },
+    "SPR_MARTHA_NOAH": { "path": "/assets/sprites/martha_noah.png", "label": "玛莎与诺亚母子", "color": "#475569" },
+    "SPR_MILIA_CHILD_CLOAK": { "path": "/assets/sprites/milia_child_cloak.png", "label": "幼年米蕾（红披风）", "color": "#6366f1" },
+    "ENEMY_MONSTER_SHADOW": { "path": "/assets/battle/enemies_monster/shadow_raider.png", "label": "低阶劫粮魔影", "color": "#581c87" },
+    "ENEMY_HUMAN_REFUGEE": { "path": "/assets/battle/enemies_human/shadow_raider.png", "label": "衣衫褴褛的流民（二周目0.2s闪现）", "color": "#78716c" }
+  },
+  "audio": {
+    "BGM-01": "/assets/audio/bgm/01_throne_of_lies.mp3",
+    "BGM-02": "/assets/audio/bgm/02_daylight_capital.mp3",
+    "BGM-05": "/assets/audio/bgm/05_warmth_under_crimson.mp3",
+    "BGM-06": "/assets/audio/bgm/06_crimson_crusade.mp3",
+    "BGM-10": "/assets/audio/bgm/10_hollow_coronation.mp3",
+    "BGM-12": "/assets/audio/bgm/12_unheard_cries.mp3"
+  }
+}

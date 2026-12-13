@@ -1,0 +1,104 @@
+{
+  "battleId": "BATTLE_PROLOGUE_01",
+  "title": "教学战斗 01：破防与斩击",
+  "layout": "horizontal_left_vs_right",
+  "bg": "BG-02_slum_street",
+  "bgm": "BGM-06",
+  "initialTP": 1,
+  "maxTP": 5,
+  "allies": [
+    {
+      "id": "reven",
+      "name": "雷文·卢普",
+      "role": "前排 1 号位 · 绯红督察使",
+      "sprite": "SPR_REVEN_BATTLE",
+      "maxHp": 120,
+      "hp": 120,
+      "skills": [
+        {
+          "id": "basic_slash",
+          "name": "普通攻击",
+          "type": "slash",
+          "tpCost": 0,
+          "tpGain": 1,
+          "target": "single",
+          "damage": 25,
+          "shieldDamage": 1,
+          "desc": "基础斩击，削减 1 格护盾并获得 +1 战术点数（TP）。"
+        },
+        {
+          "id": "crimson_cleave",
+          "name": "绯红断斩",
+          "type": "slash",
+          "tpCost": 2,
+          "tpGain": 0,
+          "target": "all",
+          "damage": 40,
+          "shieldDamage": 2,
+          "desc": "消耗 2 TP，挥出全体绯红剑弧，削减全体敌方 2 格护盾！"
+        }
+      ]
+    }
+  ],
+  "supportSlotsLocked": true,
+  "enemies": [
+    {
+      "id": "shadow_a",
+      "name": "低阶劫粮魔影 A",
+      "monsterSprite": "ENEMY_MONSTER_SHADOW",
+      "humanGlitchSprite": "ENEMY_HUMAN_REFUGEE",
+      "maxHp": 60,
+      "hp": 60,
+      "maxShield": 2,
+      "shield": 2,
+      "weaknesses": ["slash"],
+      "attack": 8
+    },
+    {
+      "id": "shadow_b",
+      "name": "低阶劫粮魔影 B",
+      "monsterSprite": "ENEMY_MONSTER_SHADOW",
+      "humanGlitchSprite": "ENEMY_HUMAN_REFUGEE",
+      "maxHp": 60,
+      "hp": 60,
+      "maxShield": 2,
+      "shield": 2,
+      "weaknesses": ["slash"],
+      "attack": 8
+    }
+  ],
+  "breakRules": {
+    "shieldedDamageMultiplier": 0.5,
+    "brokenDamageMultiplier": 1.5,
+    "freezeFrameMs": 200,
+    "skipBrokenEnemyTurn": true
+  },
+  "ngPlusGlitchConfig": {
+    "enabledWhenFlag": "ng_plus_active",
+    "onHitFlashDurationMs": 200,
+    "flashOverlay": "CG-UI03",
+    "flashHumanSprite": true,
+    "flashGlitchWord": "【……别打……求求你……】"
+  },
+  "tutorialSteps": [
+    {
+      "step": 1,
+      "trigger": "battle_start",
+      "title": "系统教学 1/3：护盾与弱点属性",
+      "body": "敌人除生命值（HP）外，均拥有独立的【士气 / 护盾槽】。护盾存在时伤害减半。请留意头顶弱点图标——当前魔影弱点为【斩击】，正好与雷文的剑术相克！"
+    },
+    {
+      "step": 2,
+      "trigger": "turn_1_start",
+      "title": "系统教学 2/3：普攻攒点与弱点战技",
+      "body": "使用【普通攻击】可削减 1 格护盾并为全队积攒 +1 点【战术点数（TP）】。先对魔影 A 发动一次普通攻击吧！"
+    },
+    {
+      "step": 3,
+      "trigger": "tp_reached_2",
+      "title": "系统教学 3/3：BREAK 溃散与追击",
+      "body": "战术点数已满 2 点！现在释放全体战技【绯红断斩】，清空敌方护盾触发【BREAK!!】：敌人强制跳过下回合，且承受 150% 暴击伤害！"
+    }
+  ],
+  "victoryNote": "基础破防教学完成！当新同伴加入后排支援位时，将解锁更多弱点属性、战术支援卡与合体追击技。"
+}

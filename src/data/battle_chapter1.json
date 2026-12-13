@@ -1,0 +1,362 @@
+{
+  "schemaVersion": "1.1.0",
+  "battles": {
+    "BATTLE_CH01_KAREN": {
+      "battleId": "BATTLE_CH01_KAREN",
+      "title": "教学战斗 02：突刺破盾与合体追击",
+      "layout": "horizontal_left_vs_right",
+      "bg": "BG-06_blackmarket_alley",
+      "bgm": "BGM-06",
+      "initialTP": 2,
+      "maxTP": 5,
+      "allies": [
+        {
+          "id": "reven",
+          "name": "雷文·卢普",
+          "role": "前排 1 号位 · 绯红刻痕 · 逆刃",
+          "sprite": "SPR_REVEN_BATTLE",
+          "maxHp": 130,
+          "hp": 130,
+          "skills": [
+            {
+              "id": "basic_slash",
+              "name": "普通攻击",
+              "type": "slash",
+              "tpCost": 0,
+              "tpGain": 1,
+              "target": "single",
+              "damage": 25,
+              "shieldDamage": 1,
+              "desc": "基础斩击（卡莲抗斩击，无法削盾，可用来攒 +1 TP）。"
+            },
+            {
+              "id": "crimson_cleave",
+              "name": "绯红断斩",
+              "type": "slash",
+              "tpCost": 2,
+              "tpGain": 0,
+              "target": "all",
+              "damage": 42,
+              "shieldDamage": 2,
+              "desc": "消耗 2 TP，全体绯红斩击。"
+            }
+          ]
+        },
+        {
+          "id": "fidelia",
+          "name": "菲德莉娅·冯·凯特",
+          "role": "前排 2 号位 · 白银法典 · 圣剑",
+          "sprite": "SPR_FIDELIA_BATTLE",
+          "maxHp": 160,
+          "hp": 160,
+          "skills": [
+            {
+              "id": "knight_thrust",
+              "name": "骑士突刺",
+              "type": "pierce",
+              "tpCost": 0,
+              "tpGain": 1,
+              "target": "single",
+              "damage": 22,
+              "shieldDamage": 1,
+              "desc": "突刺破甲攻击，削盾 1 格并 +1 TP。"
+            },
+            {
+              "id": "holy_silver_lance",
+              "name": "圣银贯刺",
+              "type": "pierce",
+              "tpCost": 2,
+              "tpGain": 0,
+              "target": "single",
+              "damage": 55,
+              "shieldDamage": 3,
+              "desc": "消耗 2 TP，强力单体突刺破甲，一口气削减 3 格护盾！"
+            }
+          ]
+        }
+      ],
+      "supportSlotsLocked": true,
+      "supportCards": [],
+      "enemies": [
+        {
+          "id": "karen_boss",
+          "name": "饥肠辘辘的红发剑士 · 卡莲",
+          "monsterSprite": "ENEMY_KAREN_BATTLE",
+          "humanGlitchSprite": null,
+          "maxHp": 180,
+          "hp": 180,
+          "maxShield": 3,
+          "shield": 3,
+          "weaknesses": [
+            "pierce",
+            "mental"
+          ],
+          "resistances": [
+            "slash"
+          ],
+          "attack": 16
+        }
+      ],
+      "dualCutin": {
+        "id": "CUTIN_REVEN_FIDELIA",
+        "name": "合体追击：绯红贯阵",
+        "trigger": "on_first_break",
+        "freeAction": true,
+        "damage": 125,
+        "bannerAsset": "CUTIN_REVEN_FIDELIA",
+        "desc": "菲德莉娅圣银长剑锁死巨剑，雷文顺势以剑脊重拍震麻虎口，瞬间压制卡莲！"
+      },
+      "breakRules": {
+        "shieldedDamageMultiplier": 0.5,
+        "brokenDamageMultiplier": 1.5,
+        "freezeFrameMs": 200,
+        "skipBrokenEnemyTurn": true
+      },
+      "tutorialSteps": [
+        {
+          "step": 1,
+          "trigger": "battle_start",
+          "title": "系统教学 1/2：多弱点分工与突刺破甲",
+          "body": "卡莲的巨剑格挡极其严密，雷文的【斩击】无法削减她的护盾——请由近卫骑士长菲德莉娅释放【突刺/破甲】战技【圣银贯刺】，强行撕开敌方架势！"
+        },
+        {
+          "step": 2,
+          "trigger": "on_first_break",
+          "title": "系统教学 2/2：BREAK 双人合体追击（Cut-in）",
+          "body": "打空强敌护盾后，免费触发【合体追击：绯红贯阵】！点击联动键，由雷文与菲德莉娅联手压制对手！"
+        }
+      ],
+      "rewards": {
+        "funds": 0
+      }
+    },
+    "BATTLE_CH01_SKAR": {
+      "battleId": "BATTLE_CH01_SKAR",
+      "title": "教学战斗 03：后排支援卡与蓄力打断（第一章 BOSS 战）",
+      "layout": "horizontal_left_vs_right",
+      "bg": "BG-06_blackmarket_alley",
+      "bgm": "BGM-08",
+      "initialTP": 2,
+      "maxTP": 5,
+      "weaponAtkBonusKey": "party.weapon_atk_bonus_pct",
+      "allies": [
+        {
+          "id": "reven",
+          "name": "雷文·卢普",
+          "role": "前排 1 号位 · 绯红刻痕 · 逆刃",
+          "sprite": "SPR_REVEN_BATTLE",
+          "maxHp": 140,
+          "hp": 140,
+          "skills": [
+            {
+              "id": "basic_slash",
+              "name": "普通攻击",
+              "type": "slash",
+              "tpCost": 0,
+              "tpGain": 1,
+              "target": "single",
+              "damage": 28,
+              "shieldDamage": 1,
+              "desc": "斩击削盾 1 格并 +1 TP。"
+            },
+            {
+              "id": "crimson_cleave",
+              "name": "绯红断斩",
+              "type": "slash",
+              "tpCost": 2,
+              "tpGain": 0,
+              "target": "all",
+              "damage": 48,
+              "shieldDamage": 1,
+              "desc": "消耗 2 TP，全体绯红剑弧，削减全体 1 格护盾。"
+            }
+          ]
+        },
+        {
+          "id": "fidelia",
+          "name": "菲德莉娅·冯·凯特",
+          "role": "前排 2 号位 · 白银法典 · 圣剑",
+          "sprite": "SPR_FIDELIA_BATTLE",
+          "maxHp": 170,
+          "hp": 170,
+          "skills": [
+            {
+              "id": "knight_thrust",
+              "name": "骑士突刺",
+              "type": "pierce",
+              "tpCost": 0,
+              "tpGain": 1,
+              "target": "single",
+              "damage": 24,
+              "shieldDamage": 1,
+              "desc": "突刺削盾 1 格并 +1 TP。"
+            },
+            {
+              "id": "holy_silver_lance",
+              "name": "圣银贯刺",
+              "type": "pierce",
+              "tpCost": 2,
+              "tpGain": 0,
+              "target": "single",
+              "damage": 60,
+              "shieldDamage": 2,
+              "desc": "消耗 2 TP，强力单体突刺破甲，削减 2 格护盾。"
+            }
+          ]
+        },
+        {
+          "id": "karen",
+          "name": "卡莲·菲尔",
+          "role": "前排 3 号位 · 红莲焦土 · 孤剑",
+          "sprite": "SPR_KAREN_BATTLE",
+          "maxHp": 150,
+          "hp": 150,
+          "skills": [
+            {
+              "id": "heavy_chop",
+              "name": "大剑猛劈",
+              "type": "slash",
+              "tpCost": 0,
+              "tpGain": 1,
+              "target": "single",
+              "damage": 34,
+              "shieldDamage": 1,
+              "desc": "高伤斩击，削盾 1 格并 +1 TP。"
+            },
+            {
+              "id": "crimson_lotus_cleave",
+              "name": "红莲断岳",
+              "type": "slash",
+              "tpCost": 3,
+              "tpGain": 0,
+              "target": "single",
+              "damage": 135,
+              "shieldDamage": 2,
+              "desc": "消耗 3 TP，火红剑气横贯全屏！对 BREAK 目标造成毁灭性 150% 暴击爆发！"
+            }
+          ]
+        }
+      ],
+      "supportSlotsLocked": false,
+      "supportCards": [
+        {
+          "id": "sup_milia_heal",
+          "heroineId": "milia",
+          "name": "幼年米蕾：微弱蓝光治愈",
+          "type": "heal",
+          "cooldownTurns": 2,
+          "freeAction": true,
+          "healAmount": 35,
+          "upgradedHealAmount": 55,
+          "desc": "不消耗前排回合，回复全体少量生命值（安全屋照看米蕾后回复量提升）。"
+        },
+        {
+          "id": "sup_felis_smoke",
+          "heroineId": "felis",
+          "name": "菲莉丝：黑市烟雾弹",
+          "type": "mental",
+          "cooldownTurns": 2,
+          "freeAction": true,
+          "shieldDamage": 1,
+          "debuffEnemyAtkPct": 25,
+          "desc": "不消耗前排回合，投掷黑市烟雾弹！【心理/威压】削减敌方全体 1 格护盾并降低 25% 攻击力。"
+        }
+      ],
+      "conditionalEnemyConfig": {
+        "backdoorKeyItem": "item_backdoor_key",
+        "extraThugIfMissingKey": true
+      },
+      "enemies": [
+        {
+          "id": "skar_boss",
+          "name": "BOSS：黑牙帮恶霸 · 斯卡尔",
+          "monsterSprite": "ENEMY_MONSTER_SKAR",
+          "humanGlitchSprite": "ENEMY_HUMAN_SKAR",
+          "maxHp": 420,
+          "hp": 420,
+          "maxShield": 4,
+          "shield": 4,
+          "weaknesses": [
+            "slash",
+            "pierce",
+            "mental"
+          ],
+          "attack": 24,
+          "chargeMechanic": {
+            "triggerTurn": 2,
+            "refreshShieldTo": 4,
+            "telegraphTitle": "【蓄力中：下回合释放全体重创技《碎骨横扫》！】",
+            "chargedAoeDamage": 58,
+            "interruptibleByBreak": true
+          }
+        },
+        {
+          "id": "blackfang_thug_1",
+          "name": "黑牙帮打手 A",
+          "monsterSprite": "ENEMY_MONSTER_THUG",
+          "humanGlitchSprite": "ENEMY_HUMAN_THUG",
+          "maxHp": 90,
+          "hp": 90,
+          "maxShield": 2,
+          "shield": 2,
+          "weaknesses": [
+            "slash"
+          ],
+          "attack": 12
+        }
+      ],
+      "extraThugTemplate": {
+        "id": "blackfang_thug_2",
+        "name": "黑牙帮打手 B（正面强攻增援）",
+        "monsterSprite": "ENEMY_MONSTER_THUG",
+        "humanGlitchSprite": "ENEMY_HUMAN_THUG",
+        "maxHp": 90,
+        "hp": 90,
+        "maxShield": 2,
+        "shield": 2,
+        "weaknesses": [
+          "slash"
+        ],
+        "attack": 12
+      },
+      "breakRules": {
+        "shieldedDamageMultiplier": 0.5,
+        "brokenDamageMultiplier": 1.5,
+        "freezeFrameMs": 200,
+        "skipBrokenEnemyTurn": true
+      },
+      "ngPlusGlitchConfig": {
+        "enabledWhenFlag": "metaState.ng_plus_active",
+        "onHitFlashDurationMs": 200,
+        "flashOverlay": "CG-UI03",
+        "flashHumanSprite": true,
+        "flashGlitchWord": "【……这群只是贪婪的普通暴徒……根本没有魔气……】"
+      },
+      "tutorialSteps": [
+        {
+          "step": 1,
+          "trigger": "boss_charge_turn_2",
+          "title": "教学战斗 03：后排支援卡与蓄力打断",
+          "body": "危机预警！BOSS 正在蓄力致命大招《碎骨横扫》！点击底部【后排支援卡 · 菲莉丝：黑市烟雾弹】不消耗前排回合，可先削减 1 格护盾并降低敌方攻击；随后配合菲德莉娅【圣银贯刺】（削盾 2 格）与雷文【绯红断斩】（削盾 1 格）清空护盾，即可强行打断蓄力，为卡莲【红莲断岳】创造 150% 暴击爆发窗口！"
+        }
+      ],
+      "rewards": {
+        "baseFunds": 60,
+        "felisPassiveDoubleFunds": true,
+        "finalFunds": 120,
+        "effects": {
+          "macro.funds": 120,
+          "macro.slum_morale": 15,
+          "macro.district_intel.black_market": 100,
+          "heroines.fidelia.trust": 15
+        },
+        "addClues": [
+          "clue_marcus_wax_seal"
+        ],
+        "addInventory": {
+          "item_orphanage_flour": 3
+        }
+      }
+    }
+  }
+}

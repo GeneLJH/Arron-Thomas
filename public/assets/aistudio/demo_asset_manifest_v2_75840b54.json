@@ -1,0 +1,97 @@
+{
+  "project": "绯红刻痕 ～逆时勇者与幼年魔王的弑王谭～",
+  "manifestVersion": "2.0",
+  "engineRules": {
+    "hideForegroundSpritesWhenCgActive": true,
+    "differentialCgPairs": [
+      [
+        "CG-P01a",
+        "CG-P01b"
+      ],
+      [
+        "CG-P02a",
+        "CG-P02b"
+      ]
+    ],
+    "turnOrderPortraitCrop": "object-fit: cover; object-position: top center;"
+  },
+  "uiAndSd": {
+    "dialogueBox": "assets/ui/ui_dialogue_box_crimson_gold.webp",
+    "mapHub": "assets/ui/map_eldon_city_hub.webp",
+    "titleBg": "assets/ui/title_bg_crimson_throne.webp",
+    "titleEmblem": "assets/ui/title_emblem_watch.webp",
+    "pocketWatchWear3States": "assets/ui/ui_pocket_watch_wear_3states.webp",
+    "sdMiliaChildSheet8": "assets/ui/sd_milia_child_idle_8frame_aligned.webp",
+    "sdMiliaChildAnim": "assets/ui/sd_milia_child_idle_8frame_anim.webp",
+    "sdMiliaAdultSheet8": "assets/ui/sd_milia_adult_idle_8frame_aligned.webp",
+    "sdMiliaAdultAnim": "assets/ui/sd_milia_adult_idle_8frame_anim.webp"
+  },
+  "sprites": {
+    "reven": "assets/sprites/00_雷文_绯红披风单手剑.webp",
+    "milia_child": "assets/sprites/01_米蕾_幼年麻布衣.webp",
+    "milia_adult": "assets/sprites/01_米蕾_成年红披风.webp",
+    "fidelia": "assets/sprites/02_菲德莉娅_白银轻甲.webp",
+    "memoria": "assets/sprites/03_梅莫莉亚_暗紫哥特法袍.webp",
+    "felis": "assets/sprites/04_菲莉丝_皮质背心热裤.webp",
+    "blanche": "assets/sprites/05_布兰琪_纯白宫廷礼服.webp",
+    "anima": "assets/sprites/06_安妮玛_灰白修女服.webp",
+    "karen": "assets/sprites/07_卡莲_赤狐黑束胸大剑.webp",
+    "aurelia": "assets/sprites/08_奥蕾莉亚_黑金哥特折扇.webp",
+    "null": "assets/sprites/09_努尔_眼罩黑色夜行衣.webp",
+    "ticta": "assets/sprites/10_蒂克塔_工装背带裤.webp",
+    "yvresse": "assets/sprites/11_伊芙蕾丝_暗红高开叉礼服.webp",
+    "elena": "assets/sprites/12_埃琳娜_素雅复古长裙.webp",
+    "claire": "assets/sprites/13_克莱尔_贵族蓝白骑装.webp",
+    "soliel": "assets/sprites/14_索莱尔_白金太阳圣女袍.webp",
+    "luna": "assets/sprites/15_露娜_白薄纱囚服.webp"
+  },
+  "prologueCgs": {
+    "CG-P01a": "assets/cg/CG-P01a_throne_king_base.webp",
+    "CG-P01b": "assets/cg/CG-P01b_throne_king_toast.webp",
+    "CG-P02a": "assets/cg/CG-P02a_alley_milia_bread.webp",
+    "CG-P02b": "assets/cg/CG-P02b_alley_cloak_armor.webp",
+    "CG-P03": "assets/cg/CG-P03_safehouse_toast_bun.webp"
+  },
+  "demoMobs": {
+    "mob_grain_shadow_a": "assets/mobs/mob_grain_shadow.webp",
+    "mob_grain_shadow_b": "assets/mobs/mob_grain_shadow.webp",
+    "mob_thug_1": "assets/mobs/mob_thug.webp",
+    "mob_skar_thug": "assets/mobs/mob_thug.webp",
+    "mob_crossbow_1": "assets/mobs/mob_crossbow.webp",
+    "mob_bomber_1": "assets/mobs/mob_bomber.webp",
+    "mob_skar_bomber": "assets/mobs/mob_bomber.webp",
+    "mob_arson_merc_1": "assets/mobs/mob_arson_merc.webp",
+    "mob_arson_merc_2": "assets/mobs/mob_arson_merc.webp",
+    "mob_victor_guard_1": "assets/mobs/mob_victor_guard.webp",
+    "mob_victor_guard_2": "assets/mobs/mob_victor_guard.webp"
+  },
+  "backgrounds": {
+    "BG-01": "assets/bg/BG-01_slum_alley_rain.webp",
+    "BG-02": "assets/bg/BG-02_slum_main_street.webp",
+    "BG-03": "assets/bg/BG-03_clinic_interior.webp",
+    "BG-04": "assets/bg/BG-04_orphanage.webp",
+    "BG-05": "assets/bg/BG-05_safehouse_attic.webp",
+    "BG-06": "assets/bg/BG-06_blackmarket_alley.webp",
+    "BG-07": "assets/bg/BG-07_tavern_hall.webp",
+    "BG-08": "assets/bg/BG-08_tavern_suite.webp",
+    "BG-09": "assets/bg/BG-09_magitech_workshop.webp",
+    "BG-10": "assets/bg/BG-10_merchant_street_snow.webp",
+    "BG-11": "assets/bg/BG-11_royal_granary.webp",
+    "BG-12": "assets/bg/BG-12_golden_guild_hall.webp",
+    "BG-13": "assets/bg/BG-13_wahrheit_parlor.webp",
+    "BG-14": "assets/bg/BG-14_nobility_corridor.webp",
+    "BG-15": "assets/bg/BG-15_manor_bedroom.webp",
+    "BG-16": "assets/bg/BG-16_cathedral_nave.webp",
+    "BG-17": "assets/bg/BG-17_cathedral_dungeon.webp",
+    "BG-18": "assets/bg/BG-18_sanctuary_chamber.webp",
+    "BG-19": "assets/bg/BG-19_white_avenue.webp",
+    "BG-20": "assets/bg/BG-20_throne_hall_intact.webp",
+    "BG-20b": "assets/bg/BG-20b_throne_hall_burning.webp",
+    "BG-21": "assets/bg/BG-21_forbidden_library.webp",
+    "BG-22": "assets/bg/BG-22_rose_conservatory.webp",
+    "BG-23": "assets/bg/BG-23_princess_chamber.webp",
+    "BG-24": "assets/bg/BG-24_city_cliff_overlook.webp",
+    "BG-25": "assets/bg/BG-25_wild_camp.webp",
+    "BG-26": "assets/bg/BG-26_sunset_wheatfield.webp"
+  }
+}
