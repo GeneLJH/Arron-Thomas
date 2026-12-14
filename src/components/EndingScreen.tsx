@@ -59,7 +59,7 @@ export const EndingScreen: React.FC<EndingScreenProps> = ({
     return () => window.clearTimeout(timer);
   }, [isEarlyBadEnd, node.id]);
 
-  const rewindTarget = node.rewindTargetNodeId || 'p3_four_choice';
+  const rewindTarget = node.rewindTargetNodeId || 'p0_n0399';
 
   return (
     <div

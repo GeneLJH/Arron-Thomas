@@ -1,10 +1,9 @@
-import prologueRaw from '../data/crimson_scar_prologue_v4_galgame.json';
-import ch1Raw from '../data/crimson_scar_ch1_v5_galgame.json';
-import ch2Raw from '../data/crimson_scar_ch2_v1.json';
 import { ASSIGNMENT_TASKS, SUPPORT_CARD_CATALOG, expRequiredForNextLevel } from '../data/gameCatalog';
-import { compileChapter2Script } from './chapter2Compiler';
 import { compileExpeditionChapter, mergePermanentPartyGrowth } from './expeditionCompiler';
+import { normalizeScriptGraph, normalizeScriptNodes } from './scriptNormalizer';
 import { getCachedStoryScript, getStoryRegistryEntry } from '../config/storyRegistry';
+
+export { normalizeScriptGraph, normalizeScriptNodes };
 import type {
   ActiveAssignment,
   ChapterId,
@@ -35,9 +34,19 @@ export function isDirectorInstructionLine(text?: string): boolean {
   if (!trimmed) return false;
   if (/^\*\s+/.test(trimmed)) return true;
   if (/^旁白[：:]\s*$/.test(trimmed)) return true;
-  if (/^《绯红刻痕[^》]*》/.test(trimmed) && trimmed.length <= 72) return true;
+  if (/^《绯红刻痕[^》]*》/.test(trimmed) && trimmed.length <= 96) return true;
   if (
-    /^【(?:界面切换|场景\s*\/?\s*BG|场景环境|场景|光影与色调|镜头|演出|BG|BGM|SE|立绘|特效|战斗切换|战斗关键转折演出|CG切入|开发备注|剧本元信息|战斗结算与收网|第二章\s*[·・]?\s*第.+节完)/.test(
+    /^[^\s《》「」『』：:*【】()（）]{1,12}《[^》]{2,64}》(?:\s*[·・(（][^）)]{1,24}[）)]?)?$/.test(trimmed) ||
+    (/^(?:序章|序幕|终章|间章|换季间章[一二三四五六七八九十\d]*)(?:$|[\s·・:：《\-—])/.test(trimmed) && trimmed.length <= 80) ||
+    (/^第\s*[一二三四五六七八九十百0-9]+\s*[章节幕篇弹卷部](?:$|[\s·・:：《\-—])/.test(trimmed) && trimmed.length <= 80)
+  ) {
+    return true;
+  }
+  if (/^【[^】]{1,96}】$/.test(trimmed)) {
+    return true;
+  }
+  if (
+    /^【(?:Scene\b|界面切换|场景\s*\/?\s*BG|场景环境|场景|时间|地点|光影与色调|光影|镜头|演出|氛围|BG|BGM|SE|立绘|特效|环境音|CG|战斗切换|战斗关键转折演出|战斗结算|开发备注|剧本元信息|剧场|阶段|完结|分支|交互|互动|选项|三选一|防膨胀|数值|解锁|永久|已解锁|已激活|触发|专属画廊|特殊演出|画面|背景氛围|支线归属|核心关系|系统|第二章\s*[·・]?\s*第.+节完)/i.test(
       trimmed
     )
   ) {
@@ -131,147 +140,12 @@ export function normalizeDotPathEffects(rawEffects?: Record<string, unknown>): S
   return effects;
 }
 
-function normalizeStructuredNodes(rawNodes: any[], chapterId: ChapterId): Record<string, StoryNode> {
-  const map: Record<string, StoryNode> = {};
-  let lastBg: string | undefined;
-  for (const raw of rawNodes) {
-    if (raw.bg && raw.bg !== 'BLACK') {
-      lastBg = raw.bg;
-    }
-    const choices: StoryChoiceOption[] | undefined = Array.isArray(raw.choices)
-      ? raw.choices.map((c: any, idx: number) => ({
-          id: c.id || `${raw.id}_opt_${idx}`,
-          key: c.key,
-          label: sanitizeChoiceLabel(c.sub ? `${c.label} — ${c.sub}` : c.label || ''),
-          next: c.next || '',
-          glitchReject: Boolean(c.locked || c.glitchReject),
-          rejectHint: c.glitchError || c.rejectHint,
-          theme: c.theme,
-          effects:
-            c.effects && typeof c.effects === 'object'
-              ? normalizeDotPathEffects(c.effects)
-              : undefined,
-          setFlags: c.setFlags,
-          addInventory: c.addInventory,
-          addClues: c.addClues,
-        }))
-      : undefined;
-
-    // Normalize Ch1 dates ("霜月（深秋）" -> exact date), global revised terms, and strip parentheticals/【】 from dialogue text
-    let text = raw.text;
-    let title = raw.title;
-    if (typeof text === 'string') {
-      text = normalizeStoryTerms(
-        text.replace(/霜月（深秋）/g, '11 月 15 日（深秋）').replace(/霜月/g, '11 月')
-      );
-      if (raw.type === 'dialogue') {
-        text = sanitizeDialogueText(text);
-      }
-    }
-    if (typeof title === 'string') {
-      title = normalizeStoryTerms(
-        title.replace(/霜月（深秋）/g, '11 月 15 日（深秋）').replace(/霜月/g, '11 月')
-      );
-    }
-
-    const isPrologueEarlyBadEnd = raw.id === 'p3_short_end_01' || raw.endingId === 'SHORT_END_01';
-    const isChapterClear =
-      raw.endingId === 'PROLOGUE_CLEAR' ||
-      raw.endingId === 'CHAPTER_01_CLEAR' ||
-      raw.endingId === 'CHAPTER_02_CLEAR';
-    const resolvedEndingCategory: StoryNode['endingCategory'] =
-      raw.type !== 'ending'
-        ? undefined
-        : isPrologueEarlyBadEnd
-        ? 'early_bad_end'
-        : raw.endingCategory
-        ? raw.endingCategory
-        : isChapterClear
-        ? 'chapter_clear'
-        : 'mid_branch';
-
-    const resolvedEndingId = isPrologueEarlyBadEnd ? 'BAD_END_00' : raw.endingId;
-    const resolvedTitle = isPrologueEarlyBadEnd ? 'BAD END 00：换皮的火海' : title;
-    const resolvedUnlocks = isPrologueEarlyBadEnd
-      ? ['结局图鉴已点亮：BAD_END_00《换皮的火海》']
-      : raw.unlocks;
-
-    // In Prologue, clear the burning-throne era header upon completing the watch rewind into 7 years earlier (PROLOGUE_02)
-    const prologueSection2Reset: StoryEffects | undefined =
-      chapterId === 'PROLOGUE' && (raw.id === 'p2_001' || raw.id === 'p2_001b')
-        ? {
-            advanceTimeline: {
-              customHeader: '',
-              year: 1,
-              month: 11,
-              day: 14,
-              seasonLabel: '深秋雨夜',
-              time_of_day: '雨夜',
-            },
-          }
-        : undefined;
-
-    map[raw.id] = {
-      id: raw.id,
-      chapterId,
-      section: raw.section,
-      type: raw.type,
-      bg: raw.bg || lastBg,
-      bgm: raw.bgm,
-      se: raw.se,
-      effect: raw.effect || raw.fx,
-      vfx: typeof raw.vfx === 'string' ? raw.vfx : undefined,
-      vfxGlitch:
-        raw.vfxGlitch === 'light' || raw.vfxGlitch === 'medium' || raw.vfxGlitch === 'heavy'
-          ? raw.vfxGlitch
-          : undefined,
-      theme: raw.theme || raw.uiTheme,
-      speaker: raw.speaker,
-      speakerId: typeof raw.speakerId === 'string' ? raw.speakerId : undefined,
-      sprites: Array.isArray(raw.sprites) ? raw.sprites : undefined,
-      text,
-      title: resolvedTitle,
-      subtitle: raw.subtitle,
-      paragraphs: raw.paragraphs,
-      next: raw.next,
-      choices,
-      prompt: raw.prompt,
-      battleId: raw.battleId,
-      sandboxTurnId: raw.sandboxTurnId,
-      condition: raw.condition,
-      trueNext: raw.trueNext,
-      falseNext: raw.falseNext,
-      cgId: raw.cg || raw.cgId || undefined,
-      hideSprites: Boolean(raw.hideSprites),
-      silentEffects: prologueSection2Reset,
-      recruitHeroine: raw.recruitHeroine,
-      addFrontline: raw.addFrontline,
-      addSupport: raw.addSupport,
-      addClues: raw.addClues,
-      advanceTurn: raw.advanceTurn,
-      endingId: resolvedEndingId,
-      endingCategory: resolvedEndingCategory,
-      rewindTargetNodeId: isPrologueEarlyBadEnd ? 'p3_four_choice' : raw.rewindTargetNodeId,
-      unlocks: resolvedUnlocks,
-      // Strict NG+ policy: ONLY final_chapter endings auto-unlock ng_plus_active
-      unlockNgPlus: resolvedEndingCategory === 'final_chapter',
-    };
-  }
-  return map;
-}
-
-// Compile all 4 playable chapter scripts once at module load
-export const PROLOGUE_GRAPH = normalizeStructuredNodes(prologueRaw.nodes as any[], 'PROLOGUE');
-export const CHAPTER1_GRAPH = normalizeStructuredNodes(ch1Raw.nodes as any[], 'CHAPTER_01');
-export const CHAPTER2_GRAPH = compileChapter2Script(ch2Raw.nodes as any[]);
+// Compile Expedition Y2-Y3 fallback once at module load; all mainline chapters load via storyRegistry + public/data/*_latest_aistudio.json
 export const EXPEDITION_Y2_Y3_GRAPH = compileExpeditionChapter();
 
 export function getBundledChapterFallback(
-  fallbackId: 'PROLOGUE' | 'CHAPTER_01' | 'CHAPTER_02' | 'EXPEDITION_Y2_Y3'
+  _fallbackId: 'EXPEDITION_Y2_Y3'
 ): { nodes: Record<string, StoryNode>; entryNode: string } {
-  if (fallbackId === 'PROLOGUE') return { nodes: PROLOGUE_GRAPH, entryNode: 'p1_001' };
-  if (fallbackId === 'CHAPTER_01') return { nodes: CHAPTER1_GRAPH, entryNode: 'c1_s1_001' };
-  if (fallbackId === 'CHAPTER_02') return { nodes: CHAPTER2_GRAPH, entryNode: 'c2_n0001' };
   return { nodes: EXPEDITION_Y2_Y3_GRAPH, entryNode: 'exp01_intro' };
 }
 
@@ -280,9 +154,6 @@ export function getChapterGraph(chapterId: ChapterId): Record<string, StoryNode>
   if (cached && Object.keys(cached.nodes).length > 0) {
     return cached.nodes;
   }
-  if (chapterId === 'PROLOGUE') return PROLOGUE_GRAPH;
-  if (chapterId === 'CHAPTER_01') return CHAPTER1_GRAPH;
-  if (chapterId === 'CHAPTER_02') return CHAPTER2_GRAPH;
   if (chapterId === 'EXPEDITION_Y2_Y3') return EXPEDITION_Y2_Y3_GRAPH;
   return {};
 }
@@ -340,7 +211,7 @@ export function createInitialRunState(chapterId: ChapterId, meta: MetaState): Ru
   if (chapterId === 'PROLOGUE') {
     return {
       chapterId: 'PROLOGUE',
-      currentNodeId: 'p1_001',
+      currentNodeId: 'p0_n0001',
       uiTheme: 'royal_illusion',
       flags: { ng_plus_active: meta.ng_plus_active },
       storyFlags: [],
@@ -409,7 +280,7 @@ export function createInitialRunState(chapterId: ChapterId, meta: MetaState): Ru
   if (chapterId === 'CHAPTER_01') {
     return {
       chapterId: 'CHAPTER_01',
-      currentNodeId: 'c1_s1_001',
+      currentNodeId: 'c1_n0001',
       uiTheme: 'royal_illusion',
       flags: { ng_plus_active: meta.ng_plus_active },
       storyFlags: [],
@@ -1159,7 +1030,7 @@ export function enableVoluntaryNgPlus(currentMeta: MetaState): MetaState {
 }
 
 /**
- * Pure NG1 rewind from Early Bad End (e.g. BAD_END_00 back to p3_four_choice):
+ * Pure NG1 rewind from Early Bad End (e.g. BAD_END_00 back to p0_n0399):
  * Restores target node and royal_illusion theme WITHOUT adding soul_wear,
  * WITHOUT setting ng_plus_active, and WITHOUT altering difficulty.
  */

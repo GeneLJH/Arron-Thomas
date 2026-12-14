@@ -1,6 +1,4 @@
-import prologueRaw from '../data/crimson_scar_prologue_v4_galgame.json';
-import ch1Raw from '../data/crimson_scar_ch1_v5_galgame.json';
-import ch2Raw from '../data/crimson_scar_ch2_v1.json';
+import { MAINLINE_RAW_BATTLES } from '../data/mainlineBattles';
 import { EXPEDITION_RAW_BATTLES } from './expeditionCompiler';
 import {
   ACCESSORY_CATALOG,
@@ -199,13 +197,7 @@ function normalizeEncounter(id: string, raw: any): BattleEncounterDef {
 
 export const BATTLE_ENCOUNTERS: Record<string, BattleEncounterDef> = {
   ...Object.fromEntries(
-    Object.entries(prologueRaw.battles || {}).map(([k, v]) => [k, normalizeEncounter(k, v)])
-  ),
-  ...Object.fromEntries(
-    Object.entries(ch1Raw.battles || {}).map(([k, v]) => [k, normalizeEncounter(k, v)])
-  ),
-  ...Object.fromEntries(
-    Object.entries(ch2Raw.battles || {}).map(([k, v]) => [k, normalizeEncounter(k, v)])
+    Object.entries(MAINLINE_RAW_BATTLES).map(([k, v]) => [k, normalizeEncounter(k, v)])
   ),
   ...Object.fromEntries(
     Object.entries(EXPEDITION_RAW_BATTLES || {}).map(([k, v]) => [k, normalizeEncounter(k, v)])

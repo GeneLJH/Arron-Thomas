@@ -13,6 +13,7 @@ import {
 } from 'lucide-react';
 import {
   UI_ASSETS,
+  isOffscreenSpeaker,
   isRealAssetAvailable,
   resolveBgAsset,
   resolveCgAsset,
@@ -20,6 +21,7 @@ import {
   resolveNgPlusRealityCg,
 } from '../config/assetRegistry';
 import { formatHudTimestamp, isDirectorInstructionLine, paginateDialogueText } from '../engine/storyEngine';
+import { extractTitleBanner, isInternalPlannerNoteLine } from '../engine/scriptNormalizer';
 import {
   createEmptyStageRoster,
   extractCanonicalCharKey,
@@ -35,7 +37,10 @@ import { PocketWatchBadge } from './PocketWatchBadge';
 import { TopAudioControl } from './TopAudioControl';
 import { SilverCoinIcon } from './SvgIcons';
 import {
+  getFideliaOutfitOverride,
   resolveCharacterExpressionSprite,
+  subscribeOutfitOverrides,
+  type FideliaOutfitOverride,
   type ResolvedExpressionResult,
 } from '../config/expressionRegistry';
 import { isTemporalGlitchExempt } from '../utils/temporalGlitch';
@@ -235,8 +240,19 @@ export const VisualNovelStage: React.FC<VisualNovelStageProps> = ({
     };
   }, [hasRealActiveCg, ngRealityCg, node.id]);
 
+  const [fideliaOutfitOverride, setFideliaOutfitOverrideState] = useState<FideliaOutfitOverride>(() =>
+    getFideliaOutfitOverride()
+  );
+
+  useEffect(() => {
+    return subscribeOutfitOverrides(() => {
+      setFideliaOutfitOverrideState(getFideliaOutfitOverride());
+    });
+  }, []);
+
   const adultAwakened = Boolean(runState.flags.milia_adult_awakened);
   const bgAsset = useMemo(() => resolveBgAsset(node.bg), [node.bg]);
+  const offscreenSpeaker = useMemo(() => isOffscreenSpeaker(node.speaker), [node.speaker]);
   const activeChar = useMemo(
     () => resolveCharacterBySpeaker(node.speaker, adultAwakened, node.speakerId),
     [node.speaker, adultAwakened, node.speakerId]
@@ -260,6 +276,7 @@ export const VisualNovelStage: React.FC<VisualNovelStageProps> = ({
       const isSpeaking = Boolean(activeSpeakerKey && charKey === activeSpeakerKey);
       const isNarratorTargetingChar =
         !activeSpeakerKey &&
+        !offscreenSpeaker &&
         (roster.entries.length === 1 || (entry.char.name && text.includes(entry.char.name)));
 
       if (isSpeaking) {
@@ -269,6 +286,8 @@ export const VisualNovelStage: React.FC<VisualNovelStageProps> = ({
           adultAwakened,
           chapterId: runState.chapterId,
           node,
+          spriteId: entry.lastSpriteId,
+          fideliaOutfitOverride,
         });
       } else if (isNarratorTargetingChar) {
         const candidate = resolveCharacterExpressionSprite({
@@ -277,6 +296,8 @@ export const VisualNovelStage: React.FC<VisualNovelStageProps> = ({
           adultAwakened,
           chapterId: runState.chapterId,
           node,
+          spriteId: entry.lastSpriteId,
+          fideliaOutfitOverride,
         });
         const prev = baseMap[charKey];
         const hasExplicitOrNonNeutral =
@@ -295,6 +316,8 @@ export const VisualNovelStage: React.FC<VisualNovelStageProps> = ({
           adultAwakened,
           chapterId: runState.chapterId,
           node: { bg: node.bg, section: node.section, costume: node.costume },
+          spriteId: entry.lastSpriteId,
+          fideliaOutfitOverride,
         });
       }
     }
@@ -302,7 +325,7 @@ export const VisualNovelStage: React.FC<VisualNovelStageProps> = ({
   };
 
   const exitKeysStr = (node.exitCharKeys || []).join(',');
-  const rosterBeatKey = `${runState.chapterId}|${node.id}|${node.bg ?? ''}|${node.sceneId ?? ''}|${node.speakerId ?? ''}|${node.expression ?? ''}|${node.emotion ?? ''}|${node.mood ?? ''}|${node.costume ?? ''}|${node.resetStageRoster ? 'r' : ''}|${exitKeysStr}|${shouldHideForegroundSprites ? 'cg' : 'sp'}|${adultAwakened ? '1' : '0'}`;
+  const rosterBeatKey = `${runState.chapterId}|${node.id}|${node.bg ?? ''}|${node.sceneId ?? ''}|${node.speakerId ?? ''}|${node.expression ?? ''}|${node.emotion ?? ''}|${node.mood ?? ''}|${node.costume ?? ''}|${node.resetStageRoster ? 'r' : ''}|${exitKeysStr}|${shouldHideForegroundSprites ? 'cg' : 'sp'}|${adultAwakened ? '1' : '0'}|${fideliaOutfitOverride}`;
 
   const [rosterTrack, setRosterTrack] = useState<{
     lastKey: string;
@@ -358,6 +381,34 @@ export const VisualNovelStage: React.FC<VisualNovelStageProps> = ({
   const stageExpressionMap = rosterTrack.expressions;
   const historyListRef = useRef<HTMLDivElement | null>(null);
   const isGlitchExempt = isTemporalGlitchExempt(runState.chapterId, node);
+  const bannerKey =
+    node.bannerTitle || node.bannerOverline
+      ? `${runState.chapterId}|${node.id}|${node.bannerOverline ?? ''}|${node.bannerTitle ?? ''}`
+      : null;
+  const [visibleBanner, setVisibleBanner] = useState<{
+    key: string;
+    chapterId: string;
+    overline?: string;
+    title?: string;
+  } | null>(null);
+
+  useEffect(() => {
+    setVisibleBanner((cur) => (cur && cur.chapterId !== runState.chapterId ? null : cur));
+  }, [runState.chapterId]);
+
+  useEffect(() => {
+    if (!bannerKey) return;
+    setVisibleBanner({
+      key: bannerKey,
+      chapterId: runState.chapterId,
+      overline: node.bannerOverline,
+      title: node.bannerTitle,
+    });
+    const timer = window.setTimeout(() => {
+      setVisibleBanner((cur) => (cur?.key === bannerKey ? null : cur));
+    }, 1800);
+    return () => window.clearTimeout(timer);
+  }, [bannerKey, runState.chapterId, node.bannerOverline, node.bannerTitle]);
 
   // Reset pagination & typewriter when node changes
   useEffect(() => {
@@ -659,6 +710,30 @@ export const VisualNovelStage: React.FC<VisualNovelStageProps> = ({
         </div>
       )}
 
+      {/* Top 1.8s Semi-Transparent Gilded Chapter/Act Banner (Stripped from dialogue box & backlog) */}
+      {visibleBanner && !hideUi && (
+        <div
+          key={visibleBanner.key}
+          data-testid="vn-title-banner"
+          className={`vn-title-banner-anim pointer-events-none fixed top-14 left-1/2 z-35 max-w-[90vw] -translate-x-1/2 md:absolute ${
+            sensoryWhisper ? 'top-24' : 'top-14'
+          }`}
+        >
+          <div className="flex flex-col items-center rounded-sm border-y border-[#D4AF37]/55 bg-gradient-to-r from-[#140609]/20 via-[#19070B]/74 to-[#140609]/20 px-8 py-1.5 text-center shadow-[0_6px_22px_rgba(0,0,0,0.5)] backdrop-blur-[2px]">
+            {visibleBanner.overline && (
+              <div className="truncate font-display text-[10px] tracking-[0.24em] text-[#D4AF37]/85">
+                {visibleBanner.overline}
+              </div>
+            )}
+            {visibleBanner.title && (
+              <div className="truncate font-display text-xs font-semibold tracking-[0.2em] text-[#F5DE98] drop-shadow-[0_1px_4px_rgba(0,0,0,0.95)] md:text-sm">
+                {visibleBanner.title}
+              </div>
+            )}
+          </div>
+        </div>
+      )}
+
       {/* Subtle Diegetic Sensory Whisper (Never numeric!) */}
       {sensoryWhisper && !hideUi && (
         <div className="pointer-events-none absolute top-16 left-1/2 z-40 -translate-x-1/2 rounded-sm border border-[#9E1B32]/85 bg-[#1A060A]/94 px-4 py-2 font-story text-xs tracking-wider text-[#F4CDD3] shadow-[0_8px_24px_rgba(0,0,0,0.75)]">
@@ -725,6 +800,8 @@ export const VisualNovelStage: React.FC<VisualNovelStageProps> = ({
                     adultAwakened,
                     chapterId: runState.chapterId,
                     node,
+                    spriteId: entry.lastSpriteId,
+                    fideliaOutfitOverride,
                   });
                 return (
                   <div
@@ -867,8 +944,8 @@ export const VisualNovelStage: React.FC<VisualNovelStageProps> = ({
             <div className={node.type === 'four_choice' ? 'grid grid-cols-1 gap-3 md:grid-cols-2' : 'space-y-3'}>
               {(node.choices || []).map((opt, idx) => {
                 const isBadEnd00KillOption =
-                  node.id === 'p3_four_choice' &&
-                  (opt.key === 'C' || opt.next === 'p3_branch_c') &&
+                  (node.id === 'p0_n0399' || node.id === 'p3_four_choice' || node.type === 'four_choice') &&
+                  opt.key === 'C' &&
                   metaState.endings_unlocked.includes('BAD_END_00');
                 const showSubconsciousHint = isBadEnd00KillOption && hoveredChoiceId === opt.id;
 
@@ -1107,12 +1184,16 @@ export const VisualNovelStage: React.FC<VisualNovelStageProps> = ({
               className="history-scrollbar mt-3 min-h-0 flex-1 space-y-3 overflow-y-auto pr-2"
             >
               {(() => {
-                const visibleHistory = history.filter(
-                  (item) =>
-                    item.speaker !== '幕间字幕' &&
-                    !/^Scene\s+\d+-\d+/i.test(item.text.trim()) &&
-                    !isDirectorInstructionLine(item.text)
-                );
+                const visibleHistory = history.filter((item) => {
+                  const trimmed = item.text.trim();
+                  if (!trimmed) return false;
+                  if (item.speaker === '幕间字幕') return false;
+                  if (/^Scene\s+\d+-\d+/i.test(trimmed)) return false;
+                  if (isDirectorInstructionLine(trimmed)) return false;
+                  if (isInternalPlannerNoteLine(trimmed)) return false;
+                  if (extractTitleBanner({ type: 'narration', text: trimmed })) return false;
+                  return true;
+                });
                 if (visibleHistory.length === 0) {
                   return <p className="py-8 text-center text-xs text-[#9E8E7E]">暂无已记录的对话文本。</p>;
                 }

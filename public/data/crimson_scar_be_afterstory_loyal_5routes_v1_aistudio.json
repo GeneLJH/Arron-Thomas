@@ -5147,7 +5147,7 @@
       "type": "narration",
       "bg": "BG-01_throne_hall_intact.webp",
       "bgm": "BGM-07",
-      "text": "* 因雷文走入愚忠清洗线，贫民窟地下医馆早已被荡平，前修女安妮玛生死不知，圣殿双子索莱尔与露娜亦彻底失联隔绝；失去草药压制与圣光净化后，布兰琪体内的【魔物化 / 毒血融合改造】彻底反噬失控，从魔血成瘾、体表蔷薇藤蔓寄生异变，一路滑落至吞噬人血、深夜野外生吃魔物。",
+      "text": "* 因雷文走入愚忠清洗线，第 4 年贫民窟地下医馆已被荡平、前修女安妮玛失踪，布兰琪彻底错过了原本在正统主线第 6 年春与安妮玛交集、被识破并获赠抑毒草药的唯一转机；她自十四岁起毫无抑制、野蛮生长的【微剂量魔物毒血】终于在第 6 年深冬突破临界点彻底反噬失控，从魔血成瘾、体表蔷薇藤蔓寄生异变，一路滑落至吞噬人血、深夜野外生吃魔物。",
       "next": "be_after_loyal_blanche_n0008"
     },
     {
@@ -5282,7 +5282,7 @@
       "type": "narration",
       "bg": "BG-02_rainy_alley.webp",
       "bgm": "BGM-14",
-      "text": "自从第 4 年那场清洗之后，贫民窟的地下医馆化为焦土，能替她调配草药压制寒毒的前修女安妮玛早已失踪；王城圣殿也彻底封锁，连半缕能中和魔血躁动的圣光都无处可寻。",
+      "text": "从十四岁起，她便毫无抑制地往自己血管里注射【微剂量魔物毒血】，连宫里御医都不敢露半个字，全靠野蛮生长硬扛着熬过了这么多年。如今熬到第 6 年深冬，积攒的毒脉终于彻底突破了临界点。",
       "next": "be_after_loyal_blanche_n0023"
     },
     {
@@ -5291,7 +5291,7 @@
       "type": "narration",
       "bg": "BG-02_rainy_alley.webp",
       "bgm": "BGM-14",
-      "text": "失去了压制与净化，她从十四岁起便亲手注入体内的【微剂量魔物毒血】，开始像苏醒的寄生兽般疯狂啃噬她的理智。",
+      "text": "而在第 4 年那场清洗之后，贫民窟的地下医馆早已化为焦土，全城唯一有眼力识破这股寒毒、配出抑毒草药的前修女安妮玛早已失踪——在这条死路里，她们甚至连一面都未曾见过，失控的毒血再无任何人能替她拦住，开始像苏醒的寄生兽般疯狂啃噬她的理智。",
       "next": "be_after_loyal_blanche_n0024"
     },
     {
@@ -7190,7 +7190,7 @@
       "type": "narration",
       "bg": "BG-12_palace_rose_greenhouse.webp",
       "bgm": "BGM-21",
-      "text": "「是我走错了路，是我为了愚蠢的王命断光了所有医馆与圣光的退路，才把你一个人逼进这片雪林里生啃魔物……不管你长出角还是尾巴，不管你变成什么身量，你都是我的布兰琪。」",
+      "text": "「是我走错了路，是我为了愚蠢的王命烧光了整片下城区、断光了所有退路，才把你一个人逼进这片雪林里生啃魔物……不管你长出角还是尾巴，不管你变成什么身量，你都是我的布兰琪。」",
       "next": "be_after_loyal_blanche_n0235"
     },
     {
@@ -7802,20 +7802,11 @@
       "type": "narration",
       "bg": "BG-12_palace_rose_greenhouse.webp",
       "bgm": "BGM-13",
-      "text": "「怎么不管用呀……安妮玛的草药呢？索莱尔的圣光呢？怎么一个人都没有……」",
+      "text": "「怎么不管用呀……解毒剂呢？安妮玛呢？不是说城南医馆什么毒都能压吗……怎么一个人都没有……」",
       "next": "be_after_loyal_blanche_n0303"
     },
     {
       "id": "be_after_loyal_blanche_n0303",
-      "section": "BE_AFTER_LOYAL_BLANCHE",
-      "type": "narration",
-      "bg": "BG-12_palace_rose_greenhouse.webp",
-      "bgm": "BGM-13",
-      "text": "布兰琪跪在冰冷的地板上，手里死死捏着一只碎裂的玻璃药瓶，碎片深深扎进她雪白的掌心，可伤口里不再流出血液，反而钻出了几根妖冶湿滑的暗红蔷薇细藤，贪婪地舔舐着地板上雷文渐渐变冷的血渍。",
-      "next": "be_after_loyal_blanche_n0304"
-    },
-    {
-      "id": "be_after_loyal_blanche_n0304",
       "section": "BE_AFTER_LOYAL_BLANCHE",
       "type": "narration",
       "bg": "BG-12_palace_rose_greenhouse.webp",
@@ -8366,15 +8357,6 @@
     },
     {
       "id": "be_after_loyal_blanche_n0365",
-      "section": "BE_AFTER_LOYAL_BLANCHE",
-      "type": "narration",
-      "bg": "BG-12_palace_rose_greenhouse.webp",
-      "bgm": "BGM-13",
-      "text": "黎明的第一缕灰白微光刺破浓烟时，癫狂的屠戮终于彻底平息。",
-      "next": "be_after_loyal_blanche_n0366"
-    },
-    {
-      "id": "be_after_loyal_blanche_n0366",
       "section": "BE_AFTER_LOYAL_BLANCHE",
       "type": "narration",
       "bg": "BG-12_palace_rose_greenhouse.webp",

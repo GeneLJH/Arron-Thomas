@@ -10050,6 +10050,78 @@
       "bg": "BG-12_palace_rose_greenhouse.webp",
       "bgm": "BGM-13",
       "text": "「那是以前。以前我总觉得，不把浑身的刺竖起来，别人就会顺着缝隙钻进来咬我一口。每天早上醒来第一件事，就是对着镜子练习怎么笑得既无害又体面，连喝口水都要看侍女的眼神。」",
+      "next": "aff_blanche_s3_n0107_ext1"
+    },
+    {
+      "id": "aff_blanche_s3_n0107_ext1",
+      "section": "AFF_BLANCHE_S3",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "她垂下眼睫，指尖无意识地摩挲着自己微凉的左腕内侧，唇角牵起一抹极淡的自嘲。",
+      "next": "aff_blanche_s3_n0107_ext2"
+    },
+    {
+      "id": "aff_blanche_s3_n0107_ext2",
+      "section": "AFF_BLANCHE_S3",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "布兰琪：",
+      "next": "aff_blanche_s3_n0107_ext3"
+    },
+    {
+      "id": "aff_blanche_s3_n0107_ext3",
+      "section": "AFF_BLANCHE_S3",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "「……其实不止是防着茶水。打从十四岁起，为了不被父王当成联姻的筹码卖掉，也为了不被莫尔斯那老狐狸的暗算放倒，我从他书房偷抄了残卷，在温室地下室里一针一针往自己血管里打微剂量魔物毒血。所谓百毒不侵，本来就是拿命熬出来的。」",
+      "next": "aff_blanche_s3_n0107_ext4"
+    },
+    {
+      "id": "aff_blanche_s3_n0107_ext4",
+      "section": "AFF_BLANCHE_S3",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "「这种要命的底细我连宫里御医都不敢露半个字，更不可能去求外人。这么些年就全靠自己毫无抑制地野蛮生长硬扛着，冬天手脚冰得像块铁、夜里偶尔犯一阵寒毒反噬，咬紧牙关忍过去也就罢了。」",
+      "next": "aff_blanche_s3_n0107_ext5"
+    },
+    {
+      "id": "aff_blanche_s3_n0107_ext5",
+      "section": "AFF_BLANCHE_S3",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "雷文神色微顿，目光落在她苍白纤细的手腕上，没有半分避讳或惊愕，只是顺手替她把滑落一点的披肩领口拢严实。",
+      "next": "aff_blanche_s3_n0107_ext6"
+    },
+    {
+      "id": "aff_blanche_s3_n0107_ext6",
+      "section": "AFF_BLANCHE_S3",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "雷文：",
+      "next": "aff_blanche_s3_n0107_ext7"
+    },
+    {
+      "id": "aff_blanche_s3_n0107_ext7",
+      "section": "AFF_BLANCHE_S3",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "「那些毒血是你为了活下去才逼自己咽下的苦，在我这儿算不得什么见不得光的污点。以后手脚发冷或犯了反噬，别一个人躲在地下室死扛，叫我过来。」",
+      "next": "aff_blanche_s3_n0107_ext8"
+    },
+    {
+      "id": "aff_blanche_s3_n0107_ext8",
+      "section": "AFF_BLANCHE_S3",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "布兰琪抬眸望进他沉稳坦荡的眼底，指尖微微一蜷，眼底那点紧绷的阴翳像是被晚风轻轻吹散了些。",
       "next": "aff_blanche_s3_n0108"
     },
     {

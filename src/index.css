@@ -626,6 +626,28 @@ body {
   }
 }
 
+@keyframes vnTitleBannerLifecycle {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, -10px, 0) scale(0.985);
+  }
+  15% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  80% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(0, -6px, 0) scale(0.99);
+  }
+}
+.vn-title-banner-anim {
+  animation: vnTitleBannerLifecycle 1800ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .milia-sd-gpu,
   .milia-live2d-breath,
@@ -638,7 +660,8 @@ body {
   .fx-crimson-pulse,
   .fx-glitch-shake,
   .battle-breathe,
-  .map-beacon-pulse {
+  .map-beacon-pulse,
+  .vn-title-banner-anim {
     animation: none !important;
   }
 }

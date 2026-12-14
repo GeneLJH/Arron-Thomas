@@ -5,7 +5,14 @@ import {
   sanitizeChoiceLabel,
   sanitizeDialogueText,
 } from '../engine/storyEngine';
+import { compileMainlineProseGraph } from '../engine/mainlineProseCompiler';
+import {
+  normalizeScriptGraph,
+  normalizeScriptNodes,
+} from '../engine/scriptNormalizer';
 import type { ChapterId, StoryChoiceOption, StoryEffects, StoryNode } from '../types/game';
+
+export { normalizeScriptGraph, normalizeScriptNodes };
 
 export type StoryCategory =
   | 'mainline'
@@ -38,7 +45,7 @@ export interface StoryRegistryEntry {
   /** Predefined stage/route selector buttons shown in UI before JSON is even fetched. */
   defaultSections?: StorySectionOption[];
   /** Built-in bundled fallback chapter ID if public/data/<filename> has not been dropped in yet. */
-  bundledFallbackId?: 'PROLOGUE' | 'CHAPTER_01' | 'CHAPTER_02' | 'EXPEDITION_Y2_Y3';
+  bundledFallbackId?: 'EXPEDITION_Y2_Y3';
 }
 
 export interface RawStoryScriptV2 {
@@ -179,7 +186,6 @@ export const STORY_REGISTRY: StoryRegistryEntry[] = [
     subtitle: '逆时怀表启动 · 暗巷庇护幼年米蕾',
     eraLabel: '王历 742 年 / 第 1 年 · 11 月 14 日',
     nextChapterId: 'CHAPTER_01',
-    bundledFallbackId: 'PROLOGUE',
   },
   {
     id: 'CHAPTER_01',
@@ -190,7 +196,6 @@ export const STORY_REGISTRY: StoryRegistryEntry[] = [
     subtitle: '下城暗流 · 结盟卡莲与菲莉丝',
     eraLabel: '第 1 年 · 11 月 15 日 · 深秋',
     nextChapterId: 'CHAPTER_02',
-    bundledFallbackId: 'CHAPTER_01',
   },
   {
     id: 'CHAPTER_02',
@@ -201,7 +206,6 @@ export const STORY_REGISTRY: StoryRegistryEntry[] = [
     subtitle: '多尔商会 · 北仓粮案与维克多决战',
     eraLabel: '第 2 年 · 1 月 12 日 · 严冬',
     nextChapterId: 'EXPEDITION_Y2_Y3',
-    bundledFallbackId: 'CHAPTER_02',
   },
   {
     id: 'CHAPTER_03',
@@ -663,27 +667,86 @@ export function normalizeDynamicScriptV2(
   entry: StoryRegistryEntry
 ): LoadedStoryScript {
   const rawNodes = Array.isArray(raw.nodes) ? raw.nodes : [];
-  const nodes: Record<string, StoryNode> = {};
-  const nodeOrder: string[] = [];
+  const { map: rawSectionEntryNodes, order: sectionOrder } = normalizeSectionEntryNodes(raw.sectionEntryNodes);
+
+  if (entry.category === 'mainline') {
+    const compiled = compileMainlineProseGraph(rawNodes, entry, rawSectionEntryNodes);
+    const normalizedGraph = normalizeScriptGraph(compiled.nodes, {
+      entryNode: compiled.entryNode,
+      sectionEntryNodes: compiled.sectionEntryNodes,
+    });
+    const nodes: Record<string, StoryNode> = {};
+    const nodeOrder: string[] = [];
+    for (const node of normalizedGraph.nodes) {
+      let finalNode = node;
+      if (
+        finalNode.type === 'dialogue' &&
+        typeof finalNode.text === 'string' &&
+        !isDirectorInstructionLine(finalNode.text)
+      ) {
+        finalNode = {
+          ...finalNode,
+          text: sanitizeDialogueText(finalNode.text),
+        };
+      }
+      nodes[finalNode.id] = finalNode;
+      nodeOrder.push(finalNode.id);
+    }
+    const sectionEntryNodes = normalizedGraph.sectionEntryNodes || rawSectionEntryNodes;
+    const entryNode =
+      (normalizedGraph.entryNode && nodes[normalizedGraph.entryNode]
+        ? normalizedGraph.entryNode
+        : nodeOrder[0]) || '';
+
+    return {
+      entry,
+      chapterId: entry.id,
+      title: typeof raw.title === 'string' && raw.title.trim() ? raw.title.trim() : entry.title,
+      schemaVersion: raw.schemaVersion || '2.0-aistudio-baroque-crimson',
+      entryNode,
+      sectionEntryNodes,
+      sectionOrder,
+      nodes,
+      nodeOrder,
+      source: 'remote_json',
+    };
+  }
+
+  const rawStoryNodes: StoryNode[] = [];
   let lastBg: string = 'BG-05';
   let lastBgm: string | undefined;
-  let pendingSpeakerFromHeader: string | undefined;
 
-  const SPEAKER_HEADER_ONLY_RE = /^([^\s：:「『（）()【】《》*]{1,12})(?:[（(][^）)]{1,18}[）)])?[：:]\s*$/;
   const INLINE_SPEAKER_QUOTE_RE = /^([^\s：:「『（）()【】《》*]{1,12})(?:[（(][^）)]{1,48}[）)])?[：:]\s*([「『“"][\s\S]+)$/;
 
   for (let i = 0; i < rawNodes.length; i++) {
     const r = rawNodes[i] || {};
     const id = typeof r.id === 'string' && r.id.trim() ? r.id.trim() : `${entry.id}_n_${i + 1}`;
-    nodeOrder.push(id);
 
-    const rawBg = typeof r.bg === 'string' && r.bg.trim() ? r.bg.trim() : undefined;
-    if (rawBg && rawBg !== 'BLACK') {
-      lastBg = rawBg;
+    let resolvedBg = typeof r.bg === 'string' && r.bg.trim() ? r.bg.trim() : undefined;
+    const rawTextTrimmed = typeof r.text === 'string' ? r.text.trim() : '';
+    if (
+      rawTextTrimmed &&
+      /^(?:【(?:场景\s*\/?\s*BG|场景切换|场景环境|场景|BG)|\*?\s*(?:场景\s*\/?\s*BG|调用美术))/i.test(rawTextTrimmed)
+    ) {
+      const bgMatch = rawTextTrimmed.match(/\b(BG-\d+b?(?:_[A-Za-z0-9_.-]+)?)\b/i);
+      if (bgMatch && bgMatch[1]) {
+        resolvedBg = bgMatch[1];
+      }
     }
-    const resolvedBg = rawBg || lastBg;
+    if (resolvedBg && resolvedBg !== 'BLACK') {
+      lastBg = resolvedBg;
+    }
+    const finalBg = resolvedBg || lastBg;
 
-    const rawBgm = typeof r.bgm === 'string' && r.bgm.trim() ? r.bgm.trim() : undefined;
+    let rawBgm = typeof r.bgm === 'string' && r.bgm.trim() ? r.bgm.trim() : undefined;
+    if (rawTextTrimmed && /^(?:【BGM|\*\s*(?:BGM|调用音频))/i.test(rawTextTrimmed)) {
+      if (/骤停|彻底静默|\bSTOP\b|\bNONE\b|\bSILENCE\b/i.test(rawTextTrimmed)) {
+        rawBgm = 'STOP';
+      } else {
+        const bgmMatch = rawTextTrimmed.match(/\b(BGM[-_][A-Za-z0-9_-]+)\b/i);
+        if (bgmMatch && bgmMatch[1]) rawBgm = bgmMatch[1].toUpperCase();
+      }
+    }
     if (rawBgm) lastBgm = rawBgm;
 
     const rawChoices = Array.isArray(r.choices) ? r.choices : undefined;
@@ -708,75 +771,65 @@ export function normalizeDynamicScriptV2(
 
     let resolvedSpeaker: string | undefined =
       typeof r.speaker === 'string' && r.speaker.trim() ? r.speaker.trim() : undefined;
-    // Manuscript banner headers mistakenly placed in `speaker` (e.g. "《绯红刻痕》好感剧场·阶段I")
-    if (resolvedSpeaker && (resolvedSpeaker.startsWith('《') || /^第[一二三四五六七八九十\d]+[章幕节]/.test(resolvedSpeaker))) {
+    let text: string | undefined = typeof r.text === 'string' ? r.text : undefined;
+    let bannerOverline: string | undefined;
+    let forcedSubtitleBanner = false;
+
+    // Manuscript banner headers mistakenly placed in `speaker`
+    // (e.g. "《绯红刻痕》好感剧场·阶段I" + "米蕾《...》", or "《桃源的灰烬之后" + "雪谷里的空壳...》")
+    const isFakeBannerSpeaker = Boolean(
+      resolvedSpeaker &&
+        (resolvedSpeaker.startsWith('《') ||
+          /^第[一二三四五六七八九十\d]+[章幕节篇弹卷]/.test(resolvedSpeaker) ||
+          /^(?:共同序幕|米蕾核心三结局合卷)/.test(resolvedSpeaker) ||
+          /(?:好感剧场|后日谈|合卷|真结局|悲剧后日谈)/.test(resolvedSpeaker))
+    );
+    if (isFakeBannerSpeaker && resolvedSpeaker) {
+      const t = (text || '').trim();
+      if (resolvedSpeaker.includes('《') && !resolvedSpeaker.includes('》') && t.includes('》')) {
+        text = `${resolvedSpeaker}：${t}`;
+      } else {
+        bannerOverline = resolvedSpeaker;
+      }
       resolvedSpeaker = undefined;
+      forcedSubtitleBanner = true;
     }
 
-    let text: string | undefined = typeof r.text === 'string' ? r.text : undefined;
-    let inferredType: StoryNode['type'] =
-      r.type ||
-      (choices && choices.length > 0
-        ? 'choice'
-        : resolvedSpeaker && resolvedSpeaker !== '旁白'
-        ? 'dialogue'
-        : 'narration');
+    let inferredType: StoryNode['type'] = forcedSubtitleBanner
+      ? 'subtitle'
+      : r.type ||
+        (choices && choices.length > 0
+          ? 'choice'
+          : resolvedSpeaker && resolvedSpeaker !== '旁白'
+          ? 'dialogue'
+          : 'narration');
 
-    // If a dialogue node lost its fake banner speaker, downgrade it to narration
+    // If a dialogue node lost its fake banner speaker, downgrade it to narration/subtitle
     if (inferredType === 'dialogue' && !resolvedSpeaker && !r.speakerId && !r.speaker_id) {
       inferredType = 'narration';
     }
 
-    // Handle prose-converted two-node speaker headers ("米蕾：", "雷文（内心独白）：") followed by a spoken line
+    // Handle single-node inline speaker dialogue: "米蕾（……）：「雷文哥哥——……」"
     if (
       inferredType === 'narration' &&
       !resolvedSpeaker &&
       typeof text === 'string'
     ) {
       const trimmedText = text.trim();
-      const headerMatch = trimmedText.match(SPEAKER_HEADER_ONLY_RE);
-      const nextRawText = typeof rawNodes[i + 1]?.text === 'string' ? rawNodes[i + 1].text.trim() : '';
+      const inlineMatch = trimmedText.match(INLINE_SPEAKER_QUOTE_RE);
       if (
-        headerMatch &&
-        headerMatch[1] !== '旁白' &&
-        !/^(时间|场景|光影|氛围|地点|结局|分流|第一|第二|第三|第四|第五|第六|终章)/.test(headerMatch[1]) &&
-        /^[「『（(“"]/.test(nextRawText)
+        inlineMatch &&
+        inlineMatch[1] !== '旁白' &&
+        !/^(时间|场景|光影|氛围|地点|结局|分流)/.test(inlineMatch[1])
       ) {
-        pendingSpeakerFromHeader = headerMatch[1];
-        // Convert this bare speaker-label node into a transparent index marker so enterNode skips directly to the spoken line
-        inferredType = 'subtitle';
-      } else if (pendingSpeakerFromHeader) {
-        if (/^[「『（(“"]/.test(trimmedText)) {
-          resolvedSpeaker = pendingSpeakerFromHeader;
-          inferredType = 'dialogue';
-          // Preserve inner monologue text wrapped in （...） instead of stripping it as stage direction
-          if (trimmedText.startsWith('（') && trimmedText.endsWith('）')) {
-            text = `「${trimmedText.slice(1, -1)}」`;
-          }
-        }
-        pendingSpeakerFromHeader = undefined;
-      } else {
-        // Handle single-node inline speaker dialogue: "米蕾（……）：「雷文哥哥——……」"
-        const inlineMatch = trimmedText.match(INLINE_SPEAKER_QUOTE_RE);
-        if (
-          inlineMatch &&
-          inlineMatch[1] !== '旁白' &&
-          !/^(时间|场景|光影|氛围|地点|结局|分流)/.test(inlineMatch[1])
-        ) {
-          resolvedSpeaker = inlineMatch[1];
-          inferredType = 'dialogue';
-          text = inlineMatch[2];
-        }
+        resolvedSpeaker = inlineMatch[1];
+        inferredType = 'dialogue';
+        text = inlineMatch[2];
       }
-    } else if (inferredType !== 'subtitle') {
-      pendingSpeakerFromHeader = undefined;
     }
 
     if (typeof text === 'string') {
       text = normalizeStoryTerms(text);
-      if (inferredType === 'dialogue' && !isDirectorInstructionLine(text)) {
-        text = sanitizeDialogueText(text);
-      }
     }
 
     const title = typeof r.title === 'string' ? normalizeStoryTerms(r.title) : undefined;
@@ -811,7 +864,7 @@ export function normalizeDynamicScriptV2(
         : undefined
     ) as ChapterId | undefined;
 
-    nodes[id] = {
+    rawStoryNodes.push({
       id,
       chapterId: entry.id,
       section: typeof r.section === 'string' ? r.section : undefined,
@@ -819,7 +872,7 @@ export function normalizeDynamicScriptV2(
       resetStageRoster: Boolean(r.resetStageRoster),
       exitCharKeys: Array.isArray(r.exitCharKeys) ? r.exitCharKeys : undefined,
       type: inferredType,
-      bg: resolvedBg,
+      bg: finalBg,
       bgm: rawBgm || lastBgm,
       se: typeof r.se === 'string' ? r.se : undefined,
       effect: r.effect || r.fx,
@@ -841,6 +894,7 @@ export function normalizeDynamicScriptV2(
       text,
       title,
       subtitle: typeof r.subtitle === 'string' ? r.subtitle : undefined,
+      bannerOverline,
       paragraphs: Array.isArray(r.paragraphs) ? r.paragraphs : undefined,
       next,
       nextChapterId: nodeNextChapterId,
@@ -867,13 +921,43 @@ export function normalizeDynamicScriptV2(
       rewindTargetNodeId: typeof r.rewindTargetNodeId === 'string' ? r.rewindTargetNodeId : undefined,
       unlocks: Array.isArray(r.unlocks) ? r.unlocks : undefined,
       unlockNgPlus: r.endingCategory === 'final_chapter',
-    };
+    });
   }
 
-  const { map: sectionEntryNodes, order: sectionOrder } = normalizeSectionEntryNodes(raw.sectionEntryNodes);
-  const entryNode =
-    (typeof raw.entryNode === 'string' && raw.entryNode.trim() && nodes[raw.entryNode.trim()]
+  const initialEntryNode =
+    typeof raw.entryNode === 'string' && raw.entryNode.trim()
       ? raw.entryNode.trim()
+      : rawStoryNodes[0]?.id || '';
+
+  // Run unified prose-to-dialogue & planner-note cleaner while preserving next / sectionEntryNodes chains
+  const normalizedGraph = normalizeScriptGraph(rawStoryNodes, {
+    entryNode: initialEntryNode,
+    sectionEntryNodes: rawSectionEntryNodes,
+  });
+
+  const nodes: Record<string, StoryNode> = {};
+  const nodeOrder: string[] = [];
+
+  for (const node of normalizedGraph.nodes) {
+    let finalNode = node;
+    if (
+      finalNode.type === 'dialogue' &&
+      typeof finalNode.text === 'string' &&
+      !isDirectorInstructionLine(finalNode.text)
+    ) {
+      finalNode = {
+        ...finalNode,
+        text: sanitizeDialogueText(finalNode.text),
+      };
+    }
+    nodes[finalNode.id] = finalNode;
+    nodeOrder.push(finalNode.id);
+  }
+
+  const sectionEntryNodes = normalizedGraph.sectionEntryNodes || rawSectionEntryNodes;
+  const entryNode =
+    (normalizedGraph.entryNode && nodes[normalizedGraph.entryNode]
+      ? normalizedGraph.entryNode
       : nodeOrder[0]) || '';
 
   return {
@@ -1038,7 +1122,7 @@ export function registerLoadedStoryScript(script: LoadedStoryScript): void {
 export async function loadStoryScript(
   chapterId: ChapterId,
   options?: {
-    fallbackProvider?: (fallbackId: 'PROLOGUE' | 'CHAPTER_01' | 'CHAPTER_02' | 'EXPEDITION_Y2_Y3') => {
+    fallbackProvider?: (fallbackId: 'EXPEDITION_Y2_Y3') => {
       nodes: Record<string, StoryNode>;
       entryNode: string;
     };
@@ -1071,38 +1155,6 @@ export async function loadStoryScript(
           if (trimmed.startsWith('{') || trimmed.startsWith('[')) {
             const parsed = JSON.parse(trimmed) as RawStoryScriptV2;
             if (parsed && Array.isArray(parsed.nodes) && parsed.nodes.length > 0) {
-              const hasInteractiveNodes = parsed.nodes.some(
-                (n: any) =>
-                  Boolean(n?.choices?.length) ||
-                  Boolean(n?.battleId) ||
-                  Boolean(n?.cg || n?.cgId) ||
-                  n?.type === 'sandbox_hub' ||
-                  n?.type === 'expedition_trigger'
-              );
-              // Keep rich interactive Prologue/Ch1/Ch2 demo graphs (CGs, choices, battles, Sandbox Hub)
-              // when the dropped public/data JSON is a prose-only export without interactive hooks.
-              if (
-                !hasInteractiveNodes &&
-                entry.bundledFallbackId &&
-                entry.bundledFallbackId !== 'EXPEDITION_Y2_Y3' &&
-                options?.fallbackProvider
-              ) {
-                const fb = options.fallbackProvider(entry.bundledFallbackId);
-                const interactiveScript: LoadedStoryScript = {
-                  entry,
-                  chapterId: entry.id,
-                  title: entry.title,
-                  schemaVersion: 'bundled-interactive',
-                  entryNode: fb.entryNode,
-                  sectionEntryNodes: {},
-                  sectionOrder: [],
-                  nodes: fb.nodes,
-                  nodeOrder: Object.keys(fb.nodes),
-                  source: 'bundled_fallback',
-                };
-                loadedScriptCache.set(chapterId, interactiveScript);
-                return interactiveScript;
-              }
               const normalized = normalizeDynamicScriptV2(parsed, entry);
               loadedScriptCache.set(chapterId, normalized);
               return normalized;

@@ -1,4 +1,6 @@
 import {
+  CHAPTER_PORTRAIT_IDS,
+  CHARACTER_REGISTRY,
   UI_ASSETS,
   isRealAssetAvailable,
   resolveBgAsset,
@@ -234,6 +236,96 @@ export function collectChapterAssetUrls(
     }
   }
   return urls;
+}
+
+/**
+ * Collect unique real BG URLs across the current node and upcoming `count` (default 5) reachable nodes.
+ */
+export function collectNextNodeBackgroundUrls(
+  graph: Record<string, StoryNode>,
+  startNodeId: string,
+  count = 5
+): string[] {
+  if (!startNodeId || !graph[startNodeId]) return [];
+  const bgUrls: string[] = [];
+  const seenUrls = new Set<string>();
+  const visited = new Set<string>();
+  const queue: Array<{ id: string; depth: number }> = [{ id: startNodeId, depth: 0 }];
+
+  while (queue.length > 0) {
+    const current = queue.shift()!;
+    if (visited.has(current.id)) continue;
+    visited.add(current.id);
+
+    const node = graph[current.id];
+    if (!node) continue;
+
+    if (node.bg && node.bg !== 'BLACK') {
+      const src = resolveBgAsset(node.bg).src;
+      if (isRealAssetAvailable(src) && !seenUrls.has(src)) {
+        seenUrls.add(src);
+        bgUrls.push(src);
+      }
+    }
+
+    if (current.depth >= count) continue;
+
+    const nextIds: string[] = [];
+    if (node.next) nextIds.push(node.next);
+    if (node.trueNext) nextIds.push(node.trueNext);
+    if (node.falseNext) nextIds.push(node.falseNext);
+    if (Array.isArray(node.choices)) {
+      for (const opt of node.choices) {
+        if (opt.next) nextIds.push(opt.next);
+      }
+    }
+    for (const nid of nextIds) {
+      if (!visited.has(nid) && graph[nid]) {
+        queue.push({ id: nid, depth: current.depth + 1 });
+      }
+    }
+  }
+
+  return bgUrls;
+}
+
+/**
+ * On entering a chapter, immediately background-preload using `new Image()`:
+ * 1) The chapter's main character portraits (`CHAPTER_PORTRAIT_IDS` + early-node speakers);
+ * 2) Background images for the upcoming 5 nodes starting at `startNodeId`.
+ */
+export function preloadChapterEntryAssets(
+  chapterId: ChapterId,
+  startNodeId?: string,
+  adultAwakened = false
+): string[] {
+  const urls = new Set<string>();
+
+  const portraitIds = CHAPTER_PORTRAIT_IDS[chapterId] || ['reven', 'milia', 'fidelia', 'karen', 'felis'];
+  for (const id of portraitIds) {
+    const char = CHARACTER_REGISTRY[id];
+    if (char?.hasRealPortrait && char.src && isRealAssetAvailable(char.src)) {
+      urls.add(char.src);
+    }
+  }
+  if (adultAwakened && CHARACTER_REGISTRY.milia_adult?.src) {
+    urls.add(CHARACTER_REGISTRY.milia_adult.src);
+  }
+
+  const graph = getChapterGraph(chapterId);
+  const effectiveStart = startNodeId || Object.keys(graph)[0];
+  if (effectiveStart && graph[effectiveStart]) {
+    for (const bgUrl of collectNextNodeBackgroundUrls(graph, effectiveStart, 5)) {
+      urls.add(bgUrl);
+    }
+    for (const assetUrl of collectLookaheadAssetUrls(graph, effectiveStart, 5, adultAwakened)) {
+      urls.add(assetUrl);
+    }
+  }
+
+  const targetList = Array.from(urls);
+  void preloadAndDecodeBatch(targetList);
+  return targetList;
 }
 
 /**

@@ -48,7 +48,11 @@ import {
   saveToManualSlot,
 } from './utils/storage';
 import { preloadCoreAndChapterAssets, resolveBgAsset } from './config/assetRegistry';
-import { preloadChapterSilentBatched, preloadLookaheadForNode } from './utils/imagePreloader';
+import {
+  preloadChapterEntryAssets,
+  preloadChapterSilentBatched,
+  preloadLookaheadForNode,
+} from './utils/imagePreloader';
 import { audioManager, useAudioManager } from './utils/AudioManager';
 import { soundEngine } from './utils/soundEngine';
 import { ANDROID_BACK_MODAL_EVENT, resolveAndroidBackAction } from './utils/androidBackHandler';
@@ -348,6 +352,33 @@ export default function App() {
       let state = { ...rawState };
       let nodeId: string | null = targetNodeId;
       let guard = 0;
+      let pendingBgm: string | undefined;
+
+      const flushPendingBgm = () => {
+        if (pendingBgm) {
+          void audioManager.playBgm(pendingBgm);
+        }
+      };
+
+      const preloadUpcomingBgms = (chapterId: ChapterId, fromNode: StoryNode) => {
+        const upcoming: string[] = [];
+        const visited = new Set<string>([fromNode.id]);
+        let cursorId: string | null | undefined = fromNode.next;
+        let steps = 0;
+        while (cursorId && steps < 40 && upcoming.length < 4 && !visited.has(cursorId)) {
+          visited.add(cursorId);
+          const nextNode = getStoryNode(chapterId, cursorId);
+          if (!nextNode) break;
+          if (nextNode.bgm && nextNode.bgm !== pendingBgm) {
+            upcoming.push(nextNode.bgm);
+          }
+          cursorId = nextNode.next;
+          steps += 1;
+        }
+        if (upcoming.length > 0) {
+          audioManager.preloadBgms(upcoming, 2);
+        }
+      };
 
       if (!nodeId) {
         triggerGracefulChapterComplete(state.chapterId);
@@ -358,6 +389,7 @@ export default function App() {
         guard++;
         const node = getStoryNode(state.chapterId, nodeId);
         if (!node) {
+          flushPendingBgm();
           triggerGracefulChapterComplete(state.chapterId);
           return;
         }
@@ -366,6 +398,7 @@ export default function App() {
         if (node.isNgPlusOnly && !currentMeta.ng_plus_active) {
           nodeId = node.next || null;
           if (!nodeId) {
+            flushPendingBgm();
             triggerGracefulChapterComplete(state.chapterId);
             return;
           }
@@ -380,7 +413,7 @@ export default function App() {
           state = { ...state, uiTheme: node.theme };
         }
         if (node.bgm) {
-          void audioManager.playBgm(node.bgm);
+          pendingBgm = node.bgm;
         }
         if (node.se && !muted) {
           soundEngine.playSfx(node.se);
@@ -390,6 +423,7 @@ export default function App() {
         if (node.type === 'condition_branch') {
           nodeId = evaluateConditionBranch(state, node);
           if (!nodeId) {
+            flushPendingBgm();
             triggerGracefulChapterComplete(state.chapterId);
             return;
           }
@@ -398,6 +432,7 @@ export default function App() {
 
         // Graceful v2.0 chapter_end node -> show Baroque chapter completion modal with closing summary
         if (node.type === 'chapter_end') {
+          flushPendingBgm();
           state = { ...state, currentNodeId: node.id };
           setRunState(state);
           persistAutoSave(state);
@@ -460,6 +495,7 @@ export default function App() {
             continue;
           }
 
+          flushPendingBgm();
           state = { ...state, currentNodeId: node.id };
           setRunState(state);
           persistAutoSave(state);
@@ -471,6 +507,7 @@ export default function App() {
         // Multi-Stage Expedition node (EXPEDITION_Y2_Y3)
         if (node.type === 'expedition_trigger') {
           if (node.expeditionId && EXPEDITION_DEFS[node.expeditionId]) {
+            flushPendingBgm();
             state = { ...state, currentNodeId: node.id };
             setRunState(state);
             persistAutoSave(state);
@@ -482,6 +519,7 @@ export default function App() {
             nodeId = node.next;
             continue;
           }
+          flushPendingBgm();
           triggerGracefulChapterComplete(state.chapterId, node.text, node.nextChapterId);
           return;
         }
@@ -499,6 +537,7 @@ export default function App() {
 
         // Battle node
         if (node.type === 'battle' && node.battleId) {
+          flushPendingBgm();
           state = { ...state, currentNodeId: node.id };
           setRunState(state);
           persistAutoSave(state);
@@ -511,7 +550,9 @@ export default function App() {
         // Ending node
         if (node.type === 'ending') {
           state = { ...state, currentNodeId: node.id };
-          if (!node.bgm) {
+          if (node.bgm || pendingBgm) {
+            void audioManager.playBgm(node.bgm || pendingBgm);
+          } else {
             if (node.endingCategory === 'early_bad_end' || node.endingId === 'BAD_END_00') {
               void audioManager.playBgm('STOP');
             } else if (node.endingCategory === 'final_chapter') {
@@ -539,6 +580,8 @@ export default function App() {
         }
 
         // Regular interactive VN node
+        flushPendingBgm();
+        preloadUpcomingBgms(state.chapterId, node);
         state = { ...state, currentNodeId: node.id };
         if (
           (node.type === 'dialogue' || node.type === 'narration') &&
@@ -613,10 +656,30 @@ export default function App() {
         ]);
 
         const startNodeId = resolveStartNodeForSection(loaded, options?.sectionKeyOrIndex);
+
+        // Background-preload all deduplicated final .mp3 BGM tracks used in this chapter
+        const startIdx = Math.max(0, loaded.nodeOrder.indexOf(startNodeId));
+        const orderedBgms: string[] = [];
+        for (let i = startIdx; i < loaded.nodeOrder.length; i++) {
+          const b = loaded.nodes[loaded.nodeOrder[i]]?.bgm;
+          if (b) orderedBgms.push(b);
+        }
+        for (let i = 0; i < startIdx; i++) {
+          const b = loaded.nodes[loaded.nodeOrder[i]]?.bgm;
+          if (b) orderedBgms.push(b);
+        }
+        audioManager.preloadBgms(orderedBgms);
+
         const nextRun = options?.carryOverFromRun
           ? transitionToNextChapter(options.carryOverFromRun, chapterId, meta)
           : createInitialRunState(chapterId, meta);
         nextRun.currentNodeId = startNodeId;
+
+        preloadChapterEntryAssets(
+          chapterId,
+          startNodeId,
+          Boolean(nextRun.flags.milia_adult_awakened)
+        );
 
         setHistory([]);
         enterNode(nextRun, startNodeId, meta);
@@ -999,7 +1062,11 @@ export default function App() {
     const chId = record.runState.chapterId;
     if (!getStoryNode(chId, record.runState.currentNodeId)) {
       try {
-        await loadStoryScript(chId, { fallbackProvider: getBundledChapterFallback });
+        const loaded = await loadStoryScript(chId, { fallbackProvider: getBundledChapterFallback });
+        const bgms = loaded.nodeOrder
+          .map((id) => loaded.nodes[id]?.bgm)
+          .filter((b): b is string => Boolean(b));
+        audioManager.preloadBgms(bgms);
       } catch (err) {
         if (err instanceof StoryScriptNotFoundError) {
           setMissingScriptModal({ entry: err.entry, expectedPath: err.expectedPath });
@@ -1007,6 +1074,11 @@ export default function App() {
         }
       }
     }
+    preloadChapterEntryAssets(
+      chId,
+      record.runState.currentNodeId,
+      Boolean(record.runState.flags.milia_adult_awakened)
+    );
     setRunState(record.runState);
     enterNode(record.runState, record.runState.currentNodeId, meta);
   };

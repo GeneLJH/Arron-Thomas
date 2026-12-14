@@ -1,6 +1,7 @@
 import type { ChapterId, StoryNode } from '../types/game';
 
 export type FideliaOutfit = 'armor' | 'casual';
+export type FideliaOutfitOverride = 'auto' | 'armor' | 'casual';
 
 export type MiliaChildExpression =
   | 'neutral'
@@ -81,14 +82,82 @@ export const ALL_EXPRESSION_ASSET_PATHS: readonly string[] = [
   ...Object.values(BLANCHE_EXPRESSION_MAP),
 ];
 
+// ============================================================
+// MANUAL OUTFIT OVERRIDE STORE (Wardrobe / Debug Panel)
+// ============================================================
+const STORAGE_FIDELIA_OUTFIT_KEY = 'crimson_scar_fidelia_outfit_override_v1';
+const outfitOverrideListeners = new Set<() => void>();
+let inMemoryFideliaOverride: FideliaOutfitOverride | null = null;
+
+export function getFideliaOutfitOverride(): FideliaOutfitOverride {
+  if (inMemoryFideliaOverride !== null) return inMemoryFideliaOverride;
+  try {
+    if (typeof window !== 'undefined' && window.localStorage) {
+      const raw = window.localStorage.getItem(STORAGE_FIDELIA_OUTFIT_KEY);
+      if (raw === 'armor' || raw === 'casual' || raw === 'auto') {
+        inMemoryFideliaOverride = raw;
+        return raw;
+      }
+    }
+  } catch {
+    // ignore storage errors
+  }
+  return 'auto';
+}
+
+export function setFideliaOutfitOverride(mode: FideliaOutfitOverride): void {
+  inMemoryFideliaOverride = mode;
+  try {
+    if (typeof window !== 'undefined' && window.localStorage) {
+      window.localStorage.setItem(STORAGE_FIDELIA_OUTFIT_KEY, mode);
+    }
+  } catch {
+    // ignore storage errors
+  }
+  outfitOverrideListeners.forEach((fn) => fn());
+}
+
+export function subscribeOutfitOverrides(listener: () => void): () => void {
+  outfitOverrideListeners.add(listener);
+  return () => {
+    outfitOverrideListeners.delete(listener);
+  };
+}
+
+// ============================================================
+// UNIVERSAL SAME-OUTFIT EXPRESSION RESOLVER (IRON RULE)
+// Never borrow an expression sprite from a different outfit!
+// ============================================================
+export function resolveExpressionWithinOutfit<TExpr extends string>(params: {
+  outfitMap: Record<TExpr, string>;
+  defaultKey: TExpr;
+  matchedKey: TExpr | null;
+  baseFallbackSrc: string;
+}): { expressionKey: TExpr; src: string; fallbackSrc: string } {
+  const { outfitMap, defaultKey, matchedKey, baseFallbackSrc } = params;
+  const finalKey: TExpr = matchedKey && outfitMap[matchedKey] ? matchedKey : defaultKey;
+  return {
+    expressionKey: finalKey,
+    src: outfitMap[finalKey],
+    fallbackSrc: baseFallbackSrc,
+  };
+}
+
 export interface ExpressionResolutionContext {
   charKey: string;
   baseSrc: string;
   adultAwakened?: boolean;
   chapterId?: ChapterId;
-  node?: Pick<StoryNode, 'bg' | 'section' | 'text' | 'speaker' | 'expression' | 'emotion' | 'mood' | 'costume'> | null;
+  node?: Pick<
+    StoryNode,
+    'bg' | 'section' | 'text' | 'speaker' | 'expression' | 'emotion' | 'mood' | 'costume'
+  > | null;
   /** Optional explicit override tag (e.g. from unit tests or direct UI). */
   explicitTag?: string;
+  /** Optional raw sprite ID from `node.sprites` (e.g. `SPR_FIDELIA_STRICT`) for same-outfit cueing. */
+  spriteId?: string;
+  /** Optional explicit outfit override (e.g. from wardrobe/debug UI or unit tests). */
+  fideliaOutfitOverride?: FideliaOutfitOverride;
 }
 
 export interface ResolvedExpressionResult {
@@ -99,57 +168,85 @@ export interface ResolvedExpressionResult {
   isDifferential: boolean;
 }
 
-const CASUAL_CHAPTER_SET = new Set<string>([
+/**
+ * Chapters where Fidelia's private / daily / off-duty attire (`casual`) is permitted by default
+ * (unless the current scene explicitly calls for armor/patrol/combat).
+ * Mainline chapters, expeditions, battles, patrols, and royal duty scenes are ALWAYS locked to `armor`.
+ */
+const FIDELIA_CASUAL_CHAPTER_SET = new Set<string>([
   'TRUE_ENDING_1V1_AFTERSTORIES',
   'LIGHT_HAREM_AFTERSTORY',
+  'CHAOS_AFTERSTORY',
   'AFF_02_FIDELIA',
 ]);
 
-const CASUAL_BG_RE = /BG-03|BG-04|BG-05|BG-07|BG-08|BG-12|BG-13|BG-15|BG-22|BG-23|BG-26|safehouse|tavern|manor|parlor|bedroom|greenhouse|conservatory|wheatfield|clinic|orphanage/i;
-const ARMOR_TEXT_RE = /银甲|铠甲|盔甲|甲胄|战甲|护胸|披甲|佩剑|长剑出鞘|拔剑|举剑|近卫队|近卫团|迎敌|巡逻|冲锋|铠靴|铁甲/;
-const CASUAL_TEXT_RE = /便服|常服|私服|卸甲|脱下.*甲|换下.*甲|换上.*裙|素色长裙|居家|围裙|茶杯|休假|晨光下|宅邸|花房|麦田|花园/;
+/** Explicit private outfit-change markers allowing casual wear even outside daily chapters. */
+const FIDELIA_CASUAL_CHANGE_TEXT_RE =
+  /便装|便服|常服|私服|卸甲|脱下.{0,8}甲|换下.{0,8}甲|白衬衫|衬衫|休假|约会|换上.{0,8}裙|素色长裙/;
+
+/** Explicit armor / patrol / royal duty markers keeping Fidelia in silver armor. */
+const FIDELIA_ARMOR_DUTY_TEXT_RE =
+  /银甲|铠甲|盔甲|甲胄|战甲|板甲|护胸|披甲|佩剑|长剑出鞘|拔剑|举剑|近卫队|近卫团|迎敌|巡逻|巡防|冲锋|铠靴|铁甲|协防条例|核验信物/;
 
 /**
- * Determine whether Fidelia is currently wearing silver armor or casual attire
- * based on explicit costume field, chapter/scene background, and narrative cues.
+ * Determine whether Fidelia is currently wearing silver armor (`armor`) or casual attire (`casual`).
+ *
+ * STRICT ANTI-CROSS-OUTFIT IRON RULE:
+ * - Mainline, expedition, battle, patrol, and royal-duty scenes DEFAULT-LOCK to `armor`.
+ * - NEVER switch from `armor` to `casual` just to satisfy an expression tag (`serious`, `worried`, `surprised`, `blush`, etc.)
+ *   or merely because a mainline scene takes place indoors (e.g., safehouse / tavern / parlor).
+ * - Only allow `casual` when:
+ *   (a) Player manually chose `casual` in wardrobe / debug panel, OR
+ *   (b) Explicit `node.costume` requests casual, OR
+ *   (c) Current text explicitly marks a private outfit change (`便装 / 私服 / 卸甲 / 休假 / 白衬衫 / 约会`), OR
+ *   (d) Current chapter is `AFF_02_FIDELIA` (private/daily scenes) or daily peaceful afterstories
+ *       (`TRUE_ENDING_1V1_AFTERSTORIES`, `LIGHT_HAREM_AFTERSTORY`, `CHAOS_AFTERSTORY`) without armor/duty cues.
  */
 export function resolveFideliaOutfit(
   chapterId?: string,
-  node?: Pick<StoryNode, 'bg' | 'section' | 'text' | 'costume' | 'expression' | 'emotion' | 'mood'> | null
+  node?: Pick<StoryNode, 'bg' | 'section' | 'text' | 'costume' | 'expression' | 'emotion' | 'mood'> | null,
+  manualOverride?: FideliaOutfitOverride
 ): FideliaOutfit {
+  // (a) Manual player / debug override takes top priority
+  const override = manualOverride ?? getFideliaOutfitOverride();
+  if (override === 'casual') return 'casual';
+  if (override === 'armor') return 'armor';
+
+  // Explicit node.costume directive
   const costume = (node?.costume || '').trim().toLowerCase();
-  if (costume === 'casual' || costume === 'civilian' || costume === 'dress' || costume === '便服') {
+  if (
+    costume === 'casual' ||
+    costume === 'civilian' ||
+    costume === 'dress' ||
+    costume === '便服' ||
+    costume === '便装' ||
+    costume === '私服'
+  ) {
     return 'casual';
   }
-  if (costume === 'armor' || costume === 'knight' || costume === '银甲') {
+  if (costume === 'armor' || costume === 'knight' || costume === '银甲' || costume === '盔甲') {
     return 'armor';
   }
 
   const text = node?.text || '';
-  if (CASUAL_TEXT_RE.test(text)) return 'casual';
-  if (ARMOR_TEXT_RE.test(text)) return 'armor';
 
-  // Explicit casual-only expressions imply casual state unless text explicitly insists on armor
-  const explicit = (node?.expression || node?.emotion || node?.mood || '').trim().toLowerCase();
-  if (
-    explicit === 'shy_cover' ||
-    explicit === 'gentle_smile' ||
-    explicit === 'blush' ||
-    explicit === 'smile' ||
-    explicit === 'happy' ||
-    explicit === 'serious' ||
-    explicit === 'worried' ||
-    explicit === 'sad'
-  ) {
+  // (c) Explicit casual outfit-change text cue
+  if (FIDELIA_CASUAL_CHANGE_TEXT_RE.test(text)) {
     return 'casual';
   }
 
-  if (chapterId && CASUAL_CHAPTER_SET.has(chapterId)) {
+  // Explicit armor/duty text cue always keeps armor
+  if (FIDELIA_ARMOR_DUTY_TEXT_RE.test(text)) {
+    return 'armor';
+  }
+
+  // (b) Personal affection theater (aff_02_fidelia) or peaceful daily afterstories
+  const normalizedChapterId = (chapterId || '').trim().toUpperCase();
+  if (normalizedChapterId && FIDELIA_CASUAL_CHAPTER_SET.has(normalizedChapterId)) {
     return 'casual';
   }
-  if (node?.bg && CASUAL_BG_RE.test(node.bg)) {
-    return 'casual';
-  }
+
+  // Default: strictly locked to silver armor in all mainline, expedition, battle, patrol, and royal-duty scenes
   return 'armor';
 }
 
@@ -229,68 +326,105 @@ function inferMiliaChildFromText(text: string): MiliaChildExpression | null {
   return null;
 }
 
-function matchFideliaTag(
-  tag: string,
-  outfit: FideliaOutfit
-): { key: string; src: string; resolvedOutfit: FideliaOutfit } | null {
-  if (outfit === 'armor') {
-    switch (tag) {
-      case 'angry':
-      case 'mad':
-      case 'furious':
-      case 'glare':
-      case 'stern':
-      case '愤怒':
-      case '生气':
-        return { key: 'angry', src: FIDELIA_ARMOR_EXPRESSION_MAP.angry, resolvedOutfit: 'armor' };
-      case 'calm':
-      case 'neutral':
-      case 'normal':
-      case 'default':
-      case 'serious':
-      case '平静':
-      case '冷静':
-        return { key: 'calm', src: FIDELIA_ARMOR_EXPRESSION_MAP.calm, resolvedOutfit: 'armor' };
-      default:
-        return null;
-    }
-  }
-
+/**
+ * Fidelia ARMOR-ONLY tag matcher.
+ * Maps serious / questioning / alert / battle / angry -> `angry`,
+ * calm / neutral / default -> `calm`, and returns null for unmapped tags
+ * (so `resolveExpressionWithinOutfit` strictly falls back to armor `calm`, NEVER casual!).
+ */
+function matchFideliaArmorTag(tag: string): FideliaArmorExpression | null {
   switch (tag) {
-    case 'serious':
-    case 'stern':
-    case 'focused':
-    case 'determined':
     case 'angry':
+    case 'mad':
+    case 'furious':
+    case 'glare':
+    case 'stern':
+    case 'strict':
+    case 'serious':
+    case 'alert':
+    case 'battle':
+    case 'combat':
+    case 'interrogate':
+    case 'determined':
+    case '愤怒':
+    case '生气':
     case '严肃':
-    case '认真':
-      return { key: 'serious', src: FIDELIA_CASUAL_EXPRESSION_MAP.serious, resolvedOutfit: 'casual' };
-    case 'shy_cover':
-    case 'cover_face':
-    case 'flustered':
-    case '捂脸':
-    case '羞涩捂脸':
-      return { key: 'shy_cover', src: FIDELIA_CASUAL_EXPRESSION_MAP.shy_cover, resolvedOutfit: 'casual' };
-    case 'blush':
-    case 'shy':
-    case 'embarrassed':
-    case '脸红':
-    case '害羞':
-      return { key: 'blush', src: FIDELIA_CASUAL_EXPRESSION_MAP.blush, resolvedOutfit: 'casual' };
-    case 'surprised':
-    case 'shock':
-    case 'shocked':
-    case 'startle':
-    case '惊讶':
-    case '震惊':
-      return { key: 'surprised', src: FIDELIA_CASUAL_EXPRESSION_MAP.surprised, resolvedOutfit: 'casual' };
+    case '严厉':
+    case '质问':
+    case '警戒':
+    case '战斗':
+      return 'angry';
     case 'calm':
     case 'neutral':
     case 'normal':
     case 'default':
     case '平静':
     case '冷静':
-      return { key: 'calm', src: FIDELIA_CASUAL_EXPRESSION_MAP.calm, resolvedOutfit: 'casual' };
+      return 'calm';
+    default:
+      return null;
+  }
+}
+
+function inferFideliaArmorFromCue(text: string, spriteId?: string): FideliaArmorExpression | null {
+  const spUpper = (spriteId || '').toUpperCase();
+  if (/(STRICT|ANGRY|ALERT|BATTLE|STERN|SERIOUS|GLARE|COMBAT)/.test(spUpper)) {
+    return 'angry';
+  }
+  if (/(CALM|NORMAL|NEUTRAL|SOFT|SMILE)/.test(spUpper)) {
+    return 'calm';
+  }
+  if (
+    text &&
+    /愤怒|怒喝|怒斥|厉声|冷哼|拔剑|举剑|岂有此理|住手|放肆|可恶|咬牙|质问|警戒|严肃|严厉|凝重|正色|迎敌|备战|有权确认/.test(
+      text
+    )
+  ) {
+    return 'angry';
+  }
+  return null;
+}
+
+/**
+ * Fidelia CASUAL-ONLY tag matcher.
+ */
+function matchFideliaCasualTag(tag: string): FideliaCasualExpression | null {
+  switch (tag) {
+    case 'serious':
+    case 'stern':
+    case 'strict':
+    case 'focused':
+    case 'determined':
+    case 'angry':
+    case '严肃':
+    case '认真':
+      return 'serious';
+    case 'shy_cover':
+    case 'cover_face':
+    case 'flustered':
+    case '捂脸':
+    case '羞涩捂脸':
+      return 'shy_cover';
+    case 'blush':
+    case 'shy':
+    case 'embarrassed':
+    case '脸红':
+    case '害羞':
+      return 'blush';
+    case 'surprised':
+    case 'shock':
+    case 'shocked':
+    case 'startle':
+    case '惊讶':
+    case '震惊':
+      return 'surprised';
+    case 'calm':
+    case 'neutral':
+    case 'normal':
+    case 'default':
+    case '平静':
+    case '冷静':
+      return 'calm';
     case 'worried':
     case 'sad':
     case 'anxious':
@@ -299,7 +433,7 @@ function matchFideliaTag(
     case '担忧':
     case '难过':
     case '忧虑':
-      return { key: 'worried', src: FIDELIA_CASUAL_EXPRESSION_MAP.worried, resolvedOutfit: 'casual' };
+      return 'worried';
     case 'gentle_smile':
     case 'happy':
     case 'warm_smile':
@@ -307,51 +441,26 @@ function matchFideliaTag(
     case '温柔笑':
     case '温柔微笑':
     case '开心':
-      return { key: 'gentle_smile', src: FIDELIA_CASUAL_EXPRESSION_MAP.gentle_smile, resolvedOutfit: 'casual' };
+      return 'gentle_smile';
     case 'smile':
     case 'pleased':
     case '微笑':
-      return { key: 'smile', src: FIDELIA_CASUAL_EXPRESSION_MAP.smile, resolvedOutfit: 'casual' };
+      return 'smile';
     default:
       return null;
   }
 }
 
-function inferFideliaFromText(
-  text: string,
-  outfit: FideliaOutfit
-): { key: string; src: string; resolvedOutfit: FideliaOutfit } | null {
+function inferFideliaCasualFromText(text: string): FideliaCasualExpression | null {
   if (!text) return null;
-
-  if (outfit === 'armor') {
-    if (/愤怒|怒喝|怒斥|厉声|冷哼|拔剑相向|岂有此理|住手|放肆|可恶|咬牙/.test(text)) {
-      return { key: 'angry', src: FIDELIA_ARMOR_EXPRESSION_MAP.angry, resolvedOutfit: 'armor' };
-    }
-    return { key: 'calm', src: FIDELIA_ARMOR_EXPRESSION_MAP.calm, resolvedOutfit: 'armor' };
-  }
-
-  if (/捂住脸|捂脸|遮住脸|把脸埋|羞得捂|双手掩面/.test(text)) {
-    return { key: 'shy_cover', src: FIDELIA_CASUAL_EXPRESSION_MAP.shy_cover, resolvedOutfit: 'casual' };
-  }
-  if (/脸红|害羞|耳根发烫|耳尖泛红|红透|羞怯|别过脸|支支吾吾/.test(text)) {
-    return { key: 'blush', src: FIDELIA_CASUAL_EXPRESSION_MAP.blush, resolvedOutfit: 'casual' };
-  }
-  if (/震惊|惊讶|惊呼|愣住|一愣|睁大.*眼|吃惊|难以置信/.test(text)) {
-    return { key: 'surprised', src: FIDELIA_CASUAL_EXPRESSION_MAP.surprised, resolvedOutfit: 'casual' };
-  }
-  if (/担忧|担心|忧虑|蹙眉|皱起眉|难过|悲伤|叹息|不安|落泪/.test(text)) {
-    return { key: 'worried', src: FIDELIA_CASUAL_EXPRESSION_MAP.worried, resolvedOutfit: 'casual' };
-  }
-  if (/温柔.*笑|柔声笑|柔和.*笑意|满眼温柔|幸福地笑|开心|由衷地笑/.test(text)) {
-    return { key: 'gentle_smile', src: FIDELIA_CASUAL_EXPRESSION_MAP.gentle_smile, resolvedOutfit: 'casual' };
-  }
-  if (/微笑|轻笑|唇角微扬|嘴角上扬|笑了笑/.test(text)) {
-    return { key: 'smile', src: FIDELIA_CASUAL_EXPRESSION_MAP.smile, resolvedOutfit: 'casual' };
-  }
-  if (/严肃|凝重|正色|沉声|认真|神情一肃|收起笑意/.test(text)) {
-    return { key: 'serious', src: FIDELIA_CASUAL_EXPRESSION_MAP.serious, resolvedOutfit: 'casual' };
-  }
-  return { key: 'calm', src: FIDELIA_CASUAL_EXPRESSION_MAP.calm, resolvedOutfit: 'casual' };
+  if (/捂住脸|捂脸|遮住脸|把脸埋|羞得捂|双手掩面/.test(text)) return 'shy_cover';
+  if (/脸红|害羞|耳根发烫|耳尖泛红|红透|羞怯|别过脸|支支吾吾/.test(text)) return 'blush';
+  if (/震惊|惊讶|惊呼|愣住|一愣|睁大.*眼|吃惊|难以置信/.test(text)) return 'surprised';
+  if (/担忧|担心|忧虑|蹙眉|皱起眉|难过|悲伤|叹息|不安|落泪/.test(text)) return 'worried';
+  if (/温柔.*笑|柔声笑|柔和.*笑意|满眼温柔|幸福地笑|开心|由衷地笑/.test(text)) return 'gentle_smile';
+  if (/微笑|轻笑|唇角微扬|嘴角上扬|笑了笑/.test(text)) return 'smile';
+  if (/严肃|凝重|正色|沉声|认真|神情一肃|收起笑意/.test(text)) return 'serious';
+  return null;
 }
 
 function matchBlancheTag(tag: string): BlancheExpression | null {
@@ -428,58 +537,70 @@ function inferBlancheFromText(text: string): BlancheExpression | null {
 
 /**
  * Pure resolver: maps a character (`milia` child / `fidelia` / `blanche`) plus node metadata
- * (`expression` / `emotion` / `mood` / `costume` / `bg` / `text`) to the corresponding
- * 854x1500 transparent expression WebP, with guaranteed fallback to `baseSrc`.
+ * (`expression` / `emotion` / `mood` / `costume` / `bg` / `text` / `spriteId`) to the corresponding
+ * 854x1500 transparent expression WebP, strictly enforcing same-outfit fallback (never cross-outfit).
  */
 export function resolveCharacterExpressionSprite(
   ctx: ExpressionResolutionContext
 ): ResolvedExpressionResult {
-  const { charKey, baseSrc, adultAwakened = false, chapterId, node, explicitTag } = ctx;
+  const {
+    charKey,
+    baseSrc,
+    adultAwakened = false,
+    chapterId,
+    node,
+    explicitTag,
+    spriteId,
+    fideliaOutfitOverride,
+  } = ctx;
   const rawTag = normalizeRawTag(explicitTag || node?.expression || node?.emotion || node?.mood);
   const text = node?.text || '';
 
-  // 1. Milia (Child form ONLY — adult Milia always uses her base adult sprite)
+  // 1. Milia (Child form ONLY — adult Milia always stays on her adult base sprite)
   if ((charKey === 'milia' && !adultAwakened) || charKey === 'milia_child') {
     const matched = rawTag ? matchMiliaChildTag(rawTag) : inferMiliaChildFromText(text);
-    const finalKey: MiliaChildExpression = matched || 'neutral';
+    const resolved = resolveExpressionWithinOutfit({
+      outfitMap: MILIA_CHILD_EXPRESSION_MAP,
+      defaultKey: 'neutral',
+      matchedKey: matched,
+      baseFallbackSrc: baseSrc,
+    });
     return {
-      src: MILIA_CHILD_EXPRESSION_MAP[finalKey],
-      fallbackSrc: baseSrc,
-      expressionKey: finalKey,
+      ...resolved,
       isDifferential: true,
     };
   }
 
-  // 2. Fidelia (Silver Armor vs Casual outfit auto-resolution)
+  // 2. Fidelia (Strictly isolated Armor vs Casual outfits — zero cross-outfit expression borrowing)
   if (charKey === 'fidelia') {
-    const outfit = resolveFideliaOutfit(chapterId, node);
-    const byTag = rawTag ? matchFideliaTag(rawTag, outfit) : null;
-    if (byTag) {
+    const outfit = resolveFideliaOutfit(chapterId, node, fideliaOutfitOverride);
+    if (outfit === 'armor') {
+      const matched = rawTag
+        ? matchFideliaArmorTag(rawTag)
+        : inferFideliaArmorFromCue(text, spriteId);
+      const resolved = resolveExpressionWithinOutfit({
+        outfitMap: FIDELIA_ARMOR_EXPRESSION_MAP,
+        defaultKey: 'calm',
+        matchedKey: matched,
+        baseFallbackSrc: baseSrc,
+      });
       return {
-        src: byTag.src,
-        fallbackSrc: baseSrc,
-        expressionKey: byTag.key,
-        outfit: byTag.resolvedOutfit,
+        ...resolved,
+        outfit: 'armor',
         isDifferential: true,
       };
     }
-    const byText = inferFideliaFromText(text, outfit);
-    if (byText) {
-      return {
-        src: byText.src,
-        fallbackSrc: baseSrc,
-        expressionKey: byText.key,
-        outfit: byText.resolvedOutfit,
-        isDifferential: true,
-      };
-    }
-    const fallbackOutfitSrc =
-      outfit === 'casual' ? FIDELIA_CASUAL_EXPRESSION_MAP.calm : FIDELIA_ARMOR_EXPRESSION_MAP.calm;
+
+    const matched = rawTag ? matchFideliaCasualTag(rawTag) : inferFideliaCasualFromText(text);
+    const resolved = resolveExpressionWithinOutfit({
+      outfitMap: FIDELIA_CASUAL_EXPRESSION_MAP,
+      defaultKey: 'calm',
+      matchedKey: matched,
+      baseFallbackSrc: baseSrc,
+    });
     return {
-      src: fallbackOutfitSrc,
-      fallbackSrc: baseSrc,
-      expressionKey: 'calm',
-      outfit,
+      ...resolved,
+      outfit: 'casual',
       isDifferential: true,
     };
   }
@@ -487,11 +608,14 @@ export function resolveCharacterExpressionSprite(
   // 3. Blanche
   if (charKey === 'blanche') {
     const matched = rawTag ? matchBlancheTag(rawTag) : inferBlancheFromText(text);
-    const finalKey: BlancheExpression = matched || 'neutral';
+    const resolved = resolveExpressionWithinOutfit({
+      outfitMap: BLANCHE_EXPRESSION_MAP,
+      defaultKey: 'neutral',
+      matchedKey: matched,
+      baseFallbackSrc: baseSrc,
+    });
     return {
-      src: BLANCHE_EXPRESSION_MAP[finalKey],
-      fallbackSrc: baseSrc,
-      expressionKey: finalKey,
+      ...resolved,
       isDifferential: true,
     };
   }

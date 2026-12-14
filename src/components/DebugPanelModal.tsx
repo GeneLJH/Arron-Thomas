@@ -9,6 +9,12 @@ import {
   setMiliaWardrobeDebugUnlock,
   subscribeMiliaWardrobe,
 } from '../utils/miliaWardrobe';
+import {
+  getFideliaOutfitOverride,
+  setFideliaOutfitOverride,
+  subscribeOutfitOverrides,
+  type FideliaOutfitOverride,
+} from '../config/expressionRegistry';
 import type { ChapterId } from '../types/game';
 
 interface DebugPanelModalProps {
@@ -27,11 +33,21 @@ export const DebugPanelModal: React.FC<DebugPanelModalProps> = ({
   const [wardrobeDebugUnlock, setWardrobeDebugUnlock] = useState<boolean>(() =>
     loadMiliaWardrobeDebugUnlock()
   );
+  const [fideliaOutfit, setFideliaOutfit] = useState<FideliaOutfitOverride>(() =>
+    getFideliaOutfitOverride()
+  );
 
   useEffect(() => {
-    return subscribeMiliaWardrobe(() => {
+    const unsubMilia = subscribeMiliaWardrobe(() => {
       setWardrobeDebugUnlock(loadMiliaWardrobeDebugUnlock());
     });
+    const unsubFidelia = subscribeOutfitOverrides(() => {
+      setFideliaOutfit(getFideliaOutfitOverride());
+    });
+    return () => {
+      unsubMilia();
+      unsubFidelia();
+    };
   }, []);
 
   useEffect(() => {
@@ -172,6 +188,45 @@ export const DebugPanelModal: React.FC<DebugPanelModalProps> = ({
                 打开米蕾衣橱
               </button>
             )}
+          </div>
+        </div>
+
+        {/* Fidelia Outfit Mode Selector (Strict same-outfit lock by default) */}
+        <div
+          data-testid="debug-fidelia-outfit-controls"
+          className="mt-2 flex shrink-0 flex-wrap items-center justify-between gap-2 rounded-sm border border-[#D4AF37]/45 bg-[#19080C]/92 px-3.5 py-2"
+        >
+          <div className="flex items-center gap-2">
+            <span className="font-display text-xs font-bold tracking-[0.1em] text-[#F5DE98]">
+              菲德莉娅服装：
+            </span>
+            <span className="hidden text-[11px] text-[#CBBBA6] sm:inline">
+              主线默认锁死白银盔甲，严禁跨服装借表情
+            </span>
+          </div>
+          <div className="flex items-center gap-1.5">
+            {(
+              [
+                { id: 'auto', label: '自动（主线锁盔甲）' },
+                { id: 'armor', label: '白银盔甲' },
+                { id: 'casual', label: '便装预览' },
+              ] as const
+            ).map((opt) => (
+              <button
+                key={opt.id}
+                type="button"
+                data-testid={`debug-fidelia-outfit-${opt.id}`}
+                onClick={() => setFideliaOutfitOverride(opt.id)}
+                className={[
+                  'baroque-interactive rounded-sm border px-2.5 py-1 text-xs font-medium cursor-pointer',
+                  fideliaOutfit === opt.id
+                    ? 'border-[#F3D98B] bg-[#7A1426] text-[#FFF4DC]'
+                    : 'border-[#A8842E]/70 bg-[#230B11] text-[#D8C7B2] hover:border-[#F3D98B] hover:text-white',
+                ].join(' ')}
+              >
+                {opt.label}
+              </button>
+            ))}
           </div>
         </div>
 

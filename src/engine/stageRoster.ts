@@ -28,6 +28,8 @@ export interface StageRosterEntry {
   lastSpokeSeq: number;
   /** Initial blocking preference weight: left (0) < center (1) < right (2). */
   posWeight: number;
+  /** Most recent raw sprite ID from `node.sprites` (e.g. `SPR_FIDELIA_STRICT`) for same-outfit expression cues. */
+  lastSpriteId?: string;
 }
 
 export interface StageRosterState {
@@ -190,6 +192,7 @@ export function updateStageRoster(
     char: CharacterAssetEntry;
     posWeight: number;
     isSpeaker: boolean;
+    spriteId?: string;
   }> = [];
   const seenIncoming = new Set<string>();
 
@@ -208,6 +211,7 @@ export function updateStageRoster(
         char: resolved,
         posWeight: getPosWeight(sp.pos),
         isSpeaker: charKey === activeSpeakerKey,
+        spriteId: sp.id,
       });
     }
   }
@@ -242,6 +246,9 @@ export function updateStageRoster(
     const existingIdx = entries.findIndex((e) => e.charKey === cand.charKey);
     if (existingIdx !== -1) {
       entries[existingIdx].char = cand.char;
+      if (cand.spriteId) {
+        entries[existingIdx].lastSpriteId = cand.spriteId;
+      }
       if (cand.isSpeaker) {
         seq += 1;
         entries[existingIdx].lastSpokeSeq = seq;
@@ -259,6 +266,7 @@ export function updateStageRoster(
       char: newcomer.char,
       lastSpokeSeq: newcomer.isSpeaker ? seq + 1 : seq,
       posWeight: newcomer.posWeight,
+      lastSpriteId: newcomer.spriteId,
     };
     if (newcomer.isSpeaker) seq += 1;
 

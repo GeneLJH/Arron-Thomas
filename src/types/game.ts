@@ -124,6 +124,10 @@ export interface StoryNode {
   text?: string;
   title?: string;
   subtitle?: string;
+  /** Translucent gilded chapter/act banner overline carried from stripped title nodes (never shown in dialogue box or history). */
+  bannerOverline?: string;
+  /** Translucent gilded chapter/act banner main title carried from stripped title nodes (never shown in dialogue box or history). */
+  bannerTitle?: string;
   paragraphs?: string[];
   next?: string | null;
   nextChapterId?: ChapterId;

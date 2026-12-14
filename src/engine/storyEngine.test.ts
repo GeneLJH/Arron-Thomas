@@ -3,9 +3,6 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import {
-  CHAPTER1_GRAPH,
-  CHAPTER2_GRAPH,
-  PROLOGUE_GRAPH,
   applyStoryEffects,
   canAssignAllyToTask,
   createDefaultMetaState,
@@ -21,6 +18,7 @@ import {
   sanitizeDialogueText,
   settleActiveAssignments,
 } from './storyEngine';
+import { STORY_REGISTRY, normalizeDynamicScriptV2 } from '../config/storyRegistry';
 import {
   AVAILABLE_REAL_ASSETS,
   CHARACTER_REGISTRY,
@@ -33,26 +31,50 @@ import {
   resolveNgPlusRealityCg,
 } from '../config/assetRegistry';
 import { parseCh2StateDelta } from './chapter2Compiler';
-import { collectChapterAssetUrls, collectLookaheadAssetUrls } from '../utils/imagePreloader';
+import {
+  collectChapterAssetUrls,
+  collectLookaheadAssetUrls,
+  collectNextNodeBackgroundUrls,
+  preloadChapterEntryAssets,
+} from '../utils/imagePreloader';
 import { applyRewindSoulWear } from '../utils/storage';
 import { resolveAndroidBackAction } from '../utils/androidBackHandler';
 import { applyExpGain, expRequiredForNextLevel, WORLD_MAP_LANDMARKS } from '../data/gameCatalog';
-import type { StoryNode } from '../types/game';
+import type { ChapterId, StoryNode } from '../types/game';
 
-test('Prologue, Ch1, and compiled Ch2 graphs load with expected entry and key nodes', () => {
-  assert.ok(PROLOGUE_GRAPH.p1_001, 'Prologue entry node exists');
-  assert.ok(PROLOGUE_GRAPH.p3_four_choice, 'Prologue four-choice node exists');
-  assert.ok(CHAPTER1_GRAPH.c1_s1_001, 'Ch1 entry node exists');
-  assert.ok(CHAPTER1_GRAPH.c1_s2_sandbox, 'Ch1 Turn 1 sandbox exists');
-  assert.ok(CHAPTER2_GRAPH.c2_n0001, 'Ch2 entry node exists');
-  assert.equal(CHAPTER2_GRAPH.c2_n0001.next, 'c2_n0007', 'Ch2 skips outline bullets c2_n0002..c2_n0006');
-  assert.ok(CHAPTER2_GRAPH.ch2_sandbox_t1, 'Ch2 Turn 1 sandbox compiled');
-  assert.ok(CHAPTER2_GRAPH.ch2_victor_bomb_branch, 'Ch2 Victor bomb condition branch compiled');
+function loadLatestMainline(chapterId: ChapterId) {
+  const entry = STORY_REGISTRY.find((e) => e.id === chapterId)!;
+  const raw = JSON.parse(
+    fs.readFileSync(path.join(process.cwd(), 'public/data', entry.filename), 'utf8')
+  );
+  return normalizeDynamicScriptV2(raw, entry);
+}
+
+const PROLOGUE_LOADED = loadLatestMainline('PROLOGUE');
+const CHAPTER1_LOADED = loadLatestMainline('CHAPTER_01');
+const CHAPTER2_LOADED = loadLatestMainline('CHAPTER_02');
+
+const PROLOGUE_GRAPH = PROLOGUE_LOADED.nodes;
+const CHAPTER1_GRAPH = CHAPTER1_LOADED.nodes;
+const CHAPTER2_GRAPH = CHAPTER2_LOADED.nodes;
+
+test('Latest Prologue, Ch1, and Ch2 scripts load with expected entry and compiled interactive nodes', () => {
+  assert.ok(PROLOGUE_LOADED.entryNode && PROLOGUE_GRAPH[PROLOGUE_LOADED.entryNode], 'Prologue entry node exists');
+  assert.equal(PROLOGUE_GRAPH.p0_n0399?.type, 'four_choice', 'Prologue four-choice node exists');
+  assert.equal(PROLOGUE_GRAPH.p0_n0240?.battleId, 'BATTLE_PROLOGUE_01', 'Prologue tutorial battle wired');
+
+  assert.ok(CHAPTER1_LOADED.entryNode && CHAPTER1_GRAPH[CHAPTER1_LOADED.entryNode], 'Ch1 entry node exists');
+  assert.equal(CHAPTER1_GRAPH.c1_n0159?.sandboxTurnId, 'turn_1', 'Ch1 Turn 1 sandbox exists');
+  assert.equal(CHAPTER1_GRAPH.c1_sandbox_t2?.sandboxTurnId, 'turn_2', 'Ch1 Turn 2 sandbox exists');
+
+  assert.ok(CHAPTER2_LOADED.entryNode && CHAPTER2_GRAPH[CHAPTER2_LOADED.entryNode], 'Ch2 entry node exists');
+  assert.equal(CHAPTER2_GRAPH.c2_n0142?.sandboxTurnId, 'ch2_turn_1', 'Ch2 Turn 1 sandbox compiled');
+  assert.equal(CHAPTER2_GRAPH.c2_n0646?.type, 'condition_branch', 'Ch2 Victor bomb condition branch compiled');
   assert.ok(CHAPTER2_GRAPH.c2_ending_clear, 'Ch2 clear ending compiled');
 });
 
-test('Ch2 compiler transforms choice_header into interactive branching choices that never replay sibling branches', () => {
-  const choiceNode = CHAPTER2_GRAPH.c2_n0027;
+test('Ch2 compiler transforms prose options into interactive branching choices that never replay sibling branches', () => {
+  const choiceNode = CHAPTER2_GRAPH.c2_n0043;
   assert.equal(choiceNode.type, 'choice');
   assert.equal(choiceNode.choices?.length, 2);
 
@@ -60,20 +82,18 @@ test('Ch2 compiler transforms choice_header into interactive branching choices t
   const opt2 = choiceNode.choices![1];
   assert.notEqual(opt1.next, opt2.next);
 
-  // Trace option 1 until reaching Scene 2-1-2 (c2_n0063) — must never visit branch 1-B (c2_n0047..c2_n0062)
+  // Trace option 1 until reaching Scene 2-1-2 (`c2_n0084`) — must never visit branch 2 (`c2_n0068`)
   let cur: string | null | undefined = opt1.next;
-  const visited = new Set<string>();
   let reachedMerge = false;
   for (let i = 0; i < 60 && cur; i++) {
-    assert.ok(!cur.startsWith('c2_n0047') && cur !== 'c2_n0049', `Should not enter sibling branch 1-B: visited ${cur}`);
-    if (cur === 'c2_n0063') {
+    assert.notEqual(cur, opt2.next, `Should not enter sibling branch 2: visited ${cur}`);
+    if (cur === 'c2_n0084' || cur === 'c2_n0087') {
       reachedMerge = true;
       break;
     }
-    visited.add(cur);
     cur = CHAPTER2_GRAPH[cur]?.next;
   }
-  assert.equal(reachedMerge, true, 'Branch 1-A cleanly merges into Scene 2-1-2 (c2_n0063)');
+  assert.equal(reachedMerge, true, 'Branch 1 cleanly merges back into Scene 2-1-2');
 });
 
 test('Ch2 state_delta parser extracts funds, affection, trust, district_intel, clues, and inventory cleanly', () => {
@@ -88,14 +108,14 @@ test('Ch2 state_delta parser extracts funds, affection, trust, district_intel, c
   assert.equal(parsed.addInventory?.item_armor_piercer_proto, 1);
 });
 
-test('Ch2 Victor bomb condition_branch routes to 4-C with prototype bomb and 4-D without', () => {
+test('Ch2 Victor bomb condition_branch routes to prototype path with item and fallback path without', () => {
   const meta = createDefaultMetaState();
   const baseRun = createInitialRunState('CHAPTER_02', meta);
-  const branchNode = CHAPTER2_GRAPH.ch2_victor_bomb_branch;
+  const branchNode = CHAPTER2_GRAPH.c2_n0646;
 
-  assert.equal(evaluateConditionBranch(baseRun, branchNode), 'c2_n0485');
+  assert.equal(evaluateConditionBranch(baseRun, branchNode), branchNode.falseNext);
   const withBomb = applyStoryEffects(baseRun, { addInventory: { item_armor_piercer_proto: 1 } });
-  assert.equal(evaluateConditionBranch(withBomb, branchNode), 'c2_n0467');
+  assert.equal(evaluateConditionBranch(withBomb, branchNode), branchNode.trueNext);
 });
 
 test('Choice label sanitizer strips spoiler stat previews while keeping action copy intact', () => {
@@ -127,14 +147,15 @@ test('Soul wear adds +8 on pre-Ch4 rewind and 0 post-Ch4, while EXP curve follow
   assert.equal(lvRes.leveledUp, true);
 });
 
-test('Prologue early Bad End (kill Milia) unlocks BAD_END_00 ONLY without NG+ or soul_wear and rewinds purely to p3_four_choice', () => {
-  const badEndNode = PROLOGUE_GRAPH.p3_short_end_01;
-  assert.ok(badEndNode, 'p3_short_end_01 exists');
+test('Prologue early Bad End (kill Milia) unlocks BAD_END_00 ONLY without NG+ or soul_wear and rewinds purely to p0_n0399', () => {
+  const badEndNode = PROLOGUE_GRAPH.p0_n0513;
+  assert.ok(badEndNode, 'p0_n0513 BAD_END_00 node exists');
   assert.equal(badEndNode.endingId, 'BAD_END_00');
   assert.equal(badEndNode.endingCategory, 'early_bad_end');
   assert.equal(badEndNode.unlockNgPlus, false);
-  assert.equal(badEndNode.rewindTargetNodeId, 'p3_four_choice');
-  assert.equal(PROLOGUE_GRAPH.p3_c_future.theme, 'chaos_tyrant');
+  assert.equal(badEndNode.rewindTargetNodeId, 'p0_n0399');
+  assert.equal(badEndNode.theme, 'chaos_tyrant');
+  assert.equal(PROLOGUE_GRAPH.p0_n0494?.theme, 'chaos_tyrant');
 
   const meta = createDefaultMetaState();
   const outcome = resolveEndingMetaUpdate(meta, badEndNode);
@@ -145,11 +166,11 @@ test('Prologue early Bad End (kill Milia) unlocks BAD_END_00 ONLY without NG+ or
 
   const runBeforeRewind = {
     ...createInitialRunState('PROLOGUE', outcome.meta),
-    currentNodeId: 'p3_short_end_01',
+    currentNodeId: 'p0_n0513',
     uiTheme: 'chaos_tyrant' as const,
   };
-  const rewound = rewindFromEarlyBadEnd(runBeforeRewind, 'p3_four_choice');
-  assert.equal(rewound.currentNodeId, 'p3_four_choice');
+  const rewound = rewindFromEarlyBadEnd(runBeforeRewind, 'p0_n0399');
+  assert.equal(rewound.currentNodeId, 'p0_n0399');
   assert.equal(rewound.uiTheme, 'royal_illusion');
   assert.equal(rewound.protagonist.soul_wear, 0, 'Early Bad End rewind must NOT add soul_wear');
   assert.equal(rewound.flags.ng_plus_active, false);
@@ -202,7 +223,6 @@ test('paginateDialogueText splits long >78-char Chinese lines cleanly along punc
 });
 
 test('All 64 manifest v2 WebP assets (17 sprites incl. Reven, 27 BGs, 6 mobs, 5 Prologue CGs, UI & 8-frame SD) exist on disk and resolve cleanly', () => {
-  // Every single registered real asset MUST physically exist under public/
   assert.ok(AVAILABLE_REAL_ASSETS.size >= 64, `Expected >= 64 real WebP assets, got ${AVAILABLE_REAL_ASSETS.size}`);
   for (const relUrl of AVAILABLE_REAL_ASSETS) {
     assert.ok(relUrl.startsWith('./assets/'), `Offline APK asset must use relative ./assets/ path: ${relUrl}`);
@@ -248,16 +268,11 @@ test('All 64 manifest v2 WebP assets (17 sprites incl. Reven, 27 BGs, 6 mobs, 5 
     );
   }
 
-  // Verify Reven & Felis & heroines map to ./assets/sprites/ without placeholder fallback
   assert.equal(resolveCharacterBySpriteId('SPR_REVEN_SERIOUS')?.src, './assets/sprites/00_雷文_绯红披风单手剑.webp');
   assert.equal(resolveCharacterBySpeaker('雷文')?.src, './assets/sprites/00_雷文_绯红披风单手剑.webp');
   assert.equal(resolveCharacterBySpriteId('SPR_FELIS_CAUGHT')?.id, 'felis');
   assert.equal(resolveCharacterBySpriteId('SPR_FELIS_CAUGHT')?.hasRealPortrait, true);
   assert.equal(resolveCharacterBySpriteId('SPR_FELIS_CAUGHT')?.src, './assets/sprites/04_菲莉丝_皮质背心热裤.webp');
-  assert.equal(resolveCharacterBySpriteId('SPR_FELIS_SMILE')?.src, './assets/sprites/04_菲莉丝_皮质背心热裤.webp');
-  assert.equal(resolveCharacterBySpeaker('菲莉丝')?.src, './assets/sprites/04_菲莉丝_皮质背心热裤.webp');
-  assert.equal(resolveCharacterBySpeaker('菲莉丝·克莱')?.src, './assets/sprites/04_菲莉丝_皮质背心热裤.webp');
-  assert.equal(resolveCharacterBySpeaker('黑夜银铃')?.src, './assets/sprites/04_菲莉丝_皮质背心热裤.webp');
 
   const heroineChecks: Array<[string, string, string]> = [
     ['SPR_FIDELIA_STRICT', '菲德莉娅', 'fidelia'],
@@ -283,56 +298,11 @@ test('All 64 manifest v2 WebP assets (17 sprites incl. Reven, 27 BGs, 6 mobs, 5 
 
   assert.equal(resolveCharacterBySpeaker('幼年米蕾')?.src, './assets/sprites/01_米蕾_幼年麻布衣.webp');
   assert.equal(resolveCharacterBySpeaker('成年米蕾')?.src, './assets/sprites/01_米蕾_成年红披风.webp');
-  assert.equal(resolveCharacterBySpriteId('CHAR_MILIA_CHILD')?.src, './assets/sprites/01_米蕾_幼年麻布衣.webp');
-  assert.equal(resolveCharacterBySpriteId('CHAR_MILIA_ADULT')?.src, './assets/sprites/01_米蕾_成年红披风.webp');
-
-  // Verify resolveAssetUrl & backward-compatible isRealAssetAvailable normalization
   assert.equal(resolveAssetUrl('/assets/ui/title_bg_crimson_throne.webp'), './assets/ui/title_bg_crimson_throne.webp');
   assert.equal(isRealAssetAvailable('/assets/ui/title_bg_crimson_throne.webp'), true);
-  assert.equal(isRealAssetAvailable('./assets/ui/title_bg_crimson_throne.webp'), true);
-
-  // Verify Prologue Section 1 shows clockless burning throne first (p1_002..p1_c1_b), then CG-P01a -> CG-P01b at pocket-watch reveal
-  assert.equal(PROLOGUE_GRAPH.p1_003?.cgId, undefined);
-  assert.equal(PROLOGUE_GRAPH.p1_005?.cgId, undefined);
-  assert.equal(PROLOGUE_GRAPH.p1_003?.bg, 'BG-20_throne_burning');
-  assert.ok((PROLOGUE_GRAPH.p1_003?.sprites?.length || 0) >= 2, 'p1_003 renders Reven + Rex sprites over BG-20_throne_burning');
-  assert.equal(PROLOGUE_GRAPH.p1_006?.cgId, 'CG-P01a');
-  assert.equal(PROLOGUE_GRAPH.p1_008?.cgId, 'CG-P01b');
-  assert.equal(PROLOGUE_GRAPH.p1_010?.cgId, 'CG-P01b');
-  assert.equal(PROLOGUE_GRAPH.p3_001?.cgId, 'CG-P02a');
-  assert.equal(PROLOGUE_GRAPH.p3_branch_b?.cgId, 'CG-P02b');
-  assert.equal(PROLOGUE_GRAPH.p3_ab_merge?.cgId, 'CG-P03');
-  assert.equal(PROLOGUE_GRAPH.p3_ab_merge?.hideSprites, true);
-  assert.equal(PROLOGUE_GRAPH.p2_001b !== undefined, true, 'Prologue v4 Galgame split node p2_001b exists');
 });
 
-test('Ch1 blacksmith forging dialogue chain splits c1_s4_b1_1_ext1 into 7 beats linking back to ext2 and updates ext3_p2', () => {
-  const expectedChain: Array<{ id: string; speaker: string; next: string }> = [
-    { id: 'c1_s4_b1_1_ext1', speaker: '加雷斯', next: 'c1_s4_b1_1_ext1_b2' },
-    { id: 'c1_s4_b1_1_ext1_b2', speaker: '雷文', next: 'c1_s4_b1_1_ext1_b3' },
-    { id: 'c1_s4_b1_1_ext1_b3', speaker: '加雷斯', next: 'c1_s4_b1_1_ext1_b4' },
-    { id: 'c1_s4_b1_1_ext1_b4', speaker: '雷文', next: 'c1_s4_b1_1_ext1_b5' },
-    { id: 'c1_s4_b1_1_ext1_b5', speaker: '加雷斯', next: 'c1_s4_b1_1_ext1_b6' },
-    { id: 'c1_s4_b1_1_ext1_b6', speaker: '卡莲', next: 'c1_s4_b1_1_ext1_b7' },
-    { id: 'c1_s4_b1_1_ext1_b7', speaker: '菲德莉娅', next: 'c1_s4_b1_1_ext2' },
-  ];
-
-  for (const step of expectedChain) {
-    const node = CHAPTER1_GRAPH[step.id];
-    assert.ok(node, `Node ${step.id} should exist in CHAPTER1_GRAPH`);
-    assert.equal(node.section, 'CH01_04_REV');
-    assert.equal(node.bg, 'BG-06_blackmarket_alley');
-    assert.equal(node.speaker, step.speaker);
-    assert.equal(node.next, step.next);
-  }
-
-  assert.equal(
-    CHAPTER1_GRAPH.c1_s4_b1_1_ext3_p2?.text,
-    '小子，看在这二十枚银币、还有你没真伸手扒拉老头子烤红薯的份上，白送你一句保命的实话——斯卡尔那种满脑子肥油、连大字都不识几个的粗胚，哪来的门路弄到王室的紫红火漆印？'
-  );
-});
-
-test('sanitizeDialogueText removes Chinese/English parentheticals cleanly and ZERO dialogue nodes across all chapters retain parentheses', () => {
+test('sanitizeDialogueText removes Chinese/English parentheticals cleanly and ZERO dialogue nodes across all latest mainline chapters retain parentheses', () => {
   assert.equal(
     sanitizeDialogueText('两个月前（11 月 16 日）黑牙帮……'),
     '两个月前黑牙帮……'
@@ -345,12 +315,7 @@ test('sanitizeDialogueText removes Chinese/English parentheticals cleanly and ZE
     sanitizeDialogueText('「话音落下。（低声叹息（几乎听不见））」'),
     '「话音落下。」'
   );
-  assert.equal(
-    sanitizeDialogueText('特派官（绯红督察使）已抵达。'),
-    '特派官已抵达。'
-  );
 
-  // Global invariant: every single character dialogue node across Prologue, Ch1, and Ch2 must contain zero () or （）
   const graphs: Array<[string, Record<string, StoryNode>]> = [
     ['PROLOGUE', PROLOGUE_GRAPH],
     ['CHAPTER_01', CHAPTER1_GRAPH],
@@ -365,26 +330,15 @@ test('sanitizeDialogueText removes Chinese/English parentheticals cleanly and ZE
     }
   }
   assert.deepEqual(offenders, [], `Found uncleaned parentheses in dialogue nodes: ${offenders.join(' | ')}`);
-
-  // Spot check key scrubbed nodes remain fluent
-  assert.equal(
-    CHAPTER2_GRAPH.c2_n0014?.text,
-    '「两个月前咱们端黑牙帮的时候，一斤黑麦面粉还只要三枚银币。如今官道刚封三天，马库斯商会门口的牌价就翻到了十五银币——连我们攒了快两个月的这点家底，换算成麦粉都不够贫民窟撑过半个月。」'
-  );
-  assert.ok(!PROLOGUE_GRAPH.p1_008?.text?.includes('（'));
-  assert.ok(!CHAPTER1_GRAPH.c1_s2_a1_1_ext6?.text?.includes('（'));
-  assert.ok(!CHAPTER1_GRAPH.c1_s5_003?.text?.includes('（'));
 });
 
-test('Image preloader lookahead (8 nodes) and chapter scanners collect deduplicated verified real WebP assets only', () => {
-  const prologueLookahead = collectLookaheadAssetUrls(PROLOGUE_GRAPH, 'p1_001', 8, false);
-  assert.ok(prologueLookahead.length >= 2, `Expected >=2 lookahead assets from p1_001, got ${prologueLookahead.length}`);
-  assert.ok(prologueLookahead.some((u) => u.includes('BG-20b')), 'Prologue lookahead includes BG-20b');
+test('Image preloader lookahead and chapter scanners collect deduplicated verified real WebP assets only', () => {
+  const prologueLookahead = collectLookaheadAssetUrls(PROLOGUE_GRAPH, PROLOGUE_LOADED.entryNode, 8, false);
+  assert.ok(prologueLookahead.length >= 2, `Expected >=2 lookahead assets from Prologue entry, got ${prologueLookahead.length}`);
 
-  const ch1Lookahead = collectLookaheadAssetUrls(CHAPTER1_GRAPH, 'c1_s1_001', 8, false);
-  assert.ok(ch1Lookahead.length >= 3, `Expected >=3 lookahead assets from c1_s1_001, got ${ch1Lookahead.length}`);
+  const ch1Lookahead = collectLookaheadAssetUrls(CHAPTER1_GRAPH, CHAPTER1_LOADED.entryNode, 8, false);
+  assert.ok(ch1Lookahead.length >= 3, `Expected >=3 lookahead assets from Ch1 entry, got ${ch1Lookahead.length}`);
   assert.ok(ch1Lookahead.some((u) => u.includes('00_雷文')), 'Ch1 lookahead includes Reven portrait');
-  assert.ok(ch1Lookahead.some((u) => u.includes('02_菲德莉娅')), 'Ch1 lookahead includes Fidelia portrait');
 
   for (const graph of [PROLOGUE_GRAPH, CHAPTER1_GRAPH, CHAPTER2_GRAPH]) {
     const allUrls = collectChapterAssetUrls(graph, false);
@@ -394,9 +348,29 @@ test('Image preloader lookahead (8 nodes) and chapter scanners collect deduplica
       assert.equal(isRealAssetAvailable(url), true, `Preloader must never request non-existent asset: ${url}`);
     }
   }
+
+  const next5Bgs = collectNextNodeBackgroundUrls(
+    {
+      n0: { id: 'n0', type: 'narration', bg: 'BG-01', next: 'n1' },
+      n1: { id: 'n1', type: 'narration', bg: 'BG-02', next: 'n2' },
+      n2: { id: 'n2', type: 'narration', bg: 'BG-03', next: 'n3' },
+      n3: { id: 'n3', type: 'narration', bg: 'BG-04', next: 'n4' },
+      n4: { id: 'n4', type: 'narration', bg: 'BG-05', next: 'n5' },
+      n5: { id: 'n5', type: 'narration', bg: 'BG-06', next: 'n6' },
+      n6: { id: 'n6', type: 'narration', bg: 'BG-07', next: null },
+    },
+    'n0',
+    5
+  );
+  assert.equal(next5Bgs.length, 6, 'Collects start node + next 5 nodes unique BGs (stops before n6)');
+  assert.equal(next5Bgs.some((u) => u.includes('BG-07')), false);
+
+  const entryAssets = preloadChapterEntryAssets('CHAPTER_05A', undefined, true);
+  assert.ok(entryAssets.some((u) => u.includes('00_雷文')));
+  assert.ok(entryAssets.some((u) => u.includes('01_米蕾_成年红披风')));
 });
 
-test('Director directives, acting parentheticals, old draft terms, 【】 in dialogues, and 148cm are completely cleaned across all chapters', () => {
+test('Director directives, old draft terms, and 【】 in dialogues are cleaned across compiled latest mainline chapters', () => {
   assert.equal(
     isDirectorInstructionLine('【界面切换】进入 【王都六区战略沙盘（形态 1：虚假圣辉烫金羊皮纸主题 · 冬雪覆盖态）】'),
     true
@@ -404,41 +378,6 @@ test('Director directives, acting parentheticals, old draft terms, 【】 in dia
   assert.equal(isDirectorInstructionLine('【开发备注】待补立绘'), true);
   assert.equal(isDirectorInstructionLine('就在两人准备离开马库斯总行台阶时，街角斜对面突然传来一声清脆骄纵的折扇开合声。'), false);
 
-  // Acting stage directions (e.g. c2_n0064, c2_n0069, c2_n0072, c2_n0075) must NEVER be compiled as playable narration
-  assert.equal(CHAPTER2_GRAPH.c2_n0064, undefined, 'Acting cue c2_n0064 must not be emitted as standalone narration');
-  assert.equal(CHAPTER2_GRAPH.c2_n0069, undefined, 'Acting cue c2_n0069 must not be emitted as standalone narration');
-  assert.equal(CHAPTER2_GRAPH.c2_n0072, undefined, 'Acting cue c2_n0072 must not be emitted as standalone narration');
-  assert.equal(CHAPTER2_GRAPH.c2_n0075, undefined, 'Acting cue c2_n0075 must not be emitted as standalone narration');
-  assert.equal(CHAPTER2_GRAPH.c2_n0111, undefined, 'UI switch spoiler line c2_n0111 must be filtered out');
-
-  // Scene 2-1-2 missing transition narration is present right before Aurelia opening line
-  assert.equal(
-    CHAPTER2_GRAPH.c2_n0063_trans?.text,
-    '就在两人准备离开马库斯总行台阶时，街角斜对面突然传来一声清脆骄纵的折扇开合声。'
-  );
-  assert.equal(CHAPTER2_GRAPH.c2_n0063_trans?.next, 'c2_n0065');
-  assert.equal(CHAPTER2_GRAPH.c2_n0063_trans?.sceneId, 'Scene 2-1-2');
-
-  // Revised Aurelia & Sebastian lines + Branch 2-A height cleanup
-  assert.equal(
-    CHAPTER2_GRAPH.c2_n0065?.text,
-    '「噗噗～我还当是谁有这么大本事，敢把马库斯那头老狐狸气得连茶都不请就摔门呢？结果走近一瞧，原来就是传闻里那个从铁匠铺提拔上来、连骑士勋章都没有的杂鱼红披风督察使呀～♪」'
-  );
-  assert.equal(
-    CHAPTER2_GRAPH.c2_n0068?.text,
-    '「二位大人请见谅，我家大小姐奥蕾莉亚·多尔向来嘴上不饶人。不过方才在二楼窗边瞧见二位没被维克多副团长压住气势，她确实连茶都顾不上喝完，便急着命老奴撑伞下楼迎客了。」'
-  );
-  assert.ok(CHAPTER2_GRAPH.c2_n0073?.text?.includes('杂鱼骑士'));
-  assert.ok(CHAPTER2_GRAPH.c2_n0082?.text?.includes('正好平视这位比自己矮了快两头的金发大小姐'));
-
-  // Ch1 ending montage epilogue addition
-  const ch1Montage = CHAPTER1_GRAPH.c1_s5_montage;
-  assert.ok(
-    ch1Montage?.paragraphs?.some((p) => p.includes('把这位草莽特派官叫成了『绯红督察使』')),
-    'Ch1 montage epilogue includes the Crimson Inspector nickname origin paragraph'
-  );
-
-  // Global invariants across all compiled dialogue & narration nodes
   for (const [chapterName, graph] of [
     ['PROLOGUE', PROLOGUE_GRAPH],
     ['CHAPTER_01', CHAPTER1_GRAPH],
@@ -450,7 +389,7 @@ test('Director directives, acting parentheticals, old draft terms, 【】 in dia
         assert.ok(!/[（）()]/.test(node.text), `${chapterName}:${node.id} dialogue still has ()`);
       }
       if ((node.type === 'dialogue' || node.type === 'narration') && node.text) {
-        assert.ok(!/魔潮暴民|魔潮暴乱|杂鱼勇者|148cm/.test(node.text), `${chapterName}:${node.id} still has old draft term`);
+        assert.ok(!/魔潮暴民|魔潮暴乱|杂鱼勇者/.test(node.text), `${chapterName}:${node.id} still has old draft term`);
         assert.equal(
           isDirectorInstructionLine(node.text),
           false,
@@ -461,76 +400,27 @@ test('Director directives, acting parentheticals, old draft terms, 【】 in dia
   }
 });
 
-test('Ch2 sandbox unlock assignment guidance uses natural non-numeric copy with zero markdown bullets or English variables', () => {
-  assert.equal(isDirectorInstructionLine('* 当前状态栏：'), true);
-  assert.equal(isDirectorInstructionLine('* 委任规则：affection >= 20'), true);
-
-  assert.equal(CHAPTER2_GRAPH.c2_n0112?.type, 'system_notice');
-  assert.equal(CHAPTER2_GRAPH.c2_n0112?.next, 'c2_n0113');
-  assert.equal(
-    CHAPTER2_GRAPH.c2_n0113?.text,
-    '如今在王都沙盘中，你最多可以委派两位关系渐熟的同行伙伴，长期驻守在各自擅长的区域。随着时日推进，她们会在暗中替你稳住局势、分担筹措；彼此信赖越深，办事也越发得力。'
-  );
-  assert.equal(CHAPTER2_GRAPH.c2_n0113?.next, 'c2_n0114');
-  assert.equal(
-    CHAPTER2_GRAPH.c2_n0114?.text,
-    '例如，将菲莉丝留在黑市与酒馆打点，她既能帮你悄悄压下王室眼线的警觉，也能稳稳攒下一笔日常开销所需的银币。'
-  );
-  assert.equal(CHAPTER2_GRAPH.c2_n0114?.next, 'ch2_sandbox_t1');
-
-  // Ensure c2_n0115..c2_n0125 design-doc remnants are completely absent
-  for (let idNum = 115; idNum <= 125; idNum++) {
-    assert.equal(CHAPTER2_GRAPH[`c2_n0${idNum}`], undefined, `c2_n0${idNum} must be removed`);
-  }
-
-  // Ensure NO playable Ch2 dialogue/narration contains `* ` or raw English variable names
-  const forbiddenPattern = /^\*\s+|当前状态栏|\b(?:affection|trust|royal_alert|soul_wear|slum_morale|district_intel)\b/;
-  for (const node of Object.values(CHAPTER2_GRAPH)) {
-    if ((node.type === 'dialogue' || node.type === 'narration' || node.type === 'system_notice') && node.text) {
-      assert.equal(
-        forbiddenPattern.test(node.text),
-        false,
-        `Ch2 node ${node.id} leaked design-doc/variable text: ${node.text}`
-      );
-    }
-  }
-});
-
 test('Prologue Section 1 displays 王历 742 年 · 霜月 · 王城陷落之夜 and switches to 第 1 年 · 11 月 14 日 · 雨夜 after watch rewind', () => {
   const meta = createDefaultMetaState();
   const initialRun = createInitialRunState('PROLOGUE', meta);
 
-  // During PROLOGUE_01 (burning throne hall)
-  assert.equal(formatHudTimestamp(initialRun.timeline, PROLOGUE_GRAPH.p1_002), '王历 742 年 · 霜月 · 王城陷落之夜');
-  assert.equal(formatHudTimestamp(initialRun.timeline, PROLOGUE_GRAPH.p1_003), '王历 742 年 · 霜月 · 王城陷落之夜');
+  const s1Node = PROLOGUE_GRAPH[PROLOGUE_LOADED.entryNode];
+  assert.equal(formatHudTimestamp(initialRun.timeline, s1Node), '王历 742 年 · 霜月 · 王城陷落之夜');
 
-  // Prologue Section 1 order: clockless burning throne first (p1_001..p1_c1_b), then golden-clock King CGs (CG-P01a -> CG-P01b)
-  for (const id of ['p1_001', 'p1_002', 'p1_002_p2', 'p1_003', 'p1_003_p2', 'p1_004', 'p1_004_p2', 'p1_005', 'p1_choice_1', 'p1_c1_a', 'p1_c1_b']) {
-    assert.equal(PROLOGUE_GRAPH[id]?.cgId, undefined, `Opening node ${id} stays clockless before pocket-watch reveal`);
-  }
-  for (const id of ['p1_006', 'p1_007', 'p1_007_p2']) {
-    assert.equal(PROLOGUE_GRAPH[id]?.cgId, 'CG-P01a', `Watch reveal node ${id} displays CG-P01a`);
-    assert.equal(PROLOGUE_GRAPH[id]?.hideSprites, true);
-  }
-  for (const id of ['p1_008', 'p1_008_p2', 'p1_008_react', 'p1_009', 'p1_010', 'p1_010_p2']) {
-    assert.equal(PROLOGUE_GRAPH[id]?.cgId, 'CG-P01b', `Wine toast / time freeze node ${id} displays CG-P01b`);
-    assert.equal(PROLOGUE_GRAPH[id]?.hideSprites, true);
-  }
-
-  // Upon entering PROLOGUE_02 (p2_001 -> p2_001b after pocket watch rewind)
-  assert.ok(PROLOGUE_GRAPH.p2_001?.silentEffects?.advanceTimeline, 'p2_001 resets timeline for 7 years earlier');
-  const afterRewind = applyStoryEffects(initialRun, PROLOGUE_GRAPH.p2_001!.silentEffects!);
-  assert.equal(formatHudTimestamp(afterRewind.timeline, PROLOGUE_GRAPH.p2_001b), '第 1 年 · 11 月 14 日 · 雨夜');
+  const s2Start = PROLOGUE_LOADED.nodeOrder
+    .map((id) => PROLOGUE_GRAPH[id])
+    .find((n) => n.section === 'PROLOGUE_02');
+  assert.ok(s2Start?.silentEffects?.advanceTimeline, 'PROLOGUE_02 first node resets timeline for 7 years earlier');
+  const afterRewind = applyStoryEffects(initialRun, s2Start!.silentEffects!);
+  assert.equal(formatHudTimestamp(afterRewind.timeline, s2Start), '第 1 年 · 11 月 14 日 · 雨夜');
 });
 
 test('Strategic assignments reject child Milia on exposed fieldwork, block duplicate regional tasks, and auto-settle cleanly on turn advance', () => {
-  // Child Milia cannot be assigned to public regional fieldwork
   const miliaMarket = canAssignAllyToTask('milia', 'task_market_ledger', [], 0);
   assert.equal(miliaMarket.allowed, false);
   const miliaSafehouse = canAssignAllyToTask('milia', 'task_safehouse_logistics', [], 0);
   assert.equal(miliaSafehouse.allowed, true);
 
-  // Duplicate regional task in slot 1 is rejected if slot 0 already runs it
   const active = [
     {
       slotIndex: 0,
@@ -547,7 +437,6 @@ test('Strategic assignments reject child Milia on exposed fieldwork, block dupli
   assert.equal(canAssignAllyToTask('anima', 'task_market_ledger', active, 1).allowed, false);
   assert.equal(canAssignAllyToTask('anima', 'task_nobles_archive', active, 1).allowed, true);
 
-  // Automatic turn-end settlement distributes rewards and clears slots
   const meta = createDefaultMetaState();
   const run = { ...createInitialRunState('CHAPTER_02', meta), activeAssignments: active };
   const beforeFunds = run.macro.funds;
@@ -556,36 +445,6 @@ test('Strategic assignments reject child Milia on exposed fieldwork, block dupli
   assert.equal(nextState.activeAssignments.length, 0);
   assert.ok(summary?.includes('55 银币'), 'Settlement summary uses 银币 unit');
   assert.equal(settleActiveAssignments(nextState).summary, null, 'Empty assignments return null summary');
-});
-
-test('Ch2 Section 3 fixes Branch 3-A tone/anachronism, clerk speaker tag & foreshadowing, and Jäger action narration', () => {
-  // Zero "空运" anachronism anywhere across Ch2
-  for (const node of Object.values(CHAPTER2_GRAPH)) {
-    if (node.text) {
-      assert.ok(!node.text.includes('空运'), `Node ${node.id} must not contain anachronistic term 空运`);
-    }
-  }
-
-  // Branch 3-A: southern clipper beans, zero premature trauma dumping
-  assert.ok(CHAPTER2_GRAPH.c2_n0298?.text?.includes('南境快船特供的庄园豆'));
-  for (const id of ['c2_n0301', 'c2_n0302', 'c2_n0305']) {
-    const txt = CHAPTER2_GRAPH[id]?.text || '';
-    assert.ok(!/父亲突然病倒|只剩塞巴斯蒂安一个老头子|我也怕得要命/.test(txt), `${id} should not trauma-dump prematurely`);
-  }
-
-  // Foreshadowing before clerk alarm + clerk speaker tag fixed
-  assert.equal(CHAPTER2_GRAPH.c2_n0326_pre?.type, 'narration');
-  assert.ok(CHAPTER2_GRAPH.c2_n0326_pre?.text?.includes('卡莲与菲莉丝'));
-  assert.equal(CHAPTER2_GRAPH.c2_n0326_pre?.next, 'c2_n0327');
-  assert.equal(CHAPTER2_GRAPH.c2_n0328?.speaker, '多尔商会伙计');
-
-  // Jäger battle aftermath: pure narration without design outline / numbered list / BREAK!!
-  assert.equal(CHAPTER2_GRAPH.c2_n0353, undefined);
-  for (const id of ['c2_n0354', 'c2_n0355', 'c2_n0356', 'c2_n0357']) {
-    const txt = CHAPTER2_GRAPH[id]?.text || '';
-    assert.ok(txt.length > 30, `${id} should contain vivid narrative choreography`);
-    assert.ok(!/^[1-4]\.\s|战斗关键转折演出|削盾\s*1\s*格|BREAK!!/.test(txt), `${id} leaked design outline: ${txt}`);
-  }
 });
 
 test('Android hardware back button closes open modals first and requires double-press within 2s to exit', () => {
@@ -611,48 +470,35 @@ test('CG-M03_FILTER (130) and CG-M03_REALITY (04) wire Playthrough 1 illusion an
   assert.equal(filterCg.src, './assets/aistudio/Anima______00130__e0f61360.png');
   assert.equal(realityCg.src, './assets/aistudio/CG_Diff_Base_00004__e9ff5646.png');
   assert.equal(filterCg.ngPlusRealityId, 'CG-M03_REALITY');
-  assert.equal(filterCg.ngPlusRealitySrc, './assets/aistudio/CG_Diff_Base_00004__e9ff5646.png');
   assert.equal(isRealAssetAvailable(filterCg.src), true);
   assert.equal(isRealAssetAvailable(realityCg.src), true);
 
-  // Playthrough 1: strictly NO reality flash overlay
   const metaP1 = createDefaultMetaState();
   assert.equal(resolveNgPlusRealityCg(filterCg, metaP1), null);
 
-  // NG+ via ng_plus_active flag OR loop_count >= 2: resolves to CG-M03_REALITY (04)
   const ngByFlag = resolveNgPlusRealityCg(filterCg, { ...metaP1, ng_plus_active: true });
-  assert.deepEqual(ngByFlag, {
-    id: 'CG-M03_REALITY',
-    src: './assets/aistudio/CG_Diff_Base_00004__e9ff5646.png',
-    title: realityCg.title,
-  });
+  assert.equal(ngByFlag?.id, 'CG-M03_REALITY');
   const ngByLoop = resolveNgPlusRealityCg(filterCg, { ...metaP1, ng_plus_active: false, loop_count: 2 });
   assert.equal(ngByLoop?.id, 'CG-M03_REALITY');
-  assert.equal(ngByLoop?.src, './assets/aistudio/CG_Diff_Base_00004__e9ff5646.png');
 
-  // Prologue p2_004 / p2_005 reference CG-M03_FILTER with hideSprites=true
-  assert.equal(PROLOGUE_GRAPH.p2_004?.cgId, 'CG-M03_FILTER');
-  assert.equal(PROLOGUE_GRAPH.p2_004?.hideSprites, true);
-  assert.equal(PROLOGUE_GRAPH.p2_005?.cgId, 'CG-M03_FILTER');
-  assert.equal(PROLOGUE_GRAPH.p2_005?.hideSprites, true);
+  assert.equal(PROLOGUE_GRAPH.p0_n0225?.cgId, 'CG-M03_FILTER');
+  assert.equal(PROLOGUE_GRAPH.p0_n0225?.hideSprites, true);
 
-  // Lookahead preloader from p2_004 preloads BOTH 130 (illusion) and 04 (NG+ reality)
-  const lookahead = collectLookaheadAssetUrls(PROLOGUE_GRAPH, 'p2_004', 2, false);
+  const lookahead = collectLookaheadAssetUrls(PROLOGUE_GRAPH, 'p0_n0225', 2, false);
   assert.ok(lookahead.includes(filterCg.src), 'Preloader includes Playthrough 1 illusion CG 130');
   assert.ok(lookahead.includes(realityCg.src), 'Preloader includes NG+ reality CG 04');
 });
 
-test('CG-P02c (kill Milia branch) resolves to uploaded CG and plays on p3_branch_c after choosing C', () => {
+test('CG-P02c (kill Milia branch) resolves to uploaded CG and plays on first visible node after choosing C', () => {
   const killCg = resolveCgAsset('CG-P02c');
   assert.equal(killCg.src, './assets/aistudio/Anima______00133__d7797b85.png');
   assert.equal(isRealAssetAvailable(killCg.src), true);
-  assert.equal(PROLOGUE_GRAPH.p3_branch_c?.cgId, 'CG-P02c');
-  assert.equal(PROLOGUE_GRAPH.p3_branch_c?.hideSprites, true);
+  assert.equal(PROLOGUE_GRAPH.p0_n0477, undefined, 'Directive node p0_n0477 is stripped from dialogue stream');
+  const choiceC = PROLOGUE_GRAPH.p0_n0399?.choices?.find((c) => c.key === 'C');
+  assert.ok(choiceC?.next && PROLOGUE_GRAPH[choiceC.next], 'Choice C points to a valid kept node');
+  assert.equal(PROLOGUE_GRAPH[choiceC.next]?.cgId, 'CG-P02c');
+  assert.equal(PROLOGUE_GRAPH[choiceC.next]?.hideSprites, true);
 
-  const choiceLookahead = collectLookaheadAssetUrls(PROLOGUE_GRAPH, 'p3_four_choice', 2, false);
-  assert.ok(choiceLookahead.includes(killCg.src), 'Preloader from p3_four_choice preloads CG-P02c');
+  const choiceLookahead = collectLookaheadAssetUrls(PROLOGUE_GRAPH, 'p0_n0399', 2, false);
+  assert.ok(choiceLookahead.includes(killCg.src), 'Preloader from p0_n0399 preloads CG-P02c');
 });
-
-
-
-

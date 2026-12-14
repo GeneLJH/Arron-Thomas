@@ -234,8 +234,28 @@ export function isRealAssetAvailable(src?: string): boolean {
   return AVAILABLE_REAL_ASSETS.has(normalized);
 }
 
+const ALL_MAIN_HEROINE_PORTRAIT_IDS = [
+  'reven',
+  'milia_adult',
+  'milia',
+  'fidelia',
+  'memoria',
+  'felis',
+  'blanche',
+  'anima',
+  'karen',
+  'aurelia',
+  'noor',
+  'ticta',
+  'ivresse',
+  'elena',
+  'claire',
+  'soleil',
+  'luna',
+];
+
 export const CHAPTER_PORTRAIT_IDS: Record<string, string[]> = {
-  PROLOGUE: ['reven', 'milia', 'milia_adult', 'fidelia'],
+  PROLOGUE: ['reven', 'milia', 'milia_adult', 'fidelia', 'king_rex'],
   CHAPTER_01: ['reven', 'milia', 'fidelia', 'anima', 'ivresse', 'felis', 'karen'],
   CHAPTER_02: ['reven', 'milia', 'fidelia', 'karen', 'felis', 'anima', 'aurelia', 'ticta', 'elena', 'claire'],
   EXPEDITION_Y2_Y3: [
@@ -251,9 +271,41 @@ export const CHAPTER_PORTRAIT_IDS: Record<string, string[]> = {
     'elena',
     'claire',
   ],
-  CHAPTER_03: ['reven', 'milia', 'fidelia', 'karen', 'blanche', 'noor', 'soleil'],
-  CHAPTER_04: ['reven', 'milia', 'memoria', 'soleil', 'luna', 'blanche'],
+  CHAPTER_03: ['reven', 'milia', 'fidelia', 'karen', 'felis', 'blanche', 'noor', 'soleil', 'aurelia', 'ivresse'],
+  EXPEDITION_Y4: ['reven', 'milia', 'fidelia', 'karen', 'felis', 'blanche', 'noor', 'soleil', 'luna'],
+  CHAPTER_04: ['reven', 'milia', 'fidelia', 'karen', 'memoria', 'soleil', 'luna', 'blanche'],
+  EXPEDITION_Y5: ['reven', 'milia_adult', 'milia', 'fidelia', 'karen', 'felis', 'memoria', 'blanche', 'soleil', 'luna'],
   CHAPTER_05: ['reven', 'milia_adult', 'milia', 'memoria', 'fidelia', 'karen', 'luna'],
+  CHAPTER_05A: ['reven', 'milia_adult', 'milia', 'fidelia', 'karen', 'felis', 'anima', 'aurelia', 'memoria', 'blanche'],
+  CHAPTER_05B: ['reven', 'milia_adult', 'milia', 'memoria', 'blanche', 'fidelia', 'karen', 'luna'],
+  CHAPTER_05C: ['reven', 'milia_adult', 'milia', 'karen', 'memoria', 'fidelia'],
+  CHAPTER_06A: ALL_MAIN_HEROINE_PORTRAIT_IDS,
+  CHAPTER_06B: ['reven', 'milia_adult', 'milia', 'blanche', 'memoria', 'fidelia', 'soleil', 'luna'],
+  CHAOS_END_D: ['reven', 'milia_adult', 'milia', 'blanche', 'memoria', 'fidelia'],
+  CHAOS_AFTERSTORY: ['reven', 'milia_adult', 'milia', 'blanche', 'memoria', 'fidelia'],
+  AFF_01_MILIA: ['reven', 'milia', 'milia_adult'],
+  AFF_02_FIDELIA: ['reven', 'fidelia'],
+  AFF_03_MEMORIA: ['reven', 'memoria'],
+  AFF_04_FELIS: ['reven', 'felis'],
+  AFF_05_BLANCHE: ['reven', 'blanche'],
+  AFF_06_ANIMA: ['reven', 'anima'],
+  AFF_07_KAREN: ['reven', 'karen'],
+  AFF_08_AURELIA: ['reven', 'aurelia'],
+  AFF_09_NULL: ['reven', 'noor'],
+  AFF_10_TICKTA: ['reven', 'ticta'],
+  AFF_11_IVRESSE: ['reven', 'ivresse'],
+  AFF_12_ELENA: ['reven', 'elena'],
+  AFF_13_CLAIRE: ['reven', 'claire'],
+  AFF_14_SOLEIL: ['reven', 'soleil'],
+  AFF_15_LUNA: ['reven', 'luna'],
+  BRANCH_ESCAPE_7ROUTES: ['reven', 'milia_adult', 'felis', 'anima', 'aurelia', 'ticta', 'ivresse', 'elena', 'claire'],
+  BRANCH_LOYAL_5ROUTES: ['reven', 'milia_adult', 'fidelia', 'noor', 'blanche', 'soleil', 'luna'],
+  BRANCH_LONE_3ROUTES: ['reven', 'milia_adult', 'karen', 'memoria'],
+  TRUE_ENDING_1V1_AFTERSTORIES: ALL_MAIN_HEROINE_PORTRAIT_IDS,
+  LIGHT_HAREM_AFTERSTORY: ALL_MAIN_HEROINE_PORTRAIT_IDS,
+  BE_AFTERSTORY_ESCAPE: ['reven', 'milia_adult', 'felis', 'anima', 'aurelia', 'ticta', 'ivresse', 'elena', 'claire'],
+  BE_AFTERSTORY_LOYAL: ['reven', 'milia_adult', 'fidelia', 'noor', 'blanche', 'soleil', 'luna'],
+  BE_AFTERSTORY_LONE: ['reven', 'milia_adult', 'karen', 'memoria'],
 };
 
 const preloadedUrls = new Set<string>();
@@ -625,24 +677,38 @@ const BG_ALIAS_MAP: Record<string, { key: keyof typeof BG_REGISTRY; titleOverrid
   'BG-15_north_warehouse_snow.webp': { key: 'BG-11', titleOverride: '城外北仓雪原 · 官粮大仓', particleOverride: 'WINTER_SNOW' },
   'BG-16_garrison_courtyard_snow.webp': { key: 'BG-19', titleOverride: '近卫团卫戍庭院 · 飞雪石阶', particleOverride: 'WINTER_SNOW' },
 
-  // v2.0 Full-Script Semantic BG Filenames (33 imported JSONs under public/data/)
+  // v2.0 Full-Script Semantic BG Filenames (33 imported JSONs + *_latest_aistudio.json under public/data/)
   'BG-01_throne_hall_intact.webp': { key: 'BG-20', titleOverride: '艾尔登王座大殿' },
+  'BG-01_throne_hall_bloodmoon.webp': { key: 'BG-20b', titleOverride: '血月侵蚀的王座大殿', particleOverride: 'THRONE_BURNING' },
+  'BG-01_throne_hall_burning_mirror.webp': { key: 'BG-20b', titleOverride: '燃烧的王座大殿 · 镜像重演', particleOverride: 'THRONE_BURNING' },
   'BG-02_rainy_alley.webp': { key: 'BG-01', titleOverride: '冷雨死胡同 · 贫民窟暗巷', particleOverride: 'SLUM_RAIN' },
+  'BG-02_slums_gray_snow.webp': { key: 'BG-02', titleOverride: '下城灰雪街巷', particleOverride: 'WINTER_SNOW' },
   'BG-03_safehouse_attic.webp': { key: 'BG-05', titleOverride: '贫民窟安全屋 · 暖灯阁楼', particleOverride: 'SAFEHOUSE_WARM' },
+  'BG-05_safehouse_dusk.webp': { key: 'BG-05', titleOverride: '贫民窟安全屋 · 暮色阁楼', particleOverride: 'SAFEHOUSE_WARM' },
   'BG-05_town_tavern_warm.webp': { key: 'BG-07', titleOverride: '黑夜地下酒馆 · 绯酿吧台', particleOverride: 'SAFEHOUSE_WARM' },
   'BG-06_forge_workshop.webp': { key: 'BG-09', titleOverride: '地下魔导工坊 · 齿轮与熔炉', particleOverride: 'THRONE_BURNING' },
   'BG-07_underground_clinic.webp': { key: 'BG-03', titleOverride: '半地下医馆 · 苦艾烛光', particleOverride: 'SAFEHOUSE_WARM' },
+  'BG-08_tavern_cellar.webp': { key: 'BG-08', titleOverride: '地下酒馆 · 暗室密谈' },
   'BG-10_riverbank_dock.webp': { key: 'BG-06', titleOverride: '河岸码头与暗巷', particleOverride: 'BLACKMARKET_DUSK' },
   'BG-12_palace_rose_greenhouse.webp': { key: 'BG-22', titleOverride: '纯白玫瑰温室', particleOverride: 'SAFEHOUSE_WARM' },
   'BG-14_cathedral_hall.webp': { key: 'BG-16', titleOverride: '圣辉大教堂 · 穹顶正厅', particleOverride: 'SAFEHOUSE_WARM' },
   'BG-16_forbidden_library_tower.webp': { key: 'BG-21', titleOverride: '王宫禁书馆 · 秘录高塔', particleOverride: 'SAFEHOUSE_WARM' },
+  'BG-21_royal_antechamber.webp': { key: 'BG-20', titleOverride: '王宫白银偏殿 · 议事堂' },
+  'BG-22_forbidden_library.webp': { key: 'BG-21', titleOverride: '王宫禁书馆 · 盲区古塔', particleOverride: 'SAFEHOUSE_WARM' },
+  'BG-23_rose_conservatory.webp': { key: 'BG-22', titleOverride: '纯白玫瑰温室', particleOverride: 'SAFEHOUSE_WARM' },
+  'BG-24_clocktower_corridor.webp': { key: 'BG-24', titleOverride: '钟楼高台回廊', particleOverride: 'SLUM_RAIN' },
+  'BG-25_cathedral_nave.webp': { key: 'BG-16', titleOverride: '圣辉大教堂 · 穹顶正厅', particleOverride: 'SAFEHOUSE_WARM' },
   'BG-25_snowy_road_camp.webp': { key: 'BG-25', titleOverride: '风雪官道 · 远征营地', particleOverride: 'WINTER_SNOW' },
+  'BG-26_inquisition_dungeon.webp': { key: 'BG-17', titleOverride: '圣辉地牢 · 深层审讯石室', particleOverride: 'BLACKMARKET_DUSK' },
+  'BG-31_north_kiln_snow.webp': { key: 'BG-25', titleOverride: '城北荒废砖窑 · 深冬飞雪', particleOverride: 'WINTER_SNOW' },
+  'BG-32_chaos_cellar.webp': { key: 'BG-17', titleOverride: '地下石窖 · 暗红地牢', particleOverride: 'BLACKMARKET_DUSK' },
 };
 
 export function resolveBgAsset(bgId?: string): BgAssetEntry {
   if (!bgId) return BG_REGISTRY['BG-05'];
   if (BG_REGISTRY[bgId]) return BG_REGISTRY[bgId];
-  const alias = BG_ALIAS_MAP[bgId];
+  const noExt = bgId.replace(/\.webp$/i, '');
+  const alias = BG_ALIAS_MAP[bgId] || BG_ALIAS_MAP[noExt];
   if (alias) {
     const base = BG_REGISTRY[alias.key];
     return {
@@ -1373,11 +1439,29 @@ export function resolveCharacterBySpriteId(spriteId?: string, adultAwakened = fa
   return null;
 }
 
+/**
+ * Detects offscreen / unseen voice speaker labels (e.g. 门外女声, 画外音, 远处的声音, ？？？, 广播)
+ * so the VN stage NEVER spawns a character portrait before the character physically enters the scene.
+ */
+const OFFSCREEN_SPEAKER_RE =
+  /门外|画外音|声音|远处|广播|传声|门后|窗外|隔着门|^\s*[？?]{2,}\s*$|[？?]{3,}/;
+
+export function isOffscreenSpeaker(speaker?: string): boolean {
+  if (!speaker) return false;
+  const s = speaker.trim();
+  if (!s) return false;
+  return OFFSCREEN_SPEAKER_RE.test(s);
+}
+
 export function resolveCharacterBySpeaker(
   speaker?: string,
   adultAwakened = false,
   speakerId?: string
 ): CharacterAssetEntry | null {
+  // Never spawn a portrait for offscreen/unseen voices (e.g. "门外女声", "画外音", "远处声音", "？？？", "广播")
+  if (isOffscreenSpeaker(speaker)) {
+    return null;
+  }
   // Priority 1: Explicit speakerId (e.g. boss_03_victor -> ./assets/bosses/boss_03_victor.webp)
   if (speakerId) {
     const byId = resolveCharacterBySpeakerId(speakerId, adultAwakened, speaker);
@@ -1391,7 +1475,7 @@ export function resolveCharacterBySpeaker(
   }
   if (s.includes('幼年米蕾')) return CHARACTER_REGISTRY.milia;
   if (s.includes('米蕾')) return adultAwakened ? CHARACTER_REGISTRY.milia_adult : CHARACTER_REGISTRY.milia;
-  if (s.includes('菲德莉娅') || s.includes('门外女声')) return CHARACTER_REGISTRY.fidelia;
+  if (s.includes('菲德莉娅')) return CHARACTER_REGISTRY.fidelia;
   if (s.includes('梅莫莉亚')) return CHARACTER_REGISTRY.memoria;
   if (
     s.includes('菲莉丝') ||
@@ -1653,6 +1737,7 @@ export const CG_REGISTRY: Record<string, CgAssetEntry> = {
 const CG_ALIAS_MAP: Record<string, string> = {
   // Note: CG-P01a/CG-P01b depict the endgame shattered golden mother-dial clock behind the throne;
   // do NOT alias Prologue opening CG-M01 to CG-P01a.
+  'CG-M03': 'CG-M03_FILTER',
   'CG-M04_CRY': 'CG-P02a',
   'CG-M04_WARN': 'CG-P02a',
   'CG-M04_STUNNED': 'CG-P02b',
