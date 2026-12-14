@@ -3,10 +3,25 @@ export type ChapterId =
   | 'PROLOGUE'
   | 'CHAPTER_01'
   | 'CHAPTER_02'
-  | 'EXPEDITION_Y2_Y3'
   | 'CHAPTER_03'
   | 'CHAPTER_04'
-  | 'CHAPTER_05';
+  | 'CHAPTER_05'
+  | 'CHAPTER_05A'
+  | 'CHAPTER_05B'
+  | 'CHAPTER_05C'
+  | 'CHAPTER_06A'
+  | 'CHAPTER_06B'
+  | 'EXPEDITION_Y2_Y3'
+  | 'EXPEDITION_Y4'
+  | 'EXPEDITION_Y5'
+  | 'CHAOS_END_D'
+  | 'CHAOS_AFTERSTORY'
+  | 'TRUE_ENDING_1V1_AFTERSTORIES'
+  | 'LIGHT_HAREM_AFTERSTORY'
+  | 'BE_AFTERSTORY_ESCAPE'
+  | 'BE_AFTERSTORY_LOYAL'
+  | 'BE_AFTERSTORY_LONE'
+  | (string & {});
 export type ScreenMode = 'title' | 'vn' | 'map_hub' | 'battle' | 'expedition' | 'ending';
 
 export type BreakAttr = 'slash' | 'pierce' | 'magitech' | 'mental' | 'support';
@@ -86,15 +101,24 @@ export interface StoryNode {
     | 'system_notice'
     | 'montage'
     | 'cg_cutin'
+    | 'chapter_end'
     | 'ending';
   bg?: string;
   bgm?: string;
   se?: string;
   effect?: string;
+  vfx?: string;
+  vfxGlitch?: 'light' | 'medium' | 'heavy';
   theme?: UiTheme;
   speaker?: string;
+  /** Canonical speaker identifier from v2.0 JSON (e.g. "boss_03_victor", "boss_12_king_rex", "hero_milia"). */
+  speakerId?: string;
   moniker?: string;
   portraitId?: string;
+  expression?: string;
+  emotion?: string;
+  mood?: string;
+  costume?: string;
   sprites?: Array<{ id: string; pos: 'left' | 'right' | 'center' }>;
   portraitMotion?: 'hop' | 'startle' | 'normal';
   text?: string;
@@ -102,6 +126,7 @@ export interface StoryNode {
   subtitle?: string;
   paragraphs?: string[];
   next?: string | null;
+  nextChapterId?: ChapterId;
   choices?: StoryChoiceOption[];
   prompt?: string;
   battleId?: string;

@@ -1,17 +1,24 @@
+import { audioManager } from './AudioManager';
+
 class SoundEngine {
   private ctx: AudioContext | null = null;
   private enabled = true;
   private unlocked = false;
-  private currentBgmId: string | null = null;
-  private bgmElement: HTMLAudioElement | null = null;
+
+  constructor() {
+    audioManager.bindMuteSync((muted) => {
+      this.enabled = !muted;
+    });
+  }
 
   public setMuted(muted: boolean): void {
-    this.setEnabled(!muted);
+    this.enabled = !muted;
+    audioManager.setMuted(muted);
   }
 
   /**
    * Unlock WebAudio AudioContext and resume any blocked HTMLAudio BGM on the first
-   * mobile touch/pointer gesture (critical for Android WebView / iOS Safari).
+   * user touch/pointer/key gesture (critical for browsers & mobile WebViews).
    */
   public unlockAudio(): void {
     if (typeof window === 'undefined') return;
@@ -36,9 +43,7 @@ class SoundEngine {
           this.unlocked = true;
         }
       }
-      if (this.enabled && this.bgmElement && this.bgmElement.paused) {
-        void this.bgmElement.play().catch(() => {});
-      }
+      audioManager.unlockFromGesture();
     } catch {
       // Ignore audio hardware unlock errors
     }
@@ -50,11 +55,7 @@ class SoundEngine {
 
   public setEnabled(enabled: boolean): void {
     this.enabled = enabled;
-    if (!enabled) {
-      this.stopBgmAudio();
-    } else if (this.currentBgmId) {
-      this.tryPlayBgmFile(this.currentBgmId);
-    }
+    audioManager.setMuted(!enabled);
   }
 
   public isEnabled(): boolean {
@@ -83,42 +84,11 @@ class SoundEngine {
   }
 
   public playBgm(bgmId: string | null): void {
-    if (bgmId === this.currentBgmId) return;
-    this.stopBgmAudio();
-    this.currentBgmId = bgmId;
-    if (!bgmId || !this.enabled) return;
-    this.tryPlayBgmFile(bgmId);
+    void audioManager.playBgm(bgmId);
   }
 
-  private tryPlayBgmFile(bgmId: string): void {
-    const path = `./assets/audio/${bgmId}.mp3`;
-    if (typeof Audio === 'undefined') return;
-    try {
-      const audio = new Audio(path);
-      audio.loop = true;
-      audio.volume = 0.35;
-      audio.onerror = () => {
-        // Gracefully remain silent if optional MP3 file isn't placed in public/assets yet
-      };
-      audio.play().catch(() => {
-        // Ignore autoplay restriction or missing file
-      });
-      this.bgmElement = audio;
-    } catch {
-      // Ignore
-    }
-  }
-
-  private stopBgmAudio(): void {
-    if (this.bgmElement) {
-      try {
-        this.bgmElement.pause();
-        this.bgmElement.currentTime = 0;
-      } catch {
-        // Ignore
-      }
-      this.bgmElement = null;
-    }
+  public stopBgm(fadeOutMs?: number): void {
+    audioManager.stopBgm(fadeOutMs);
   }
 
   public playSe(seId: string): void {
@@ -245,6 +215,59 @@ class SoundEngine {
       default:
         this.playTone(ctx, 480, 420, 0.08, 'sine', 0.06, now);
         break;
+    }
+  }
+
+  /**
+   * Synthesize a 0.25s low-pitched electrostatic static burst for heavy temporal watch glitches.
+   * Automatically respects global mute state (`this.enabled`).
+   */
+  public playTemporalGlitchNoise(durationSec = 0.25): void {
+    const ctx = this.ensureContext();
+    if (!ctx) return;
+
+    const now = ctx.currentTime;
+    const dur = Math.max(0.08, durationSec);
+    try {
+      const bufferSize = Math.max(1, Math.floor(ctx.sampleRate * dur));
+      const buffer = ctx.createBuffer(1, bufferSize, ctx.sampleRate);
+      const data = buffer.getChannelData(0);
+      let lastOut = 0;
+      for (let i = 0; i < bufferSize; i += 1) {
+        const white = Math.random() * 2 - 1;
+        // Blend crisp white static with warm brownian low-end crackle
+        lastOut = (lastOut + 0.08 * white) / 1.08;
+        data[i] = white * 0.52 + lastOut * 1.4;
+      }
+
+      const source = ctx.createBufferSource();
+      source.buffer = buffer;
+
+      const lowpass = ctx.createBiquadFilter();
+      lowpass.type = 'lowpass';
+      lowpass.frequency.setValueAtTime(1650, now);
+      lowpass.frequency.exponentialRampToValueAtTime(520, now + dur);
+
+      const highpass = ctx.createBiquadFilter();
+      highpass.type = 'highpass';
+      highpass.frequency.setValueAtTime(90, now);
+
+      const gain = ctx.createGain();
+      gain.gain.setValueAtTime(0.001, now);
+      gain.gain.linearRampToValueAtTime(0.22, now + 0.018);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + dur);
+
+      source.connect(lowpass);
+      lowpass.connect(highpass);
+      highpass.connect(gain);
+      gain.connect(ctx.destination);
+      source.start(now);
+      source.stop(now + dur + 0.02);
+
+      // Subtle low sub-hum underscoring the bronze pocket-watch tear
+      this.playTone(ctx, 74, 38, dur, 'sawtooth', 0.08, now);
+    } catch {
+      // Ignore audio synthesis errors on locked WebViews
     }
   }
 

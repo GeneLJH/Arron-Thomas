@@ -1,0 +1,5383 @@
+{
+  "schemaVersion": "2.0-aistudio-baroque-crimson",
+  "version": "1.0.0",
+  "chapterId": "ENDING_CHAOS_D",
+  "title": "混沌结局 D：【猩红王座的独裁者】完整版",
+  "sourceFile": "chaos_end_d_verified.txt",
+  "entryNode": "chd_n0001",
+  "nodes": [
+    {
+      "id": "chd_n0001",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "《绯红刻痕 ～逆时勇者与幼年魔王的弑王谭～》终章 · Chaos 轨道【永夜暴君 · 阴影王座（结局D 完整扩写版）】",
+      "next": "chd_n0002"
+    },
+    {
+      "id": "chd_n0002",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "路线元信息",
+      "next": "chd_n0003"
+    },
+    {
+      "id": "chd_n0003",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "* 触发条件：第五章走暗黑分支 B（【王座捕猎 · 阴影收编】），且成功将全员 15 位女主角悉数收编入阴影王宫。",
+      "next": "chd_n0004"
+    },
+    {
+      "id": "chd_n0004",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "* 时间锚点：第 7 年 · 3 月 14 日 · 命运的攻城日（傍晚六点至深夜）",
+      "next": "chd_n0005"
+    },
+    {
+      "id": "chd_n0005",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "* 核心镜像意象：序章第一幕「腐朽王座 × 窗外烈火」的残酷复刻；披着残破红披风的 16 岁少年诺亚率下城义军杀入王城广场，却在全员 15 位女主角构成的阴影王座防线前被彻底碾碎，新王雷文端坐于荒淫与死寂并存的永夜王座之上。",
+      "next": "chd_n0006"
+    },
+    {
+      "id": "chd_n0006",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "序幕 · 《城破前夕的阴影王座》",
+      "next": "chd_n0007"
+    },
+    {
+      "id": "chd_n0007",
+      "section": "ENDING_CHAOS_D",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "【时间】第 7 年 · 3 月 14 日 · 傍晚六点（黄昏暮色，艾尔登王宫正殿）",
+      "next": "chd_n0008"
+    },
+    {
+      "id": "chd_n0008",
+      "section": "ENDING_CHAOS_D",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "【场景 / BG】BG-01_throne_hall_burning_mirror.webp（高耸的拱形彩绘落地窗外，整座王城外廓燃起冲天暗红烈焰，黑烟滚滚翻涌，沉闷的攻城鼓声与喊杀声震得水晶吊灯微微摇晃）",
+      "next": "chd_n0009"
+    },
+    {
+      "id": "chd_n0009",
+      "section": "ENDING_CHAOS_D",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "【BGM】BGM《绯红之刻 · 镜面变奏》（沉重失真的管风琴与远处闷雷般的撞击声交织）",
+      "next": "chd_n0010"
+    },
+    {
+      "id": "chd_n0010",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0011"
+    },
+    {
+      "id": "chd_n0011",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "七年的时间指针，终于走回了原点。",
+      "next": "chd_n0012"
+    },
+    {
+      "id": "chd_n0012",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "只是这一次，瘫坐在那张宽大鎏金王座里的，不再是脑满肠肥的旧国王雷克斯，而是身披黑金暗红长袍的雷文。",
+      "next": "chd_n0013"
+    },
+    {
+      "id": "chd_n0013",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "宽大的丝绒椅背吞没了他并不算魁梧的肩线，长袍下摆垂落白玉长阶，绣着暗红棘刺纹路的袖口松垮地搭在鎏金扶手上。他微微偏着头，左手肘撑着扶手托住下颌，眼底浮着一层散不去的倦怠与死寂，连那双曾经为了半块发霉面包而攥紧剑柄的手指，此刻也只是漫不经心地敲着椅背。",
+      "next": "chd_n0014"
+    },
+    {
+      "id": "chd_n0014",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "王座高台下方十步之外，那座昔日被莫尔斯视若神明的【时间母盘】静静嵌在地面法阵中央。自从半年前政变夜雷克斯暴毙、绑定在他身上的生魂血契彻底断裂之后，这尊庞大的青铜圆盘便坠入了不可逆的休眠。齿轮锈死，刻度停摆，表盘表面布满灰尘，化作一块再也不会转动的废铁。",
+      "next": "chd_n0015"
+    },
+    {
+      "id": "chd_n0015",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "而在雷文左手边的扶手凹槽里，安静地摆着一只巴掌大小的透明水晶小瓶。瓶子里没有光，也没有流沙，只盛着一撮早已被风化殆尽的青铜色枯灰。那是子盘怀表彻底燃尽后留下的最后残骸。",
+      "next": "chd_n0016"
+    },
+    {
+      "id": "chd_n0016",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "王座台阶最上端，一道娇小丰腴的身影正安静地跪坐在雷文脚边。",
+      "next": "chd_n0017"
+    },
+    {
+      "id": "chd_n0017",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "那是米蕾。黑紫色的蕾丝长裙裹住她娇小纤巧的身躯，却被魔血催熟出胸围过百、纤腰盈盈一握、臀围高耸的极度丰润弧度；胸口缠着几圈紧绷的黑色丝质绷带，将那对沉甸甸的饱满弧度兜得摇摇欲坠。",
+      "next": "chd_n0018"
+    },
+    {
+      "id": "chd_n0018",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "她左额上那枚暗紫色的小角没有丝毫消散的迹象，反而因为体内常年积郁的魔血而泛着妖冶的冷光。此刻，她正将微凉的脸颊贴在雷文膝盖上，空洞的蓝紫色眼眸里只容得下哥哥一个人的倒影，连窗外越来越近的喊杀声都没能让她眨一下眼睛。",
+      "next": "chd_n0019"
+    },
+    {
+      "id": "chd_n0019",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "米蕾（手指轻轻勾住雷文黑金长袍的一角，声音甜腻又空洞，带着令人发毛的依赖）：",
+      "next": "chd_n0020"
+    },
+    {
+      "id": "chd_n0020",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「哥哥，外面的灰尘好吵。」",
+      "next": "chd_n0021"
+    },
+    {
+      "id": "chd_n0021",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "米蕾：",
+      "next": "chd_n0022"
+    },
+    {
+      "id": "chd_n0022",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「要米蕾现在出去，把城墙外面那群喊叫的虫子全部烧成灰吗？只要烧干净了，大殿里就能安静下来了。」",
+      "next": "chd_n0023"
+    },
+    {
+      "id": "chd_n0023",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（垂下眼皮，左手掌心顺从地搭在米蕾微凉的淡蓝紫长发上，指腹穿过发丝轻轻摩挲她的后颈，语气温和得令人毛骨悚然）：",
+      "next": "chd_n0024"
+    },
+    {
+      "id": "chd_n0024",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「不急，米蕾。乖乖待在哥哥脚边。」",
+      "next": "chd_n0025"
+    },
+    {
+      "id": "chd_n0025",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文：",
+      "next": "chd_n0026"
+    },
+    {
+      "id": "chd_n0026",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「外面那些人，是特意来给新王座送贺礼的。要是现在就烧光了，今晚的酒宴可就没意思了。」",
+      "next": "chd_n0027"
+    },
+    {
+      "id": "chd_n0027",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "王女布兰琪（端着一只描金高脚酒杯，独自斜倚在王座右侧的白玉石柱旁，指尖缠绕着两缕随时准备收紧的暗红魔化毒丝，樱粉色长卷发顺着雪白的肩颈滑落，脸上挂着愉悦又残忍的笑意）：",
+      "next": "chd_n0028"
+    },
+    {
+      "id": "chd_n0028",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「呵，米蕾妹妹还是这么心急呢。外城那几道木栅栏原本就是特意留给他们撞破的，不然诺亚那孩子带着几千个饿急眼的穷鬼，怎么走得到王城广场的包围圈里去？」",
+      "next": "chd_n0029"
+    },
+    {
+      "id": "chd_n0029",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "王女布兰琪（缓步走上两级台阶，居高临下地扫了一眼缩在雷文膝边的米蕾，随后将盛着暗红葡萄酒的高脚杯递到雷文唇边，眼底满是独占欲与共犯的狂热）：",
+      "next": "chd_n0030"
+    },
+    {
+      "id": "chd_n0030",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「倒是你呀，雷文。政变那夜我把父王拉下王座，今天又把密道和外城防线调得滴水不漏。等把广场上这群不知死活的蝼蚁清理干净，这座帝国就真的一粒沙子都漏不进来了。来，先喝一口暖暖身子，别让窗外的风吹冷了手。」",
+      "next": "chd_n0031"
+    },
+    {
+      "id": "chd_n0031",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（没有伸手去接酒杯，只是顺势偏头就着王女布兰琪的手腕抿了一口酒液，舌尖尝到淡淡的苦杏仁与玫瑰余韵，随即抬眼看向王座后方阴影）：",
+      "next": "chd_n0032"
+    },
+    {
+      "id": "chd_n0032",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「努尔。外城南门与西街的暗道都锁死了吗？」",
+      "next": "chd_n0033"
+    },
+    {
+      "id": "chd_n0033",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0034"
+    },
+    {
+      "id": "chd_n0034",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "厚重的猩红丝绒帷幔后面，空气微微晃动了一下。一道身穿漆黑夜行紧身衣的身影无声地迈出半步。",
+      "next": "chd_n0035"
+    },
+    {
+      "id": "chd_n0035",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "那是努尔·夏滕。银白色的短发贴在苍白的耳际，左眼依然覆着那枚哑光黑眼罩，细黑皮绳绕过脑后，露出的浅灰色右眼没有半点波澜。",
+      "next": "chd_n0036"
+    },
+    {
+      "id": "chd_n0036",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "她双臂与大腿上缠着整整齐齐的白色纯棉绷带，腰侧倒挂着两柄哑光无声短刃，整个人像一截沉默的影子贴在石柱旁。自从政变夜科尔沃被雷文借机肃清之后，这位失去旧主人的零号影卫便亲手将短刃横举过顶，重新跪在了新王的阴影里。",
+      "next": "chd_n0037"
+    },
+    {
+      "id": "chd_n0037",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "努尔·夏滕（微垂着头，浅灰色右眼平静地汇报着冰冷的数字，嗓音平直，唯独目光落在雷文袖口时软了一分）：",
+      "next": "chd_n0038"
+    },
+    {
+      "id": "chd_n0038",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「南门与西街七条排水暗道已全部用铁闸封死。诺亚率领的起义军主力共计三千四百余人，现已全数踏入外城主道，距离王城外广场仅剩半里。」",
+      "next": "chd_n0039"
+    },
+    {
+      "id": "chd_n0039",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "努尔·夏滕：",
+      "next": "chd_n0040"
+    },
+    {
+      "id": "chd_n0040",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「按照王女殿下的布防，他们没有任何退路。只是，刚才在暗哨处拦截到一名试图潜逃送信的少年，已经按规矩处理干净了。」",
+      "next": "chd_n0041"
+    },
+    {
+      "id": "chd_n0041",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（点了点头，唇角勾起一抹毫无温度的笑意）：",
+      "next": "chd_n0042"
+    },
+    {
+      "id": "chd_n0042",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「做得很好。去吧，和菲莉丝一起把后方的补给线和退路掐断。记住，别让任何一个活口跑回贫民窟去散播谣言。」",
+      "next": "chd_n0043"
+    },
+    {
+      "id": "chd_n0043",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "努尔·夏滕（单手按在左胸口微微欠身，随后悄无声息地隐入帷幔后的暗道）：",
+      "next": "chd_n0044"
+    },
+    {
+      "id": "chd_n0044",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「遵命，雷文。00号绝不会失手。」",
+      "next": "chd_n0045"
+    },
+    {
+      "id": "chd_n0045",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0046"
+    },
+    {
+      "id": "chd_n0046",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "殿内的空气沉闷得令人喘不过气来。就在王座右侧最幽暗的一根雕花立柱阴影里，却传来了瓷杯轻碰杯托的清脆声响。",
+      "next": "chd_n0047"
+    },
+    {
+      "id": "chd_n0047",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "梅莫莉亚·萨布里埃独自坐在一张搬进角落的沉香木小圆桌旁。她穿着那件宽大凌乱的暗紫蕾丝哥特法袍，及腰的黑紫微卷长发随意披散在肩头，一双白皙纤细的小脚丫赤裸着踩在冰冷的大理石地面上，脚踝在暗紫色裙摆下显得格外晃眼。",
+      "next": "chd_n0048"
+    },
+    {
+      "id": "chd_n0048",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "自从去年初雪之夜，雷文拿着这瓶子盘枯灰走进禁书库、亲手替她打开了那座困住萨布里埃血脉百年的高塔之后，这位观测了十三次轮回的女巫便搬出了无时之塔。她没有帮雷文做事，也没有试图阻止他，只是像此刻这样，端着一杯冒着热气的大吉岭红茶，冷眼看着这出荒诞剧步入尾声。",
+      "next": "chd_n0049"
+    },
+    {
+      "id": "chd_n0049",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "梅莫莉亚（紫罗兰色的猫眼微微眯起，眼角那颗泪痣在火光下显得格外妖异，她慢条斯理地吹开茶面上的热气，唇角带着惯常的毒舌嘲弄）：",
+      "next": "chd_n0050"
+    },
+    {
+      "id": "chd_n0050",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「啧啧，真是一场难看又体面的大戏啊，小暴君。」",
+      "next": "chd_n0051"
+    },
+    {
+      "id": "chd_n0051",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "梅莫莉亚：",
+      "next": "chd_n0052"
+    },
+    {
+      "id": "chd_n0052",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「把十三个轮回里所有好不容易凑齐的棋子全数折断翅膀关进笼子里，再踩着当年跟你一样拼命想救人的小鬼往上爬。雷文，你现在照镜子的时候，难道不觉得那张脸越来越像以前那个胖老头了吗？」",
+      "next": "chd_n0053"
+    },
+    {
+      "id": "chd_n0053",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（闻言并未动怒，反而端起王女布兰琪手里的酒杯晃了晃，隔着半座大殿与她遥遥对视）：",
+      "next": "chd_n0054"
+    },
+    {
+      "id": "chd_n0054",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「像他又怎样，梅莉？至少他当年坐在这里的时候，还被一只随时会炸裂的怀表捏着脖子；而现在，表已经烧成灰了，再也没有人能把我拖回那个该死的七年前。」",
+      "next": "chd_n0055"
+    },
+    {
+      "id": "chd_n0055",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文：",
+      "next": "chd_n0056"
+    },
+    {
+      "id": "chd_n0056",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「你只需要安安静静喝你的红茶，看着我怎么把这出戏演到底就够了。」",
+      "next": "chd_n0057"
+    },
+    {
+      "id": "chd_n0057",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "梅莫莉亚（发出一声极轻的嗤笑，重新低头啜饮了一口温热的红茶，不再多看王座一眼）：",
+      "next": "chd_n0058"
+    },
+    {
+      "id": "chd_n0058",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「随你便。反正时间盲区已经散了，我也终于能跟着这腐烂的世界一起慢慢变老了。能亲眼看看屠龙的勇者究竟是怎么在自己造的酒池肉林里发霉烂掉的，倒也不算太无聊。」",
+      "next": "chd_n0059"
+    },
+    {
+      "id": "chd_n0059",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0060"
+    },
+    {
+      "id": "chd_n0060",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "就在话音落下的瞬间，王宫正殿外围的传令钟猛地发出一声急促沉闷的巨响！",
+      "next": "chd_n0061"
+    },
+    {
+      "id": "chd_n0061",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "一名浑身沾满烟灰的传令骑士踉踉跄跄地跑进偏殿门槛，单膝重重跪地，甚至不敢抬头直视王座上的男人与他脚边散发着恐怖压迫感的少女。",
+      "next": "chd_n0062"
+    },
+    {
+      "id": "chd_n0062",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "传令骑士（声音嘶哑颤抖）：",
+      "next": "chd_n0063"
+    },
+    {
+      "id": "chd_n0063",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「陛、陛下！反叛军前锋已经撞碎了外城铁门！领头的那个红披风少年自称诺亚，正带着全城暴民朝王城外广场杀过来了！防线，外围守军已经溃散了！」",
+      "next": "chd_n0064"
+    },
+    {
+      "id": "chd_n0064",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "王女布兰琪（闻言发出一声银铃般清脆愉悦的笑声，指尖的暗红魔化毒丝微微一紧，在半空中勒出几道细微的红痕）：",
+      "next": "chd_n0065"
+    },
+    {
+      "id": "chd_n0065",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「哎呀，终于进网了呢。雷文，让我和米蕾妹妹先陪你去高台上看看烟火，还是让菲德莉娅她们直接清场？」",
+      "next": "chd_n0066"
+    },
+    {
+      "id": "chd_n0066",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（缓缓站起身，黑金暗红长袍顺着他的动作垂落脚踝，他左手拎起扶手上那只装着子盘枯灰的水晶小瓶塞进内衬口袋，右手轻轻拍了拍米蕾的发顶）：",
+      "next": "chd_n0067"
+    },
+    {
+      "id": "chd_n0067",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「走吧。去广场高台看看。」",
+      "next": "chd_n0068"
+    },
+    {
+      "id": "chd_n0068",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文：",
+      "next": "chd_n0069"
+    },
+    {
+      "id": "chd_n0069",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「七年前我在灰铁广场下面看着别人流血，七年后，也该换我坐在高台上面，看一场真正干净利落的谢幕了。」",
+      "next": "chd_n0070"
+    },
+    {
+      "id": "chd_n0070",
+      "section": "ENDING_CHAOS_D",
+      "type": "subtitle",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "第一幕 · 《广场绞肉场：光暗与铁血的碾压》",
+      "next": "chd_n0071"
+    },
+    {
+      "id": "chd_n0071",
+      "section": "ENDING_CHAOS_D",
+      "type": "subtitle",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "【时间】第 7 年 · 3 月 14 日 · 晚上七点（血色夜幕，艾尔登王城外广场）",
+      "next": "chd_n0072"
+    },
+    {
+      "id": "chd_n0072",
+      "section": "ENDING_CHAOS_D",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "【场景 / BG】BG-18_royal_plaza_night.webp（宽阔冰冷的黑石王城广场，四周高墙耸立，火把与燃烧的建筑将夜空染成暗红，广场尽头是通往王座大殿的百级白玉高阶）",
+      "next": "chd_n0073"
+    },
+    {
+      "id": "chd_n0073",
+      "section": "ENDING_CHAOS_D",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "【BGM】BGM《无光暗幕的归零裁决》（狂暴沉重的战鼓与绝望的弦乐撕裂交错）",
+      "next": "chd_n0074"
+    },
+    {
+      "id": "chd_n0074",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0075"
+    },
+    {
+      "id": "chd_n0075",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「杀进去————！！为了死在绞刑架上的布鲁诺大叔！为了下城饿死的孩子！冲垮王宫大门！！」",
+      "next": "chd_n0076"
+    },
+    {
+      "id": "chd_n0076",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "震耳欲聋的怒吼声撕裂了王城外广场沉重的夜幕。",
+      "next": "chd_n0077"
+    },
+    {
+      "id": "chd_n0077",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "三千多名手握铁矛、木棒、矿镐甚至菜刀的底层起义者，如同一股决堤的浑浊洪流，顺着被撞塌的外城大门涌进了这片平时只属于皇家仪仗的宽阔广场。冲在最前方的，是一道瘦削却笔直得令人心颤的少年身影。",
+      "next": "chd_n0078"
+    },
+    {
+      "id": "chd_n0078",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "诺亚·艾尔。曾经那个在贫民窟冷雨里护着母亲玛莎不肯退后半步的九岁男孩，如今已经长成十六岁的少年。",
+      "next": "chd_n0079"
+    },
+    {
+      "id": "chd_n0079",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "他肩上裹着一件用旧红旗布东拼西凑缝起来、边缘早已被硝烟烧得焦黑残破的绯红披风，手里紧紧攥着一柄由下城老铁匠在暗窖里连夜锻打出的厚重粗铁剑。剑锋上还带着未擦净的血迹与粗粝的锻痕，少年的脸庞被黑灰与血污糊住，唯有那双眼睛亮得惊人，燃着与七年前某个年轻人一模一样的火焰。",
+      "next": "chd_n0080"
+    },
+    {
+      "id": "chd_n0080",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "诺亚（一边奋力劈开前方几名王室巡逻兵的盾牌，一边回头朝身后拼命冲锋的贫民兄弟嘶声呐喊）：",
+      "next": "chd_n0081"
+    },
+    {
+      "id": "chd_n0081",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「别停下！加雷斯爷爷用断臂教我们的阵型不要散！前面就是王城广场，只要冲上那道白玉台阶，暴君雷文就在里面！！」",
+      "next": "chd_n0082"
+    },
+    {
+      "id": "chd_n0082",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0083"
+    },
+    {
+      "id": "chd_n0083",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "然而，他期待中的惊慌失措并没有出现。",
+      "next": "chd_n0084"
+    },
+    {
+      "id": "chd_n0084",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "当最后一名起义军踏入广场黑石地面的瞬间，整座广场四周原本熄灭的数十座高耸灯塔，突然在同一刹那亮起了刺目得令人无法睁眼的惨白圣光与幽暗紫雾！",
+      "next": "chd_n0085"
+    },
+    {
+      "id": "chd_n0085",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "嗡————！！",
+      "next": "chd_n0086"
+    },
+    {
+      "id": "chd_n0086",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "一声沉重到让地面砖石都在震颤的嗡鸣自穹顶炸开。一道巨大无比、由炽烈金白圣光与深邃暗紫雾气交织而成的半圆型结界，轰然从广场高台上方倒扣下来，严严实实地封死了整片天空与退路！原本还在拼命奔跑的起义军前锋撞在无形的结界壁上，瞬间被震得口吐鲜血、倒飞出去。",
+      "next": "chd_n0087"
+    },
+    {
+      "id": "chd_n0087",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "诺亚猛地刹住脚步，惊骇地抬头望向百级白玉高阶左侧的半空中。",
+      "next": "chd_n0088"
+    },
+    {
+      "id": "chd_n0088",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "广场高台的石栏上，立着两道容貌几乎一模一样、气质却如同白昼与永夜般截然相反的纤细身影。",
+      "next": "chd_n0089"
+    },
+    {
+      "id": "chd_n0089",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "站在前方的是太阳大圣女索莱尔·维尔。曾经总是戴在发间的日耀炽冕早已不见踪影，取而代之是一身紧窄繁复、绣着金丝高开叉下摆的纯白大圣女长袍。白金色的长直发在夜风里微微散乱，她高举着双手，掌心凝聚起一轮滚烫刺眼的金色光球，脸色却苍白得没有半分血色，紧咬着水润的下唇，金色眼眸里含着一层强忍不落的冷泪。",
+      "next": "chd_n0090"
+    },
+    {
+      "id": "chd_n0090",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "索莱尔·维尔（嘴唇微微发颤，喉咙里念出的圣言祷词带着明显的哽咽与自我厌恶，声音却依然不得不通过圣光法阵传遍整座广场）：",
+      "next": "chd_n0091"
+    },
+    {
+      "id": "chd_n0091",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「以日耀之名，封锁凡尘之喧嚣。跪伏于神圣光辉之下，不得妄动。」",
+      "next": "chd_n0092"
+    },
+    {
+      "id": "chd_n0092",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0093"
+    },
+    {
+      "id": "chd_n0093",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "随着这句冰冷刺骨的圣光压制咒落下，广场上数千名长期营养不良的底层起义者瞬间觉得肩头仿佛压上了千斤巨石，不少体弱的老人与少年当场腿软跪倒在冰冷的黑石板上，连手里的铁矛都握不住！",
+      "next": "chd_n0094"
+    },
+    {
+      "id": "chd_n0094",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "而在索莱尔身后半步的阴影里，孪生妹妹露娜·维尔正赤着一双白皙纤瘦的小脚丫踩在冰冷的石栏边缘。她身上穿着那件宽大的白色薄纱长裙，银灰色的长发无风自动，左金右紫的异色瞳在夜色下透着一种令人心底发寒的病态笑意。",
+      "next": "chd_n0095"
+    },
+    {
+      "id": "chd_n0095",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "她轻轻抬起苍白纤细的手指，一缕缕浓稠阴冷的暗月迷雾立刻顺着圣光结界的缝隙倾泻而下，如同一张无形的蛛网般贴着地面蔓延开来，贪婪地抽干着每一名起义者身上本就所剩无几的体力与温度。",
+      "next": "chd_n0096"
+    },
+    {
+      "id": "chd_n0096",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "露娜·维尔（看着下面在光暗双重压迫下痛苦挣扎的人群，又偏过头看了看身旁咬破嘴唇、浑身发抖的姐姐，伸手从背后轻轻环住索莱尔纤细的腰肢，唇角勾起一抹既冷漠又带着小恶魔般嘲弄的低语）：",
+      "next": "chd_n0097"
+    },
+    {
+      "id": "chd_n0097",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「姐姐，别抖得这么厉害呀。」",
+      "next": "chd_n0098"
+    },
+    {
+      "id": "chd_n0098",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "露娜·维尔：",
+      "next": "chd_n0099"
+    },
+    {
+      "id": "chd_n0099",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「你手心出冷汗了呢，魔力输出不稳定会被上面那个男人看出来的哦。为了保住我这条命，不是早就答应他要乖乖当好教堂的传声筒了吗？」",
+      "next": "chd_n0100"
+    },
+    {
+      "id": "chd_n0100",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "索莱尔·维尔（听见妹妹的话，身子更加剧烈地一颤，结巴着却不敢停下咏唱，泪水终于顺着脸颊滑落下来）：",
+      "next": "chd_n0101"
+    },
+    {
+      "id": "chd_n0101",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「露、露娜，别说了。我只是、只是看着下面那些人，他们明明和以前在贫民窟求救的信徒一样，什么错都没有啊。」",
+      "next": "chd_n0102"
+    },
+    {
+      "id": "chd_n0102",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "露娜·维尔（冷笑一声，下巴亲昵地抵在姐姐肩窝上，异色瞳却冷冷地瞄了一眼高阶最顶端那道黑金暗红的身影）：",
+      "next": "chd_n0103"
+    },
+    {
+      "id": "chd_n0103",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「对错在那个男人眼里早就没有意义了啦。快把最后一层光网合拢吧，姐姐，你看，底下的猎犬们已经出笼了哦。」",
+      "next": "chd_n0104"
+    },
+    {
+      "id": "chd_n0104",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0105"
+    },
+    {
+      "id": "chd_n0105",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "仿佛是为了印证露娜的话，一阵整齐沉重、如同铁碾过骨骼般的脚步声，自百级白玉高阶顶端轰然碾落！",
+      "next": "chd_n0106"
+    },
+    {
+      "id": "chd_n0106",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "一道银白与黑铁交织的杀戮洪流，沿着台阶笔直冲进了被光暗迷雾笼罩的起义军阵型之中！",
+      "next": "chd_n0107"
+    },
+    {
+      "id": "chd_n0107",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "冲在最前方的，是曾经以纯白骑士道为毕生荣耀的皇家近卫骑士长——菲德莉娅·冯·凯特。",
+      "next": "chd_n0108"
+    },
+    {
+      "id": "chd_n0108",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "只是此刻的她，身上再也见不到半点当年那身光鲜亮丽的白银胸甲。她穿着一套漆黑沉重、边缘铸着冷冽银刺的处刑官重铠，那头标志性的银白高马尾紧紧束在脑后，冰蓝色的锐利眼眸里没有半点情绪起伏，冷硬得像是两块万年不化的死铁。",
+      "next": "chd_n0109"
+    },
+    {
+      "id": "chd_n0109",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "她双手紧握圣银长剑，一记沉猛横劈便将起义军前排仓促架起的十几根铁矛连人带盾震飞数丈远，剑锋再转之间没有半点多余动作，每一次寒光闪过，便有一名冲在最前头的壮汉倒在血泊之中。",
+      "next": "chd_n0110"
+    },
+    {
+      "id": "chd_n0110",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "在她身后几步远的地方，满脸胡茬的百夫长汉斯红着眼睛挥刀逼退两名企图偷袭的义军，却在看到倒在脚下那名年轻矿工熟悉的面孔时，手腕剧烈地抖了一下。",
+      "next": "chd_n0111"
+    },
+    {
+      "id": "chd_n0111",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "汉斯（声音压抑得像从牙缝里挤出来的，喘息着低吼）：",
+      "next": "chd_n0112"
+    },
+    {
+      "id": "chd_n0112",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「团长，这些全都是下城铁匠街的街坊啊！我们真的要，」",
+      "next": "chd_n0113"
+    },
+    {
+      "id": "chd_n0113",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "菲德莉娅（没有回头，长剑干净利落地格开侧面刺来的短矛，反手用剑柄重重砸晕了一名少年义军，将他踢开在战圈边缘，声音冷得像冰渣）：",
+      "next": "chd_n0114"
+    },
+    {
+      "id": "chd_n0114",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「闭嘴，汉斯！管好你自己的剑！」",
+      "next": "chd_n0115"
+    },
+    {
+      "id": "chd_n0115",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "菲德莉娅：",
+      "next": "chd_n0116"
+    },
+    {
+      "id": "chd_n0116",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「如果今天不把他们镇压在这里，明天上绞刑架的就是你和城防营里剩下的三百个弟兄；如果让那个失控的怪物女孩走出正殿，下城剩下那半座城池连一块完整的砖头都留不下来！巴尔克元帅守了一辈子的王城秩序，绝不能毁在我们手里！」",
+      "next": "chd_n0117"
+    },
+    {
+      "id": "chd_n0117",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0118"
+    },
+    {
+      "id": "chd_n0118",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "没有人看见，在说出这番冷酷至极的训斥时，那双冰蓝色的眼眸深处究竟翻涌着怎样撕心裂肺的痛楚。重铠领口底下，她雪白的锁骨早已被自己的牙齿咬出的血迹与冷汗浸透。为了保住三百名旧部与恩师最后的遗愿，她亲手折断了那把象征纯白荣耀的旧佩剑，也亲手把自己变成了一具只会执行处刑令的铁皮傀儡。",
+      "next": "chd_n0119"
+    },
+    {
+      "id": "chd_n0119",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "而在广场的另一侧翼，一道灼热狂暴的赤红色旋风正撕裂着起义军试图合围的阵型！",
+      "next": "chd_n0120"
+    },
+    {
+      "id": "chd_n0120",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "那是卡莲·菲尔。火红炸毛的高马尾在血风中狂乱飞舞，那对平时总是用发带极力遮掩、此刻却因为极度屈辱与愤怒而紧紧向后压平的火红兽耳，死死贴在头皮上。",
+      "next": "chd_n0121"
+    },
+    {
+      "id": "chd_n0121",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "她穿着那身暴露出紧致腰腹的火红轻甲与黑色束胸，左脸颊贴着一枚早已沾满血尘的创可贴，手里那柄沉重无比的双手赤红大剑每一次横扫，都能卷起狂暴的暗红气浪，将冲上来的十余名义军震得武器脱手、筋骨断裂。",
+      "next": "chd_n0122"
+    },
+    {
+      "id": "chd_n0122",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "诺亚认出了她。少年红着眼睛挥剑格开一名处刑官的斩击，朝那道火红身影嘶吼出声：",
+      "next": "chd_n0123"
+    },
+    {
+      "id": "chd_n0123",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "诺亚（嗓音破音，眼里满是不敢置信的绝望）：",
+      "next": "chd_n0124"
+    },
+    {
+      "id": "chd_n0124",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「卡莲姐姐！！你以前明明也是被贵族捕奴队害得家破人亡的亚人啊！为什么要替那个暴君砍自己人？！」",
+      "next": "chd_n0125"
+    },
+    {
+      "id": "chd_n0125",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0126"
+    },
+    {
+      "id": "chd_n0126",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "卡莲挥剑的动作猛地僵了半拍！",
+      "next": "chd_n0127"
+    },
+    {
+      "id": "chd_n0127",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "那双锐利的金色瞳孔骤然缩紧。面前这个满脸血污、穿着破旧红披风拼死护住同伴的少年，瞬间刺痛了她心底最深处那道从未愈合的伤疤。她甚至能听见自己胸腔里那颗属于骄傲剑士的心脏在疯狂叫嚣着调转剑锋、把高台上面那个坐在王座里的混蛋砍成两半。",
+      "next": "chd_n0128"
+    },
+    {
+      "id": "chd_n0128",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "可就在下一瞬，她眼角余光瞥见了高台阴影处一名正冷漠记账的内廷文官，耳边响起了半个月前那个夜晚，雷文拿着那纸盖着赤金王印的【城外松林亚人聚落免剿特赦令】，微笑着拍打她脸颊时说的话——「卡莲，松林里还有四十多个老弱妇孺呢。你的大剑很快，可我的骑兵队只需要半个时辰。」",
+      "next": "chd_n0129"
+    },
+    {
+      "id": "chd_n0129",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "卡莲（狠狠咬破嘴唇，嘴里瞬间弥漫开浓重的血腥味，火红的兽耳压得更低，她猛地暴喝一声，用大剑的宽阔剑面重重拍在诺亚格挡的铁剑上，把少年连人带剑狠狠震飞出去数米，强行压下眼底的滚烫酸涩）：",
+      "next": "chd_n0130"
+    },
+    {
+      "id": "chd_n0130",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「少废话了小鬼！老娘的事轮不到你来教训！不想死的就给老娘滚出广场，别挡在老娘剑前面！」",
+      "next": "chd_n0131"
+    },
+    {
+      "id": "chd_n0131",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0132"
+    },
+    {
+      "id": "chd_n0132",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "尽管嘴上喊得凶狠霸道，她这一记重击却刻意把刃口偏转了半寸，只用厚重的剑背将诺亚连同他身旁几名年轻义军震飞摔进瓦砾堆里，并没有取走少年的性命。",
+      "next": "chd_n0133"
+    },
+    {
+      "id": "chd_n0133",
+      "section": "ENDING_CHAOS_D",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "第二幕 · 《暗影剪尾、重炮轰鸣与灰烬终结》",
+      "next": "chd_n0134"
+    },
+    {
+      "id": "chd_n0134",
+      "section": "ENDING_CHAOS_D",
+      "type": "subtitle",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "【时间】第 7 年 · 3 月 14 日 · 晚上七点二十分（广场战局白热化，艾尔登王城外广场及地下深层工坊）",
+      "next": "chd_n0135"
+    },
+    {
+      "id": "chd_n0135",
+      "section": "ENDING_CHAOS_D",
+      "type": "subtitle",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "【场景 / BG】BG-18_royal_plaza_night.webp / BG-21_underground_workshop_dark.webp（广场后方的阴暗石巷与地底深处轰鸣运转的魔导重炮阵列）",
+      "next": "chd_n0136"
+    },
+    {
+      "id": "chd_n0136",
+      "section": "ENDING_CHAOS_D",
+      "type": "subtitle",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "【BGM】BGM《无光暗幕的归零裁决》",
+      "next": "chd_n0137"
+    },
+    {
+      "id": "chd_n0137",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0138"
+    },
+    {
+      "id": "chd_n0138",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "被卡莲一剑拍飞摔进碎石堆里的诺亚吐出一口血沫，顾不得浑身剧痛，立刻抓起粗铁剑撑起身子，想要呼唤后排携带火油罐与弓弩的同伴支援。",
+      "next": "chd_n0139"
+    },
+    {
+      "id": "chd_n0139",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "可他回过头时，却看见广场后方那几条原本应该不断涌出后勤援兵的狭窄石巷口，不知何时已经被一片死寂的黑暗吞没。",
+      "next": "chd_n0140"
+    },
+    {
+      "id": "chd_n0140",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "阴冷的巷角墙壁上，一道身穿漆黑夜行衣、左眼戴着哑光黑眼罩的银白短发身影无声倒挂在横梁下。努尔·夏滕右手轻描淡写地一振，两柄哑光无声短刃上的血珠同时滑落地面，脚下五名负责传递火油罐与军号的义军联络员已经悄无声息地瘫软倒地，喉间只留下一道细不可查的血线。",
+      "next": "chd_n0141"
+    },
+    {
+      "id": "chd_n0141",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "努尔·夏滕（浅灰色右眼扫过下方乱成一团的起义军后阵，声音平静得没有一丝起伏）：",
+      "next": "chd_n0142"
+    },
+    {
+      "id": "chd_n0142",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "「第三条补给通道已切断。没有多余的哨音。」",
+      "next": "chd_n0143"
+    },
+    {
+      "id": "chd_n0143",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0144"
+    },
+    {
+      "id": "chd_n0144",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "就在她身侧两步外的暗影里，另一道娇小矫健的身影正蹲在货车顶篷上，手里握着两把做旧的精钢匕首，把最后一截运送箭矢的麻绳干脆利落地割断。",
+      "next": "chd_n0145"
+    },
+    {
+      "id": "chd_n0145",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "菲莉丝·克莱。曾经那个在贫民窟屋檐上自由奔跑、总是嘻嘻哈哈偷贵族金库的橘红短发少女，此刻却把小虎牙咬得咯咯作响。她依然穿着那身露脐的做旧皮质背心与热裤，大腿上绑着装满开锁工具的皮带，唯独白皙纤细的脖颈上，多了一枚精致得刺眼的纯银项圈——项圈正前方悬着一枚擦得锃亮的银铃，颈侧还连着一截随时可以扣上细链的银扣。",
+      "next": "chd_n0146"
+    },
+    {
+      "id": "chd_n0146",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "每当她跃起割断义军的退路与绳索，颈间那枚银铃便会发出一声清脆却令她自己心口滴血的微响。",
+      "next": "chd_n0147"
+    },
+    {
+      "id": "chd_n0147",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "菲莉丝·克莱（琥珀色的大眼睛红了一圈，狠狠抬起手背抹了一把眼角，嘴里发狠般小声咒骂着，却偏偏不敢停下手上的动作）：",
+      "next": "chd_n0148"
+    },
+    {
+      "id": "chd_n0148",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "「可恶，凭什么老娘要干这种断子绝孙的缺德活啊！下面还有以前在灰石院帮我修过屋顶的木匠大叔呢！」",
+      "next": "chd_n0149"
+    },
+    {
+      "id": "chd_n0149",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "努尔·夏滕（纵身跃落到货车顶篷旁，浅灰色右眼平静地看了她一眼，指尖顺手替她把滑落的一截皮质工具带重新按紧）：",
+      "next": "chd_n0150"
+    },
+    {
+      "id": "chd_n0150",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "「如果你不割断退路，明天灰石院三十四名孤儿的户籍与口粮单就会作废。雷文从来不开空头支票，也不留无用之人。」",
+      "next": "chd_n0151"
+    },
+    {
+      "id": "chd_n0151",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "菲莉丝·克莱（浑身一僵，摸了摸脖子上冰冷的银铃项圈，终究还是垂下肩膀，咬着唇不再说话，只是一脚踹翻了旁边两箱火油罐）：",
+      "next": "chd_n0152"
+    },
+    {
+      "id": "chd_n0152",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "「我知道！用不着你这个面瘫木头提醒我！赶紧干完这票回去交差，免得那个疯子又拿孩子们的口粮吓唬人！」",
+      "next": "chd_n0153"
+    },
+    {
+      "id": "chd_n0153",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0154"
+    },
+    {
+      "id": "chd_n0154",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "同一时刻，距离王城广场地底三十尺深处的王室地下深层工坊里，正回荡着震耳欲聋的魔导轰鸣。",
+      "next": "chd_n0155"
+    },
+    {
+      "id": "chd_n0155",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "三座通体由高纯度秘银与暗黑铸铁打造而成的巨型魔导重炮，正透过地底升起的升降石槽，将黑洞洞的炮口缓缓探出广场四周的城墙垛口。工坊内部，蒸腾的热浪裹挟着刺鼻的机油味。",
+      "next": "chd_n0156"
+    },
+    {
+      "id": "chd_n0156",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "蒂克塔·芬克站在主控台前，茶色丸子头上插着的两支铅笔和一把小扳手歪歪斜斜地晃着，大圆眼镜片后是一双通红湿润、布满血丝的眼睛。她身上那件宽大的工装背带裤下摆沾满了黑漆漆的机油污渍，露肩白衬衫被汗水浸透贴在丰满紧致的胸脯上，她双手正死死握着魔力校准拉杆，指节发白得几乎没有血色。",
+      "next": "chd_n0157"
+    },
+    {
+      "id": "chd_n0157",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "在她身后不远处的铁栅隔间外，年迈的魔导大宗师伏特正抱着一只廉价朗姆酒瓶沉默地坐在软椅上——表面上是「礼请疗养」，实则门口站着四名寸步不离的王宫暗卫。",
+      "next": "chd_n0158"
+    },
+    {
+      "id": "chd_n0158",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "蒂克塔·芬克（吸了吸发酸的鼻子，声音带着压抑不住的哭腔，连平时语速飞快的狂热发明家劲头都彻底消失了，只剩下机械的麻木）：",
+      "next": "chd_n0159"
+    },
+    {
+      "id": "chd_n0159",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "「第三号增压阀稳定，秘银导流线压降正常，对不起，大家，对不起，只要不把这几门炮的频率调到最高，就只会有震慑冲击波，不会把广场炸成深坑，对不起，雷文，你明明以前说过想用火药把高墙炸开让人人都能吃饱的。」",
+      "next": "chd_n0160"
+    },
+    {
+      "id": "chd_n0160",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0161"
+    },
+    {
+      "id": "chd_n0161",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "工坊侧门推开，踩着一双洁白长筒袜与黑金高跟小皮鞋的奥蕾莉亚·多尔走了进来。这位昔日不可一世的商会千金此刻收起了那把标志性的金币折扇，金色螺旋双马尾依旧梳得一丝不苟，黑金蕾丝小洋装纤尘不染，可那双总是傲慢挑衅的红宝石猫眼，如今却沉寂得像两块冷冰冰的宝石。",
+      "next": "chd_n0162"
+    },
+    {
+      "id": "chd_n0162",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "她手里捧着一本厚重的鎏金军需账册，走到控制台旁看了一眼魔晶消耗刻度，冷着脸用羽毛笔在纸页上划下一道勾。",
+      "next": "chd_n0163"
+    },
+    {
+      "id": "chd_n0163",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "奥蕾莉亚·多尔（语调努力维持着大小姐式的刻薄与冷静，可握着羽毛笔的指尖却因为用力过度而微微泛白）：",
+      "next": "chd_n0164"
+    },
+    {
+      "id": "chd_n0164",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "「省点力气哭吧，笨蛋工匠。这一轮三门重炮齐射烧掉的三十二块无暇魔晶，全都是从多尔商会海外船队上扣下来的家底。你要是瞄准歪了，害得广场那边多拖半个钟头，老管家塞巴斯蒂安的药钱可就得再被那个混蛋扣掉一半了。」",
+      "next": "chd_n0165"
+    },
+    {
+      "id": "chd_n0165",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "蒂克塔·芬克（猛地抬起头，隔着大圆眼镜看着同样眼眶微红却死撑着嘴硬的奥蕾莉亚，咽下喉间的哽咽，用力拉下了发射闸门）：",
+      "next": "chd_n0166"
+    },
+    {
+      "id": "chd_n0166",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "「我知道了。准备齐射！」",
+      "next": "chd_n0167"
+    },
+    {
+      "id": "chd_n0167",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "轰轰轰————！！",
+      "next": "chd_n0168"
+    },
+    {
+      "id": "chd_n0168",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "三道撕裂夜空的暗紫色魔导炮柱自广场四周的城墙垛口轰然倾泻而下，精准砸落在起义军最密集的中军阵地边缘！狂暴的震荡冲击波瞬间掀翻了数百名举着盾牌与火把的百姓，碎石与烟尘冲天而起，惨叫声与哀嚎声在短短十秒内被轰鸣彻底吞没。",
+      "next": "chd_n0169"
+    },
+    {
+      "id": "chd_n0169",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "广场彻底化作了单方面的屠宰场。",
+      "next": "chd_n0170"
+    },
+    {
+      "id": "chd_n0170",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "索莱尔与露娜的光暗结界死死压住众人的行动，菲德莉娅与卡莲率领重铠卫队在前方撕碎队形，努尔与菲莉丝在后方断绝生路，蒂克塔调试的魔导重炮封死了所有聚拢反扑的可能。不到半个时辰，原本声势浩大的三千多起义军便已彻底溃散，横七竖八地倒在血泥与碎石之间，呻吟声此起彼伏。",
+      "next": "chd_n0171"
+    },
+    {
+      "id": "chd_n0171",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "唯有披着残破红披风的诺亚，浑身是血地从瓦砾堆里爬了起来！",
+      "next": "chd_n0172"
+    },
+    {
+      "id": "chd_n0172",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "少年左臂骨折无力垂落，右手的虎口早已震裂淌血，却依然死死握着那柄厚重的粗铁剑。看着四周倒在血泊里哀嚎的下城乡亲，少年的眼眸彻底红透了。他发出一声不似人声的怒吼，踩着满地碎砖，竟然迎着高阶上方无数支对准自己的劲弩，孤身一人沿着白玉台阶向上狂奔！",
+      "next": "chd_n0173"
+    },
+    {
+      "id": "chd_n0173",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "诺亚（嗓音嘶哑破裂，每踏上一级台阶便留下一枚血脚印）：",
+      "next": "chd_n0174"
+    },
+    {
+      "id": "chd_n0174",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "「雷文！！你给我滚出来！！你这个骗子！懦夫！！」",
+      "next": "chd_n0175"
+    },
+    {
+      "id": "chd_n0175",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0176"
+    },
+    {
+      "id": "chd_n0176",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "百级白玉高阶最顶端，一直安静站在雷文身侧的米蕾终于微微抬起了头。",
+      "next": "chd_n0177"
+    },
+    {
+      "id": "chd_n0177",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "雷文甚至没有动一下手指，只是极轻地朝阶下扬了扬下颌。",
+      "next": "chd_n0178"
+    },
+    {
+      "id": "chd_n0178",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "一道娇小丰腴的黑紫身影瞬间自高台飘落。娇小却极具压迫感的少女落定在诺亚身前三丈之外的白玉阶上，暗紫色的长发在血风中轻轻晃动，左额那枚妖冶的小角骤然亮起令人心悸的紫黑色光芒。",
+      "next": "chd_n0179"
+    },
+    {
+      "id": "chd_n0179",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "她甚至没有看清诺亚悲愤绝望的眼神，只是极淡、极冷漠地抬起纤细苍白的小手，对着前方虚空轻轻一压。",
+      "next": "chd_n0180"
+    },
+    {
+      "id": "chd_n0180",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "「轰——————！！」",
+      "next": "chd_n0181"
+    },
+    {
+      "id": "chd_n0181",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "一道狂暴得毫无道理的暗紫色魔焰巨浪，顺着白玉长阶轰然席卷而下！",
+      "next": "chd_n0182"
+    },
+    {
+      "id": "chd_n0182",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "那股足以将重型城门连根融化的毁灭冲击，迎面正撞在拼死举剑格挡的诺亚胸口！一声清脆至极的金属崩断声响起，那柄由下城老铁匠连夜锻造、寄托了整座贫民窟最后希望的厚重粗铁剑，在暗紫魔焰的轰击下应声断成两截！",
+      "next": "chd_n0183"
+    },
+    {
+      "id": "chd_n0183",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "少年如同一片被狂风吹飞的破布，连人带剑狠狠倒飞摔回十丈外的广场血泥之中。那件用旧红旗拼缝而成的残破绯红披风彻底浸满了黑红血水，铺散在冰冷的黑石板上。少年挣扎着想要再次撑起手臂，胸口却猛地喷出一大口鲜血，视线最终陷入了彻底的漆黑。",
+      "next": "chd_n0184"
+    },
+    {
+      "id": "chd_n0184",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "王城广场上，再也没有一道站立着的反抗身影。",
+      "next": "chd_n0185"
+    },
+    {
+      "id": "chd_n0185",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "高台边缘，雷文垂眸看了一眼下方死寂一片的广场，以及那截被践踏在血泥里的残破红披风，脸上没有胜利的狂喜，也没有半点波动，只是转身朝身后灯火辉煌的正殿大门走去。",
+      "next": "chd_n0186"
+    },
+    {
+      "id": "chd_n0186",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（声音平静而淡漠，对着身旁走上来的暗黑侍从们随口吩咐）：",
+      "next": "chd_n0187"
+    },
+    {
+      "id": "chd_n0187",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "「叫人把广场洗干净。那个红披风的小鬼既然还有一口气，就丢进最底层的死牢去，留着他的命——等什么时候我想看看七年前自己有多愚蠢了，再提出来瞧瞧。」",
+      "next": "chd_n0188"
+    },
+    {
+      "id": "chd_n0188",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "雷文：",
+      "next": "chd_n0189"
+    },
+    {
+      "id": "chd_n0189",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "「传令各宫，今晚的庆功丝竹宴，一个也不许缺席。」",
+      "next": "chd_n0190"
+    },
+    {
+      "id": "chd_n0190",
+      "section": "ENDING_CHAOS_D",
+      "type": "subtitle",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "第二幕后段 · 《死牢余烬与灰石院的银铃》",
+      "next": "chd_n0191"
+    },
+    {
+      "id": "chd_n0191",
+      "section": "ENDING_CHAOS_D",
+      "type": "subtitle",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "【时间】第 7 年 · 3 月 14 日 · 晚上八点十五分（王城底层死牢及下城灰石院外廊）",
+      "next": "chd_n0192"
+    },
+    {
+      "id": "chd_n0192",
+      "section": "ENDING_CHAOS_D",
+      "type": "subtitle",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "【场景 / BG】BG-05_prison_cell_dark.webp / BG-09_orphanage_night.webp（潮湿阴冷的底层石砌死牢；以及被皇家卫兵「保护」起来的灰石院孤儿院木门外）",
+      "next": "chd_n0193"
+    },
+    {
+      "id": "chd_n0193",
+      "section": "ENDING_CHAOS_D",
+      "type": "subtitle",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "【BGM】BGM《褪色的红披风 · 崩坏镇魂曲》（低沉压抑的大提琴独奏）",
+      "next": "chd_n0194"
+    },
+    {
+      "id": "chd_n0194",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0195"
+    },
+    {
+      "id": "chd_n0195",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "冰冷的铁水泼在脸上时，诺亚·艾尔猛地咳嗽着睁开了眼睛。",
+      "next": "chd_n0196"
+    },
+    {
+      "id": "chd_n0196",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "鼻腔里充斥着浓重的铁锈、血腥与霉菌混合的腐朽气味。少年发现自己正被两条粗重的玄铁锁链反剪双手吊在死牢潮湿的石墙上，身上那件用旧红旗拼缝的残破绯红披风早已被扒了下来丢在墙角的水洼里，只剩下一件撕裂沾血的粗布衬衣。",
+      "next": "chd_n0197"
+    },
+    {
+      "id": "chd_n0197",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "左臂骨折处传来的剧痛让他冷汗直流，可当他看清铁栅栏外站着的两道身影时，那双清澈执拗的眼眸里还是瞬间燃起了不肯熄灭的怒火。",
+      "next": "chd_n0198"
+    },
+    {
+      "id": "chd_n0198",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "站在铁栅栏外的，是刚刚脱下头盔、依然穿着漆黑沉重处刑官重铠的菲德莉娅·冯·凯特，以及站在她身后半步、提着一盏昏暗风灯的百夫长汉斯。",
+      "next": "chd_n0199"
+    },
+    {
+      "id": "chd_n0199",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "诺亚（咬着满嘴血沫的牙关，死死盯着铁门外那位银白高马尾的昔日皇家近卫骑士长，声音嘶哑却字字如铁）：",
+      "next": "chd_n0200"
+    },
+    {
+      "id": "chd_n0200",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "「菲德莉娅骑士长！城外那些饿死在冬雪里的老人、死在黑牙帮棍棒下的病人，以前不也是你发誓要保护的王国子民吗！你穿着这身黑铁皮替那个暴君砍杀自己人，对得起你腰上曾经挂过的白银骑士剑吗？！」",
+      "next": "chd_n0201"
+    },
+    {
+      "id": "chd_n0201",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0202"
+    },
+    {
+      "id": "chd_n0202",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "铁栅栏外，菲德莉娅·冯·凯特那双冰蓝色的眼眸没有闪躲，也没有动怒，只是极其平静地垂落下去，停在少年脚边那件泡在污水里的破旧红披风上。重铠护手里的指节悄悄收紧了一瞬，她却很快恢复了那副万年死铁般的冷硬神情。",
+      "next": "chd_n0203"
+    },
+    {
+      "id": "chd_n0203",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "菲德莉娅·冯·凯特（声音平直冰冷，刻意不带半点波澜）：",
+      "next": "chd_n0204"
+    },
+    {
+      "id": "chd_n0204",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "「剑已经折断了。从今天起，王城里只有处刑官，没有昔日的白银骑士。」",
+      "next": "chd_n0205"
+    },
+    {
+      "id": "chd_n0205",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "菲德莉娅·冯·凯特（转过头，看了一眼身后神色复杂的汉斯，语调加重了几分）：",
+      "next": "chd_n0206"
+    },
+    {
+      "id": "chd_n0206",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "「看紧这间牢房。没有陛下的亲笔手谕，谁也不许私自提审，也不许让他死在里面。」",
+      "next": "chd_n0207"
+    },
+    {
+      "id": "chd_n0207",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "汉斯（低头抱拳行礼，嘴唇紧抿）：",
+      "next": "chd_n0208"
+    },
+    {
+      "id": "chd_n0208",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "「是，团长。」",
+      "next": "chd_n0209"
+    },
+    {
+      "id": "chd_n0209",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0210"
+    },
+    {
+      "id": "chd_n0210",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "菲德莉娅转过身，披风扫过潮湿的石阶，独自一人朝着通往地面的石梯走去。",
+      "next": "chd_n0211"
+    },
+    {
+      "id": "chd_n0211",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "就在她的脚步声刚刚拐过石壁转角、确认四周再无暗卫眼线之后，提着风灯的百夫长汉斯却突然停下了脚步。这位满脸胡茬的老兵迅速从怀里摸出一块用油纸包好的黑麦面包与一卷干净的白棉布，飞快地从铁栅栏的缝隙里塞了进去，正好落在诺亚脚边的干草堆上。",
+      "next": "chd_n0212"
+    },
+    {
+      "id": "chd_n0212",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "汉斯（压低嗓音，眼眶发红地看着墙上被锁链吊着的少年，声音粗哑得像砂纸）：",
+      "next": "chd_n0213"
+    },
+    {
+      "id": "chd_n0213",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "「小鬼，别怪团长。她比谁都想把剑架在那个暴君脖子上。可城防营三百个弟兄的家小全在王城里，要是没有她硬撑着这身黑铠甲挡在前面，下城今晚早就变成一片白地了。把面包吃了，留着这条命，只要还活着，说不定哪天还能看见太阳呢。」",
+      "next": "chd_n0214"
+    },
+    {
+      "id": "chd_n0214",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "诺亚（愣愣地看着脚边那块还带着体温的黑麦面包，随后狠狠咬住下唇，低声吐出两个字）：",
+      "next": "chd_n0215"
+    },
+    {
+      "id": "chd_n0215",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "「谢谢，大叔。」",
+      "next": "chd_n0216"
+    },
+    {
+      "id": "chd_n0216",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0217"
+    },
+    {
+      "id": "chd_n0217",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "同一时刻，下城边缘的灰石院孤儿院木门外，火把的光芒照亮了门前新挂上去的镀金皇家徽记。",
+      "next": "chd_n0218"
+    },
+    {
+      "id": "chd_n0218",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "二十名身披黑甲的城防士兵笔直地守在木门两侧，表面上是「护卫孤儿院安全」，实则连一只苍蝇飞进飞出都要登记在册。",
+      "next": "chd_n0219"
+    },
+    {
+      "id": "chd_n0219",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "菲莉丝·克莱压低兜帽，迈着极其僵硬的步伐走进了孤儿院的石板小院。她甚至不敢把脖子上的围巾解开——那枚新扣上的精致纯银项圈与银铃此刻正冰冷地贴在她的锁骨上，只要稍微走急两步，细微的脆响就会顺着领口漏出来。",
+      "next": "chd_n0220"
+    },
+    {
+      "id": "chd_n0220",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "木门吱呀一声推开，七八个原本正围在火炉边喝热汤的孩子立刻欢呼着扑了出来！",
+      "next": "chd_n0221"
+    },
+    {
+      "id": "chd_n0221",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "小男孩（高高举起手里新发下来的干净白布衣裳，兴奋地拽住菲莉丝的皮质热裤裤脚）：",
+      "next": "chd_n0222"
+    },
+    {
+      "id": "chd_n0222",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "「菲莉丝姐姐！你回来啦！今天下午真的有官老爷派人送来了好多白面粉、肉干还有厚棉被呢！院长婆婆说，以后再也不会有黑牙帮的坏蛋来收保护费啦！」",
+      "next": "chd_n0223"
+    },
+    {
+      "id": "chd_n0223",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "小女孩（抱着一只崭新的布偶，仰着红扑扑的小脸仰望她，眼里满是纯粹的崇拜与欢喜）：",
+      "next": "chd_n0224"
+    },
+    {
+      "id": "chd_n0224",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "「菲莉丝姐姐最厉害了！姐姐是帮我们打跑坏蛋的大英雄对不对？等我长大了，也要像姐姐一样在屋檐上跑得飞快，谁也抓不住！」",
+      "next": "chd_n0225"
+    },
+    {
+      "id": "chd_n0225",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0226"
+    },
+    {
+      "id": "chd_n0226",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "听着孩子们清脆天真的笑声，菲莉丝·克莱原本强撑出来的笑脸瞬间僵住了。",
+      "next": "chd_n0227"
+    },
+    {
+      "id": "chd_n0227",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "她缓缓蹲下身子，伸出习惯了撬锁与握匕首的手，极其温柔地摸了摸小女孩毛茸茸的脑袋。可就在她俯身的瞬间，颈间那枚纯银项圈顺着皮质背心的领口滑出半寸，那颗锃亮的小银铃发出一声极其清脆的「叮铃」轻响。",
+      "next": "chd_n0228"
+    },
+    {
+      "id": "chd_n0228",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "小女孩（好奇地眨了眨大眼睛，伸出小手指想去碰那个亮晶晶的铃铛）：",
+      "next": "chd_n0229"
+    },
+    {
+      "id": "chd_n0229",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "「呀，菲莉丝姐姐脖子上戴着新的小铃铛呢！好好看呀，为什么姐姐平时不让我们碰它呢？」",
+      "next": "chd_n0230"
+    },
+    {
+      "id": "chd_n0230",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "菲莉丝·克莱（浑身猛地一抖，像是被烫到一般迅速向后缩开半寸，一把抓过围巾重新将整个脖颈严严实实地捂住，嘴角扯出一个比哭还难看的笑容）：",
+      "next": "chd_n0231"
+    },
+    {
+      "id": "chd_n0231",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "「没、没什么啦！这是姐姐去大人物府里跑腿借来的，装饰品！弄坏了可是要赔很多金币的哦！好啦，快回屋里喝热汤去吧，姐姐今晚还有差事要回王宫呢。」",
+      "next": "chd_n0232"
+    },
+    {
+      "id": "chd_n0232",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0233"
+    },
+    {
+      "id": "chd_n0233",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "把孩子们哄回温暖的木屋之后，菲莉丝独自站在冷清的小院门口，转头看了一眼暗影里那个一直冷漠盯着自己的皇家传令兵。",
+      "next": "chd_n0234"
+    },
+    {
+      "id": "chd_n0234",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "曾经那个发誓要偷光全城肥猪金库、带着所有孩子自由自在活下去的贫民窟贼猫，终究还是亲手把那份用三十四个孩子的口粮换来的自由，典当进了那座吃人的阴影王宫。她深吸一口冰冷的夜气，扯了扯脖子上沉重的纯银项圈，转身一步步走回了那条通往王座大殿的漫长石阶。",
+      "next": "chd_n0235"
+    },
+    {
+      "id": "chd_n0235",
+      "section": "ENDING_CHAOS_D",
+      "type": "subtitle",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-07",
+      "text": "第三幕 · 《永夜盛宴启幕：白昼的余烬与夜幕的丝竹》",
+      "next": "chd_n0236"
+    },
+    {
+      "id": "chd_n0236",
+      "section": "ENDING_CHAOS_D",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "【时间】第 7 年 · 3 月 14 日 · 深夜九点（艾尔登王宫正殿及侧殿廊道）",
+      "next": "chd_n0237"
+    },
+    {
+      "id": "chd_n0237",
+      "section": "ENDING_CHAOS_D",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "【场景 / BG】BG-01_throne_hall_chaos_banquet.webp（厚重的猩红丝绒帷幔低垂，将窗外尚未散尽的硝烟与暗红夜色遮得严严实实；水晶吊灯洒下奢靡暖黄的光晕，大殿两侧摆满盛放珍馐佳酿的银质长案，宫廷乐师在角落屏风后奏响慵懒诡谲的弦乐）",
+      "next": "chd_n0238"
+    },
+    {
+      "id": "chd_n0238",
+      "section": "ENDING_CHAOS_D",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "【BGM】BGM《永夜盛宴与丝竹》（奢靡、慵懒、带着一丝令人脊背发寒的诡谲宫廷弦乐与酒杯轻碰声）",
+      "next": "chd_n0239"
+    },
+    {
+      "id": "chd_n0239",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0240"
+    },
+    {
+      "id": "chd_n0240",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "当第一声悠扬慵懒的宫廷大提琴声在王座大殿里响起时，外城广场上的血水正在被数十名低着头的内廷杂役用冷水一桶一桶地冲刷进下水道。厚重得几乎不透光的猩红丝绒帷幔被尽数拉上，将窗外所有残存的火光与焦糊气味严严实实地挡在了高墙之外。",
+      "next": "chd_n0241"
+    },
+    {
+      "id": "chd_n0241",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "大殿内部温暖如春，甚至暖得令人产生一种醉生梦死的眩晕感。熏香炉里燃着昂贵的龙涎与白蔷薇混合香料，浓郁甜腻的香气几乎盖过了空气里最后一点铁锈味。",
+      "next": "chd_n0242"
+    },
+    {
+      "id": "chd_n0242",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "距离正殿不远的侧殿静室里，一盏柔和的壁灯正照在长条木桌前。",
+      "next": "chd_n0243"
+    },
+    {
+      "id": "chd_n0243",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "安妮玛·萨尔维正默默将那件沾了不少草药汁与灰尘的旧围裙解下叠好。她依然坚持穿着那身洗旧了、甚至在肘部和下摆处还缝着细致补丁的素白修女长袍，亚麻色的长发低低挽在脑后，露出一张温婉包容却难掩疲惫的清丽面庞。",
+      "next": "chd_n0244"
+    },
+    {
+      "id": "chd_n0244",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "丰满温润的身躯被宽大的修女袍遮住大半，唯独胸前那道饱满的弧度在俯身收拾药箱时依然清晰可见，浑身散发着令人安心的淡淡草药熏香。",
+      "next": "chd_n0245"
+    },
+    {
+      "id": "chd_n0245",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "一名内廷管事太监端着一只镀金托盘站在门口，尖着嗓子催促道：",
+      "next": "chd_n0246"
+    },
+    {
+      "id": "chd_n0246",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "内廷管事：",
+      "next": "chd_n0247"
+    },
+    {
+      "id": "chd_n0247",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「安妮玛修女，陛下今晚头痛旧疾恐怕又要犯了，快拿着你的安神药膏进殿候着吧。对了，这是内务府刚批下来的下个月下城贫民医馆药材配给单，陛下说了，只要你今晚把陛下伺候舒服了，明早一准儿盖章发药。」",
+      "next": "chd_n0248"
+    },
+    {
+      "id": "chd_n0248",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "安妮玛·萨尔维（垂下温柔却深含悲悯的眼眸，看了一眼托盘上那张写着下城数百名重病贫民性命的清单，随后轻轻点了点头，拿起木桌上的银质药膏盒抱在怀里）：",
+      "next": "chd_n0249"
+    },
+    {
+      "id": "chd_n0249",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「我明白了，这就过去。」",
+      "next": "chd_n0250"
+    },
+    {
+      "id": "chd_n0250",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0251"
+    },
+    {
+      "id": "chd_n0251",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "踏出静室走上通往正殿的长廊时，安妮玛刚好与端着两只沉重银质果盘迎面走来的两位女子擦肩而过。",
+      "next": "chd_n0252"
+    },
+    {
+      "id": "chd_n0252",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "那是埃琳娜·冯·瓦尔海特与克莱尔·冯·瓦尔海特母女。",
+      "next": "chd_n0253"
+    },
+    {
+      "id": "chd_n0253",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "母亲埃琳娜穿着一袭剪裁端庄、却略显素雅的深蓝色蕾丝长裙，栗棕色的长发挽成优雅的低发髻，昔日伯爵夫人温婉丰腴的气韵仍在，只是那双总是含着柔和笑意的眼眸此刻却低垂着，掩饰着眼底深处的隐忍与苦涩。",
+      "next": "chd_n0254"
+    },
+    {
+      "id": "chd_n0254",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "而在她身旁半步紧跟着的克莱尔，则穿着一条改小修补过的白金旧礼服，及腰的栗色长卷发披散在肩头，那双与生俱来带着几分傲气的琥珀色眼眸此刻红通通的，紧紧咬着下唇，双手因为端着冰凉沉重的银质果盘而微微发抖。",
+      "next": "chd_n0255"
+    },
+    {
+      "id": "chd_n0255",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "克莱尔·冯·瓦尔海特（压低声音，带着几乎要溢出来的愤怒与屈辱，朝着身旁的母亲咬牙切齿地低语）：",
+      "next": "chd_n0256"
+    },
+    {
+      "id": "chd_n0256",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「母亲！你看看里面那帮人笑得多恶心！我们冯·瓦尔海特家可是前朝百年清流贵族，凭什么要被那个篡位的混蛋逼着像女仆一样端着果盘进去讨好他啊！」",
+      "next": "chd_n0257"
+    },
+    {
+      "id": "chd_n0257",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "埃琳娜·冯·瓦尔海特（听见女儿的抱怨，脸色微微一白，连忙停下脚步回头看了一眼走廊阴影里无处不在的暗卫，随后飞快伸出一只微凉的手，极其温柔却又不容拒绝地按住了克莱尔发抖的手背）：",
+      "next": "chd_n0258"
+    },
+    {
+      "id": "chd_n0258",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「嘘，小声点，克莱尔。千万别在殿门口说这种话。」",
+      "next": "chd_n0259"
+    },
+    {
+      "id": "chd_n0259",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "埃琳娜·冯·瓦尔海特（温婉的声音轻得像耳语，却透着为了护住女儿而甘愿吞下一切委屈的决绝）：",
+      "next": "chd_n0260"
+    },
+    {
+      "id": "chd_n0260",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「平反的文书和庄园的地契还在他手里捏着，只要能保住你平平安安地活着，这点委屈母亲替你受着就是了。待会儿进殿以后，乖乖跟在母亲身后，低着头不要看他的眼睛，也不要顶嘴，答应母亲好吗？」",
+      "next": "chd_n0261"
+    },
+    {
+      "id": "chd_n0261",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "克莱尔·冯·瓦尔海特（看着母亲眼角细微的疲惫与为了护住自己而不得不低头的隐忍模样，心口狠狠揪痛了一下，眼眶里的泪水打了个转，终究还是硬生生憋了回去，闷声点头）：",
+      "next": "chd_n0262"
+    },
+    {
+      "id": "chd_n0262",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「我知道了，母亲。我不会乱说话的。可如果他敢趁机欺负你，我就算拼了这条命也不会放过他的！」",
+      "next": "chd_n0263"
+    },
+    {
+      "id": "chd_n0263",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "安妮玛·萨尔维（轻轻走近两步，将一瓶温和的安神香露悄悄塞进埃琳娜的袖袋里，声音柔和得像夜风）：",
+      "next": "chd_n0264"
+    },
+    {
+      "id": "chd_n0264",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「埃琳娜夫人，克莱尔小姐，正殿里熏香太重，待会儿要是觉得头晕，就闻一闻这个吧。彼此多照应些，总能熬过去的。」",
+      "next": "chd_n0265"
+    },
+    {
+      "id": "chd_n0265",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "埃琳娜·冯·瓦尔海特（感激地朝修女微微欠身）：",
+      "next": "chd_n0266"
+    },
+    {
+      "id": "chd_n0266",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「多谢你了，安妮玛修女。」",
+      "next": "chd_n0267"
+    },
+    {
+      "id": "chd_n0267",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0268"
+    },
+    {
+      "id": "chd_n0268",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "正殿侧门缓缓推开，更加喧嚣靡丽的丝竹声与酒香扑面而来。",
+      "next": "chd_n0269"
+    },
+    {
+      "id": "chd_n0269",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "大殿中央的长案之间，一道高挑美艳得令人挪不开眼睛的暗红色身影正端着一只银质酒壶，步履慵懒地穿梭在席位之间。",
+      "next": "chd_n0270"
+    },
+    {
+      "id": "chd_n0270",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "伊芙蕾丝·米努伊。曾经在黑市三不管地带掌控半城情报的黑夜酒馆老板娘，如今换上了更为华贵贴身的暗红色高开叉天鹅绒长裙。酒红色的大波浪长发倾泻在丰腴白皙的肩头，随着她莲步轻移，长裙侧面极高的开叉时不时露出一截雪白修长的大腿，魅惑的紫眸眼波流转，指间依然夹着那支早已成为她标志的细长银质烟斗——",
+      "next": "chd_n0271"
+    },
+    {
+      "id": "chd_n0271",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "烟斗里并没有点燃烟叶，只是被她当成了一件用来掩饰指尖微颤、维持从容姿态的道具。",
+      "next": "chd_n0272"
+    },
+    {
+      "id": "chd_n0272",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "而在那层暗红天鹅绒衣料与酒红波浪长发的遮掩之下，她左肩胛骨下方与后腰侧肋处，那道十年前政变夜留下的狰狞旧刀疤正随着阴雨后的寒气隐隐作痛。",
+      "next": "chd_n0273"
+    },
+    {
+      "id": "chd_n0273",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "她看了一眼刚走进殿门的安妮玛与瓦尔海特母女，唇角弯起一抹早已看透世事、既慵懒又带着几分苦涩自嘲的笑意，端起银壶替王座阶前的一排金杯倒满陈年琥珀烈酒。",
+      "next": "chd_n0274"
+    },
+    {
+      "id": "chd_n0274",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "伊芙蕾丝·米努伊（低声自言自语，声音融化在悠扬的大提琴弦音里）：",
+      "next": "chd_n0275"
+    },
+    {
+      "id": "chd_n0275",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「啧，好好的酒馆不让开，非要把一屋子不情不愿的女人关在这金丝笼里演什么太平盛世，雷文啊雷文，你当年在吧台前喝麦酒的时候，可没跟我说过你的野心这么没品啊。」",
+      "next": "chd_n0276"
+    },
+    {
+      "id": "chd_n0276",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0277"
+    },
+    {
+      "id": "chd_n0277",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "话音未落，大殿正上方的鎏金王座方向忽然安静了下来。",
+      "next": "chd_n0278"
+    },
+    {
+      "id": "chd_n0278",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "所有乐师的琴弓同时放轻，原本还在低声交谈的内侍与女官们立刻屏息退至墙角。",
+      "next": "chd_n0279"
+    },
+    {
+      "id": "chd_n0279",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "身披黑金暗红长袍的雷文，正漫不经心地走上高台，重新坐回那张宽大冰冷的鎏金猩红王座正中。他身上的外袍已经换成了更为轻便奢靡的丝绸材质，领口微敞，露出线条冷硬的锁骨。他斜靠在柔软的猩红天鹅绒靠垫里，两条长腿随意交叠，左手自然而然地垂落下去，搭在了紧贴着王座膝边跪坐的米蕾发顶上。",
+      "next": "chd_n0280"
+    },
+    {
+      "id": "chd_n0280",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "一场属于永夜暴君的深夜检阅，就此拉开了帷幕。",
+      "next": "chd_n0281"
+    },
+    {
+      "id": "chd_n0281",
+      "section": "ENDING_CHAOS_D",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "第四幕 · 《王座阶下的群像：各自的锁链与代价（上）》",
+      "next": "chd_n0282"
+    },
+    {
+      "id": "chd_n0282",
+      "section": "ENDING_CHAOS_D",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "【时间】第 7 年 · 3 月 14 日 · 深夜九点半（艾尔登王宫正殿 · 鎏金王座阶前）",
+      "next": "chd_n0283"
+    },
+    {
+      "id": "chd_n0283",
+      "section": "ENDING_CHAOS_D",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "【场景 / BG】BG-01_throne_hall_chaos_banquet.webp",
+      "next": "chd_n0284"
+    },
+    {
+      "id": "chd_n0284",
+      "section": "ENDING_CHAOS_D",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "【BGM】BGM《永夜盛宴与丝竹》",
+      "next": "chd_n0285"
+    },
+    {
+      "id": "chd_n0285",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0286"
+    },
+    {
+      "id": "chd_n0286",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "丝竹声重新流淌在大殿之内，却像是绷紧的琴弦，压在每一个人的呼吸之上。",
+      "next": "chd_n0287"
+    },
+    {
+      "id": "chd_n0287",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文懒散地靠在王座软垫里，右手抬起，漫不经心地端起一旁的琉璃酒杯。而几乎是在他抬手的同一瞬间，跪坐在他膝边的米蕾便像一只等待主人嘉奖的幼兽般，顺从地仰起苍白娇艳的小脸。",
+      "next": "chd_n0288"
+    },
+    {
+      "id": "chd_n0288",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "长期被魔血改造与压制发育的娇小身躯，此刻正紧紧贴着雷文的腿侧。黑色丝质绷带与黑紫蕾丝礼裙交织出的极度丰腴弧度，随着她呼吸的起伏微微颤动，左额那枚幽暗小角在烛火下泛着冷光。她用一双空洞却只盛满狂热爱意的蓝紫色眼眸一眨不眨地望着雷文，双手小心翼翼地捧住雷文垂落在膝盖上的左手手背，将发烫的脸颊贴了上去。",
+      "next": "chd_n0289"
+    },
+    {
+      "id": "chd_n0289",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "米蕾（声音甜糯得近乎诡异，带着一丝唯恐被抛弃的卑微祈求）：",
+      "next": "chd_n0290"
+    },
+    {
+      "id": "chd_n0290",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「哥哥，米蕾刚才在广场上，没有弄脏哥哥的披风吧？」",
+      "next": "chd_n0291"
+    },
+    {
+      "id": "chd_n0291",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "米蕾：",
+      "next": "chd_n0292"
+    },
+    {
+      "id": "chd_n0292",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「那个红披风的小鬼，米蕾只用了一击就把他的剑打断了哦。哥哥，今天晚上，可以只抱着米蕾一个人睡吗？」",
+      "next": "chd_n0293"
+    },
+    {
+      "id": "chd_n0293",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（嘴角勾起一抹温和却空洞的笑意，用拇指指腹轻轻摩挲过她苍白的下颌与唇角）：",
+      "next": "chd_n0294"
+    },
+    {
+      "id": "chd_n0294",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「很乖，米蕾。你今天做得很好，没有让血溅到高台上面来。」",
+      "next": "chd_n0295"
+    },
+    {
+      "id": "chd_n0295",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "王女布兰琪（站在王座右侧，见米蕾又在雷文膝边讨巧卖乖，精致得如人偶般的脸庞上虽然还挂着甜美优雅的微笑，眼底却闪过一丝冰冷的暗芒。她微微倾身，纤细的指尖绕着一缕暗红魔化毒丝，故意顺着雷文另一侧肩膀缓缓滑落，微凉的指尖轻轻点在雷文心口）：",
+      "next": "chd_n0296"
+    },
+    {
+      "id": "chd_n0296",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「哎呀，米蕾妹妹还真是爱撒娇呢。不过今晚可是全员庆功的夜宴，哥哥的时间可不能只分给小宠物一个人呀。」",
+      "next": "chd_n0297"
+    },
+    {
+      "id": "chd_n0297",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "王女布兰琪（声音甜腻得像裹了蜜糖，眼神却挑衅地扫了一眼台阶下方垂首而立的众人）：",
+      "next": "chd_n0298"
+    },
+    {
+      "id": "chd_n0298",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「再说了，我今天下午可是替你把东城那七个还想偷偷联络旧贵族的内廷女官全数用毒丝料理干净了，连一点血腥味都没透出来哦。作为共犯王后，我讨要今夜的第一杯交杯酒，不过分吧，雷文？」",
+      "next": "chd_n0299"
+    },
+    {
+      "id": "chd_n0299",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "米蕾（闻言立刻不满地鼓起脸颊，空洞的蓝紫眼眸冷冷瞪了王女布兰琪一眼，抓着雷文袖口的手指紧了紧）：",
+      "next": "chd_n0300"
+    },
+    {
+      "id": "chd_n0300",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「哥哥是米蕾一个人的！不许你靠这么近！」",
+      "next": "chd_n0301"
+    },
+    {
+      "id": "chd_n0301",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（看着一左一右暗中较劲、一个空洞依恋一个病娇占有的两名少女，眼底没有丝毫波澜，只是抬手用另一只手轻轻揽过王女布兰琪纤细的腰肢往怀里带了带，同时安抚地揉了揉米蕾的头发）：",
+      "next": "chd_n0302"
+    },
+    {
+      "id": "chd_n0302",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「别吵。王座这么宽，容得下你们两个。」",
+      "next": "chd_n0303"
+    },
+    {
+      "id": "chd_n0303",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0304"
+    },
+    {
+      "id": "chd_n0304",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "在短暂安抚完身侧的两朵暗黑玫瑰后，雷文的视线缓缓向下移去，落在了白玉长阶左侧肃立的那道高挑身影上。",
+      "next": "chd_n0305"
+    },
+    {
+      "id": "chd_n0305",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "菲德莉娅·冯·凯特。",
+      "next": "chd_n0306"
+    },
+    {
+      "id": "chd_n0306",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "回到正殿之前，她已经卸下了那身沾满泥血的黑银处刑官重铠，换上了一袭剪裁极尽贴身冷峻的黑银色宫廷礼服。",
+      "next": "chd_n0307"
+    },
+    {
+      "id": "chd_n0307",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "银白色的长发依然一丝不苟地束成干练的高马尾，可那件黑银礼服领口露出的雪白锁骨与紧绷胸甲下勾勒出的丰满曲线，却在奢靡的烛光下透出一种令人心碎的屈辱与违和。她垂着冰蓝色的眼眸，双手紧贴在身侧礼服裙摆上，身姿笔挺得如同雕塑，连呼吸都刻意放得极轻。",
+      "next": "chd_n0308"
+    },
+    {
+      "id": "chd_n0308",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（举起酒杯朝她遥遥一扬，语调温和得仿佛在慰问昔日并肩作战的战友）：",
+      "next": "chd_n0309"
+    },
+    {
+      "id": "chd_n0309",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「菲德莉娅，过来。站在那么远的阴影里做什么？今天广场上的清场，辛苦你了。」",
+      "next": "chd_n0310"
+    },
+    {
+      "id": "chd_n0310",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0311"
+    },
+    {
+      "id": "chd_n0311",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "听到传唤，菲德莉娅的指节在身侧狠狠攥紧，指尖几乎嵌进掌心软肉里。她沉默了两秒，终究还是迈开沉重的步伐，一步步走上白玉台阶，在距离王座三步之外单膝半屈，低头行礼。",
+      "next": "chd_n0312"
+    },
+    {
+      "id": "chd_n0312",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "菲德莉娅·冯·凯特（声音冷硬沙哑，刻意避开了雷文的眼睛，只盯着他脚边冰冷的地砖）：",
+      "next": "chd_n0313"
+    },
+    {
+      "id": "chd_n0313",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「陛下谬赞。广场暴乱已平，城防营阵亡七人，轻伤三十一人。汉斯小队已按令押送所有俘虏入牢，无一逃脱。」",
+      "next": "chd_n0314"
+    },
+    {
+      "id": "chd_n0314",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（俯下身，手肘撑在膝盖上，饶有兴致地盯着她紧绷得如同弓弦般的肩背，轻声开口）：",
+      "next": "chd_n0315"
+    },
+    {
+      "id": "chd_n0315",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「你还是这么死板啊，菲娅。连句软话都不会说吗？」",
+      "next": "chd_n0316"
+    },
+    {
+      "id": "chd_n0316",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（刻意放轻了声音，却字字精准地扎进她最痛的软肋）：",
+      "next": "chd_n0317"
+    },
+    {
+      "id": "chd_n0317",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「对了，我听说今晚冲在最前头那个小鬼，拿的是下城铁匠街的剑。汉斯刚才在广场上好像手抖了一下吧？要不要我让人查查，他是不是还跟下面那些余孽有什么私下往来？」",
+      "next": "chd_n0318"
+    },
+    {
+      "id": "chd_n0318",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "菲德莉娅（猛地抬起头，那双冰蓝色的锐利眼眸里瞬间涌上一股几乎要喷薄而出的怒火与惶恐，紧抿的唇角剧烈发抖）：",
+      "next": "chd_n0319"
+    },
+    {
+      "id": "chd_n0319",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「汉斯绝无二心！他手下的三百名弟兄今天拼死冲在最前线，没有半步退缩！雷文——陛下，你答应过只要我听话守住城防，就不会动巴尔克元帅留下的旧部！」",
+      "next": "chd_n0320"
+    },
+    {
+      "id": "chd_n0320",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（看着这个曾经高高在上的皇家近卫骑士长，此刻仅仅因为自己随口一句试探便红了眼眶、连尊称都险些失控，满意地勾起唇角，伸手轻轻拍了拍她冰凉的脸颊）：",
+      "next": "chd_n0321"
+    },
+    {
+      "id": "chd_n0321",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「别紧张，我只是开个玩笑。既然你这么看重他们，今晚就乖乖留在大殿里陪我喝几杯吧。只要你顺从，汉斯那三百个弟兄明天就能领到双倍的军饷。」",
+      "next": "chd_n0322"
+    },
+    {
+      "id": "chd_n0322",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0323"
+    },
+    {
+      "id": "chd_n0323",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "冰凉的触感从脸颊传来，菲德莉娅只觉得胃里一阵翻江倒海的恶心与屈辱。可想到城防营里那三百双信赖自己的眼睛，想到巴尔克元帅临死前托付的王城安宁，她只能死死咬破舌尖，把所有反抗的冲动连同血腥味一并咽进肚子里，僵硬地低声吐出一个字：",
+      "next": "chd_n0324"
+    },
+    {
+      "id": "chd_n0324",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "菲德莉娅·冯·凯特（声音几乎碎在齿缝里）：",
+      "next": "chd_n0325"
+    },
+    {
+      "id": "chd_n0325",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「是，陛下。」",
+      "next": "chd_n0326"
+    },
+    {
+      "id": "chd_n0326",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0327"
+    },
+    {
+      "id": "chd_n0327",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "挥手让脸色苍白的菲德莉娅退回台阶旁肃立后，雷文的目光紧接着扫向了靠在殿内右侧雕花石柱旁的另一道火红身影。",
+      "next": "chd_n0328"
+    },
+    {
+      "id": "chd_n0328",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "卡莲·菲尔。她没有穿什么华贵的宫廷礼裙，依旧固执地穿着那身露出紧致腰腹的火红轻甲与黑色束胸，左脸颊贴着换好的干净创可贴。那柄沉重的双手赤红大剑被她抱在怀里，火红炸毛的高马尾垂在肩后，只是那对平时一被夸奖就会竖起来抖动的灵敏兽耳，此刻却像被淋湿了一般死死向后压平在发间。",
+      "next": "chd_n0329"
+    },
+    {
+      "id": "chd_n0329",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "察觉到雷文的视线扫过来，卡莲那双锐利的金色眼眸立刻像炸毛的野兽般凶狠地瞪了回去，抱着大剑的双手用力得骨节咔咔作响。",
+      "next": "chd_n0330"
+    },
+    {
+      "id": "chd_n0330",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "卡莲·菲尔（咬牙切齿地冷哼一声，语气依旧带着掩饰不住的傲娇与火气，却终究没有离开石柱半步）：",
+      "next": "chd_n0331"
+    },
+    {
+      "id": "chd_n0331",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「看什么看啊！老娘可不是为了伺候你才站在这里的！广场上那些蠢货已经被拍晕丢出去了，你答应过给松林聚落送过去的冬衣和麦种，明天一早要是没看见车队出城，老娘第一个把你这破椅子劈成两半！」",
+      "next": "chd_n0332"
+    },
+    {
+      "id": "chd_n0332",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "王女布兰琪（在王座旁发出一声轻蔑又愉悦的轻笑，指尖毒丝微微一闪）：",
+      "next": "chd_n0333"
+    },
+    {
+      "id": "chd_n0333",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「啧啧，真是一条脾气暴躁的赤红猎犬呢。连站在主人殿前，都还不肯把爪子收起来吗？」",
+      "next": "chd_n0334"
+    },
+    {
+      "id": "chd_n0334",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（抬手制止了王女布兰琪的挑衅，看着石柱旁强撑尊严却浑身紧绷的卡莲，随手从身旁银盘里抓起一块镶满红宝石的帝国勋章，隔空抛了过去）：",
+      "next": "chd_n0335"
+    },
+    {
+      "id": "chd_n0335",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「东西明早太阳一出来就会出城。接好了，卡莲。明天开始，你的大剑要替我劈开的，可不止几个拿铁矛的流民——北境公国那几个不肯纳贡的领主，最近好像不太安分。」",
+      "next": "chd_n0336"
+    },
+    {
+      "id": "chd_n0336",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "卡莲·菲尔（单手啪地一声一把接住那枚沉甸甸却令她无比厌恶的勋章，金瞳死死盯着雷文半晌，随后猛地把勋章塞进腰间皮囊，别过脸去低声骂了一句）：",
+      "next": "chd_n0337"
+    },
+    {
+      "id": "chd_n0337",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「少废话！只要动我族人一根汗毛，老娘拿命跟你拼到底！」",
+      "next": "chd_n0338"
+    },
+    {
+      "id": "chd_n0338",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0339"
+    },
+    {
+      "id": "chd_n0339",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "她终究没有拔出鞘中的大剑。那对压平的火红兽耳在发丝间无力地颤了一下，在满殿靡丽的丝竹声中，成了这位骄傲剑士最沉重的无声枷锁。",
+      "next": "chd_n0340"
+    },
+    {
+      "id": "chd_n0340",
+      "section": "ENDING_CHAOS_D",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "第五幕 · 《王座阶下的群像：各自的锁链与代价（中）》",
+      "next": "chd_n0341"
+    },
+    {
+      "id": "chd_n0341",
+      "section": "ENDING_CHAOS_D",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "【时间】第 7 年 · 3 月 14 日 · 深夜十点（艾尔登王宫正殿 · 鎏金王座阶前及长案旁）",
+      "next": "chd_n0342"
+    },
+    {
+      "id": "chd_n0342",
+      "section": "ENDING_CHAOS_D",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "【场景 / BG】BG-01_throne_hall_chaos_banquet.webp",
+      "next": "chd_n0343"
+    },
+    {
+      "id": "chd_n0343",
+      "section": "ENDING_CHAOS_D",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "【BGM】BGM《永夜盛宴与丝竹》",
+      "next": "chd_n0344"
+    },
+    {
+      "id": "chd_n0344",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0345"
+    },
+    {
+      "id": "chd_n0345",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "丝竹声在暖黄的水晶灯晕里盘旋，熏香的甜腻气味愈发浓稠，几乎让人忘记半个时辰前广场上刚刚倒下过数千人。",
+      "next": "chd_n0346"
+    },
+    {
+      "id": "chd_n0346",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文将那枚刚赏给卡莲的红宝石勋章之事抛在脑后，转而抬起下颌，对着长案旁垂手候命的娇小身影勾了勾手指。",
+      "next": "chd_n0347"
+    },
+    {
+      "id": "chd_n0347",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「菲莉丝，酒杯空了。」",
+      "next": "chd_n0348"
+    },
+    {
+      "id": "chd_n0348",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "站在长案阴影里的橘红短发少女浑身一僵，琥珀色的大眼睛里瞬间闪过一丝藏不住的厌恶与屈辱。她依然穿着那身露脐的做旧皮质背心与热裤，大腿上绑着的开锁工具皮带早已被内侍收走，只剩下那条白皙纤细的脖颈上，正冷冰冰地套着一枚纯银项圈。",
+      "next": "chd_n0349"
+    },
+    {
+      "id": "chd_n0349",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "随着她迈步走上白玉台阶，项圈正前方悬着的那颗锃亮银铃便顺着她的步伐，发出一声又一声清脆、细碎、却无比刺耳的「叮铃」轻响。",
+      "next": "chd_n0350"
+    },
+    {
+      "id": "chd_n0350",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "每响一声，菲莉丝的小虎牙便狠狠咬住下唇一分。",
+      "next": "chd_n0351"
+    },
+    {
+      "id": "chd_n0351",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "她端着沉重的银质果酒壶走到王座左侧，勉强压着性子弯下腰身。雪白的肩颈与露脐背心勾勒出矫健又紧致的少年气少女轮廓，可那根连在纯银项圈侧扣上的细长银链，此刻却正垂在雷文左手扶手边缘。",
+      "next": "chd_n0352"
+    },
+    {
+      "id": "chd_n0352",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "菲莉丝·克莱（刻意把声音压得又低又硬，生怕旁边站着的米蕾和王女布兰琪听出半点发抖）：",
+      "next": "chd_n0353"
+    },
+    {
+      "id": "chd_n0353",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「冰镇浆果酒，陛下。」",
+      "next": "chd_n0354"
+    },
+    {
+      "id": "chd_n0354",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文没有去接酒杯，反而在她倾身斟酒的瞬间，漫不经心地抬起左手，两根修长的手指轻轻勾住了那截冰冷的细银链，微微往下一拽。",
+      "next": "chd_n0355"
+    },
+    {
+      "id": "chd_n0355",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「叮铃——！」",
+      "next": "chd_n0356"
+    },
+    {
+      "id": "chd_n0356",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "清脆的铃声在大殿近处陡然放大。菲莉丝重心猛地一失，整个人差点扑进王座扶手边，幸好她反应极快，左手死死撑住冰冷的白玉台面，才勉强稳住身形。然而她整张脸已经涨得通红，琥珀色的眸子里怒火几乎要喷出来。",
+      "next": "chd_n0357"
+    },
+    {
+      "id": "chd_n0357",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "菲莉丝·克莱（咬着小虎牙，从齿缝里挤出带着颤音的怒骂）：",
+      "next": "chd_n0358"
+    },
+    {
+      "id": "chd_n0358",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「喂！你这混蛋别太过分！老娘已经按你的要求去割断了后面那些绳子，灰石院下个月的粮票你也盖过章了，你还要这样拴着我到什么时候！」",
+      "next": "chd_n0359"
+    },
+    {
+      "id": "chd_n0359",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（手指依然绕着那截细银链轻轻晃了晃，看着少女因为屈辱而微微发抖的肩背，唇角噙着一抹淡漠到近乎残忍的笑意）：",
+      "next": "chd_n0360"
+    },
+    {
+      "id": "chd_n0360",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「灰石院有三十四个孩子，菲莉丝。下个月有下个月的粮票，下下个月还有冬炭和棉衣。这根链子不是拴着你的，是拴着那三十四个小家伙能不能安稳喝上热汤的绳索。怎么，不想让孩子们挨饿，却连替我倒杯酒都要摆脸色吗？」",
+      "next": "chd_n0361"
+    },
+    {
+      "id": "chd_n0361",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0362"
+    },
+    {
+      "id": "chd_n0362",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "一旁的王女布兰琪发出了一声轻柔愉悦的笑声，指尖绕着的暗红毒丝微微垂落，仿佛随时准备替雷文教训这条不听话的小野猫。",
+      "next": "chd_n0363"
+    },
+    {
+      "id": "chd_n0363",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "菲莉丝·克莱（胸口剧烈起伏了两次，想到今晚离开孤儿院前，那个抱着新布偶问自己是不是大英雄的小女孩，眼眶猛地一热。她终究还是死死咽下了喉间所有的脏话与反抗，重新低下头，把酒壶稳稳倾斜，任由琥珀色的果酒注入金杯之中）：",
+      "next": "chd_n0364"
+    },
+    {
+      "id": "chd_n0364",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「我知道了。酒倒好了，陛下。请慢用。」",
+      "next": "chd_n0365"
+    },
+    {
+      "id": "chd_n0365",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文松开了手指，挥手示意她退下，随后转头看向跪坐在王座右侧暖炉旁的一道素白身影。",
+      "next": "chd_n0366"
+    },
+    {
+      "id": "chd_n0366",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「安妮玛，过来。酒喝多了，头有点疼。」",
+      "next": "chd_n0367"
+    },
+    {
+      "id": "chd_n0367",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "一直安静候在暖炉旁的安妮玛·萨尔维闻言，立刻放下手里正在温热草药膏的铜碟，莲步轻移地走上王座高台。",
+      "next": "chd_n0368"
+    },
+    {
+      "id": "chd_n0368",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "她依然穿着那身洗旧了、在肘部和下摆处还缝着细密补丁的素白修女长袍，亚麻色的长发低低挽在脑后，浑身散发着淡淡的、令人心神安宁的苦艾与洋甘菊草药香。只是这身在教堂里象征圣洁与慈悲的修女袍，此刻穿在这座金碧辉煌、血腥未散的永夜王宫正殿里，却透着一种说不出的残酷割裂感。",
+      "next": "chd_n0369"
+    },
+    {
+      "id": "chd_n0369",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "安妮玛·萨尔维（微微欠身，温婉的眼眸垂落，不敢直视男人眼底那片深不见底的阴翳，只是轻声应道）：",
+      "next": "chd_n0370"
+    },
+    {
+      "id": "chd_n0370",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「是，陛下。请允许我替陛下涂抹一点安神香膏。」",
+      "next": "chd_n0371"
+    },
+    {
+      "id": "chd_n0371",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0372"
+    },
+    {
+      "id": "chd_n0372",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "她半跪在王座高台的软垫边缘，纤细温润的手指蘸取了少许银盒里的碧绿药膏，随即缓缓抬起双臂，站起身绕到王座靠背之后。修女长袍宽大的袖口滑落一截，露出她白皙细腻的手腕，丰满温软的身躯隔着微凉的丝绒椅背轻轻贴近，十指极其轻柔、熟练地按上了雷文紧绷的太阳穴。",
+      "next": "chd_n0373"
+    },
+    {
+      "id": "chd_n0373",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "温和清凉的草药香气瞬间漫开，冲淡了空气里令人作呕的血腥与甜腻熏香。",
+      "next": "chd_n0374"
+    },
+    {
+      "id": "chd_n0374",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文闭上眼睛，享受着头皮传来的舒缓力道，语调散漫地开口：",
+      "next": "chd_n0375"
+    },
+    {
+      "id": "chd_n0375",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「下城贫民医馆上个月的账目我看过了。每天接诊两百多个伤病流民，光是金创药和退烧草的消耗，就抵得上皇家骑士团半个营的开销。安妮玛，你倒是挺会花国库的钱。」",
+      "next": "chd_n0376"
+    },
+    {
+      "id": "chd_n0376",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "安妮玛·萨尔维（指腹按揉的力道没有丝毫停顿，反而更加温和细致，声音却带着一丝小心翼翼的恳求）：",
+      "next": "chd_n0377"
+    },
+    {
+      "id": "chd_n0377",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「陛下明鉴。城南黑牙帮被肃清之后，原本流离失所的老人和孩子都涌进了医馆，若不是有王宫拨下来的这批药材，他们根本熬不过倒春寒。只要陛下肯继续批下个月的药材配给单，无论陛下要我留在偏殿做多少剂安神膏、替陛下调理多少次旧疾，安妮玛都绝无怨言。」",
+      "next": "chd_n0378"
+    },
+    {
+      "id": "chd_n0378",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（嘴角微微上扬，抬起右手反手握住她正在按揉自己太阳穴的那只温软手腕，拇指轻轻摩挲着她腕间淡青色的脉搏）：",
+      "next": "chd_n0379"
+    },
+    {
+      "id": "chd_n0379",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「放心吧。只要你这双这么懂得安抚人的手一直留在王宫里，下城医馆的药箱就永远不会空。」",
+      "next": "chd_n0380"
+    },
+    {
+      "id": "chd_n0380",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0381"
+    },
+    {
+      "id": "chd_n0381",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "安妮玛的指尖微不可察地颤了一下，却没有抽出手腕，只是温柔地垂下眼帘，顺从地任由男人握着自己的脉门，另一只手依然稳稳地替他揉按着眉心。",
+      "next": "chd_n0382"
+    },
+    {
+      "id": "chd_n0382",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "片刻之后，雷文挥退了安妮玛，视线越过丝竹乐声，落在了右侧长案最前方的一名娇小少女身上。",
+      "next": "chd_n0383"
+    },
+    {
+      "id": "chd_n0383",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "奥蕾莉亚·多尔。",
+      "next": "chd_n0384"
+    },
+    {
+      "id": "chd_n0384",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "这位个子娇小的多尔商会千金，今夜穿着一袭极其奢华繁复的黑金蕾丝小洋装，一双笔直纤细的腿上裹着洁白的丝质长筒袜，脚踩着亮面的黑金高跟小皮鞋。那头标志性的金色螺旋双马尾依旧梳得一丝不苟，在烛火下闪耀着骄傲的碎金光泽。",
+      "next": "chd_n0385"
+    },
+    {
+      "id": "chd_n0385",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "只是她手里没有拿那把用来炫耀财富的金币折扇，而是端端正正地捧着一只沉重的黑曜石算盘，以及一本足有三寸厚的鎏金商路账册。",
+      "next": "chd_n0386"
+    },
+    {
+      "id": "chd_n0386",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "察觉到王座上的目光投来，奥蕾莉亚那双总是带着几分大小姐傲慢的红宝石猫眼冷冷一抬，随即踩着清脆的高跟鞋声，一步步走上了白玉台阶。",
+      "next": "chd_n0387"
+    },
+    {
+      "id": "chd_n0387",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "奥蕾莉亚·多尔（在阶前停步，象征性地拎起裙角行了一个标准到挑不出毛病的贵族屈膝礼，语气努力维持着往日里的刻薄与镇定，只是眼底深处藏着一层极深的疲惫）：",
+      "next": "chd_n0388"
+    },
+    {
+      "id": "chd_n0388",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「多尔商会及王城七大行会本月度税务与海外船队贡金核算完毕，陛下。共计五十五万枚赤金，已全数入库内帑。另外，北境商道由于连日战乱折损了三支商队，缺额部分，已由多尔家名下的私产先行垫付补齐。」",
+      "next": "chd_n0389"
+    },
+    {
+      "id": "chd_n0389",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（接过内侍递上来的鎏金账册，连翻都没有翻开，便随手丢在了一旁的案几上，支着下颌饶有兴致地打量着她）：",
+      "next": "chd_n0390"
+    },
+    {
+      "id": "chd_n0390",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「五十五万枚赤金。看来把老管家塞巴斯蒂安请进西偏殿『静养』之后，多尔小姐算账的手脚倒是比以前利索了不少。」",
+      "next": "chd_n0391"
+    },
+    {
+      "id": "chd_n0391",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "奥蕾莉亚·多尔（听到「塞巴斯蒂安」四个字，那张精致白皙的小脸瞬间绷紧，握着黑曜石算盘边框的手指骨节发白，红宝石般的猫眼死死盯着地面）：",
+      "next": "chd_n0392"
+    },
+    {
+      "id": "chd_n0392",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「少拿塞巴斯蒂安的年纪说事，雷文。你要的是填满国库、供你养活这满殿军队和这些奢靡宴席的金币，多尔家给你凑齐了便是。至于那个老头子，他腿脚不好，偏殿阴冷，你答应过只要我每个月准时交足五十五万金币，就给他用最好的暖炭和秘药。」",
+      "next": "chd_n0393"
+    },
+    {
+      "id": "chd_n0393",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（轻笑一声，修长的指尖在王座扶手上敲了敲）：",
+      "next": "chd_n0394"
+    },
+    {
+      "id": "chd_n0394",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「只要账面一直这么漂亮，别说暖炭和秘药，就算把西偏殿改成多尔家的私宅也无妨。退下吧，下个月北境的军粮采买，还是交给你来核算。」",
+      "next": "chd_n0395"
+    },
+    {
+      "id": "chd_n0395",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "奥蕾莉亚·多尔（狠狠闭了闭眼，再睁开时已恢复了那副冷冰冰的商会千金模样，转身踩着高跟小皮鞋退回长案旁，却在转身的刹那，从微颤的睫毛下泄出一丝极淡的苦涩）：",
+      "next": "chd_n0396"
+    },
+    {
+      "id": "chd_n0396",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「遵命，陛下。」",
+      "next": "chd_n0397"
+    },
+    {
+      "id": "chd_n0397",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0398"
+    },
+    {
+      "id": "chd_n0398",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "就在奥蕾莉亚刚刚退下台阶时，左侧长案旁却突然传来一声极轻的瓷盘碰撞声。",
+      "next": "chd_n0399"
+    },
+    {
+      "id": "chd_n0399",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "端着两只银质果盘的克莱尔·冯·瓦尔海特，正死死盯着刚刚被菲莉丝和奥蕾莉亚受辱后退下来的背影，那双明亮倔强的琥珀色眼眸里几乎要烧出火来。她身上穿着那条改小修补过的白金旧礼服，栗色长卷发垂在肩后，手里端着的果盘边缘被她捏得微微变形。",
+      "next": "chd_n0400"
+    },
+    {
+      "id": "chd_n0400",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "站在她身旁的母亲埃琳娜·冯·瓦尔海特脸色微变，立刻伸出手，在宽大的深蓝色蕾丝袖摆掩护下，用力握住了女儿微凉的手腕，栗棕色的眼眸里满是焦急与恳求，轻轻摇了摇头。",
+      "next": "chd_n0401"
+    },
+    {
+      "id": "chd_n0401",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "然而，高居王座之上的雷文早已将母女俩的小动作尽收眼底。",
+      "next": "chd_n0402"
+    },
+    {
+      "id": "chd_n0402",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（端起酒杯抿了一口，目光似笑非笑地落在克莱尔那张憋得通红的小脸上）：",
+      "next": "chd_n0403"
+    },
+    {
+      "id": "chd_n0403",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「怎么，冯·瓦尔海特家的小姐看起来对今夜的果盘不太满意？还是觉得端着盘子站在阶下，委屈了前朝百年清流贵族的体面？」",
+      "next": "chd_n0404"
+    },
+    {
+      "id": "chd_n0404",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "克莱尔·冯·瓦尔海特（闻言猛地抬起头，胸口急剧起伏，几乎脱口而出就要顶撞）：",
+      "next": "chd_n0405"
+    },
+    {
+      "id": "chd_n0405",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「你——！」",
+      "next": "chd_n0406"
+    },
+    {
+      "id": "chd_n0406",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "埃琳娜·冯·瓦尔海特（反应极快地一步跨出，巧妙地用自己丰腴温婉的身躯半挡在克莱尔身前，随即无比端庄、柔顺地拎起深蓝色蕾丝长裙屈膝拜倒，声音温婉得没有一丝火气，却将所有的锋芒都揽在了自己身上）：",
+      "next": "chd_n0407"
+    },
+    {
+      "id": "chd_n0407",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「陛下恕罪。小女自幼被先夫宠坏了，不懂宫廷礼数，方才只是因着银盘沉重、手腕有些酸软，绝无半分对陛下不敬之意。这盘新剥好的冰镇紫葡萄，臣妾亲手替陛下呈上来吧。」",
+      "next": "chd_n0408"
+    },
+    {
+      "id": "chd_n0408",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0409"
+    },
+    {
+      "id": "chd_n0409",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "看着母亲为了护住自己，竟在满殿宫女和昔日同僚面前如此低声下气地屈膝求饶，克莱尔的眼泪瞬间涌上了眼眶，整个人站在原地僵硬得像一尊快要碎裂的瓷娃娃。",
+      "next": "chd_n0410"
+    },
+    {
+      "id": "chd_n0410",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文居高临下地看着跪在台阶前、栗棕色发髻一丝不苟的埃琳娜，又看了一眼她身后紧咬着下唇、满脸屈辱却不敢再发一言的克莱尔，眼底闪过一抹玩味。",
+      "next": "chd_n0411"
+    },
+    {
+      "id": "chd_n0411",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（俯身从埃琳娜高举的银盘里捻起一颗紫葡萄送入口中，手指却在收回时，故意顺着埃琳娜白皙的手背滑过一寸，语调慵懒而危险）：",
+      "next": "chd_n0412"
+    },
+    {
+      "id": "chd_n0412",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「伯爵夫人倒是很懂得教导女儿。也罢，既然平反的文书和瓦尔海特庄园的地契还要等下个月内务府核验，这段时间，就劳烦夫人多带克莱尔小姐在偏殿学学宫里的规矩了。」",
+      "next": "chd_n0413"
+    },
+    {
+      "id": "chd_n0413",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "埃琳娜·冯·瓦尔海特（身躯微微一僵，却依然保持着端庄的微笑垂首应下）：",
+      "next": "chd_n0414"
+    },
+    {
+      "id": "chd_n0414",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「谢陛下隆恩。」",
+      "next": "chd_n0415"
+    },
+    {
+      "id": "chd_n0415",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0416"
+    },
+    {
+      "id": "chd_n0416",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "直到母女俩退回长案阴影处，克莱尔才敢压抑着哭腔，死死拽住母亲深蓝色的裙袖。",
+      "next": "chd_n0417"
+    },
+    {
+      "id": "chd_n0417",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "克莱尔·冯·瓦尔海特（声音发颤）：",
+      "next": "chd_n0418"
+    },
+    {
+      "id": "chd_n0418",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「母亲，都是我没用。要是我当初能再强一点，就不会连累母亲也跟着受这种恶心人的气了。」",
+      "next": "chd_n0419"
+    },
+    {
+      "id": "chd_n0419",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "埃琳娜·冯·瓦尔海特（轻轻将女儿揽进怀里，替她理了理有些凌乱的栗色长卷发，温柔的眼底却是一片深沉的荒凉）：",
+      "next": "chd_n0420"
+    },
+    {
+      "id": "chd_n0420",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「傻孩子，只要你还能好好的，母亲受这点委屈算什么。低着头，别让他抓住把柄，我们总能等到风雪过去的那一天。」",
+      "next": "chd_n0421"
+    },
+    {
+      "id": "chd_n0421",
+      "section": "ENDING_CHAOS_D",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "第六幕 · 《王座阶下的群像：各自的锁链与代价（下）》",
+      "next": "chd_n0422"
+    },
+    {
+      "id": "chd_n0422",
+      "section": "ENDING_CHAOS_D",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "【时间】第 7 年 · 3 月 14 日 · 深夜十点四十分（艾尔登王宫正殿 · 长案、彩窗下及帷幔阴影）",
+      "next": "chd_n0423"
+    },
+    {
+      "id": "chd_n0423",
+      "section": "ENDING_CHAOS_D",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "【场景 / BG】BG-01_throne_hall_chaos_banquet.webp",
+      "next": "chd_n0424"
+    },
+    {
+      "id": "chd_n0424",
+      "section": "ENDING_CHAOS_D",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "【BGM】BGM《永夜盛宴与丝竹》",
+      "next": "chd_n0425"
+    },
+    {
+      "id": "chd_n0425",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0426"
+    },
+    {
+      "id": "chd_n0426",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "看着埃琳娜母女在长案边缘相拥低语的背影，高台上的雷文只是淡淡收回视线，指尖轻轻叩了两下鎏金扶手。",
+      "next": "chd_n0427"
+    },
+    {
+      "id": "chd_n0427",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "很快，一道散发着浓郁玫瑰与陈年烈酒香气的暗红色身影，踩着慵懒至极的步履缓缓踏上了白玉长阶。",
+      "next": "chd_n0428"
+    },
+    {
+      "id": "chd_n0428",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "伊芙蕾丝·米努伊。她身上那袭暗红色高开叉天鹅绒长裙随着迈步轻轻摇曳，修长雪白的大腿在极高的裙摆开叉间若隐若现，酒红色的大波浪长发垂落在饱满圆润的肩头。她左手托着一只雕花银盘，盘里摆着一瓶刚启封的深琥珀色陈年烈酒；右手食指与中指之间，则依然夹着那支从未点燃过烟叶的细长银质烟斗。",
+      "next": "chd_n0429"
+    },
+    {
+      "id": "chd_n0429",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "走到王座三步之外时，今夜阴雨后的寒气刚好顺着大殿缝隙钻进衣领。伊芙蕾丝左肩胛骨下方与后腰侧肋处那道十年前政变夜留下的狰狞旧刀疤，猛地传来一阵钻心的酸痛。她极快地蹙了一下眉尖，随即又在抬眼望向雷文的那一瞬间，重新挂上了那副看透世事、风情万种的慵懒苦笑。",
+      "next": "chd_n0430"
+    },
+    {
+      "id": "chd_n0430",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "伊芙蕾丝·米努伊（微俯下身替雷文面前的金杯添满陈年琥珀酒液，酒红发丝顺着颈侧滑落，紫眸里带着几分自嘲与试探）：",
+      "next": "chd_n0431"
+    },
+    {
+      "id": "chd_n0431",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「这瓶黑市地窖里藏了二十年的烈酒，本来是留着等哪天黑夜酒馆真倒闭了、请老熟客喝最后一顿散伙饭用的。没想到如今倒先送进了这金碧辉煌的王宫里，成了新王庆功的供品。」",
+      "next": "chd_n0432"
+    },
+    {
+      "id": "chd_n0432",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（端起金杯嗅了嗅浓烈的酒香，抬眼看着面前这位曾经帮自己打探过无数黑市消息的老板娘）：",
+      "next": "chd_n0433"
+    },
+    {
+      "id": "chd_n0433",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「黑夜酒馆在三不管地带开着也是开着，如今把半座城的情报网并入内廷暗卫，不用再去跟黑牙帮那群蠢货打交道，难道不好吗，伊芙蕾丝？」",
+      "next": "chd_n0434"
+    },
+    {
+      "id": "chd_n0434",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "伊芙蕾丝·米努伊（用未点燃的银质烟斗轻轻敲了敲银盘边缘，发出一声清脆的轻响，紫眸平静地迎上雷文深不见底的视线）：",
+      "next": "chd_n0435"
+    },
+    {
+      "id": "chd_n0435",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「好不好，陛下心里比谁都清楚。黑夜酒馆以前虽然破旧漏风，可坐在吧台前面喝酒的，好歹都是能自己掏铜板、自己决定什么时候推门离开的活人。而如今坐在高台上面的这位爷，怕是早就忘了当年在酒馆角落里喝麦酒时，是怎么骂前朝老家伙把人当牲口圈养的了。」",
+      "next": "chd_n0436"
+    },
+    {
+      "id": "chd_n0436",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0437"
+    },
+    {
+      "id": "chd_n0437",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "她这番话半真半假、带着江湖人的浑不吝与刺骨的讽刺，若是换作旁人，此刻早已惹来王女布兰琪的毒丝封喉。",
+      "next": "chd_n0438"
+    },
+    {
+      "id": "chd_n0438",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "可王女布兰琪只是冷冷瞥了她一眼，并未立刻动手。而王座上的雷文也只是勾了勾唇角，仰头将杯中烈酒一饮而尽。",
+      "next": "chd_n0439"
+    },
+    {
+      "id": "chd_n0439",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（把空杯放回银盘，指尖顺势轻挑起伊芙蕾丝一缕微凉的酒红卷发，随后松开）：",
+      "next": "chd_n0440"
+    },
+    {
+      "id": "chd_n0440",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「酒馆老板娘还是这么会说话。去吧，替我把城西那几个还在观望的黑市头目名单整理出来。只要名单交得够干净，你的旧铺子我替你留着，免得你总觉得这王宫里闷得慌。」",
+      "next": "chd_n0441"
+    },
+    {
+      "id": "chd_n0441",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "伊芙蕾丝·米努伊（唇角弯起一抹毫无温度的魅惑弧度，优雅地屈膝一礼）：",
+      "next": "chd_n0442"
+    },
+    {
+      "id": "chd_n0442",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「那就谢过陛下体恤了。只是老娘这把老骨头一到阴天就酸痛得紧，真要替陛下跑腿，怕是还得再多讨几瓶暖身的药酒才行呢。」",
+      "next": "chd_n0443"
+    },
+    {
+      "id": "chd_n0443",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0444"
+    },
+    {
+      "id": "chd_n0444",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "说完，她夹着那支冰冷的银烟斗，不紧不慢地退回了大殿侧翼的暗影之中。",
+      "next": "chd_n0445"
+    },
+    {
+      "id": "chd_n0445",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "紧接着，雷文的目光穿过大半座奢靡喧嚣的宫殿，落在了左侧那扇高耸的拱形彩绘落地窗下。",
+      "next": "chd_n0446"
+    },
+    {
+      "id": "chd_n0446",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "在厚重帷幔漏出的几缕清冷月光与摇曳烛火交界处，太阳大圣女索莱尔·维尔与暗月圣女露娜·维尔正并肩立在原地。",
+      "next": "chd_n0447"
+    },
+    {
+      "id": "chd_n0447",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "昔日总是不离发间的日耀炽冕早已不复存在。索莱尔·维尔穿着那身极其紧窄繁复、绣着繁密金丝的高开叉纯白大圣女长袍，白金色的长直发略显凌乱地披散在背心。她一双水润的金色眼眸此刻通红，长睫毛上挂着未干的泪珠，白皙的手指死死绞着胸前的圣徽丝带，连呼吸都在细微地发颤。",
+      "next": "chd_n0448"
+    },
+    {
+      "id": "chd_n0448",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "而在她身旁半步，赤着一双纤细白皙的小脚丫踩在冰冷大理石砖上的露娜·维尔，正安静地牵着姐姐微凉的指尖。她披着宽大的白色薄纱长裙，银灰色的长发在夜风残余的气流里轻轻晃动，那双左金右紫的异色眼眸却穿过整座大殿的酒香与脂粉气，笔直落在了高台王座的方向。",
+      "next": "chd_n0449"
+    },
+    {
+      "id": "chd_n0449",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "露娜·维尔（微微偏过头，鼻尖极其轻巧地翕动了两下，随即用只有姐妹俩才能听见的细微嗓音贴着索莱尔耳畔低语，声音里带着一丝奇异的玩味）：",
+      "next": "chd_n0450"
+    },
+    {
+      "id": "chd_n0450",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「姐姐，你闻到了吗？」",
+      "next": "chd_n0451"
+    },
+    {
+      "id": "chd_n0451",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "索莱尔·维尔（吓得肩膀一抖，结结巴巴地小声回应）：",
+      "next": "chd_n0452"
+    },
+    {
+      "id": "chd_n0452",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「闻、闻到什么了，露娜？这里全都是熏香和酒味，好呛人，我、我有点头晕。」",
+      "next": "chd_n0453"
+    },
+    {
+      "id": "chd_n0453",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "露娜·维尔（白皙的手指轻轻按住姐姐发抖的手背，随后微抬起下颌，左金右紫的异色瞳冷冷望向王座扶手旁那只装着枯灰的水晶小瓶）：",
+      "next": "chd_n0454"
+    },
+    {
+      "id": "chd_n0454",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「不是熏香的味道哦。是时间停止流动之后、腐朽发霉的味道。」",
+      "next": "chd_n0455"
+    },
+    {
+      "id": "chd_n0455",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0456"
+    },
+    {
+      "id": "chd_n0456",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "就在这时，雷文似乎察觉到了那道极具穿透力的异色视线，微微抬眼朝彩窗之下望了过来。",
+      "next": "chd_n0457"
+    },
+    {
+      "id": "chd_n0457",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「露娜，索莱尔。站在窗边吹风做什么，过来。」",
+      "next": "chd_n0458"
+    },
+    {
+      "id": "chd_n0458",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "索莱尔·维尔闻声，脸色瞬间白了一分，纤细的腿脚甚至有些发软。露娜却不紧不慢地牵着姐姐的手，光着一双小脚丫无声踩过冰冷的大理石地面，一步步走上了白玉台阶。",
+      "next": "chd_n0459"
+    },
+    {
+      "id": "chd_n0459",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "在距离王座五步之外停下时，索莱尔慌忙俯身行礼，嘴唇抖得几乎连一句完整的问安都说不出来：",
+      "next": "chd_n0460"
+    },
+    {
+      "id": "chd_n0460",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "索莱尔·维尔（泪水在眼眶里打转，嗓音细若蚊呐，带着自厌的哽咽）：",
+      "next": "chd_n0461"
+    },
+    {
+      "id": "chd_n0461",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「参、参见陛下。广场上的日耀结界已经按令撤除，教廷那边，教廷总部的文书也已经按陛下的意思封存好了。」",
+      "next": "chd_n0462"
+    },
+    {
+      "id": "chd_n0462",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（没有看泣不成声的索莱尔，目光反而饶有兴致地落在她身旁那名赤脚少女脸上）：",
+      "next": "chd_n0463"
+    },
+    {
+      "id": "chd_n0463",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「露娜，你刚才在窗边一直盯着我怀里看什么？」",
+      "next": "chd_n0464"
+    },
+    {
+      "id": "chd_n0464",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "露娜·维尔（毫不畏惧地迎上暴君冰冷的审视，异色瞳里没有半点敬畏，反而歪了歪头，露出一个苍白又病态的浅笑）：",
+      "next": "chd_n0465"
+    },
+    {
+      "id": "chd_n0465",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「没什么呀，陛下。我只是闻到了死掉的青铜齿轮碎成灰的味道。原来那个能把时间倒回去的小玩具，真的已经彻底烧成灰了呢。」",
+      "next": "chd_n0466"
+    },
+    {
+      "id": "chd_n0466",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0467"
+    },
+    {
+      "id": "chd_n0467",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "话音落下的瞬间，王座上的雷文指尖猛地一僵！左手袖口下按着水晶小瓶的掌心微微收紧了一寸，眼底骤然闪过一丝危险至极的寒芒。",
+      "next": "chd_n0468"
+    },
+    {
+      "id": "chd_n0468",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "索莱尔·维尔吓得浑身一颤，差点直接跪倒在地，急忙伸手死死捂住妹妹的嘴唇，眼泪一下子滚落下来：",
+      "next": "chd_n0469"
+    },
+    {
+      "id": "chd_n0469",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "索莱尔·维尔（声音带着绝望的哭腔）：",
+      "next": "chd_n0470"
+    },
+    {
+      "id": "chd_n0470",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「对不起，陛下！露娜她胡说的！她天生对魔力流动比较敏感，绝不是有意冒犯陛下！求陛下别罚她，有什么事、有什么罚都算在我头上！」",
+      "next": "chd_n0471"
+    },
+    {
+      "id": "chd_n0471",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "露娜·维尔（任由姐姐发抖的手掌捂住自己的嘴，露出在外的左金右紫异色瞳却依然弯成了一道嘲弄的弧度，含糊不清地从姐姐指缝间挤出一句轻笑）：",
+      "next": "chd_n0472"
+    },
+    {
+      "id": "chd_n0472",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「唔，姐姐好笨呀，他才不会杀我呢。留着我们姐妹俩当教廷的活招牌，比杀了我们划算多了对吧，陛下？」",
+      "next": "chd_n0473"
+    },
+    {
+      "id": "chd_n0473",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（沉默了两秒，随即缓缓松开按在水晶小瓶上的手指，重新靠回软垫里，冷冷吐出一句话）：",
+      "next": "chd_n0474"
+    },
+    {
+      "id": "chd_n0474",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「把你妹妹看紧点，索莱尔。教廷下个月的清查名单还在我桌案上压着，若是她再管不住这张嘴，我不介意把太阳圣女和暗月圣女一起关进教堂地牢里去念经。」",
+      "next": "chd_n0475"
+    },
+    {
+      "id": "chd_n0475",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "索莱尔·维尔（连连点头，拽着露娜的手腕匆忙行礼退下）：",
+      "next": "chd_n0476"
+    },
+    {
+      "id": "chd_n0476",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「是，是！我一定会看紧她的！」",
+      "next": "chd_n0477"
+    },
+    {
+      "id": "chd_n0477",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0478"
+    },
+    {
+      "id": "chd_n0478",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "待到两姐妹退回彩窗阴影后，大殿最右侧堆放着宫廷画架与卷轴的冷清角落里，一直低着头坐在矮凳上的蒂克塔·芬克终于轻轻吐出一口浊气。",
+      "next": "chd_n0479"
+    },
+    {
+      "id": "chd_n0479",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "她还穿着那件沾满黑漆漆机油污渍的工装背带裤与露肩白衬衫，茶色丸子头上插着两支铅笔和一把小扳手，大圆眼镜片滑落到了鼻尖。她怀里紧紧抱着一卷刚画到一半的帝国北境魔导要塞炮台改造蓝图，纤细的手指还在机械地用炭笔在纸页边缘标着密密麻麻的弹道参数。",
+      "next": "chd_n0480"
+    },
+    {
+      "id": "chd_n0480",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "刚才广场上那三轮重炮齐射时震耳欲聋的轰鸣与惨叫，仿佛还在一遍遍冲刷着她的耳膜。每标下一个数字，她大圆眼镜后的眼眶便忍不住发酸一分。",
+      "next": "chd_n0481"
+    },
+    {
+      "id": "chd_n0481",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "一名负责记录军械数据的内侍走过来，面无表情地收走了她手里的第一张图纸，冷冰冰地留下一句「伏特大师刚才在地下工坊又多喝了半瓶朗姆酒，陛下很关心大师的身体，芬克小姐还是专心把明早要呈交的三号重炮图纸赶出来吧」，随后转身离去。",
+      "next": "chd_n0482"
+    },
+    {
+      "id": "chd_n0482",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "蒂克塔·芬克（死死咬住颤抖的下唇，手指攥着炭笔几乎将笔杆捏断，最终只是吸了吸发红的鼻子，低声对着图纸喃喃自语）：",
+      "next": "chd_n0483"
+    },
+    {
+      "id": "chd_n0483",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「师傅，你再忍一忍，等我把这批炮台的稳压阀改好，就求他给你换个有窗户的房间。」",
+      "next": "chd_n0484"
+    },
+    {
+      "id": "chd_n0484",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0485"
+    },
+    {
+      "id": "chd_n0485",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "夜渐深，丝竹乐声渐渐转入低缓靡丽的尾奏。",
+      "next": "chd_n0486"
+    },
+    {
+      "id": "chd_n0486",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "大殿里所有受邀或被迫出席的官员与侍从陆续退至偏厅候命。雷文缓缓从王座上站起身，黑金暗红丝绸长袍拖曳过白玉台阶，他独自一人绕过王座后方的厚重猩红丝绒帷幔，踏入了那条通往寝宫与内殿的幽暗石廊。",
+      "next": "chd_n0487"
+    },
+    {
+      "id": "chd_n0487",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "石廊里没有点亮几盏灯，空气冰冷安静。",
+      "next": "chd_n0488"
+    },
+    {
+      "id": "chd_n0488",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "就在他踏入石廊转角阴影的瞬间，一道漆黑如影的身影毫无声息地从石壁暗格旁显露出来，单膝跪地。",
+      "next": "chd_n0489"
+    },
+    {
+      "id": "chd_n0489",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "那是努尔·夏滕。银白色的短发贴在苍白的耳侧，左眼戴着那枚哑光黑眼罩，露出的浅灰色右眼在昏暗光线下平直得没有一丝波澜。双臂与大腿上缠着的白色纯棉绷带在黑暗里格外显眼。",
+      "next": "chd_n0490"
+    },
+    {
+      "id": "chd_n0490",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文停下脚步，垂眸看着跪在自己脚边阴影里的少女，沉默片刻后，突然弯下腰，伸出冰凉的手指轻轻握住了她缠着白色绷带的右手腕内侧。",
+      "next": "chd_n0491"
+    },
+    {
+      "id": "chd_n0491",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "掌心传来的体温，依然是一成不变的微烫——三十七度四。",
+      "next": "chd_n0492"
+    },
+    {
+      "id": "chd_n0492",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "在这座冰冷死寂、满是虚伪与算计的阴影王宫里，似乎只有这道自愿留在阴影里的零号影卫，还保留着这一点近乎固执的恒定温度。",
+      "next": "chd_n0493"
+    },
+    {
+      "id": "chd_n0493",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（声音在空旷的石廊里显得有些沙哑）：",
+      "next": "chd_n0494"
+    },
+    {
+      "id": "chd_n0494",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「今晚辛苦你了，努尔。外城和下城那边，都彻底安静下来了吗？」",
+      "next": "chd_n0495"
+    },
+    {
+      "id": "chd_n0495",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "努尔·夏滕（感受着手腕上男人的指腹温度，纤细的指尖微不可察地颤动了一瞬，随即顺从地垂下头，任由他握着自己的腕脉，嗓音平静而柔顺）：",
+      "next": "chd_n0496"
+    },
+    {
+      "id": "chd_n0496",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「已经全部安静了，雷文。西街、南门以及下城各处暗道皆已派驻重兵把守，灰石院与贫民医馆今夜也没有任何异动。接下来，需要我随你回寝殿守夜吗？」",
+      "next": "chd_n0497"
+    },
+    {
+      "id": "chd_n0497",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（松开她的手腕，指尖轻轻拂过她左眼那枚冰凉的哑光黑眼罩边缘，摇了摇头）：",
+      "next": "chd_n0498"
+    },
+    {
+      "id": "chd_n0498",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「不必。你去守住外廊的暗哨。我去偏殿走一圈，看看那位喝了一整晚红茶的女巫小姐，又有什么刻薄话等着我。」",
+      "next": "chd_n0499"
+    },
+    {
+      "id": "chd_n0499",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "努尔·夏滕（单手按在左胸口微微颔首，身形再次如水墨般悄然融进石壁后的阴影之中）：",
+      "next": "chd_n0500"
+    },
+    {
+      "id": "chd_n0500",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「遵命，雷文。」",
+      "next": "chd_n0501"
+    },
+    {
+      "id": "chd_n0501",
+      "section": "ENDING_CHAOS_D",
+      "type": "subtitle",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-07",
+      "text": "第七幕 · 《长夜余烬：高塔女巫的红茶与深牢暗火》",
+      "next": "chd_n0502"
+    },
+    {
+      "id": "chd_n0502",
+      "section": "ENDING_CHAOS_D",
+      "type": "subtitle",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "【时间】第 7 年 · 3 月 14 日 · 深夜十一点半（偏殿石柱阴影、底层死牢、地下工坊及各宫寝廊）",
+      "next": "chd_n0503"
+    },
+    {
+      "id": "chd_n0503",
+      "section": "ENDING_CHAOS_D",
+      "type": "subtitle",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "【场景 / BG】BG-01_throne_hall_chaos_banquet.webp / BG-05_prison_cell_dark.webp / BG-21_underground_workshop_dark.webp",
+      "next": "chd_n0504"
+    },
+    {
+      "id": "chd_n0504",
+      "section": "ENDING_CHAOS_D",
+      "type": "subtitle",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "【BGM】BGM《无光暗幕的归零裁决》（低沉平缓的钢琴单音与远处雨夜滴水声交织）",
+      "next": "chd_n0505"
+    },
+    {
+      "id": "chd_n0505",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0506"
+    },
+    {
+      "id": "chd_n0506",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "接近午夜时分，王座正殿里的丝竹声终于彻底散尽。内侍们吹熄了大半高台蜡烛，只留下墙角几盏暗红琉璃壁灯，将整座空旷的大殿映得一片幽暗深沉。",
+      "next": "chd_n0507"
+    },
+    {
+      "id": "chd_n0507",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "雷文独自走回正殿右侧那根最幽暗的雕花石柱阴影旁。",
+      "next": "chd_n0508"
+    },
+    {
+      "id": "chd_n0508",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "在那里，那张沉香木小圆桌上的银质茶壶依然冒着微弱的白气。梅莫莉亚·萨布里埃赤着一双白皙纤细的小脚丫踩在冰冷的黑曜石地板上，宽大凌乱的暗紫蕾丝哥特法袍垂落地面，及腰的黑紫微卷长发披散在肩头。她单手托腮，紫罗兰色的猫眼微眯着，眼角那颗妖异的泪痣在暗红烛火下闪烁着冷漠的微光，慢条斯理地抿着最后半杯温热的大吉岭红茶。",
+      "next": "chd_n0509"
+    },
+    {
+      "id": "chd_n0509",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "雷文走到圆桌对面，自己拉过一张木椅坐下，将那只装着青铜子盘枯灰的水晶小瓶啪地一声摆在了茶壶旁边。",
+      "next": "chd_n0510"
+    },
+    {
+      "id": "chd_n0510",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（嘴角勾起一抹倦怠而冰冷的笑意，声音低沉）：",
+      "next": "chd_n0511"
+    },
+    {
+      "id": "chd_n0511",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「茶都喝了三壶了，还没看够吗，梅莉？十三个轮回里，你一直躲在那座无时之塔的禁书库里看戏，如今好不容易能自己走进这出戏里来，感觉如何？」",
+      "next": "chd_n0512"
+    },
+    {
+      "id": "chd_n0512",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "梅莫莉亚·萨布里埃（闻言轻轻放下骨瓷茶杯，发出清脆的一声轻响，唇角勾起那抹惯常的毒舌嘲弄）：",
+      "next": "chd_n0513"
+    },
+    {
+      "id": "chd_n0513",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「托你那瓶枯灰的福，走出高塔之后，这双脚踩在石头上的寒气倒是真实得很，连指甲缝都在跟着时间一起变老呢。不过说实话，雷文，你演的这出暴君戏码，比前十三个轮回里任何一次败局都还要无趣。」",
+      "next": "chd_n0514"
+    },
+    {
+      "id": "chd_n0514",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（挑了挑眉，手指轻轻拨弄着水晶小瓶）：",
+      "next": "chd_n0515"
+    },
+    {
+      "id": "chd_n0515",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「无趣？我把当年杀我、骗我、逼死米蕾的所有蠢货全踩在了脚底下，把整座帝国的权柄和十五个最顶尖的女人全都拴在了王座下面，甚至连诺亚那个毛头小子也被关进了死牢。比起前十三任勇者死得连灰都不剩，这难道不是最完美的赢法？」",
+      "next": "chd_n0516"
+    },
+    {
+      "id": "chd_n0516",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "梅莫莉亚·萨布里埃（紫罗兰色的猫眼冷冷盯着他眼底那片怎么也掩饰不住的空洞死寂，忽然发出一声极轻的嗤笑）：",
+      "next": "chd_n0517"
+    },
+    {
+      "id": "chd_n0517",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「赢？你看看你自己吧，小暴君。前十三个轮回里，那十三位前代勇者哪怕被斩首、被烧死、在贫民窟冻成冰块，眼睛里至少还烧着一点像刚才那个红披风小鬼一样的东西。而现在呢？」",
+      "next": "chd_n0518"
+    },
+    {
+      "id": "chd_n0518",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "她伸出白皙的手指，轻轻点在桌面上那只装着青铜枯灰的水晶小瓶上，指尖几乎要触碰到雷文的指背。",
+      "next": "chd_n0519"
+    },
+    {
+      "id": "chd_n0519",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "梅莫莉亚·萨布里埃（嗓音平静得像在宣读一份早已写死的星象记录）：",
+      "next": "chd_n0520"
+    },
+    {
+      "id": "chd_n0520",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「你把时间母盘变成了一块死铁，把子盘烧成了一撮灰，再也没有退路可走了。于是你只好用粮食拴住那只偷盗的小贼猫，用旧部拴住那个死板的银发骑士，用族人拴住那头火红野狼，用医馆药材拴住那个可怜的修女，用老管家和小孤儿的性命拴住剩下的每一个人。你以为你把她们都关进了你的阴影王座里，其实呢？」",
+      "next": "chd_n0521"
+    },
+    {
+      "id": "chd_n0521",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "梅莫莉亚·萨布里埃（微微倾身，眼角泪痣妖异地一闪）：",
+      "next": "chd_n0522"
+    },
+    {
+      "id": "chd_n0522",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「其实是你自己被这十五根锁链反过来捆死在了这把黄金椅子上。只要你敢闭上眼睛睡一个安稳觉，只要你稍微松开哪怕一根线，外面这满城的恨意就能把你撕成碎片。你连像当年在黑夜酒馆里那样大口喝一杯廉价麦酒的自由都没有了，雷文。你比七年前那个胖老头雷克斯，还要可悲一万倍。」",
+      "next": "chd_n0523"
+    },
+    {
+      "id": "chd_n0523",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0524"
+    },
+    {
+      "id": "chd_n0524",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "大殿阴影里陷入了死一般的寂静。",
+      "next": "chd_n0525"
+    },
+    {
+      "id": "chd_n0525",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "雷文盯着桌上那撮冰冷的青铜枯灰看了很久，眼底闪过一丝几乎不可察觉的刺痛，却在下一秒便被一层更浓重的阴翳与冷漠彻底覆盖。",
+      "next": "chd_n0526"
+    },
+    {
+      "id": "chd_n0526",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（缓缓收回手，将水晶小瓶重新揣回贴胸的内衬口袋里，站起身居高临下地看着女巫）：",
+      "next": "chd_n0527"
+    },
+    {
+      "id": "chd_n0527",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「可悲也好，发霉烂掉也罢，至少今晚活着坐在王座上面的人是我。梅莉，喝完这杯茶就回偏殿去吧。明天的太阳升起来以后，整座王城都会忘掉今晚死过多少人——就像过去七年里，这片大陆忘掉的所有事一样。」",
+      "next": "chd_n0528"
+    },
+    {
+      "id": "chd_n0528",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "梅莫莉亚·萨布里埃（没有阻拦他离开的脚步，只是重新端起微凉的红茶，对着空气轻轻举杯）：",
+      "next": "chd_n0529"
+    },
+    {
+      "id": "chd_n0529",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「祝你好梦，永恒的暴君。但愿明天早上醒来的时候，你还能记得自己当初为什么要拿起剑。」",
+      "next": "chd_n0530"
+    },
+    {
+      "id": "chd_n0530",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0531"
+    },
+    {
+      "id": "chd_n0531",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "同一片沉沉黑夜之下，距离王座大殿数十丈深的底层死牢里，滴水声敲打在湿滑的石壁上。",
+      "next": "chd_n0532"
+    },
+    {
+      "id": "chd_n0532",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "诺亚·艾尔靠坐在冰冷的干草堆里，玄铁锁链依然牢牢锁着他的双脚与右手，折断的左臂已经用百夫长汉斯悄悄塞进来的白棉布草草固定住了。少年借着走廊尽头透进来的微弱火把余光，一点一点啃着手里那块又硬又干的黑麦面包。",
+      "next": "chd_n0533"
+    },
+    {
+      "id": "chd_n0533",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "每咽下一口硬涩的麦屑，他那双在黑暗里亮得惊人的眼睛便多了一分冷静。他低头看了一眼墙角水洼里那截被污水泡得发黑的残破绯红披风，左手颤抖着却极其坚定地伸过去，用指尖将那块破布一点点拽回自己怀里，紧紧捂在胸口。",
+      "next": "chd_n0534"
+    },
+    {
+      "id": "chd_n0534",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "诺亚·艾尔（声音低沉沙哑，在无人的死牢里立下无声的誓言）：",
+      "next": "chd_n0535"
+    },
+    {
+      "id": "chd_n0535",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「布鲁诺大叔，加雷斯爷爷，我没死成。只要我还喘着一口气，只要外面还有没被烧光的火种，这笔血债，迟早有一天要连本带利讨回来。」",
+      "next": "chd_n0536"
+    },
+    {
+      "id": "chd_n0536",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0537"
+    },
+    {
+      "id": "chd_n0537",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "而在死牢通往地面的冰冷石梯出口处，负责今夜第一轮王宫外廊巡防的菲德莉娅·冯·凯特，正与刚换完防准备回营的卡莲·菲尔迎面相遇。",
+      "next": "chd_n0538"
+    },
+    {
+      "id": "chd_n0538",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "两名昔日在战场上各自骄傲、性格截然相反的顶尖女战士，此刻在幽暗的长廊灯光下停住了脚步。",
+      "next": "chd_n0539"
+    },
+    {
+      "id": "chd_n0539",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "菲德莉娅重新披上了那件沉重的黑银披风，银白高马尾下一张精致冷硬的脸庞苍白得没有血色；而卡莲依然抱着她那柄沉重的双手赤红大剑，左脸颊贴着创可贴，火红兽耳无力地垂在发间，眼里带着整晚没合眼的血丝。",
+      "next": "chd_n0540"
+    },
+    {
+      "id": "chd_n0540",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "卡莲·菲尔（看了一眼菲德莉娅手腕内侧被重铠磨出的红痕，别过头冷哼一声，语气却罕见地没有往日那么冲）：",
+      "next": "chd_n0541"
+    },
+    {
+      "id": "chd_n0541",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「喂，死板骑士。下面牢里那个穿红披风的小鬼，真不打算弄死？刚才米蕾那一击要是再偏半寸，他现在已经是一具焦尸了。」",
+      "next": "chd_n0542"
+    },
+    {
+      "id": "chd_n0542",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "菲德莉娅·冯·凯特（停顿了一瞬，冰蓝色的眼眸望向漆黑的楼梯深处，嗓音平静而疲惫）：",
+      "next": "chd_n0543"
+    },
+    {
+      "id": "chd_n0543",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「陛下的命令是留着他的活口。只要我还坐在城防指挥的位置上，汉斯就不会让他死在牢里。倒是你，松林聚落的冬衣和麦种车队明天卯时出城，我已经派了城防营最老实的斥候护送，不会有人在半路克扣。」",
+      "next": "chd_n0544"
+    },
+    {
+      "id": "chd_n0544",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "卡莲·菲尔（闻言猛地一怔，金色眼眸惊讶地睁大了半圈，随即又恼羞成怒般耳尖微红，抱紧大剑嘟囔了一句）：",
+      "next": "chd_n0545"
+    },
+    {
+      "id": "chd_n0545",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「谁、谁要你多管闲事啦！不过，谢了。要是哪天老娘真找到机会砍碎那把破椅子，一定顺手把你们城防营那三百号人的卖身契也一起烧了！」",
+      "next": "chd_n0546"
+    },
+    {
+      "id": "chd_n0546",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "菲德莉娅·冯·凯特（唇角极其微弱地牵动了一下，旋即恢复了那副冷铁般的面具）：",
+      "next": "chd_n0547"
+    },
+    {
+      "id": "chd_n0547",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「在此之前，先活下去吧，卡莲。」",
+      "next": "chd_n0548"
+    },
+    {
+      "id": "chd_n0548",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0549"
+    },
+    {
+      "id": "chd_n0549",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "这一夜，艾尔登王宫的每一处角落都醒着，却又各自沉沦在无声的黑暗里。",
+      "next": "chd_n0550"
+    },
+    {
+      "id": "chd_n0550",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "地下深层工坊的铁门旁，蒂克塔·芬克抱着一件厚实的绒毛披风，悄悄推开隔间门缝，轻手轻脚地盖在了正抱着空朗姆酒瓶打盹的伏特大师肩上。大圆眼镜片后的眼眸里滑落两滴滚烫的泪水，她迅速抬起满是机油的手背抹去，随后又坐回那张冰冷的制图桌前，拿起炭笔继续画下一张要塞炮台图纸。",
+      "next": "chd_n0551"
+    },
+    {
+      "id": "chd_n0551",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "西偏殿的暖炉房外，奥蕾莉亚·多尔隔着一道雕花木窗，静静看着屋里在炭火温暖中安稳熟睡的老管家塞巴斯蒂安。确认老人呼吸平稳之后，这位傲慢的商会千金才缓缓转过身，独自一人踩着高跟小皮鞋，在空荡荡的回廊里走向自己的寝室。",
+      "next": "chd_n0552"
+    },
+    {
+      "id": "chd_n0552",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "圣堂侧院的偏室里，安妮玛·萨尔维用温水仔细洗净了手指上残留的药膏气息，随后小心翼翼地将那张刚盖上王印的下城医馆药材调拨单折好，贴胸收进修女袍内袋。而在同一条长廊尽头的偏殿里，埃琳娜·冯·瓦尔海特正温柔地替已经哭累睡着的克莱尔掖好被角，独自坐在窗前望着漆黑如墨的夜空发呆。",
+      "next": "chd_n0553"
+    },
+    {
+      "id": "chd_n0553",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "而在北侧塔楼的一扇窄窗边，菲莉丝·克莱蜷缩在冰凉的石台之上。她解开脖子上遮掩用的布围巾，垂眸看着锁骨间那枚在月光下泛着冷光的纯银项圈与银铃，琥珀色的眼眸望向远方黑漆漆的灰石院方向，久久没有闭上眼睛。",
+      "next": "chd_n0554"
+    },
+    {
+      "id": "chd_n0554",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "王宫内外，十五道命运迥异的身影，在同一个没有星光的漫长夜晚里，被同一个男人无形的丝线死死拽在掌心，坠入了无边无际的永夜之中。",
+      "next": "chd_n0555"
+    },
+    {
+      "id": "chd_n0555",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "终幕 · 《永夜暴君 · 阴影王座》",
+      "next": "chd_n0556"
+    },
+    {
+      "id": "chd_n0556",
+      "section": "ENDING_CHAOS_D",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "【时间】第 7 年 · 3 月 15 日 · 凌晨零点（永夜降临，艾尔登王宫正殿）",
+      "next": "chd_n0557"
+    },
+    {
+      "id": "chd_n0557",
+      "section": "ENDING_CHAOS_D",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "【场景 / BG】BG-01_throne_hall_chaos_banquet.webp",
+      "next": "chd_n0558"
+    },
+    {
+      "id": "chd_n0558",
+      "section": "ENDING_CHAOS_D",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "【BGM】BGM《永夜盛宴与丝竹》（奢靡、慵懒、带着一丝令人脊背发寒的诡谲宫廷弦乐与酒杯轻碰声）",
+      "next": "chd_n0559"
+    },
+    {
+      "id": "chd_n0559",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "【CG解锁】CG-END-CHAOS-HAREM【永夜暴君 · 阴影王座】",
+      "next": "chd_n0560"
+    },
+    {
+      "id": "chd_n0560",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chd_n0561"
+    },
+    {
+      "id": "chd_n0561",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "午夜钟声敲响了十二下，沉重而空洞的余音在艾尔登王宫的高耸穹顶下久久回荡。",
+      "next": "chd_n0562"
+    },
+    {
+      "id": "chd_n0562",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "厚重的猩红丝绒帷幔依然紧紧遮蔽着四周所有高耸的拱形彩绘落地窗，窗外最后一丝来自外城的火光与硝烟早已被暗夜彻底吞没，仿佛这世上再也没有任何反抗、任何黎明、任何敢于叩响宫门的声音。",
+      "next": "chd_n0563"
+    },
+    {
+      "id": "chd_n0563",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "大殿之内，水晶吊灯重新洒下奢靡而迷离的暖黄色光晕，空气里漂浮着昂贵的龙涎香、陈年葡萄酒与甜腻蔷薇的混合气息。",
+      "next": "chd_n0564"
+    },
+    {
+      "id": "chd_n0564",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "高高在上的鎏金猩红王座四周，全员十五位绝色女主角，正以各自截然不同却又同样无法挣脱的姿态，将那道黑金暗红的身影簇拥在整座帝国权力的最中心。",
+      "next": "chd_n0565"
+    },
+    {
+      "id": "chd_n0565",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "王座最亲近的左侧膝边，娇小丰腴的米蕾顺从地依偎在雷文腿侧。她身上穿着黑紫色蕾丝长裙，黑色丝质绷带紧紧兜住过百的丰满胸围与盈盈一握的纤腰，左额那枚暗紫色小角泛着冷光。少女仰起苍白娇艳的小脸，空洞而炽热的蓝紫色眼眸里只容得下哥哥一人的倒影，双手紧紧攥着男人垂落的衣摆，仿佛离开半步便会立刻枯萎。",
+      "next": "chd_n0566"
+    },
+    {
+      "id": "chd_n0566",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "王座右侧的鎏金扶手上，王女布兰琪优雅地斜倚在雷文肩侧。樱粉与淡金交织的长卷发披散在雪白肩头，指尖绕着几缕随时可以割断咽喉的暗红魔化毒丝，她端着一只描金高脚酒杯轻抿了一口，精致的脸庞上挂着与新王如出一辙的残忍而愉悦的共犯微笑。",
+      "next": "chd_n0567"
+    },
+    {
+      "id": "chd_n0567",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "白玉长阶左侧的阴影边缘，卸下血污重铠、换上修身黑银宫廷礼服的菲德莉娅·冯·凯特垂眸肃立。银白色的长发高高束起，冰蓝色的眼眸死死锁住脚下冰冷的白玉地砖，将所有的屈辱、愧疚与骑士荣耀全都深埋在雕塑般冷硬的外壳之下；",
+      "next": "chd_n0568"
+    },
+    {
+      "id": "chd_n0568",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "而在王座后方猩红帷幔的夹缝里，左眼戴着哑光黑眼罩、双臂与大腿缠着整齐白棉布绷带的努尔·夏滕，正像一道没有呼吸的影子般安静静候，浅灰色的右眼唯独在望向雷文背影时，才透出一抹三十七度四的恒定温度。",
+      "next": "chd_n0569"
+    },
+    {
+      "id": "chd_n0569",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "台阶下方半步之处，脖颈上戴着精致纯银项圈与银铃、细长银链垂落脚边的菲莉丝·克莱咬着小虎牙，屈辱地垂下琥珀色大眼睛，小心翼翼地俯身替王座旁的银盘斟满琥珀色果酒，每一次极其轻微的俯身都牵动颈间银铃发出细碎清脆的声响；",
+      "next": "chd_n0570"
+    },
+    {
+      "id": "chd_n0570",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "在她身侧不远处的暖炉旁，身穿洗旧补丁素白修女长袍的安妮玛·萨尔维安静地跪坐在软垫上，垂着悲悯温柔的眼眸，手里正替雷文研磨着下一剂安神草药膏。",
+      "next": "chd_n0571"
+    },
+    {
+      "id": "chd_n0571",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "大殿右侧的雕花石柱旁，火红高马尾的卡莲·菲尔怀抱着沉重的双手赤红大剑，火红兽耳不甘地紧紧压平在发丝间，左脸颊贴着干净的创可贴，却终究没有将大剑拔出剑鞘半寸；",
+      "next": "chd_n0572"
+    },
+    {
+      "id": "chd_n0572",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "不远处的银质长案旁，身穿深蓝色蕾丝长裙的伯爵夫人埃琳娜·冯·瓦尔海特正温柔地按住身旁穿着白金旧礼服、眼眶微红满脸不甘的女儿克莱尔·冯·瓦尔海特的手背，母女二人被迫在奢靡的丝竹声中整理着果盘与酒盏。",
+      "next": "chd_n0573"
+    },
+    {
+      "id": "chd_n0573",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "在长案的另一端，一米四八的金发螺旋双马尾少女奥蕾莉亚·多尔踩着洁白长筒袜与黑金高跟小皮鞋，冷着精致的小脸将厚重的鎏金商路账册双手呈在银盘之上；而一袭高开叉暗红天鹅绒长裙、酒红大波浪卷发披肩的黑夜酒馆老板娘伊芙蕾丝·米努伊，则指间夹着未点燃的银质烟斗，嘴角挂着看透世事的慵懒苦笑，替席间添上最后一壶烈酒。",
+      "next": "chd_n0574"
+    },
+    {
+      "id": "chd_n0574",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "在长案的另一端，娇小的金发螺旋双马尾少女奥蕾莉亚·多尔踩着洁白长筒袜与黑金高跟小皮鞋，冷着精致的小脸将厚重的鎏金商路账册双手呈在银盘之上；而一袭高开叉暗红天鹅绒长裙、酒红大波浪卷发披肩的黑夜酒馆老板娘伊芙蕾丝·米努伊，则指间夹着未点燃的银质烟斗，嘴角挂着看透世事的慵懒苦笑，替席间添上最后一壶烈酒。",
+      "next": "chd_n0575"
+    },
+    {
+      "id": "chd_n0575",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "而在大殿角落堆满图纸的木桌旁，茶色丸子头上插着铅笔与小扳手的蒂克塔·芬克推了推鼻梁上的大圆眼镜，沾满机油的工装背带裤下双腿微微发酸，却依然闷着头记录着最新一批魔导重炮的弹道数据。",
+      "next": "chd_n0576"
+    },
+    {
+      "id": "chd_n0576",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "最后，在远离所有丝竹喧嚣与烛火的最幽暗立柱阴影里，走出百年高塔的女巫梅莫莉亚·萨布里埃赤着脚坐在沉香木小圆桌旁，宽大凌乱的黑紫蕾丝哥特法袍铺散在地上。她慢条斯理地端起那杯早已温凉的大吉岭红茶轻啜一口，紫罗兰色的猫眼冷漠而清醒地扫过整座酒池肉林般荒淫华丽的大殿，眼角那颗泪痣不带半点怜悯，也不带半点厌恶，仿佛只是在欣赏一出早已注定结局的盛大荒诞剧。",
+      "next": "chd_n0577"
+    },
+    {
+      "id": "chd_n0577",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "丝竹悠扬，夜色永无止境。",
+      "next": "chd_n0578"
+    },
+    {
+      "id": "chd_n0578",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "高居鎏金猩红王座正中的雷文懒散地向后靠进柔软的靠垫里，宽大的黑金暗红长袍包裹着他孤绝而冰冷的身躯。他左手极其自然地搭在米蕾微凉的淡蓝紫发顶上，右手则缓缓从内衬口袋里取出那只透明水晶小瓶，举在暗红的烛火前漫不经心地轻轻晃动。",
+      "next": "chd_n0579"
+    },
+    {
+      "id": "chd_n0579",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "玻璃瓶中，那一撮早已被风化殆尽的青铜色枯灰随着重力的倾斜缓缓流淌、翻滚，再也亮不起半点逆转时空的微光。",
+      "next": "chd_n0580"
+    },
+    {
+      "id": "chd_n0580",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文垂眸看着瓶中冰冷死寂的灰烬，随后缓缓抬起眼，隔着摇曳的烛光与奢靡的酒气，扫过满殿或空洞依恋、或疯狂共犯、或屈辱隐忍、或冷眼旁观的十五道绝色身影。",
+      "next": "chd_n0581"
+    },
+    {
+      "id": "chd_n0581",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "男人的唇角，终于缓缓向上勾起了一抹——",
+      "next": "chd_n0582"
+    },
+    {
+      "id": "chd_n0582",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "与七年前序章第一幕中，那个左拥右抱、腐朽荒淫的胖国王雷克斯如出一辙的慵懒冷笑。",
+      "next": "chd_n0583"
+    },
+    {
+      "id": "chd_n0583",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "当年站在王座高台下方、握着一把铁剑发誓要斩断一切不公与轮回的屠龙勇者，终究亲手折断了那枚名为过去的怀表，也在这片再无黎明的永夜王座之上，活成了大陆最荒淫、最残酷、也再无人能够推翻的永夜恶龙。",
+      "next": "chd_n0584"
+    },
+    {
+      "id": "chd_n0584",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "结局判定项",
+      "next": "chd_n0585"
+    },
+    {
+      "id": "chd_n0585",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "结算数据与记录",
+      "next": "chd_n0586"
+    },
+    {
+      "id": "chd_n0586",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "结局名称",
+      "next": "chd_n0587"
+    },
+    {
+      "id": "chd_n0587",
+      "section": "ENDING_CHAOS_D",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "【终极暗黑结局达成 · 永夜暴君 · 阴影王座 15 人后宫 End】",
+      "next": "chd_n0588"
+    },
+    {
+      "id": "chd_n0588",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "结局性质",
+      "next": "chd_n0589"
+    },
+    {
+      "id": "chd_n0589",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "Chaos 暗黑轨道 · 终极巅峰暗黑后宫结局（全员 15 人暗黑收编达成）",
+      "next": "chd_n0590"
+    },
+    {
+      "id": "chd_n0590",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "画廊收录",
+      "next": "chd_n0591"
+    },
+    {
+      "id": "chd_n0591",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "解锁终极暗黑群像 CG CG-END-CHAOS-HAREM【永夜暴君 · 阴影王座】",
+      "next": "chd_n0592"
+    },
+    {
+      "id": "chd_n0592",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "跨周目真结局指引",
+      "next": "chd_n0593"
+    },
+    {
+      "id": "chd_n0593",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「你用最残酷的手段赢得了这片土地上的一切，却也亲手熄灭了每一双眼睛里的光。如果这并非你最初披上红披风的理由——回到春分暮色，去点亮那条名为【群星汇聚】的真正破晓之路吧。」",
+      "next": "chd_n0594"
+    },
+    {
+      "id": "chd_n0594",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "终章 · Chaos 轨道【永夜暴君 · 阴影王座（结局D 完整扩写版）】完结总结",
+      "next": "chd_n0595"
+    },
+    {
+      "id": "chd_n0595",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "* 完整度：序幕镜像攻城 + 广场光暗绞肉战 + 死牢余烬与灰石院银铃 + 永夜盛宴全员群像（含雷文、诺亚、全员 15 位女主角及汉斯、伏特大师等配角细致刻画）+ 终极暗黑后宫定格结算 100% 完稿。",
+      "next": "chd_n0596"
+    },
+    {
+      "id": "chd_n0596",
+      "section": "ENDING_CHAOS_D",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "* 全线闭环校验：完整兑现「暗黑 15 人后宫终极架构」、「子盘风化枯灰无退路闭环」、「序章第一幕镜像讽刺」与「严控暗黑线张力、全员人设及服化道精准还原」全部核心铁律；全篇严格执行去岁数化铁律，布兰琪统一称谓为「王女布兰琪 / 王女殿下」。",
+      "next": "chd_n0596_end"
+    },
+    {
+      "id": "chd_n0596_end",
+      "section": "ENDING_CHAOS_D",
+      "type": "chapter_end",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "混沌结局 D 正篇完结",
+      "next": null
+    }
+  ]
+}

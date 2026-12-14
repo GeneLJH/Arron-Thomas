@@ -1,0 +1,281 @@
+{
+  "version": "2.0.0",
+  "standardTrackCount": 28,
+  "uploadedCount": 9,
+  "audioDefaults": {
+    "masterVolume": 0.8,
+    "bgmVolume": 0.75,
+    "fadeInMs": 900,
+    "fadeOutMs": 700,
+    "crossfadeMs": 1000,
+    "silentFallbackOnMissing": true
+  },
+  "tracks": {
+    "BGM-01": {
+      "title": "王座上的谎言",
+      "sourceWav": "01-王座上的谎言.wav",
+      "src": "/assets/audio/bgm/01_throne_of_lies.mp3",
+      "fallbackWav": "/assets/audio/bgm/01-王座上的谎言.wav",
+      "status": "uploaded",
+      "volume": 0.78,
+      "loop": true
+    },
+    "BGM-02": {
+      "title": "白昼王都的巡礼",
+      "sourceWav": "02-白昼王都的巡礼.wav",
+      "src": "/assets/audio/bgm/02_daylight_capital.mp3",
+      "fallbackWav": "/assets/audio/bgm/02-白昼王都的巡礼.wav",
+      "status": "uploaded",
+      "volume": 0.75,
+      "loop": true
+    },
+    "BGM-03": {
+      "title": "灰烬与铁锈的街道",
+      "sourceWav": "03-灰烬与铁锈的街道.wav",
+      "src": "/assets/audio/bgm/03_ash_and_rust_streets.mp3",
+      "fallbackWav": "/assets/audio/bgm/03-灰烬与铁锈的街道.wav",
+      "status": "uploaded",
+      "volume": 0.78,
+      "loop": true
+    },
+    "BGM-04": {
+      "title": "午夜微醺",
+      "sourceWav": "04.-午夜微醺.wav",
+      "src": "/assets/audio/bgm/04_midnight_tipsy.mp3",
+      "fallbackWav": "/assets/audio/bgm/04.-午夜微醺.wav",
+      "status": "uploaded",
+      "volume": 0.75,
+      "loop": true
+    },
+    "BGM-05": {
+      "title": "红披风下的暖阳",
+      "sourceWav": "05.-红披风下的暖阳.wav",
+      "src": "/assets/audio/bgm/05_warmth_under_crimson.mp3",
+      "fallbackWav": "/assets/audio/bgm/05.-红披风下的暖阳.wav",
+      "status": "uploaded",
+      "volume": 0.75,
+      "loop": true
+    },
+    "BGM-06": {
+      "title": "绯红讨伐曲",
+      "sourceWav": "06-绯红讨伐曲.wav",
+      "src": "/assets/audio/bgm/06_crimson_crusade.mp3",
+      "fallbackWav": "/assets/audio/bgm/06-绯红讨伐曲.wav",
+      "status": "uploaded",
+      "volume": 0.72,
+      "loop": true
+    },
+    "BGM-07": {
+      "title": "醒悟之刃",
+      "sourceWav": "07-醒悟之刃.wav",
+      "src": "/assets/audio/bgm/07_blade_of_awakening.mp3",
+      "fallbackWav": "/assets/audio/bgm/07-醒悟之刃.wav",
+      "status": "uploaded",
+      "volume": 0.74,
+      "loop": true
+    },
+    "BGM-08": {
+      "title": "高塔的铁壁",
+      "sourceWav": "08-高塔的铁壁.wav",
+      "src": "/assets/audio/bgm/08_iron_wall_of_tower.mp3",
+      "fallbackWav": "/assets/audio/bgm/08-高塔的铁壁.wav",
+      "status": "uploaded",
+      "volume": 0.74,
+      "loop": true
+    },
+    "BGM-09": {
+      "title": "斩断沙漏之刻",
+      "sourceWav": "09-斩断沙漏之刻.wav",
+      "src": "/assets/audio/bgm/09_sever_the_hourglass.mp3",
+      "fallbackWav": "/assets/audio/bgm/09-斩断沙漏之刻.wav",
+      "status": "uploaded",
+      "volume": 0.78,
+      "loop": true
+    },
+    "BGM-10": {
+      "title": "空壳的加冕",
+      "src": "/assets/audio/bgm/10_hollow_coronation.mp3",
+      "fallbackTrackId": "BGM-01",
+      "status": "pending",
+      "volume": 0.76,
+      "loop": true
+    },
+    "BGM-11": {
+      "title": "风吹过麦田",
+      "src": "/assets/audio/bgm/11_wind_over_wheatfield.mp3",
+      "fallbackTrackId": "BGM-05",
+      "status": "pending",
+      "volume": 0.75,
+      "loop": true
+    },
+    "BGM-12": {
+      "title": "未曾听见的哭声",
+      "src": "/assets/audio/bgm/12_unheard_tears.mp3",
+      "fallbackTrackId": "BGM-03",
+      "status": "pending",
+      "volume": 0.78,
+      "loop": true
+    },
+    "BGM-13": {
+      "title": "绯红刻痕 ～逆时之钟～",
+      "src": "/assets/audio/bgm/13_crimson_scar_title.mp3",
+      "fallbackTrackId": "BGM-01",
+      "status": "pending",
+      "volume": 0.78,
+      "loop": true
+    },
+    "BGM-14": {
+      "title": "群星汇聚的沙盘",
+      "src": "/assets/audio/bgm/14_gathering_stars_map.mp3",
+      "fallbackTrackId": "BGM-09",
+      "status": "pending",
+      "volume": 0.75,
+      "loop": true
+    },
+    "BGM-15": {
+      "title": "绯红破晓 ～致新世代～",
+      "src": "/assets/audio/bgm/15_crimson_dawn_credits.mp3",
+      "fallbackTrackId": "BGM-02",
+      "status": "pending",
+      "volume": 0.78,
+      "loop": true
+    },
+    "BGM-16": {
+      "title": "阴影里的旧纸与暗流",
+      "src": "/assets/audio/bgm/16_shadows_and_ledgers.mp3",
+      "fallbackTrackId": "BGM-03",
+      "status": "pending",
+      "volume": 0.75,
+      "loop": true
+    },
+    "BGM-17": {
+      "title": "失温的暗巷与急行",
+      "src": "/assets/audio/bgm/17_cold_alley_chase.mp3",
+      "fallbackTrackId": "BGM-07",
+      "status": "pending",
+      "volume": 0.75,
+      "loop": true
+    },
+    "BGM-18": {
+      "title": "红莲下的并肩",
+      "src": "/assets/audio/bgm/18_crimson_lotus_last_stand.mp3",
+      "fallbackTrackId": "BGM-07",
+      "status": "pending",
+      "volume": 0.76,
+      "loop": true
+    },
+    "BGM-19": {
+      "title": "冰冷的项圈与断弦",
+      "src": "/assets/audio/bgm/19_cold_collar_broken_strings.mp3",
+      "fallbackTrackId": "BGM-03",
+      "status": "pending",
+      "volume": 0.76,
+      "loop": true
+    },
+    "BGM-20": {
+      "title": "炉火与细雨",
+      "src": "/assets/audio/bgm/20_hearth_and_drizzle.mp3",
+      "fallbackTrackId": "BGM-05",
+      "status": "pending",
+      "volume": 0.75,
+      "loop": true
+    },
+    "BGM-21": {
+      "title": "集市风铃与轻快步履",
+      "src": "/assets/audio/bgm/21_market_chimes_date.mp3",
+      "fallbackTrackId": "BGM-02",
+      "status": "pending",
+      "volume": 0.75,
+      "loop": true
+    },
+    "BGM-22": {
+      "title": "齿轮与焦糖的午后",
+      "src": "/assets/audio/bgm/22_gears_and_caramel.mp3",
+      "fallbackTrackId": "BGM-05",
+      "status": "pending",
+      "volume": 0.75,
+      "loop": true
+    },
+    "BGM-23": {
+      "title": "静止沙漏与白蔷薇",
+      "src": "/assets/audio/bgm/23_still_hourglass_white_rose.mp3",
+      "fallbackTrackId": "BGM-04",
+      "status": "pending",
+      "volume": 0.75,
+      "loop": true
+    },
+    "BGM-24": {
+      "title": "白昼与弯月的祈祷",
+      "src": "/assets/audio/bgm/24_sun_and_crescent_prayer.mp3",
+      "fallbackTrackId": "BGM-05",
+      "status": "pending",
+      "volume": 0.76,
+      "loop": true
+    },
+    "BGM-25": {
+      "title": "苦艾与摇篮曲",
+      "src": "/assets/audio/bgm/25_mugwort_lullaby.mp3",
+      "fallbackTrackId": "BGM-05",
+      "status": "pending",
+      "volume": 0.74,
+      "loop": true
+    },
+    "BGM-26": {
+      "title": "破晓前的赤红誓约",
+      "src": "/assets/audio/bgm/26_crimson_vow_before_dawn.mp3",
+      "fallbackTrackId": "BGM-05",
+      "status": "pending",
+      "volume": 0.78,
+      "loop": true
+    },
+    "BGM-27": {
+      "title": "无冠清晨与永恒余温",
+      "src": "/assets/audio/bgm/27_uncrowned_morning.mp3",
+      "fallbackTrackId": "BGM-05",
+      "status": "pending",
+      "volume": 0.76,
+      "loop": true
+    },
+    "BGM-28": {
+      "title": "烛影与微烫呼吸",
+      "src": "/assets/audio/bgm/28_candlelight_warm_breath.mp3",
+      "fallbackTrackId": "BGM-04",
+      "status": "pending",
+      "volume": 0.74,
+      "loop": true
+    }
+  },
+  "aliases": {
+    "BGM-29": "BGM-26",
+    "BGM-30": "BGM-26",
+    "BGM-31": "BGM-26",
+    "BGM-32": "BGM-27",
+    "BGM-33": "BGM-20",
+    "BGM-34": "BGM-27",
+    "BGM-35": "BGM-27",
+    "BGM-36": "BGM-20",
+    "BGM-37": "BGM-20",
+    "BGM-38": "BGM-26",
+    "BGM-05_slum_skirmish": "BGM-06",
+    "BGM-06_crimson_blade": "BGM-06",
+    "BGM-08_boss_skar": "BGM-08",
+    "BGM_PEACEFUL_MORNING": "BGM-27",
+    "BGM_MARKET_WARM": "BGM-21",
+    "BGM_COMEDIC_DAILY": "BGM-22",
+    "BGM_SWEET_AFTERNOON": "BGM-05",
+    "BGM_HOME_WARM": "BGM-20",
+    "BGM_LATE_LAMP_HOME": "BGM-20",
+    "BGM_GENTLE_HEARTH_TALK": "BGM-20",
+    "BGM_ORCHID_SILK_INTIMATE": "BGM-28",
+    "BGM_DAWN_PROMISE_SOFT": "BGM-26",
+    "BGM-Daily-02": "BGM-05",
+    "BGM-TeaTime-01": "BGM-22",
+    "BGM-Romance-03": "BGM-26",
+    "BGM-Ending-04": "BGM-15"
+  },
+  "stopCommands": [
+    "STOP",
+    "NONE",
+    "SILENCE"
+  ]
+}

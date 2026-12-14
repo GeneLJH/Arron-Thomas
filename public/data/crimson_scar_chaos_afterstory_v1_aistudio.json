@@ -1,0 +1,5249 @@
+{
+  "schemaVersion": "2.0-aistudio-baroque-crimson",
+  "version": "1.0.0",
+  "chapterId": "ENDING_CHAOS_D_AFTERSTORY",
+  "title": "混沌结局 D 后日谈：【铁腕王座的漫长寒冬】",
+  "sourceFile": "chaos_afterstory_verified.txt",
+  "entryNode": "chda_n0001",
+  "nodes": [
+    {
+      "id": "chda_n0001",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "《绯红刻痕 ～逆时勇者与幼年魔王的弑王谭～》终章 · Chaos 轨道【永夜暴君 · 阴影王座 · 黑暗后宫后日谈】",
+      "next": "chda_n0002"
+    },
+    {
+      "id": "chda_n0002",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "后日谈元信息",
+      "next": "chda_n0003"
+    },
+    {
+      "id": "chda_n0003",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "* 承接路线：终章 Chaos 轨道 · 分支四【永夜暴君 · 阴影王座 15 人后宫 End】",
+      "next": "chda_n0004"
+    },
+    {
+      "id": "chda_n0004",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "* 时间锚点：第 7 年 · 9 月 23 日 · 秋分雨夜至次日黎明前（距离 3 月 14 日王城攻城战已过半年）",
+      "next": "chda_n0005"
+    },
+    {
+      "id": "chda_n0005",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "* 核心基调：永夜帝国建立半年后的日常剖面。暴君雷文在秋分细雨之夜巡行阴影王宫各翼，全员十五位女主角各自带着锁链、软肋、共犯契约或清醒旁观，在没有黎明的长夜里维持着脆弱而扭曲的平衡。",
+      "next": "chda_n0006"
+    },
+    {
+      "id": "chda_n0006",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "序幕 · 《秋分细雨与无声的王座》",
+      "next": "chda_n0007"
+    },
+    {
+      "id": "chda_n0007",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "subtitle",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "【时间】第 7 年 · 9 月 23 日 · 傍晚七点（秋分细雨，艾尔登王宫内殿书房）",
+      "next": "chda_n0008"
+    },
+    {
+      "id": "chda_n0008",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "subtitle",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "【场景 / BG】BG-01_throne_hall_chaos_banquet.webp（高耸的彩绘玻璃窗被厚重猩红帷幔遮住大半，细密秋雨拍打着冰冷的窗棂，炭盆里烧着昂贵的银丝炭，空气里浮着淡淡的苦艾香与陈酒味）",
+      "next": "chda_n0009"
+    },
+    {
+      "id": "chda_n0009",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "subtitle",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "【BGM】BGM《永夜盛宴与丝竹》（低沉缓和的大提琴独奏与窗外雨滴声交织）",
+      "next": "chda_n0010"
+    },
+    {
+      "id": "chda_n0010",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chda_n0011"
+    },
+    {
+      "id": "chda_n0011",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "距离三月十四日那场被彻底碾碎在王城广场上的起义，已经过去了整整半年。",
+      "next": "chda_n0012"
+    },
+    {
+      "id": "chda_n0012",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "外城黑石板早就被雨水冲刷得发亮，找不出半点干涸的血痕。倒塌的城门换上了更厚重的精钢包铁门板，下城贫民窟的巡逻换防一天比一天严密。对外界而言，艾尔登王国迎来了一段诡异而死寂的太平。没有大贵族敢再抗税，没有黑帮敢在街头火并，连边陲几个蠢蠢欲动的公国也在见到北境魔导炮台的威力之后，老老实实送来了秋税贡礼。",
+      "next": "chda_n0013"
+    },
+    {
+      "id": "chda_n0013",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "王宫正殿高台下方十步处，那尊庞大的青铜【时间母盘】依然沉在冰冷的石地中央。半年过去，法阵缝隙里积了薄灰，锈死的齿轮一动不动，彻底沦为一块沉默的废铁。",
+      "next": "chda_n0014"
+    },
+    {
+      "id": "chda_n0014",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "而在内殿书房宽大的黑檀木案几角落，摆着一只巴掌大小的透明水晶小瓶。瓶子里盛着那撮早已风化殆尽的青铜色枯灰。",
+      "next": "chda_n0015"
+    },
+    {
+      "id": "chda_n0015",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文坐在高背丝绒椅里。他身上穿着一件玄黑真丝中衣，外面松松披着暗红丝绒滚黑金线的宽大寝袍，领口微敞着，露出一截冷白的锁骨。袍角垂落到黑牛皮软底室内靴的靴筒边，左手正搭在案边批完的最后一份北境军报上。",
+      "next": "chda_n0016"
+    },
+    {
+      "id": "chda_n0016",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "窗外淅淅沥沥的秋分冷雨敲打着玻璃。雷文眼底浮着半年来从未散去的倦怠与阴翳，指尖在冰凉的水晶瓶壁上轻轻敲了两下。",
+      "next": "chda_n0017"
+    },
+    {
+      "id": "chda_n0017",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "今夜是秋分。七年前那个春分开始的时间闭环早已死透，可这座庞大得令人发寒的王宫，却依然要靠他一根线一根线地拽在手里，才能在长夜里维持运转。",
+      "next": "chda_n0018"
+    },
+    {
+      "id": "chda_n0018",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "subtitle",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "第一幕 · 《寝殿与蔷薇温室：魔血幼主与毒丝共犯》",
+      "next": "chda_n0019"
+    },
+    {
+      "id": "chda_n0019",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "subtitle",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "【时间】第 7 年 · 9 月 23 日 · 晚上七点半（内殿寝宫与王宫偏侧蔷薇回廊）",
+      "next": "chda_n0020"
+    },
+    {
+      "id": "chda_n0020",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "subtitle",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "【场景 / BG】BG-02_dark_bedroom_velvet.webp（铺满暗紫与猩红地毯的宽大寝殿，壁炉火光跃动，桌上摆着冰镇红酒与未动过的蜜渍无花果）",
+      "next": "chda_n0021"
+    },
+    {
+      "id": "chda_n0021",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "subtitle",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "【BGM】BGM《空壳与蜜糖 · 终曲》（甜腻而带着一丝寒意的缓慢钢琴与弦乐）",
+      "next": "chda_n0022"
+    },
+    {
+      "id": "chda_n0022",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chda_n0023"
+    },
+    {
+      "id": "chda_n0023",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "书房与寝殿相连的雕花木门被人从外面轻轻推开。没有敲门声，只有赤足踩在厚重绒毯上的细微声响。",
+      "next": "chda_n0024"
+    },
+    {
+      "id": "chda_n0024",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "米蕾独自走了进来。",
+      "next": "chda_n0025"
+    },
+    {
+      "id": "chda_n0025",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "半年过去，她的身量依然停在娇小纤巧的模样，没有再长高哪怕一分。她身上穿着一袭烟紫薄纱与黑紫蕾丝拼接的吊带长睡裙，细如丝线的肩带松垮地挂在白皙肩头，裙摆剪成不规则的锯齿蕾丝边，走一步便贴着膝弯轻轻晃荡。",
+      "next": "chda_n0026"
+    },
+    {
+      "id": "chda_n0026",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "睡裙薄纱底下，胸前缠着三圈哑光黑丝绸束胸绷带，将魔血催熟出的过百胸围死死托住，勒出一道惊心动魄的弧度，细腰却盈盈一握。",
+      "next": "chda_n0027"
+    },
+    {
+      "id": "chda_n0027",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "柔顺的淡蓝紫色长发垂至腰际，左额那枚暗紫色小角泛着微弱冷光，颈间挂着一条细银链，光洁赤足的脚踝上还系着一圈极细的暗紫丝带。",
+      "next": "chda_n0028"
+    },
+    {
+      "id": "chda_n0028",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "她手里端着一只白瓷托盘，盘里放着一碗温热的蜜汁烤梨，脚步极轻地走到书桌旁。",
+      "next": "chda_n0029"
+    },
+    {
+      "id": "chda_n0029",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "米蕾（将托盘小心搁在军报旁，随后绕到椅侧，自然地蜷起双腿跪坐到雷文膝边，把微凉的脸颊贴上男人手背）：",
+      "next": "chda_n0030"
+    },
+    {
+      "id": "chda_n0030",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「哥哥，外面的雨下得好大呀。」",
+      "next": "chda_n0031"
+    },
+    {
+      "id": "chda_n0031",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（放下羽毛笔，左手顺势搭上她柔顺的淡蓝紫长发，指腹慢慢梳过发尾）：",
+      "next": "chda_n0032"
+    },
+    {
+      "id": "chda_n0032",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「怎么又光着脚跑出来了？地砖凉。」",
+      "next": "chda_n0033"
+    },
+    {
+      "id": "chda_n0033",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "米蕾（顺势往他掌心里蹭了蹭，烟紫薄纱肩带随着动作滑下半寸，声音甜软又黏糊）：",
+      "next": "chda_n0034"
+    },
+    {
+      "id": "chda_n0034",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「地毯不凉嘛。哥哥都批了一整天的折子了，身上全是纸墨味啦。」",
+      "next": "chda_n0035"
+    },
+    {
+      "id": "chda_n0035",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "雷文：",
+      "next": "chda_n0036"
+    },
+    {
+      "id": "chda_n0036",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「今夜秋分，折子多。」",
+      "next": "chda_n0037"
+    },
+    {
+      "id": "chda_n0037",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "米蕾（双手攥住雷文暗红丝绒寝袍的衣襟，微微仰起苍白娇艳的小脸，呼吸滚烫地打在他颈侧）：",
+      "next": "chda_n0038"
+    },
+    {
+      "id": "chda_n0038",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「唔，那今晚不要再去别的宫殿巡查了，好不好嘛？」",
+      "next": "chda_n0039"
+    },
+    {
+      "id": "chda_n0039",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（垂眸看着她，拇指极轻地摩挲过她微颤的下唇）：",
+      "next": "chda_n0040"
+    },
+    {
+      "id": "chda_n0040",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「不行哦。各翼的账册、药单和巡防记录都要过一遍。」",
+      "next": "chda_n0041"
+    },
+    {
+      "id": "chda_n0041",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "米蕾（眼底的光瞬间暗了一寸，唇角委屈地往下撇，抓着袍襟的手指收得更紧）：",
+      "next": "chda_n0042"
+    },
+    {
+      "id": "chda_n0042",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「又是那些吵闹的女人呀。那个笑眯眯的坏王女，还有整天板着脸的银发女人，哥哥有米蕾一个就够了嘛，干嘛还要留着她们占地方呢？」",
+      "next": "chda_n0043"
+    },
+    {
+      "id": "chda_n0043",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "雷文：",
+      "next": "chda_n0044"
+    },
+    {
+      "id": "chda_n0044",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「米蕾，先吃半碗烤梨。」",
+      "next": "chda_n0045"
+    },
+    {
+      "id": "chda_n0045",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "米蕾（把脸埋进他膝侧，闷声撒娇，胸前的黑丝绷带随着急促的呼吸微微起伏）：",
+      "next": "chda_n0046"
+    },
+    {
+      "id": "chda_n0046",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「不要嘛！只要哥哥点一下头，米蕾现在就能把她们全清干净呀。」",
+      "next": "chda_n0047"
+    },
+    {
+      "id": "chda_n0047",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「哎呀呀，这话可真让人伤心呢，米蕾妹妹。」",
+      "next": "chda_n0048"
+    },
+    {
+      "id": "chda_n0048",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "一阵银铃般清脆愉悦的轻笑声，毫无征兆地从半掩的廊门外飘了进来。",
+      "next": "chda_n0049"
+    },
+    {
+      "id": "chda_n0049",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "王女布兰琪斜倚在门框边。她身上穿着一袭雪白重磅缎面与透肤蕾丝拼接的宫廷长裙，袖口是层叠垂落的宽大荷叶边，腰间束着一道暗红丝绒窄腰封，两条长长的暗红丝带顺着裙摆垂落至脚踝。",
+      "next": "chda_n0050"
+    },
+    {
+      "id": "chda_n0050",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "樱粉与淡金交织的长卷发披散在白皙肩头，发间别着一枚红宝石蔷薇发夹。她脚踩十公分酒红漆皮细高跟，缓步走进书房时，鞋跟叩在木地板上发出不紧不慢的脆响，裙摆随着步幅微微荡开。",
+      "next": "chda_n0051"
+    },
+    {
+      "id": "chda_n0051",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "她左手端着一只盛满深红酒液的高脚琉璃杯，右手细白指尖之间，正漫不经心地缠绕着几缕泛着幽光的暗红魔化毒丝。",
+      "next": "chda_n0052"
+    },
+    {
+      "id": "chda_n0052",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "米蕾（像护食的幼兽般猛地抬头瞪向她，喉间发出一声低哑的鼻音）：",
+      "next": "chda_n0053"
+    },
+    {
+      "id": "chda_n0053",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「哼！你来干嘛呀！」",
+      "next": "chda_n0054"
+    },
+    {
+      "id": "chda_n0054",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "王女布兰琪（视线居高临下地掠过紧贴在雷文腿边的米蕾，脸上挂着甜美又残忍的笑意）：",
+      "next": "chda_n0055"
+    },
+    {
+      "id": "chda_n0055",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「我要是被米蕾妹妹清干净了，这王宫里三百多个内廷侍从的换班表，谁来替雷文打理呀？」",
+      "next": "chda_n0056"
+    },
+    {
+      "id": "chda_n0056",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "米蕾（不服气地挺起胸脯，黑丝绷带被撑得紧绷）：",
+      "next": "chda_n0057"
+    },
+    {
+      "id": "chda_n0057",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「哥哥根本不需要那些废纸！」",
+      "next": "chda_n0058"
+    },
+    {
+      "id": "chda_n0058",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "王女布兰琪（轻笑一声，款步走到书桌另一侧，俯下身将那杯带着微苦蔷薇香气的葡萄酒放到雷文手边）：",
+      "next": "chda_n0059"
+    },
+    {
+      "id": "chda_n0059",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「还有东城那些老贵族暗地里传的小纸条，以及今晚送到各宫的赏赐和敲打呢。怎么，妹妹打算把整座王城烧成白地吗？」",
+      "next": "chda_n0060"
+    },
+    {
+      "id": "chda_n0060",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "米蕾（气得鼓起脸颊，抓着雷文衣摆的手指用力到指节发白）：",
+      "next": "chda_n0061"
+    },
+    {
+      "id": "chda_n0061",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「我才不要听你身上的臭蔷薇味呢！」",
+      "next": "chda_n0062"
+    },
+    {
+      "id": "chda_n0062",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "王女布兰琪（毫不在意地顺势半靠在桌沿，暗红丝带顺着雪白缎面滑落腿侧，微凉的指尖轻轻滑过雷文微敞的玄黑领口，在锁骨边缘停顿了一拍）：",
+      "next": "chda_n0063"
+    },
+    {
+      "id": "chda_n0063",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「好啦，别跟妹妹斗嘴了。雷文，这是今晚各宫的密报清单哦。」",
+      "next": "chda_n0064"
+    },
+    {
+      "id": "chda_n0064",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（端起酒杯抿了一口，苦杏仁与玫瑰的余韵在舌尖散开）：",
+      "next": "chda_n0065"
+    },
+    {
+      "id": "chda_n0065",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「东城那边有动静？」",
+      "next": "chda_n0066"
+    },
+    {
+      "id": "chda_n0066",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "王女布兰琪（指尖绕起一缕暗红毒丝，笑眯眯地压低声音）：",
+      "next": "chda_n0067"
+    },
+    {
+      "id": "chda_n0067",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「东城伯爵那几个老家伙前天晚上又偷偷递了拜帖呢，想打听瓦尔海特家那对母女的近况。」",
+      "next": "chda_n0068"
+    },
+    {
+      "id": "chda_n0068",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "雷文：",
+      "next": "chda_n0069"
+    },
+    {
+      "id": "chda_n0069",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「处理掉了？」",
+      "next": "chda_n0070"
+    },
+    {
+      "id": "chda_n0070",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "王女布兰琪（歪了歪头，红宝石发夹在烛光下闪过一丝冷芒）：",
+      "next": "chda_n0071"
+    },
+    {
+      "id": "chda_n0071",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「嗯哼，我已经让暗卫顺手把送信的马夫料理干净啦，连半滴血都没溅在门外哦。」",
+      "next": "chda_n0072"
+    },
+    {
+      "id": "chda_n0072",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（抬头看向这位与自己沾满同一摊鲜血的共犯王女）：",
+      "next": "chda_n0073"
+    },
+    {
+      "id": "chda_n0073",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「王女殿下最近在蔷薇温室待的时间比以前长了。又在调什么新毒？」",
+      "next": "chda_n0074"
+    },
+    {
+      "id": "chda_n0074",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "王女布兰琪（眼眸弯起一抹愉悦而偏执的弧度，刻意当着米蕾的面俯低身子，暗红腰封勒出极细的腰线，在雷文耳畔用气音低语）：",
+      "next": "chda_n0075"
+    },
+    {
+      "id": "chda_n0075",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「不是毒药呀，是替我自己调的稳血药剂呢。」",
+      "next": "chda_n0076"
+    },
+    {
+      "id": "chda_n0076",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "雷文：",
+      "next": "chda_n0077"
+    },
+    {
+      "id": "chda_n0077",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「哦？」",
+      "next": "chda_n0078"
+    },
+    {
+      "id": "chda_n0078",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "王女布兰琪（微凉的唇瓣极快地在雷文耳廓边轻轻一触，吐息甜腻又危险）：",
+      "next": "chda_n0079"
+    },
+    {
+      "id": "chda_n0079",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「某人最近忙着巡视各翼，连来我寝殿的次数都少啦。要是不把身子调得听话些，下回再把你按在温室花架上的时候，我怕自己控制不住力道，真把毒丝勒进你的皮肤里呢。」",
+      "next": "chda_n0080"
+    },
+    {
+      "id": "chda_n0080",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chda_n0081"
+    },
+    {
+      "id": "chda_n0081",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "一旁的米蕾气得眼眶泛红，立刻伸出双臂死死抱住雷文的腰身，把整张小脸埋进他胸口不肯抬头。黑紫蕾丝裙摆散开在地毯上，脚踝那圈暗紫丝带因为用力而紧绷起来。",
+      "next": "chda_n0082"
+    },
+    {
+      "id": "chda_n0082",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "米蕾（声音闷闷的，带着浓浓的鼻音）：",
+      "next": "chda_n0083"
+    },
+    {
+      "id": "chda_n0083",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「哥哥！别听她胡说八道嘛！她就是个坏女人呀！」",
+      "next": "chda_n0084"
+    },
+    {
+      "id": "chda_n0084",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（左手安抚地拍了拍怀里米蕾的后背，右手接过王女布兰琪递来的密报卷轴收进袖中，站起身来）：",
+      "next": "chda_n0085"
+    },
+    {
+      "id": "chda_n0085",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「米蕾，回床榻上盖好被子等我。布兰琪，天亮前把东城那份清洗名单抄好放到我案头。」",
+      "next": "chda_n0086"
+    },
+    {
+      "id": "chda_n0086",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "王女布兰琪（优雅地拎起雪白缎面裙摆屈膝一礼，十公分酒红高跟在地板上轻轻一点）：",
+      "next": "chda_n0087"
+    },
+    {
+      "id": "chda_n0087",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「遵命，我的共犯陛下。可别在那些哭哭啼啼的小金丝雀屋里耽搁太久，忘了回温室陪我喝完这瓶秋分新酿哦。」",
+      "next": "chda_n0088"
+    },
+    {
+      "id": "chda_n0088",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "米蕾（恋恋不舍地松开手，赤足踩在绒毯上小步跟到门边，仰起小脸小声叮嘱）：",
+      "next": "chda_n0089"
+    },
+    {
+      "id": "chda_n0089",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「哥哥，一定要早点回来呀。米蕾不睡，就在门口等哥哥。」",
+      "next": "chda_n0090"
+    },
+    {
+      "id": "chda_n0090",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "雷文停在门边，俯身扣住米蕾微凉的后颈，带着淡淡酒气与铁锈味的吻毫无征兆地压了下来。米蕾浑身一颤，非但没有躲，反而像溺水的人抓住唯一的浮木般死死勾住他的脖颈，细瘦的双臂收得几乎发抖。",
+      "next": "chda_n0091"
+    },
+    {
+      "id": "chda_n0091",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "米蕾（在短暂的换气间隙里急促喘息，眼尾泛起潮湿的红，声音又甜又发颤）：",
+      "next": "chda_n0092"
+    },
+    {
+      "id": "chda_n0092",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「唔……哥哥的唇好烫……不要只亲一下就走嘛……留个印子在米蕾身上，让她们都知道米蕾才是哥哥一个人的……」",
+      "next": "chda_n0093"
+    },
+    {
+      "id": "chda_n0093",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "雷文指腹顺着她锁骨滑进微松的烟紫薄纱领口，隔着紧绷的黑丝绷带微微收力，将她按在门扉与自己胸膛之间。就在这时，一缕微凉的暗红丝线悄无声息地缠上他的手腕——王女布兰琪并未退开，反而含笑贴上雷文的后背，涂着暗红蔻丹的指尖探入他玄黑寝袍的领口，慢条斯理地顺着颈侧滑向心口，温热的唇几乎贴着他耳廓低语。",
+      "next": "chda_n0094"
+    },
+    {
+      "id": "chda_n0094",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "王女布兰琪（嗓音甜腻又带着毫不掩饰的独占与挑衅）：",
+      "next": "chda_n0095"
+    },
+    {
+      "id": "chda_n0095",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「呵呵，才刚入夜就把小米蕾哄得站不稳了呢。雷文，别厚此薄彼呀……明晚轮到温室的时候，可要把今晚欠我的份，一并按在花架上还清哦。」",
+      "next": "chda_n0096"
+    },
+    {
+      "id": "chda_n0096",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chda_n0097"
+    },
+    {
+      "id": "chda_n0097",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "厚重的木门在身后合拢，将寝殿里甜腻而扭曲的争宠气息关在门内。雷文披上一件挡雨的黑金暗红厚呢披风，踏入了秋雨微寒的王宫东翼长廊。",
+      "next": "chda_n0098"
+    },
+    {
+      "id": "chda_n0098",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "subtitle",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "第二幕 · 《东翼议事厅与地下工坊：黄金天平与星火齿轮》",
+      "next": "chda_n0099"
+    },
+    {
+      "id": "chda_n0099",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "subtitle",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "【时间】第 7 年 · 9 月 23 日 · 晚上八点十五分（东翼内帑账房及王室地下深层工坊）",
+      "next": "chda_n0100"
+    },
+    {
+      "id": "chda_n0100",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "subtitle",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "【场景 / BG】BG-15_chamber_ledger_night.webp / BG-21_underground_workshop_dark.webp（堆满鎏金账册与算盘的东翼账房；以及地底深处蒸汽与机油味弥漫的王室魔导工坊）",
+      "next": "chda_n0101"
+    },
+    {
+      "id": "chda_n0101",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "subtitle",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "【BGM】BGM《永夜盛宴与丝竹》（轻缓的拨弦与算珠碰撞声；转场后切换为低沉的齿轮转动与蒸汽泄压声）",
+      "next": "chda_n0102"
+    },
+    {
+      "id": "chda_n0102",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chda_n0103"
+    },
+    {
+      "id": "chda_n0103",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "东翼内帑账房的雕花木门虚掩着，门缝里透出明亮的烛光，伴随着一阵急促清脆的算珠拨动声。",
+      "next": "chda_n0104"
+    },
+    {
+      "id": "chda_n0104",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "雷文推门走进去时，长桌后方那道娇小的身影连头都没抬。",
+      "next": "chda_n0105"
+    },
+    {
+      "id": "chda_n0105",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "奥蕾莉亚·多尔正坐在垫了厚天鹅绒坐垫的高背木椅上。娇小玲珑的身量套在一袭繁复精致的黑金提花高腰蓬蓬小洋装里，内搭的象牙白真丝泡泡袖衬衫领口镶着一圈金线细花边，硬挺的衬裙将黑色裙摆撑出骄傲的弧度。",
+      "next": "chda_n0106"
+    },
+    {
+      "id": "chda_n0106",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "她的双腿并拢悬在半空，洁白微透的丝质长筒袜一路裹到大腿中段，袜口一圈细蕾丝悄悄勒进白皙软肉里；脚尖踩着一双八公分亮面黑金方扣玛丽珍高跟皮鞋，正时不时烦躁地轻点着椅腿横档。",
+      "next": "chda_n0107"
+    },
+    {
+      "id": "chda_n0107",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "那头标志性的金色螺旋双马尾梳得一丝不苟，左手腕挂着一串细金链手钏，手边放着那把早已合拢多日的金币折扇，右手纤细指尖正飞快地在黑曜石算盘上翻飞。",
+      "next": "chda_n0108"
+    },
+    {
+      "id": "chda_n0108",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "直到雷文停在桌前，顺手从她手边抽走最新一本刚合上的红皮税册，她才猛地抬起头。",
+      "next": "chda_n0109"
+    },
+    {
+      "id": "chda_n0109",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "那双傲慢明艳的红宝石猫眼警觉地一眯，看清来人后立刻冷下小脸，下巴习惯性地微微抬起。",
+      "next": "chda_n0110"
+    },
+    {
+      "id": "chda_n0110",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "奥蕾莉亚·多尔（把羽毛笔重重搁在青铜笔架上，手腕金链叮当作响）：",
+      "next": "chda_n0111"
+    },
+    {
+      "id": "chda_n0111",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「大晚上不待在寝殿里听小宠物撒娇，跑到账房来干嘛呀？」",
+      "next": "chda_n0112"
+    },
+    {
+      "id": "chda_n0112",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（随意翻了两页账册，指腹划过工整得近乎苛刻的数字）：",
+      "next": "chda_n0113"
+    },
+    {
+      "id": "chda_n0113",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「查查秋税。」",
+      "next": "chda_n0114"
+    },
+    {
+      "id": "chda_n0114",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "奥蕾莉亚·多尔（抱着双臂冷哼一声，黑金小洋装的泡泡袖随着动作微微一鼓）：",
+      "next": "chda_n0115"
+    },
+    {
+      "id": "chda_n0115",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「要是想挑刺说多尔商会这个季度的秋税交晚了，我劝你先睁大眼睛看清楚第三页！五十五万枚赤金前天就全数点清入库了，连半个铜子都没少你的好吗！」",
+      "next": "chda_n0116"
+    },
+    {
+      "id": "chda_n0116",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（饶有兴致地弯下腰，双手撑在长桌边缘凑近她）：",
+      "next": "chda_n0117"
+    },
+    {
+      "id": "chda_n0117",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「钱确实没少。不过我听说，北境商道前阵子有一批运往边城的冬盐，被多尔小姐顺手低价赊给了下城几个快倒闭的干货铺子？」",
+      "next": "chda_n0118"
+    },
+    {
+      "id": "chda_n0118",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chda_n0119"
+    },
+    {
+      "id": "chda_n0119",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "奥蕾莉亚的睫毛猛地一颤，白皙丝袜裹着的小腿在桌下倏地并紧，八公分鞋跟轻轻磕了一下椅腿。她脸上却硬是没露怯，反而扬起下巴顶了回去。",
+      "next": "chda_n0120"
+    },
+    {
+      "id": "chda_n0120",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "奥蕾莉亚·多尔：",
+      "next": "chda_n0121"
+    },
+    {
+      "id": "chda_n0121",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「那叫盘活死账啦！外行暴君懂什么叫商路周转呀？」",
+      "next": "chda_n0122"
+    },
+    {
+      "id": "chda_n0122",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "雷文：",
+      "next": "chda_n0123"
+    },
+    {
+      "id": "chda_n0123",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「哦？」",
+      "next": "chda_n0124"
+    },
+    {
+      "id": "chda_n0124",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "奥蕾莉亚·多尔（语速加快，像是在替自己辩解一般）：",
+      "next": "chda_n0125"
+    },
+    {
+      "id": "chda_n0125",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「下城要是连腌过冬菜的粗盐都买不起，饿死一半劳力，下个季度谁替你去铁矿和码头发货呀？本小姐不过是在保住多尔商会明年的收成罢了，哼！」",
+      "next": "chda_n0126"
+    },
+    {
+      "id": "chda_n0126",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（看着她强撑傲慢、耳尖却已经气得发红的模样，忽然伸出右手，不轻不重地揉了揉她一侧梳理得极其完美的金色螺旋双马尾）：",
+      "next": "chda_n0127"
+    },
+    {
+      "id": "chda_n0127",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「嘴还是这么硬啊，莉亚。明明就是怕下城熬不过冬天，偏要拿账面周转当借口。」",
+      "next": "chda_n0128"
+    },
+    {
+      "id": "chda_n0128",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "奥蕾莉亚·多尔（被突然摸了脑袋，整个人瞬间炸了毛，一把拍开雷文的手腕，小脸涨得通红）：",
+      "next": "chda_n0129"
+    },
+    {
+      "id": "chda_n0129",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「呜哇！谁允许你随便碰本小姐头发的啊！再乱摸信不信我拿这只黑曜石算盘砸你脸上啊笨蛋！我才没有闲工夫可怜那群穷鬼，本小姐只关心——」",
+      "next": "chda_n0130"
+    },
+    {
+      "id": "chda_n0130",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chda_n0131"
+    },
+    {
+      "id": "chda_n0131",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "她的话说到一半，声音忽然卡了一下。红宝石般的猫眼闪过一丝极难察觉的动摇，目光不由自主地瞥向窗外西偏殿的方向。",
+      "next": "chda_n0132"
+    },
+    {
+      "id": "chda_n0132",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "雷文收回手，从袖中取出一张盖着赤金私印的条子，轻轻压在她的金币折扇上。",
+      "next": "chda_n0133"
+    },
+    {
+      "id": "chda_n0133",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（声音平静，不带半点情绪起伏）：",
+      "next": "chda_n0134"
+    },
+    {
+      "id": "chda_n0134",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「西偏殿的暖炭份额批到明年开春了。安妮玛前天替老管家塞巴斯蒂安看过了腿疾，说入冬前再配两副温补膏药就能安稳过冬。」",
+      "next": "chda_n0135"
+    },
+    {
+      "id": "chda_n0135",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "奥蕾莉亚·多尔（呼吸微微一滞，低头盯着折扇上那张赤金印条）：",
+      "next": "chda_n0136"
+    },
+    {
+      "id": "chda_n0136",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「那、那批粗盐呢？」",
+      "next": "chda_n0137"
+    },
+    {
+      "id": "chda_n0137",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "雷文：",
+      "next": "chda_n0138"
+    },
+    {
+      "id": "chda_n0138",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「这回我当没看见。」",
+      "next": "chda_n0139"
+    },
+    {
+      "id": "chda_n0139",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chda_n0140"
+    },
+    {
+      "id": "chda_n0140",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "账房里安静了两秒。",
+      "next": "chda_n0141"
+    },
+    {
+      "id": "chda_n0141",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "奥蕾莉亚嘴唇微微动了动，原本攒了一肚子的刻薄话竟一句也骂不出来。她飞快地伸手把纸条收进黑金洋装的袖袋里，别过脸去不看雷文，白皙耳尖红得透亮，声音闷闷地低了下去。",
+      "next": "chda_n0142"
+    },
+    {
+      "id": "chda_n0142",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "奥蕾莉亚·多尔：",
+      "next": "chda_n0143"
+    },
+    {
+      "id": "chda_n0143",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「哼，算你还讲点契约精神啦。塞巴斯蒂安岁数大了，受不得阴冷，既然你肯按约给药给炭，下个月的北境军粮差价我会替你压低两成。」",
+      "next": "chda_n0144"
+    },
+    {
+      "id": "chda_n0144",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "雷文：",
+      "next": "chda_n0145"
+    },
+    {
+      "id": "chda_n0145",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「多谢多尔小姐。」",
+      "next": "chda_n0146"
+    },
+    {
+      "id": "chda_n0146",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "奥蕾莉亚·多尔（重新拿起羽毛笔，却怎么也压不住微微上扬的唇角，故意板着脸赶人）：",
+      "next": "chda_n0147"
+    },
+    {
+      "id": "chda_n0147",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「行了行了，看完了就赶紧走吧！别在这耽误本小姐对下一本海外船单呀！」",
+      "next": "chda_n0148"
+    },
+    {
+      "id": "chda_n0148",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "雷文却没有立刻转身。他俯下身，单手扣住奥蕾莉亚纤细冰凉的脚踝，连人带黑金提花蓬蓬小洋装一把抱上宽大的账桌，冰冷的账册被顺手扫落一角。",
+      "next": "chda_n0149"
+    },
+    {
+      "id": "chda_n0149",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "他高大的阴影彻底笼罩下来，修长的手指捏住她傲慢扬起的下巴，另一只手顺着洁白丝袜的蕾丝袜口缓缓上移，在娇小大小姐最紧绷敏感的大腿内侧停住、施加着不容抗拒的支配力道。",
+      "next": "chda_n0150"
+    },
+    {
+      "id": "chda_n0150",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "奥蕾莉亚·多尔（精致的小脸瞬间涨得通红，双腿本能地想并拢却被他牢牢卡住，声音又羞又气、带着藏不住的颤音）：",
+      "next": "chda_n0151"
+    },
+    {
+      "id": "chda_n0151",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「放、放手！你这个没规矩的暴君……账房的门还虚掩着呢！唔……别、别乱碰那里，丝袜都要被你扯坏了……！」",
+      "next": "chda_n0152"
+    },
+    {
+      "id": "chda_n0152",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "她咬紧下唇，红宝石猫眼里泛起屈辱的水雾，却在瞥见桌角那张护住老管家过冬的炭火批条时，僵硬的肩膀终究无力地垂了下去，只能闭着眼发出一声极压抑的呜咽，任由那双掌控着多尔商会生死的冰冷手掌在自己身上留下不容违抗的烙印。",
+      "next": "chda_n0153"
+    },
+    {
+      "id": "chda_n0153",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chda_n0154"
+    },
+    {
+      "id": "chda_n0154",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "雷文没有再逗她，转身拉开门走出账房。身后很快重新响起算珠清脆急促的拨动声，只是节奏比刚才慢了半分。",
+      "next": "chda_n0155"
+    },
+    {
+      "id": "chda_n0155",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "沿着东翼尽头的石阶一路向下，穿过三道由黑甲重兵把守的铁门，潮湿的秋雨寒气立刻被一股滚烫的金属焦味与机油气息取代。",
+      "next": "chda_n0156"
+    },
+    {
+      "id": "chda_n0156",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "王室地下深层工坊里，几盏高瓦数魔导灯将宽大的地下空间照得雪亮。",
+      "next": "chda_n0157"
+    },
+    {
+      "id": "chda_n0157",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "工作台前，蒂克塔·芬克正半趴在一张巨大的羊皮蓝图上，手里的炭笔在纸面上飞快游走。她身上套着那件水洗做旧的深蓝粗帆布宽大工装背带裤，胸前铜扣松了一格，裤脚整齐地卷起两折，露出厚底防滑棕皮工装短靴与一截细白的棉袜边。",
+      "next": "chda_n0158"
+    },
+    {
+      "id": "chda_n0158",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "背带裤里面搭着一件领口大开的纯棉露肩白衬衫，左侧肩带早就被汗水浸得滑落半寸，被地下工坊的热气烘出一层薄汗，隐约透出布料底下丰腴饱满的胸脯曲线。",
+      "next": "chda_n0159"
+    },
+    {
+      "id": "chda_n0159",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "茶色微卷丸子头上乱糟糟地插着两支削尖的铅笔和一把黄铜小扳手，大圆金丝眼镜滑到鼻梁中间，白皙的右脸颊上还蹭了一道黑灰。",
+      "next": "chda_n0160"
+    },
+    {
+      "id": "chda_n0160",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "蒂克塔·芬克（完全沉浸在计算里，语速快得几乎连成一片）：",
+      "next": "chda_n0161"
+    },
+    {
+      "id": "chda_n0161",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「不对不对呀，四号稳压阀的秘银导流槽如果只留三毫米，冷雨天外部魔力气压骤降的时候肯定会啸叫过载的嘛！必须把副回路再扩零点五毫米，顺便借用伏特师傅以前画过的缓冲弹簧结构，诶对了，缓冲簧片得用星银合金才扛得住震动吧——」",
+      "next": "chda_n0162"
+    },
+    {
+      "id": "chda_n0162",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「这么晚了，还在改北境炮台的稳压阀？」",
+      "next": "chda_n0163"
+    },
+    {
+      "id": "chda_n0163",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "雷文的声音突然在工作台旁边响起。",
+      "next": "chda_n0164"
+    },
+    {
+      "id": "chda_n0164",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "蒂克塔握着炭笔的手猛地一抖，笔尖在刚画好的蓝图边缘划出一道长长的黑印！",
+      "next": "chda_n0165"
+    },
+    {
+      "id": "chda_n0165",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "她像受惊的兔子一样猛地直起身子，露肩白衬衫的领口跟着往下一滑，连忙手忙脚乱地一把拉住，顺手推了推鼻梁上的大圆眼镜。看清站在铁桌对面披着暗红披风的雷文时，方才还亮晶晶的狂热发明家眼神瞬间黯淡了下去，肩膀肉眼可见地绷紧，连语速都慢成了小心翼翼的僵硬。",
+      "next": "chda_n0166"
+    },
+    {
+      "id": "chda_n0166",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "蒂克塔·芬克（迅速抓起一块破抹布胡乱擦了擦手上的机油，低头避开雷文的视线）：",
+      "next": "chda_n0167"
+    },
+    {
+      "id": "chda_n0167",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「啊、啊！陛下！三号和四号要塞炮台的防雨防潮改造图已经完成八成啦，明天中午前就能把最终数据交上去的，绝不会耽误北境换防的进度！」",
+      "next": "chda_n0168"
+    },
+    {
+      "id": "chda_n0168",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（拿起桌上那把沾着机油的游标卡尺转了一圈，视线越过工作台，落向工坊最内侧那间拉着半透明磨砂玻璃隔门的休息室）：",
+      "next": "chda_n0169"
+    },
+    {
+      "id": "chda_n0169",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「伏特大师今晚睡下了？」",
+      "next": "chda_n0170"
+    },
+    {
+      "id": "chda_n0170",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "蒂克塔·芬克（听见师傅的名字，手指立刻紧紧攥住了背带裤的粗帆布肩带，大圆眼镜后的眼眶微微发红，却还是鼓起勇气抬起头直视雷文）：",
+      "next": "chda_n0171"
+    },
+    {
+      "id": "chda_n0171",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「睡、睡下了呢！可地下工坊实在太潮湿了呀，一到秋分下雨，师傅的旧风湿就犯得整夜咳个不停，只能靠喝劣质朗姆酒麻痹神经。」",
+      "next": "chda_n0172"
+    },
+    {
+      "id": "chda_n0172",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "雷文：",
+      "next": "chda_n0173"
+    },
+    {
+      "id": "chda_n0173",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「嗯，我在听。」",
+      "next": "chda_n0174"
+    },
+    {
+      "id": "chda_n0174",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "蒂克塔·芬克（声音发颤却带着一丝恳求的执拗）：",
+      "next": "chda_n0175"
+    },
+    {
+      "id": "chda_n0175",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「陛下，北境那十二门重炮的图纸和核心零件我都按你的要求造出来了呀，连一丁点后门都没敢留。你能不能守约，给师傅换一间地面上有窗户、晒得到太阳的院子呀？我继续留在地下给你画图造武器，绝不跑，行不行嘛？」",
+      "next": "chda_n0176"
+    },
+    {
+      "id": "chda_n0176",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chda_n0177"
+    },
+    {
+      "id": "chda_n0177",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "工坊里只剩下角落蒸汽管道发出的嘶嘶声。",
+      "next": "chda_n0178"
+    },
+    {
+      "id": "chda_n0178",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "雷文看着面前这个明明只要摸到齿轮和蓝图就会两眼放光的少女，此刻却为了换一间能晒太阳的房间，把头低到尘埃里，眼底闪过一丝极淡的沉寂。",
+      "next": "chda_n0179"
+    },
+    {
+      "id": "chda_n0179",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（放下游标卡尺，从怀里掏出一串铜钥匙轻轻丢在蓝图中央）：",
+      "next": "chda_n0180"
+    },
+    {
+      "id": "chda_n0180",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「西翼花圃旁边空着一间二层石屋，带朝南的阳台。明早让暗卫帮伏特搬上去，酒柜里我会让人换成烈度低一点的温胃果酒。」",
+      "next": "chda_n0181"
+    },
+    {
+      "id": "chda_n0181",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "蒂克塔·芬克（眼睛瞬间睁大，不敢置信地盯着蓝图上的铜钥匙）：",
+      "next": "chda_n0182"
+    },
+    {
+      "id": "chda_n0182",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「真、真的吗？！」",
+      "next": "chda_n0183"
+    },
+    {
+      "id": "chda_n0183",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（伸手帮她把滑到鼻尖的大圆眼镜轻轻往上推回原位，指尖擦过她沾着机油的脸颊）：",
+      "next": "chda_n0184"
+    },
+    {
+      "id": "chda_n0184",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「至于你，下个月我要一套能封锁整条王城下水道的自动报警机关。画得够漂亮，我准你每逢初一十五去二层阳台陪你师傅喝两杯。」",
+      "next": "chda_n0185"
+    },
+    {
+      "id": "chda_n0185",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "蒂克塔·芬克（脸颊被冰凉的指尖擦过时僵了一瞬，随后立刻一把抓紧桌面上那串带着微温的铜钥匙，死死攥在掌心里，重重点了点头）：",
+      "next": "chda_n0186"
+    },
+    {
+      "id": "chda_n0186",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「好！我画！只要师傅能晒到太阳，你要多少套机关我都给你造出来呀！」",
+      "next": "chda_n0187"
+    },
+    {
+      "id": "chda_n0187",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "话音未落，雷文忽然反手将她拉进怀里，背抵着滚烫的蒸汽管道与工作台边缘。工装背带裤的铜扣被他单手挑开，本就微湿的露肩白衬衫滑落肩头，露出大片沾着薄汗与黑灰的温热肌肤。",
+      "next": "chda_n0188"
+    },
+    {
+      "id": "chda_n0188",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "雷文低下头，微凉的唇沿着她剧烈跳动的颈动脉一路吻到耳廓，大掌紧扣着她纤细的腰线，将这位一向只盯着齿轮与蓝图的发明家彻底锁进自己掌心。大圆金丝眼镜滑落，啪嗒一声掉在摊开的羊皮蓝图上。",
+      "next": "chda_n0189"
+    },
+    {
+      "id": "chda_n0189",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "蒂克塔·芬克（浑身发软，手里那串冰凉的铜钥匙攥得指节发白，呼吸乱得不成调子）：",
+      "next": "chda_n0190"
+    },
+    {
+      "id": "chda_n0190",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "「等、等等，陛下……这里是工坊，桌上的图纸会沾到汗的……唔嗯！别、别咬那里……我答应过给你画机关了，别这样欺负人……」",
+      "next": "chda_n0191"
+    },
+    {
+      "id": "chda_n0191",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "她眼眶泛红，被滚烫的掌控感逼得几乎站立不住，却连推开他的力气都不敢用，只能把额头抵在他冰冷的暗红披风上，压抑着喉间细碎的轻颤。",
+      "next": "chda_n0192"
+    },
+    {
+      "id": "chda_n0192",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chda_n0193"
+    },
+    {
+      "id": "chda_n0193",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-07",
+      "text": "离开闷热的地下工坊重新回到地面长廊时，秋分细雨正顺着屋檐连成细密的雨帘。雷文紧了紧暗红披风，沿着石廊转向了散发着微弱草药香与烛火气息的圣堂侧院。",
+      "next": "chda_n0194"
+    },
+    {
+      "id": "chda_n0194",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "subtitle",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-07",
+      "text": "第三幕 · 《圣堂侧院与封闭花房：苦艾药香与白昼黑月》",
+      "next": "chda_n0195"
+    },
+    {
+      "id": "chda_n0195",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "subtitle",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-07",
+      "text": "【时间】第 7 年 · 9 月 23 日 · 晚上九点十分（圣堂侧院静室及圣殿后院封闭玻璃花房）",
+      "next": "chda_n0196"
+    },
+    {
+      "id": "chda_n0196",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "subtitle",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "【场景 / BG】BG-07_chapel_side_room_night.webp / BG-14_glass_conservatory_rain.webp（暖黄烛光与苦艾草药香萦绕的偏室；以及雨滴敲打玻璃穹顶、种满夜来香与白蔷薇的封闭花房）",
+      "next": "chda_n0197"
+    },
+    {
+      "id": "chda_n0197",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "subtitle",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "【BGM】BGM《苦艾微烛与旧祈祷》（轻柔悲悯的竖琴独奏，随后转入带着微妙压迫感的弦乐低音）",
+      "next": "chda_n0198"
+    },
+    {
+      "id": "chda_n0198",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chda_n0199"
+    },
+    {
+      "id": "chda_n0199",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "推开圣堂侧院那扇并不上锁的木门时，扑面而来的是一股干净、微苦、带着暖意的草药蒸气。",
+      "next": "chda_n0200"
+    },
+    {
+      "id": "chda_n0200",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "安妮玛·萨尔维正坐在木桌前，手里握着一只石杵，慢条斯理地将碗里晒干的苦艾叶与洋甘菊研成细粉。她身上穿着那件洗白起毛的粗亚麻旧修女长袍，手肘与裙摆边缘仔细缝着素色细密补丁，腰间系着一根褪色的麻绳腰带，领口别着一枚银质十字小扣。亚麻色长发用素木簪低低盘在脑后，几缕碎发垂在耳际，脚上是一双软底深棕羊皮平底鞋。",
+      "next": "chda_n0201"
+    },
+    {
+      "id": "chda_n0201",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "暖黄烛光落在她温婉丰润的侧脸上，竟让这座充斥着血腥与权谋的阴影王宫，生出一寸格格不入的安宁。",
+      "next": "chda_n0202"
+    },
+    {
+      "id": "chda_n0202",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "听见脚步声，她抬起眼帘，没有丝毫惊慌，只是放下石杵，用干净麻布擦净指尖药粉，起身端起炉上温着的一只白瓷茶盅。",
+      "next": "chda_n0203"
+    },
+    {
+      "id": "chda_n0203",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "安妮玛·萨尔维（将温热的苦艾蜂蜜茶递到雷文手边，声音柔和得像秋夜里的暖炉）：",
+      "next": "chda_n0204"
+    },
+    {
+      "id": "chda_n0204",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「外头雨凉，你肩膀都湿透了呢。先喝半杯暖茶驱驱寒吧。」",
+      "next": "chda_n0205"
+    },
+    {
+      "id": "chda_n0205",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（接过茶盅抿了一口，苦味在舌尖化开后留下一丝清甜，他在木椅上坐下，解开微湿的暗红厚呢披风搭在椅背上）：",
+      "next": "chda_n0206"
+    },
+    {
+      "id": "chda_n0206",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「嗯。刚配的新茶？」",
+      "next": "chda_n0207"
+    },
+    {
+      "id": "chda_n0207",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "安妮玛·萨尔维（唇角牵起一抹温和的弧度，顺手拧开一只碧绿小瓷罐）：",
+      "next": "chda_n0208"
+    },
+    {
+      "id": "chda_n0208",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「是呀，今夜的安神药膏也调好了呢。我换了新采的野薄荷，涂在太阳穴上不会那么刺鼻哦。」",
+      "next": "chda_n0209"
+    },
+    {
+      "id": "chda_n0209",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文：",
+      "next": "chda_n0210"
+    },
+    {
+      "id": "chda_n0210",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「你倒是每次都能算准我几点过来。」",
+      "next": "chda_n0211"
+    },
+    {
+      "id": "chda_n0211",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "安妮玛·萨尔维（微微垂眸，绕到椅背之后，伸出微暖的指尖蘸取少许药膏，轻柔地按上雷文紧绷的额角）：",
+      "next": "chda_n0212"
+    },
+    {
+      "id": "chda_n0212",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「你每次换季下雨，旧伤和头痛就会一起犯嘛。」",
+      "next": "chda_n0213"
+    },
+    {
+      "id": "chda_n0213",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（闭上眼睛，呼吸不自觉地放缓了几分）：",
+      "next": "chda_n0214"
+    },
+    {
+      "id": "chda_n0214",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「还有别的事？」",
+      "next": "chda_n0215"
+    },
+    {
+      "id": "chda_n0215",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "安妮玛·萨尔维（指尖沿着眉骨缓缓推开，粗亚麻修女袍的宽大袖口滑落一截，丰满温软的胸前隔着椅背若有似无地靠近）：",
+      "next": "chda_n0216"
+    },
+    {
+      "id": "chda_n0216",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「今天是秋分呀。下城医馆入冬前最后一批风寒药和棉被的调拨单，也该到你签字的时候了吧？」",
+      "next": "chda_n0217"
+    },
+    {
+      "id": "chda_n0217",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chda_n0218"
+    },
+    {
+      "id": "chda_n0218",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "她的指腹带着常年捣药的温润触感，不轻不重地揉散他眉心紧锁的褶皱。草药熏香淡淡散开，让人紧绷了一整夜的神经不由自主地松懈下来。",
+      "next": "chda_n0219"
+    },
+    {
+      "id": "chda_n0219",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（声音低沉沙哑，带着几分连自己都懒得掩饰的倦意）：",
+      "next": "chda_n0220"
+    },
+    {
+      "id": "chda_n0220",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「安妮玛，你留在这里半年了。」",
+      "next": "chda_n0221"
+    },
+    {
+      "id": "chda_n0221",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "安妮玛·萨尔维：",
+      "next": "chda_n0222"
+    },
+    {
+      "id": "chda_n0222",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「嗯，半年了呢。」",
+      "next": "chda_n0223"
+    },
+    {
+      "id": "chda_n0223",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文：",
+      "next": "chda_n0224"
+    },
+    {
+      "id": "chda_n0224",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「每天替我捣药、按头、听我批那些杀人的折子，就不觉得脏吗？」",
+      "next": "chda_n0225"
+    },
+    {
+      "id": "chda_n0225",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "安妮玛·萨尔维（指尖力道没有半分停顿，嗓音轻缓却字字清晰）：",
+      "next": "chda_n0226"
+    },
+    {
+      "id": "chda_n0226",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「不脏呀。以前在城南医馆的时候，我也替黑牙帮砍伤的混混缝过伤口，替濒死的乞丐擦过身子呢。」",
+      "next": "chda_n0227"
+    },
+    {
+      "id": "chda_n0227",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文：",
+      "next": "chda_n0228"
+    },
+    {
+      "id": "chda_n0228",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「这不一样。」",
+      "next": "chda_n0229"
+    },
+    {
+      "id": "chda_n0229",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "安妮玛·萨尔维（微微俯下身，温和的吐息落在雷文耳侧，麻绳腰带随着动作轻垂）：",
+      "next": "chda_n0230"
+    },
+    {
+      "id": "chda_n0230",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「对我来说是一样的哦。只要你明早肯在药材单上盖章，让贫民窟里那两百多个咳血的老人孩子熬过今年冬天，这双手就不会脏嘛。」",
+      "next": "chda_n0231"
+    },
+    {
+      "id": "chda_n0231",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "她顿了顿，指腹轻轻滑过他微凉的太阳穴，声音又软了一分。",
+      "next": "chda_n0232"
+    },
+    {
+      "id": "chda_n0232",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "安妮玛·萨尔维：",
+      "next": "chda_n0233"
+    },
+    {
+      "id": "chda_n0233",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「而且，雷文，你的手刚才端茶盅的时候又在微微发抖了呀。别总一个人硬扛着整座王宫的寒气吧？至少在这间屋子里，把眼睛闭上一会儿，哪怕只有一刻钟也好呢。」",
+      "next": "chda_n0234"
+    },
+    {
+      "id": "chda_n0234",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chda_n0235"
+    },
+    {
+      "id": "chda_n0235",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文沉默地靠在椅背里，任由那双温柔的手安抚着抽痛的神经。直到一盏茶的工夫过去，他才睁开眼，从内衬口袋里取出早已签好名字、盖上赤金王印的下城医馆冬药批文，反手放进安妮玛微暖的掌心里。",
+      "next": "chda_n0236"
+    },
+    {
+      "id": "chda_n0236",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文：",
+      "next": "chda_n0237"
+    },
+    {
+      "id": "chda_n0237",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「药材和两百床厚棉被明早送去城南医馆。」",
+      "next": "chda_n0238"
+    },
+    {
+      "id": "chda_n0238",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "安妮玛·萨尔维（低头看清纸上的赤金王印，眼底浮起由衷的暖意）：",
+      "next": "chda_n0239"
+    },
+    {
+      "id": "chda_n0239",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「太好了呢，唔，我是说，终于赶在寒潮前定下来了呀！」",
+      "next": "chda_n0240"
+    },
+    {
+      "id": "chda_n0240",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（起身披上暗红厚呢披风，指节在她桌沿轻轻一叩）：",
+      "next": "chda_n0241"
+    },
+    {
+      "id": "chda_n0241",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「早点休息，别熬夜捣药了。」",
+      "next": "chda_n0242"
+    },
+    {
+      "id": "chda_n0242",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "安妮玛·萨尔维（双手郑重地合拢那张批文贴在胸前，粗亚麻长袍随着欠身的动作轻轻一垂）：",
+      "next": "chda_n0243"
+    },
+    {
+      "id": "chda_n0243",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「谢谢你，雷文。愿你今晚能睡个安稳觉哦。」",
+      "next": "chda_n0244"
+    },
+    {
+      "id": "chda_n0244",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文没有立刻转身，而是伸手揽住安妮玛温软丰润的腰身，将这位向来端庄温柔的修女抵在散发着苦艾香气的研药桌旁。",
+      "next": "chda_n0245"
+    },
+    {
+      "id": "chda_n0245",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "粗亚麻旧袍的领口在他指间微松，露出一截细腻温热的肩颈。雷文将疲惫得发沉的额头埋进她颈窝，微凉的手掌顺着麻绳腰带滑入袍角，带着近乎掠夺的占有欲摩挲着她温热的腰侧，仿佛要从这具满是草药香的柔软躯体里强行汲取一点活人的温度。",
+      "next": "chda_n0246"
+    },
+    {
+      "id": "chda_n0246",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "安妮玛·萨尔维（手里那张冬药批文被捏出褶皱，她仰起微红的脖颈，声音轻颤却仍带着化不开的悲悯与愧疚）：",
+      "next": "chda_n0247"
+    },
+    {
+      "id": "chda_n0247",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「雷文……别在这里，侧院里还供着神像呢……唔，你的手怎么这么冷……主啊，宽恕我……」",
+      "next": "chda_n0248"
+    },
+    {
+      "id": "chda_n0248",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "她没有挣扎，反而颤抖着抬起一只沾着草药末的手，轻轻按住他紧绷的后背，在令人窒息的禁忌与心疼里，发出几声压抑而温柔的轻喘。",
+      "next": "chda_n0249"
+    },
+    {
+      "id": "chda_n0249",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chda_n0250"
+    },
+    {
+      "id": "chda_n0250",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "走出圣堂侧院，穿过一道爬满湿漉漉常春藤的回廊铁门，眼前便是一座与世隔绝的封闭玻璃花房。",
+      "next": "chda_n0251"
+    },
+    {
+      "id": "chda_n0251",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "这里是他特意替教廷双子圣女划出的软禁之所。外围十二名暗卫全天候值守，既绝了教廷旧部联络的可能，也把全城信徒眼中神圣不可侵犯的日月双子，稳稳锁在了新王的掌心之内。",
+      "next": "chda_n0252"
+    },
+    {
+      "id": "chda_n0252",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文推开玻璃门时，秋雨正噼里啪啦地敲打着头顶的玻璃穹顶，花房里温暖湿润，白蔷薇与夜来香的气息交织在一起。",
+      "next": "chda_n0253"
+    },
+    {
+      "id": "chda_n0253",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "长椅上，太阳大圣女索莱尔·维尔正端端正正地坐着，手里捧着一卷抄写到一半的教廷安民祷文。昔日戴在发间的日耀炽冕早已卸下，白金色的长直发柔顺地垂在肩头。",
+      "next": "chda_n0254"
+    },
+    {
+      "id": "chda_n0254",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "她身上穿着一袭贴身剪裁的纯白重磅真丝大圣女长袍，硬挺小立领贴着纤细颈线，衣摆两侧开叉极高，袍面绣着繁复的日耀金线暗纹，腰间束着宽金丝织锦腰带。",
+      "next": "chda_n0255"
+    },
+    {
+      "id": "chda_n0255",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "随着站起的动作，高开叉下隐约露出一双极薄乳白丝袜裹住的修长双腿，脚下踩着八公分珍珠白缎面尖头高跟鞋。",
+      "next": "chda_n0256"
+    },
+    {
+      "id": "chda_n0256",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "听见玻璃门开合的声响，索莱尔浑身明显一僵，手里的羽毛笔差点掉在纸页上。她立刻站起身，珍珠白高跟鞋在石砖上轻轻一磕，下意识往旁边迈了半步，将蜷在躺椅上的妹妹护到自己身后。",
+      "next": "chda_n0257"
+    },
+    {
+      "id": "chda_n0257",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "索莱尔·维尔（强撑起大圣女应有的端庄姿态，金色眼眸却因为紧张而微微发颤）：",
+      "next": "chda_n0258"
+    },
+    {
+      "id": "chda_n0258",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「陛、陛下深夜驾临花房，不知有何旨意？教廷秋分安民布道的文稿，我已经按要求改好第三遍了，绝不会有任何逾矩的词句！」",
+      "next": "chda_n0259"
+    },
+    {
+      "id": "chda_n0259",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chda_n0260"
+    },
+    {
+      "id": "chda_n0260",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "话音还没落稳，躺椅上那道更显纤瘦娇弱的身影却慢悠悠地坐了起来。",
+      "next": "chda_n0261"
+    },
+    {
+      "id": "chda_n0261",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "露娜·维尔身上只穿了一件宽松垂坠的月白半透明雪纺薄纱长裙，裙下没有半点内衬，领口一根银灰细抽绳松松系着，隐约透出苍白纤细的锁骨与肩线。",
+      "next": "chda_n0262"
+    },
+    {
+      "id": "chda_n0262",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "一双白皙小脚丫毫无顾忌地赤裸着踩在微凉的石砖上，左脚踝戴着一圈细银铃铛脚链，走一步便发出一声极轻的脆响。银灰色长发滑落肩头，她偏着脑袋，左金右紫的异色眼眸穿过花房朦胧的水汽，饶有兴致地打量着刚走进来的雷文。",
+      "next": "chda_n0263"
+    },
+    {
+      "id": "chda_n0263",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "露娜·维尔（赤脚绕过试图拦住自己的姐姐，一步步走到雷文面前不足两尺的地方，微微仰起小脸轻嗅空气）：",
+      "next": "chda_n0264"
+    },
+    {
+      "id": "chda_n0264",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「姐姐，别这么紧张嘛。他今晚身上没有带血腥味哦。」",
+      "next": "chda_n0265"
+    },
+    {
+      "id": "chda_n0265",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "索莱尔·维尔（脸色瞬间白了一分，慌忙伸手去拉露娜的手腕，声音急得压低）：",
+      "next": "chda_n0266"
+    },
+    {
+      "id": "chda_n0266",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「露、露娜！你别乱说话呀！快退到姐姐后面来！」",
+      "next": "chda_n0267"
+    },
+    {
+      "id": "chda_n0267",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "露娜·维尔（不仅没退，反而大大方方伸手拽住雷文暗红披风的一角，左金右紫的异色瞳亮晶晶地盯着男人眼底）：",
+      "next": "chda_n0268"
+    },
+    {
+      "id": "chda_n0268",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「只有安妮玛的苦艾药膏味、奥蕾莉亚账房里的旧纸味，还有口袋里那撮越来越发霉的青铜死灰味呢。」",
+      "next": "chda_n0269"
+    },
+    {
+      "id": "chda_n0269",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "索莱尔·维尔（呼吸一滞，白金长发顺着肩头滑落）：",
+      "next": "chda_n0270"
+    },
+    {
+      "id": "chda_n0270",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「露娜！那个词不许提啊！」",
+      "next": "chda_n0271"
+    },
+    {
+      "id": "chda_n0271",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "露娜·维尔（歪着脑袋笑得像只小恶魔，赤着脚往前又凑近半步，微凉的指尖极其大胆地贴上雷文微敞的玄黑领口边缘）：",
+      "next": "chda_n0272"
+    },
+    {
+      "id": "chda_n0272",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「怕什么呀，姐姐。他今天心跳比三月十四日那天慢多了哦，像一台快要跑不动的老怀表呢。雷文，你大老远淋着雨跑来花房，总不会真的只是为了查姐姐那份无聊的祷文吧？」",
+      "next": "chda_n0273"
+    },
+    {
+      "id": "chda_n0273",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chda_n0274"
+    },
+    {
+      "id": "chda_n0274",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文垂眸看着这个每次都能一针见血戳破表象的暗月圣女，唇角勾起一抹淡漠的笑意，伸手捏住她作乱的手腕，同时另一只手极其自然地揽过一旁僵成木头的索莱尔的腰肢。",
+      "next": "chda_n0275"
+    },
+    {
+      "id": "chda_n0275",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "索莱尔·维尔（发出一声短促的惊呼，整个人瞬间耳根红透，端庄的大圣女架子顷刻间碎得一干二净）：",
+      "next": "chda_n0276"
+    },
+    {
+      "id": "chda_n0276",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「呀！雷、雷文！你别突然靠这么近嘛！」",
+      "next": "chda_n0277"
+    },
+    {
+      "id": "chda_n0277",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（收紧臂弯，指腹隔着宽金丝织锦腰带摩挲过她紧绷的腰线）：",
+      "next": "chda_n0278"
+    },
+    {
+      "id": "chda_n0278",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「不是说祷文改好了？让我看看。」",
+      "next": "chda_n0279"
+    },
+    {
+      "id": "chda_n0279",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "索莱尔·维尔（双手慌乱地抵在雷文胸前，想推却又不敢用力，连敬语都彻底崩塌，声音软糯发抖）：",
+      "next": "chda_n0280"
+    },
+    {
+      "id": "chda_n0280",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「露、露娜还在旁边看着呢！我答应过你乖乖念完秋分祷词的，不许再像上次那样在花架后面欺负我！呜，手、手别往腰下面放啊！」",
+      "next": "chda_n0281"
+    },
+    {
+      "id": "chda_n0281",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "露娜·维尔（看着姐姐瞬间羞成红苹果、高开叉丝袜长腿微微发软的模样，忍不住发出一声清脆愉悦的轻笑，顺势从另一侧贴近雷文怀里，下巴抵在男人臂弯上）：",
+      "next": "chda_n0282"
+    },
+    {
+      "id": "chda_n0282",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「姐姐明明每次被雷文抱紧的时候，心跳都会快得像要把胸口撞破一样呢，偏偏嘴上还总要装出一副圣洁端庄的样子呀。」",
+      "next": "chda_n0283"
+    },
+    {
+      "id": "chda_n0283",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "索莱尔·维尔（羞耻得几乎要把脸埋进手掌里，又急又气地瞪了妹妹一眼）：",
+      "next": "chda_n0284"
+    },
+    {
+      "id": "chda_n0284",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「露娜！你到底在胡说些什么呀！不许再起哄了啦！」",
+      "next": "chda_n0285"
+    },
+    {
+      "id": "chda_n0285",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "露娜·维尔（左脚踝的细银铃铛在石砖上轻轻一晃，抬眼笑眯眯地看着雷文）：",
+      "next": "chda_n0286"
+    },
+    {
+      "id": "chda_n0286",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「你看姐姐耳朵都红透了哦。外面的雨这么大，反正你怀里那撮死灰也暖不了你的手，今晚干脆就在花房里多留一会儿，让露娜和姐姐一起替你暖一暖嘛。」",
+      "next": "chda_n0287"
+    },
+    {
+      "id": "chda_n0287",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（低笑了一声，俯身在索莱尔通红的耳廓边落下一句低语）：",
+      "next": "chda_n0288"
+    },
+    {
+      "id": "chda_n0288",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「明天上午的大礼堂秋分布道，照着稿子念好。至于今晚的利息——」",
+      "next": "chda_n0289"
+    },
+    {
+      "id": "chda_n0289",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文并未立刻转身，反而欺身向前，将僵在原地的索莱尔按回花房湿暖的长椅。纯白真丝大圣女长袍的高开叉被他毫不在意地拨开，修长的手指扣住她乳白丝袜包裹的膝弯，迫使这位全城信徒眼中神圣不可侵犯的太阳大圣女彻底失了端庄。",
+      "next": "chda_n0290"
+    },
+    {
+      "id": "chda_n0290",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "与此同时，身后的露娜赤着脚无声滑落长椅，笑吟吟地从背后缠上雷文的脖颈，半透明的月白薄纱贴着他的脊背，冰凉的指尖轻轻拨开姐姐散落颊边的白金长发。",
+      "next": "chda_n0291"
+    },
+    {
+      "id": "chda_n0291",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "索莱尔·维尔（灿金眼眸瞬间蒙上一层羞愤交加的水雾，死死咬住下唇不让自己哭出声，声音却抖得支离破碎）：",
+      "next": "chda_n0292"
+    },
+    {
+      "id": "chda_n0292",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「雷文……放开我……露娜还在这里看着……不要这样亵渎圣袍……唔嗯！太、太过分了……」",
+      "next": "chda_n0293"
+    },
+    {
+      "id": "chda_n0293",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "露娜·维尔（左金右紫的异色瞳里泛起近乎病态的愉悦笑意，贴着雷文耳畔轻声呢喃，脚踝的银铃跟着微微一颤）：",
+      "next": "chda_n0294"
+    },
+    {
+      "id": "chda_n0294",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「呵呵，姐姐每次嘴上说不要，抓着雷文袖子的手却比谁都紧呢……没关系哦，姐姐的眼泪和体温，露娜都会帮神明大人一起收好的呀……」",
+      "next": "chda_n0295"
+    },
+    {
+      "id": "chda_n0295",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "片刻后，雷文松开手，替衣襟微乱、蜷在长椅上轻颤的索莱尔扯回半边滑落的纯白披肩，转身推开爬满常春藤的铁门。露娜赤脚跳回躺椅，抱着膝盖把月白薄纱裙摆拢到腿边，望向雨幕里远去的暗红背影轻笑：",
+      "next": "chda_n0296"
+    },
+    {
+      "id": "chda_n0296",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「放心啦，姐姐。只要我们俩还在这里，他就舍不得把这间花房拆掉的哦。」",
+      "next": "chda_n0297"
+    },
+    {
+      "id": "chda_n0297",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "subtitle",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "第四幕 · 《北塔窄窗与西侧静苑：银铃窃猫与旧庭母女》",
+      "next": "chda_n0298"
+    },
+    {
+      "id": "chda_n0298",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "subtitle",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "【时间】第 7 年 · 9 月 23 日 · 晚上十点（北侧塔楼偏室及西侧静苑起居室）",
+      "next": "chda_n0299"
+    },
+    {
+      "id": "chda_n0299",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "subtitle",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "【场景 / BG】BG-11_north_tower_rain.webp / BG-16_west_manor_parlor_night.webp（听得见闷雷与雨声的北塔石室；以及陈设素雅、点着一盏暖黄台灯的西侧静苑起居室）",
+      "next": "chda_n0300"
+    },
+    {
+      "id": "chda_n0300",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "subtitle",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "【BGM】BGM《褪色的红披风 · 崩坏镇魂曲》（压抑低沉的弦乐，间或夹杂窗外沉闷的秋雷滚声）",
+      "next": "chda_n0301"
+    },
+    {
+      "id": "chda_n0301",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chda_n0302"
+    },
+    {
+      "id": "chda_n0302",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "秋分的夜雨在十点前后骤然转急，乌云深处滚过一声沉闷的秋雷。",
+      "next": "chda_n0303"
+    },
+    {
+      "id": "chda_n0303",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「轰隆——！」",
+      "next": "chda_n0304"
+    },
+    {
+      "id": "chda_n0304",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "北侧塔楼三层的偏室里只亮着墙角一盏昏暗的防风油灯。雷声炸响的那一刹那，蜷坐在窗边厚毛毯里的娇小身影猛地瑟缩了一下，下意识把整张脸埋进了抱紧的双膝之间。",
+      "next": "chda_n0305"
+    },
+    {
+      "id": "chda_n0305",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "直到门锁轻响、一道高挑的暗红身影推门走入，她才惊觉有人进来，慌忙抬起头，强行压下眼底对雷雨黑夜的本能畏惧，露出平时那副天不怕地不怕的凶狠架势。",
+      "next": "chda_n0306"
+    },
+    {
+      "id": "chda_n0306",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "那是菲莉丝·克莱。一头凌乱俏皮的橘红色短发沾着窗边飘进来的雨气，身上穿着一件做旧炭黑软羊皮露脐短背心，前襟拉链半拉着，露出平坦紧致的白皙腰腹；下身搭着一条深灰磨边低腰牛仔热裤，双腿光洁修长，脚踩十孔哑光黑皮系带短靴，靴口露出一截粗棉短袜边。",
+      "next": "chda_n0307"
+    },
+    {
+      "id": "chda_n0307",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "原本绑满开锁工具的皮带早已被内侍收走，唯独脖颈上那枚三公分宽的纯银项圈格外扎眼，正前方悬着一颗核桃大小的银铃，随着她猛地起身发出一声清脆的「叮铃」轻响。",
+      "next": "chda_n0308"
+    },
+    {
+      "id": "chda_n0308",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "菲莉丝·克莱（龇起两颗尖尖的小虎牙，琥珀色大眼睛瞪着门口的雷文，声音故意拔高）：",
+      "next": "chda_n0309"
+    },
+    {
+      "id": "chda_n0309",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「啧！走路连个声响都没有，想吓死人啊？」",
+      "next": "chda_n0310"
+    },
+    {
+      "id": "chda_n0310",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（反手关上木门，挡住走廊灌进来的冷风，顺手将墙角另一盏落地烛台点亮）：",
+      "next": "chda_n0311"
+    },
+    {
+      "id": "chda_n0311",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「雷雨天还不开灯？」",
+      "next": "chda_n0312"
+    },
+    {
+      "id": "chda_n0312",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "菲莉丝·克莱（双手叉腰站在原地，努力挺直脊背）：",
+      "next": "chda_n0313"
+    },
+    {
+      "id": "chda_n0313",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「大晚上的跑我这间鸟笼里来干嘛呀！白天不是已经替你把东城那几个不长眼的私盐贩子摸清楚底细了吗？」",
+      "next": "chda_n0314"
+    },
+    {
+      "id": "chda_n0314",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（走近两步，目光扫过她刚才抱紧膝盖的厚毛毯）：",
+      "next": "chda_n0315"
+    },
+    {
+      "id": "chda_n0315",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「以前在贫民窟屋檐上跑得飞快的黑市大盗，现在还是怕打雷？」",
+      "next": "chda_n0316"
+    },
+    {
+      "id": "chda_n0316",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "菲莉丝·克莱（被戳中软肋，耳尖瞬间一红，抓起手边抱枕作势要砸，手腕举到半空却又硬生生停住）：",
+      "next": "chda_n0317"
+    },
+    {
+      "id": "chda_n0317",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「少胡说八道啦！老娘才不怕什么破雷声呢！我只是嫌王宫里的蜡烛太呛人、懒得点罢了，哼！」",
+      "next": "chda_n0318"
+    },
+    {
+      "id": "chda_n0318",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chda_n0319"
+    },
+    {
+      "id": "chda_n0319",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "话音刚落，窗外又是一道惨白电光闪过，紧接着一声更响的闷雷劈在屋顶上方。",
+      "next": "chda_n0320"
+    },
+    {
+      "id": "chda_n0320",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "菲莉丝肩膀不由自主地猛地一抖，手里的抱枕差点滑落在地。",
+      "next": "chda_n0321"
+    },
+    {
+      "id": "chda_n0321",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文走上前，没有嘲笑她，只是抬手按住她微微发抖的橘红短发发顶，另一只手轻轻勾住了她纯银项圈侧扣上垂着的那截细银链。",
+      "next": "chda_n0322"
+    },
+    {
+      "id": "chda_n0322",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「叮铃——」",
+      "next": "chda_n0323"
+    },
+    {
+      "id": "chda_n0323",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "清脆的铃声在骤然安静下来的石室里格外清晰。",
+      "next": "chda_n0324"
+    },
+    {
+      "id": "chda_n0324",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "菲莉丝·克莱（浑身紧绷，喉咙里发出屈辱而不甘的低哼，琥珀色大眼睛死死盯着雷文）：",
+      "next": "chda_n0325"
+    },
+    {
+      "id": "chda_n0325",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「又要拉链子了啊？行呗，反正脖子都在你手里拴着呢！你想怎么样直接说吧，别拿这种猫逗老鼠的眼神看我啊！」",
+      "next": "chda_n0326"
+    },
+    {
+      "id": "chda_n0326",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（手指松开银链，从怀里摸出一只沉甸甸的油纸封套，连同几枚崭新的铜钥匙一起放到小圆桌上）：",
+      "next": "chda_n0327"
+    },
+    {
+      "id": "chda_n0327",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「灰石院今年冬天的煤炭、棉衣和三十四个孩子的全季口粮批文都在里面。」",
+      "next": "chda_n0328"
+    },
+    {
+      "id": "chda_n0328",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "菲莉丝·克莱（猛地愣住，原本紧攥的拳头一下子松开）：",
+      "next": "chda_n0329"
+    },
+    {
+      "id": "chda_n0329",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「诶？！真、真的全批了？」",
+      "next": "chda_n0330"
+    },
+    {
+      "id": "chda_n0330",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文：",
+      "next": "chda_n0331"
+    },
+    {
+      "id": "chda_n0331",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「另外，明天下午准你出宫两个时辰。别戴围巾，把银铃收进衣领里，去看看孩子们吧。」",
+      "next": "chda_n0332"
+    },
+    {
+      "id": "chda_n0332",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chda_n0333"
+    },
+    {
+      "id": "chda_n0333",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "菲莉丝低头盯着桌上那只厚实的油纸封套，琥珀色眼眸里的怒火一点点褪去，只剩下说不出的苦涩与挣扎。她沉默了足足五秒，才伸手把封套牢牢按在掌心里，低着头闷声开口。",
+      "next": "chda_n0334"
+    },
+    {
+      "id": "chda_n0334",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "菲莉丝·克莱：",
+      "next": "chda_n0335"
+    },
+    {
+      "id": "chda_n0335",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「我不需要你假惺惺地施舍啦。明天我会准时回来，绝不跑，也不会在孩子们面前露馅的。行了吧？」",
+      "next": "chda_n0336"
+    },
+    {
+      "id": "chda_n0336",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文临走前脚步微顿，伸手一把拽住了菲莉丝颈间那条垂落的纯银细链。",
+      "next": "chda_n0337"
+    },
+    {
+      "id": "chda_n0337",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "猝不及防的拉力让满脸戒备的猫贼直接撞进他怀里，核桃大小的银铃在狭小的北塔房间里发出一连串清脆又刺耳的乱响。雷文单手箍住她平坦紧致的腰腹，微凉的指尖贴着炭黑羊皮背心下缘缓缓摩挲，目光居高临下地锁住她炸毛般的琥珀色猫瞳。",
+      "next": "chda_n0338"
+    },
+    {
+      "id": "chda_n0338",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "菲莉丝·克莱（小虎牙死死咬住下唇，耳根红得快要滴血，却因为怀里那张灰石院的冬粮批文而不敢拔爪，只能从牙缝里挤出又怒又抖的低骂）：",
+      "next": "chda_n0339"
+    },
+    {
+      "id": "chda_n0339",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「混蛋……放开链子！你这变态暴君……唔！别、别往那儿按，铃铛响成这样烦死了……算你狠，老娘记着这笔账呢！」",
+      "next": "chda_n0340"
+    },
+    {
+      "id": "chda_n0340",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文低头在她泛红的耳尖旁冷淡地落下一记带着惩罚意味的轻吻，随即松开银链，转身拉开门离开。",
+      "next": "chda_n0341"
+    },
+    {
+      "id": "chda_n0341",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chda_n0342"
+    },
+    {
+      "id": "chda_n0342",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "直到沉稳的脚步声彻底消失在旋转石梯下方，菲莉丝才缓缓松开紧咬的下唇，抬手捂住还在发烫的银项圈，盯着桌上明亮温暖的落地烛台，把头埋进手臂里久久没有动弹。",
+      "next": "chda_n0343"
+    },
+    {
+      "id": "chda_n0343",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "离开北塔，穿过一段遮雨的雕花长廊，便是安置瓦尔海特母女的西侧静苑。",
+      "next": "chda_n0344"
+    },
+    {
+      "id": "chda_n0344",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "静苑起居室里没有王座正殿那种令人窒息的奢靡熏香，桌上插着几支刚修剪过的素白幽兰，空气里漂浮着淡淡的红茶香气。",
+      "next": "chda_n0345"
+    },
+    {
+      "id": "chda_n0345",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文敲了两下门推门而入时，埃琳娜·冯·瓦尔海特正坐在窗边灯下，低头替女儿缝补礼服袖口一处磨开的金丝线。她身上穿着一袭雾霾深蓝天鹅绒与暗纹蕾丝拼接的高腰长裙，袖口缀着细小的黑珍珠暗扣，丰腴温婉的身段被高腰剪裁衬得端庄柔美；颈间戴着一串细淡水珍珠项链，栗棕色长发用素银发梳挽成温柔的低发髻，脚下穿着五公分深蓝麂皮圆头低跟鞋。",
+      "next": "chda_n0346"
+    },
+    {
+      "id": "chda_n0346",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "坐在地毯旁替母亲绕线团的克莱尔·冯·瓦尔海特一听见门响，立刻警觉地抬起头。",
+      "next": "chda_n0347"
+    },
+    {
+      "id": "chda_n0347",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "她身上穿着那条改小修补过的象牙白金织锦旧礼服，腰间还留着几道手工改窄的暗褶，肩头披着一条浅米色羊绒小披肩，脚上踩着三公分浅金小皮鞋配白色蕾丝花边短袜；及腰的栗色长卷发用白金丝带半扎着，那双倔强澄澈的琥珀色眼眸在看清雷文的瞬间，立刻燃起了藏不住的敌意与戒备。",
+      "next": "chda_n0348"
+    },
+    {
+      "id": "chda_n0348",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "克莱尔·冯·瓦尔海特（立刻丢下线团站起身，像护雏的小天鹅般抢先挡在母亲身前，下巴微微扬起）：",
+      "next": "chda_n0349"
+    },
+    {
+      "id": "chda_n0349",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「已经这么晚了，母亲正在休息呢！你来静苑做什么呀？白天内务府送来的秋宴宾客名录，我们已经按要求誊抄完毕交上去了！」",
+      "next": "chda_n0350"
+    },
+    {
+      "id": "chda_n0350",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "埃琳娜·冯·瓦尔海特（脸色微变，立刻放下手中的针线起身，柔顺地拉住女儿微凉的手腕将她往身后带了半步，随后端庄地拎起深蓝天鹅绒裙摆屈膝一礼）：",
+      "next": "chda_n0351"
+    },
+    {
+      "id": "chda_n0351",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「陛下恕罪呀。克莱尔性子急，说话没轻没重，还请陛下不要跟小孩子一般见识呢。」",
+      "next": "chda_n0352"
+    },
+    {
+      "id": "chda_n0352",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "克莱尔·冯·瓦尔海特（看着母亲再次为了护住自己低声下气地弯下脊背，眼眶瞬间红了一圈）：",
+      "next": "chda_n0353"
+    },
+    {
+      "id": "chda_n0353",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「母亲，凭什么要对这个暴君这么客气嘛！」",
+      "next": "chda_n0354"
+    },
+    {
+      "id": "chda_n0354",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "埃琳娜·冯·瓦尔海特（反手悄悄捏紧女儿的手腕按住她的脾气，抬眸挤出一抹温和笑意）：",
+      "next": "chda_n0355"
+    },
+    {
+      "id": "chda_n0355",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「外头下着冷雨，臣妾刚煮了一壶热红茶，请陛下坐下喝一杯暖暖身子吧。」",
+      "next": "chda_n0356"
+    },
+    {
+      "id": "chda_n0356",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chda_n0357"
+    },
+    {
+      "id": "chda_n0357",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文在红木圆桌旁坐下，接过埃琳娜双手奉上的白瓷茶杯，目光慢条斯理地从低垂眉眼的母亲身上，移到一旁咬着下唇、满脸写着不服气的克莱尔脸上。",
+      "next": "chda_n0358"
+    },
+    {
+      "id": "chda_n0358",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（抿了一口温度恰到好处的红茶，语调散漫而平静）：",
+      "next": "chda_n0359"
+    },
+    {
+      "id": "chda_n0359",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「东城那几个前朝旧贵族前天递了密信，想打听你们母女在宫里过得怎么样。」",
+      "next": "chda_n0360"
+    },
+    {
+      "id": "chda_n0360",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chda_n0361"
+    },
+    {
+      "id": "chda_n0361",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "埃琳娜握着茶壶柄的手指猛地一紧，温婉的脸庞瞬间失了血色。",
+      "next": "chda_n0362"
+    },
+    {
+      "id": "chda_n0362",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文：",
+      "next": "chda_n0363"
+    },
+    {
+      "id": "chda_n0363",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「布兰琪已经把送信的人料理干净了。」",
+      "next": "chda_n0364"
+    },
+    {
+      "id": "chda_n0364",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "埃琳娜·冯·瓦尔海特（连忙垂下头，声音轻得发颤，却竭力维持着端庄镇定）：",
+      "next": "chda_n0365"
+    },
+    {
+      "id": "chda_n0365",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「陛下明鉴啊！我们母女搬进静苑这半年来，从未与外界有过半点书信往来呢！对东城那些人的举动毫不知情，瓦尔海特家只求平安度日，还请陛下千万不要牵连克莱尔呀！」",
+      "next": "chda_n0366"
+    },
+    {
+      "id": "chda_n0366",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "克莱尔·冯·瓦尔海特（实在忍不住，眼底含着愤怒的泪光往前迈了一步，羊绒小披肩从肩头滑落半寸）：",
+      "next": "chda_n0367"
+    },
+    {
+      "id": "chda_n0367",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「连个外人递封信都要拿来吓唬母亲吗！你把冯·瓦尔海特家的平反文书和庄园地契压在桌案底下整整半年了，一天不盖章，就打算拿这个当绳子套住我们母女一辈子是不是啊！」",
+      "next": "chda_n0368"
+    },
+    {
+      "id": "chda_n0368",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "埃琳娜·冯·瓦尔海特（惊慌地低喝一声，一把将女儿拉进自己怀里捂住她的肩头）：",
+      "next": "chda_n0369"
+    },
+    {
+      "id": "chda_n0369",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「克莱尔！快住口呀！」",
+      "next": "chda_n0370"
+    },
+    {
+      "id": "chda_n0370",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "她抬起泛红的眼眸望向雷文，眼底满是深沉的哀求与为了女儿甘愿承受一切屈辱的决绝。",
+      "next": "chda_n0371"
+    },
+    {
+      "id": "chda_n0371",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "埃琳娜·冯·瓦尔海特：",
+      "next": "chda_n0372"
+    },
+    {
+      "id": "chda_n0372",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「陛下，千错万错都是臣妾管教无方呢。若是陛下心里有气，只管责罚臣妾一人便是，千万别动怒啊。」",
+      "next": "chda_n0373"
+    },
+    {
+      "id": "chda_n0373",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chda_n0374"
+    },
+    {
+      "id": "chda_n0374",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文看着在自己面前紧紧护着彼此、把对方的安危看得比自己尊严还重的这对母女，轻轻放下茶杯。",
+      "next": "chda_n0375"
+    },
+    {
+      "id": "chda_n0375",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（起身走到两人面前，手指轻轻抬起埃琳娜微凉的下颌，迫使这位端庄丰腴的伯爵夫人微微仰起脸，眼角余光同时扫过一旁浑身发抖的克莱尔）：",
+      "next": "chda_n0376"
+    },
+    {
+      "id": "chda_n0376",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「我没打算罚你们。只要你们母女乖乖待在静苑里，别动什么不该有的心思，冯·瓦尔海特家的旧宅我会派人按时修缮，绝不会落进旁人手里。」",
+      "next": "chda_n0377"
+    },
+    {
+      "id": "chda_n0377",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "埃琳娜·冯·瓦尔海特（脸颊在男人指尖的触碰下泛起一丝屈辱而无力的微红，死死忍住闭眼的冲动，温顺低声回应）：",
+      "next": "chda_n0378"
+    },
+    {
+      "id": "chda_n0378",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「是，臣妾明白了。多谢陛下体恤呢。」",
+      "next": "chda_n0379"
+    },
+    {
+      "id": "chda_n0379",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "克莱尔·冯·瓦尔海特（见雷文松开母亲的下巴转身走向门口，才终于死死咬住下唇，从齿缝里挤出一句不甘的低语）：",
+      "next": "chda_n0380"
+    },
+    {
+      "id": "chda_n0380",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「母亲，别怕嘛，哼，总有一天，我会把我们家的东西亲手拿回来的！」",
+      "next": "chda_n0381"
+    },
+    {
+      "id": "chda_n0381",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "埃琳娜·冯·瓦尔海特（温柔地抚过女儿发抖的后背，望着门外无边的雨夜轻轻叹了口气）：",
+      "next": "chda_n0382"
+    },
+    {
+      "id": "chda_n0382",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「嘘，别说了，克莱尔。眼下能安安稳稳守在你身边，母亲就已经知足了呀。」",
+      "next": "chda_n0383"
+    },
+    {
+      "id": "chda_n0383",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文在门前停步，回身反手合上门扉。他没有理会克莱尔充满敌意的眼神，径直走回圆桌旁，单手扣住克莱尔微微发抖的肩头，逼得少女不得不仰起那张写满不甘的脸。",
+      "next": "chda_n0384"
+    },
+    {
+      "id": "chda_n0384",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "母亲埃琳娜脸色一白，几乎是本能地向前半步挡在女儿身前，温润丰腴的身躯顺从地贴上雷文冰冷的胸膛，低眉顺眼地任由他极具侵略性的掌心滑过自己深蓝天鹅绒长裙的腰线。雷文却没有放过她身后的女儿，另一只手越过母亲肩头，冰凉的指腹缓慢划过克莱尔滚烫的耳垂与白皙颈侧。",
+      "next": "chda_n0385"
+    },
+    {
+      "id": "chda_n0385",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "埃琳娜·冯·瓦尔海特（强忍着被当面掌控的羞耻与颤栗，声音温柔得近乎卑微，只求将暴君的注意力全数揽到自己身上）：",
+      "next": "chda_n0386"
+    },
+    {
+      "id": "chda_n0386",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「陛下……克莱尔年纪还小、不懂事，您若要罚，冲着臣妾来便是……唔，别当着孩子的面……」",
+      "next": "chda_n0387"
+    },
+    {
+      "id": "chda_n0387",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "克莱尔·冯·瓦尔海特（琥珀色眼眸通红，死死攥着象牙白旧礼服的裙摆，浑身又气又羞地僵硬发抖，却在母亲无声哀求的目光里彻底动弹不得）：",
+      "next": "chda_n0388"
+    },
+    {
+      "id": "chda_n0388",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「放开母亲……！你这个卑鄙的暴君……别用那双沾满血的手碰我……可恶……总有一天……」",
+      "next": "chda_n0389"
+    },
+    {
+      "id": "chda_n0389",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文在母女二人截然不同的战栗里停留了片刻，才淡漠地松开手，拉开门步入雨廊。",
+      "next": "chda_n0390"
+    },
+    {
+      "id": "chda_n0390",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "subtitle",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "第五幕 · 《私酿暗室与雨夜城防：午夜蛛后、红莲孤剑与白银处刑官》",
+      "next": "chda_n0391"
+    },
+    {
+      "id": "chda_n0391",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "subtitle",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "【时间】第 7 年 · 9 月 23 日 · 晚上十点五十分（内廷私酿室、内城南墙箭楼及死牢入口长廊）",
+      "next": "chda_n0392"
+    },
+    {
+      "id": "chda_n0392",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "subtitle",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "【场景 / BG】BG-10_tavern_cellar_dark.webp / BG-18_royal_plaza_night.webp / BG-05_prison_cell_dark.webp（酒香浓郁的内廷私酿暗室；雨幕斜扫的王城内墙箭楼；以及火把摇曳的底层死牢入口）",
+      "next": "chda_n0393"
+    },
+    {
+      "id": "chda_n0393",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "subtitle",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "【BGM】BGM《无光暗幕的归零裁决》（低沉悠缓的大提琴与雨声、铁甲碰撞声交替）",
+      "next": "chda_n0394"
+    },
+    {
+      "id": "chda_n0394",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chda_n0395"
+    },
+    {
+      "id": "chda_n0395",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "穿过西侧静苑尽头一道不起眼的橡木暗门，迎面而来的是一股醇厚浓郁的橡木桶与陈年烈酒香气。",
+      "next": "chda_n0396"
+    },
+    {
+      "id": "chda_n0396",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "这里是雷文专门替伊芙蕾丝·米努伊留出来的内廷私酿室。三面墙壁摆满从黑市「午夜绯酿」地窖原封不动搬进宫来的陈年橡木酒桶，正中一张厚实的胡桃木长桌充当吧台。",
+      "next": "chda_n0397"
+    },
+    {
+      "id": "chda_n0397",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "桌边高脚凳上，伊芙蕾丝·米努伊正独自斜倚着桌面，手里晃着一只装了半杯琥珀色秋酿的宽口玻璃杯。她身上穿着一袭贴身剪裁的暗红酒渍色重磅天鹅绒露背长裙，右侧裙摆高开叉一直裁到大腿根上方两指，随着交叠的坐姿露出一截半透黑丝裹住的丰腴长腿与隐约可见的吊袜带扣，脚下踩着十公分黑漆皮细跟凉鞋。",
+      "next": "chda_n0398"
+    },
+    {
+      "id": "chda_n0398",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "酒红色的大波浪长发垂落在一侧白皙肩头，指间夹着那支从未点燃过烟叶的细长银质烟斗。",
+      "next": "chda_n0399"
+    },
+    {
+      "id": "chda_n0399",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "听见推门声，她连头都没回，只是左手极其细微地往后腰侧肋处按了一下，随即迅速放下，转过身时紫罗兰色的眼眸里已经重新挂满了风情万种的慵懒笑意。",
+      "next": "chda_n0400"
+    },
+    {
+      "id": "chda_n0400",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "伊芙蕾丝·米努伊（举起酒杯朝雷文遥遥一敬，语调带着黑市老油条特有的从容与调侃）：",
+      "next": "chda_n0401"
+    },
+    {
+      "id": "chda_n0401",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「稀客呀，陛下。我还以为今晚这秋分夜宴，你光顾着在米蕾和王女殿下那头忙活，早把这间酒窖忘了呢。」",
+      "next": "chda_n0402"
+    },
+    {
+      "id": "chda_n0402",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（走到吧台对面坐下）：",
+      "next": "chda_n0403"
+    },
+    {
+      "id": "chda_n0403",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「顺路过来看看。」",
+      "next": "chda_n0404"
+    },
+    {
+      "id": "chda_n0404",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "伊芙蕾丝·米努伊（斜倚在吧台边，黑漆皮细跟凉鞋在桌下轻轻一晃）：",
+      "next": "chda_n0405"
+    },
+    {
+      "id": "chda_n0405",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「怎么啦，特意挑今天来，是打算讨一杯秋分新开桶的烈酒喝嘛？」",
+      "next": "chda_n0406"
+    },
+    {
+      "id": "chda_n0406",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（顺手将从安妮玛那里多讨来的一只小瓷瓶推过桌面，瓷瓶外还带着微温）：",
+      "next": "chda_n0407"
+    },
+    {
+      "id": "chda_n0407",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「今天是秋分。城西黑市那边并入内廷的旧账你理得很干净，这瓶温筋活血的药膏，阴雨天抹在旧伤上能少疼半宿。」",
+      "next": "chda_n0408"
+    },
+    {
+      "id": "chda_n0408",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chda_n0409"
+    },
+    {
+      "id": "chda_n0409",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "空气里骤然安静了一瞬。",
+      "next": "chda_n0410"
+    },
+    {
+      "id": "chda_n0410",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "伊芙蕾丝指间夹着的银质烟斗停在半空。十年前政变夜留下的左肩胛骨与后腰旧刀疤，每逢秋分阴雨便会一阵阵发沉酸痛，她平时藏得滴水不漏，从不肯在任何人面前露出一星半点软弱。",
+      "next": "chda_n0411"
+    },
+    {
+      "id": "chda_n0411",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "她紫色的眼眸在雷文平静的脸上停留了两秒，原本挂在嘴角那副滴水不漏的调笑面具微微松动了一丝，眼底掠过一抹极淡的复杂与苦涩。可不过转瞬之间，她便轻笑一声，修长的手指把那只温热的小瓷瓶稳稳按进掌心，顺手替雷文倒满一杯琥珀色烈酒推过去。",
+      "next": "chda_n0412"
+    },
+    {
+      "id": "chda_n0412",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "伊芙蕾丝·米努伊（唇角弯起看透世事的慵懒弧度，声音低了几分）：",
+      "next": "chda_n0413"
+    },
+    {
+      "id": "chda_n0413",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「难为暴君陛下还记得今天是什么日子呢，也难为你还记得老娘背后那道不体面的旧疤呀。」",
+      "next": "chda_n0414"
+    },
+    {
+      "id": "chda_n0414",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（端起酒杯抿了一口，辛辣醇厚的酒液顺喉而下）：",
+      "next": "chda_n0415"
+    },
+    {
+      "id": "chda_n0415",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「记性不算太差。」",
+      "next": "chda_n0416"
+    },
+    {
+      "id": "chda_n0416",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "伊芙蕾丝·米努伊（指尖轻轻摩挲着微温的小瓷瓶，眼底闪过一丝自嘲）：",
+      "next": "chda_n0417"
+    },
+    {
+      "id": "chda_n0417",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「以前在午夜绯酿的时候，要是有个年轻小伙子大晚上的记着给我带药膏，我大概真的会动心把吧台钥匙交给他咯。可惜啊，现在把药膏递过来的，是把整座黑市连带老板娘一块关进高墙里的国王陛下嘛。」",
+      "next": "chda_n0418"
+    },
+    {
+      "id": "chda_n0418",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（将空杯倒扣在胡桃木桌上）：",
+      "next": "chda_n0419"
+    },
+    {
+      "id": "chda_n0419",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「黑市旧铺子我留着没拆，钥匙也一直挂在你腰上。什么时候觉得宫里闷了，带两个暗卫回去擦擦杯子，我不拦你。」",
+      "next": "chda_n0420"
+    },
+    {
+      "id": "chda_n0420",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "伊芙蕾丝·米努伊（用未点燃的银烟斗轻轻敲了敲桌面，笑得慵懒）：",
+      "next": "chda_n0421"
+    },
+    {
+      "id": "chda_n0421",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「带着两个暗卫去开酒馆，怕是连最胆大的走私贩子都要吓跑咯。行啦，西城最后三个还在观望的地下钱庄名单我都压在酒桶底下了，你自己拿走吧。药膏我收下了，谢啦，小调酒师。」",
+      "next": "chda_n0422"
+    },
+    {
+      "id": "chda_n0422",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文收起压在酒桶底下的名单，却没有立刻转身，而是顺手将倚在吧台边的伊芙蕾丝揽进怀里，把她半抱上冰凉的胡桃木吧台。",
+      "next": "chda_n0423"
+    },
+    {
+      "id": "chda_n0423",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "暗红天鹅绒露背长裙的高开叉顺着腿侧滑落，半透黑丝与吊袜带扣在昏暗烛火下泛着颓靡的微光。雷文微凉的指腹精准避开她后腰隐隐作痛的旧刀疤，顺着温热的腰窝缓缓收紧，低头吻去她唇角残留的琥珀酒香。",
+      "next": "chda_n0424"
+    },
+    {
+      "id": "chda_n0424",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "伊芙蕾丝·米努伊（烟斗顺势滑落在桌面，她没有像旁人那样惊慌挣扎，只是仰起修长雪白的脖颈，紫罗兰眼眸在迷离水雾里透出成年人看透一切的苦涩与纵容）：",
+      "next": "chda_n0425"
+    },
+    {
+      "id": "chda_n0425",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「呵……小调酒师，你这讨债的法子还真是一点不客气呢……唔，药膏还没抹，倒先把老娘折腾得发软了……行吧，今晚这份寂寞，我陪你分担一半就是了。」",
+      "next": "chda_n0426"
+    },
+    {
+      "id": "chda_n0426",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chda_n0427"
+    },
+    {
+      "id": "chda_n0427",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "片刻温存与试探散尽，雷文替她理好滑落肩头的酒红卷发，收起名单走出私酿室，转而踏上通往内城南墙箭楼的湿滑石阶。",
+      "next": "chda_n0428"
+    },
+    {
+      "id": "chda_n0428",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "夜雨在城墙高处被冷风吹得斜斜扫过来，火把在铁架上滋滋作响。",
+      "next": "chda_n0429"
+    },
+    {
+      "id": "chda_n0429",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "箭楼石垛旁，一道火红张扬的身影正抱着双手靠在砖墙边，完全不顾雨水打湿肩甲。卡莲·菲尔依然固执地拒绝穿任何宫廷礼裙，身上套着火红轻型熟皮护肩与护腕甲，内搭一件紧身哑光黑弹力束胸，露出一截线条紧实的腰腹马甲线；下身穿着深棕束腿战术短裤，过膝的黑色军用防滑长靴沾着水渍。",
+      "next": "chda_n0430"
+    },
+    {
+      "id": "chda_n0430",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "她用黑色宽发带束起一头火红炸毛的高马尾，左脸颊贴着一片干爽的新创可贴，怀里紧紧抱着那柄沉重的双手赤红大剑。",
+      "next": "chda_n0431"
+    },
+    {
+      "id": "chda_n0431",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "听到身后的脚步声，那对藏在火红发丝里原本正因为淋雨而无聊垂着的灵敏兽耳，立刻警觉地往后一压。",
+      "next": "chda_n0432"
+    },
+    {
+      "id": "chda_n0432",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "卡莲·菲尔（猛地转过头，锐利的金色眼眸像发现猎物般瞪住雷文，嗓门依旧带着掩饰不住的火气）：",
+      "next": "chda_n0433"
+    },
+    {
+      "id": "chda_n0433",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「喂！大晚上的淋着雨爬城墙干嘛呀！北境那两个不长眼的公国骑兵探子前天就被老娘一剑劈回边界线外了，城墙这边一只耗子都钻不进来，用不着你亲自来查岗吧！」",
+      "next": "chda_n0434"
+    },
+    {
+      "id": "chda_n0434",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（停在箭楼避雨的石檐下，把手臂上搭着的一件干净厚羊毛斗篷随手抛了过去）：",
+      "next": "chda_n0435"
+    },
+    {
+      "id": "chda_n0435",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「擦擦雨。」",
+      "next": "chda_n0436"
+    },
+    {
+      "id": "chda_n0436",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "卡莲·菲尔（手忙脚乱地一把接住干燥温暖的斗篷，眉毛竖起）：",
+      "next": "chda_n0437"
+    },
+    {
+      "id": "chda_n0437",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「哈？谁要你的破斗篷——」",
+      "next": "chda_n0438"
+    },
+    {
+      "id": "chda_n0438",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（又弹过去一张封好蜡的油纸回执）：",
+      "next": "chda_n0439"
+    },
+    {
+      "id": "chda_n0439",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「松林聚落今年秋天的盐巴、麦种和过冬粗布，今天下午已经由城防营护送进林子了。这是族长按了手印的回执。」",
+      "next": "chda_n0440"
+    },
+    {
+      "id": "chda_n0440",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chda_n0441"
+    },
+    {
+      "id": "chda_n0441",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "卡莲飞快地接住油纸回执，借着火把微光确认上面确实是松林老族长歪歪扭扭的火漆手印后，一直死死绷着的肩膀明显松了下来。",
+      "next": "chda_n0442"
+    },
+    {
+      "id": "chda_n0442",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文看着她，语气罕见地没有带半点嘲弄，只是平淡地补了一句。",
+      "next": "chda_n0443"
+    },
+    {
+      "id": "chda_n0443",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文：",
+      "next": "chda_n0444"
+    },
+    {
+      "id": "chda_n0444",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「北境边境线靠你那把大剑压住了半年没起战事，干得不错，卡莲。」",
+      "next": "chda_n0445"
+    },
+    {
+      "id": "chda_n0445",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chda_n0446"
+    },
+    {
+      "id": "chda_n0446",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "话音刚落，卡莲整张脸瞬间涨红！那对原本死死压在发间的火红兽耳根本不受控制，「啪」地一下竖起来轻轻抖了两下。",
+      "next": "chda_n0447"
+    },
+    {
+      "id": "chda_n0447",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "她猛地意识到自己的耳朵露了馅，立刻恼羞成怒地一把扯过那件厚斗篷兜头罩住脑袋，把竖起来的兽耳死死按回布料底下，金瞳凶狠地瞪着雷文大声嚷嚷。",
+      "next": "chda_n0448"
+    },
+    {
+      "id": "chda_n0448",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "卡莲·菲尔：",
+      "next": "chda_n0449"
+    },
+    {
+      "id": "chda_n0449",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「少、少在那里说这种恶心人的奉承话了笨蛋！老娘砍翻北境那帮杂碎才不是为了替你卖命呢，是为了换松林里四十多口人的活路嘛！」",
+      "next": "chda_n0450"
+    },
+    {
+      "id": "chda_n0450",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（嘴角极轻地牵动了一下，没拆穿她发烫的耳尖）：",
+      "next": "chda_n0451"
+    },
+    {
+      "id": "chda_n0451",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「嗯，我知道。」",
+      "next": "chda_n0452"
+    },
+    {
+      "id": "chda_n0452",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "卡莲·菲尔（拽紧斗篷边角挡住半张发烫的脸，声音却还是硬邦邦的）：",
+      "next": "chda_n0453"
+    },
+    {
+      "id": "chda_n0453",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「这件斗篷脏死了，老娘才不稀罕！咳，不过看在今晚雨确实有点冷的份上，我就勉强披一会儿吧！你赶紧滚下城墙去，别耽误我巡夜啊！」",
+      "next": "chda_n0454"
+    },
+    {
+      "id": "chda_n0454",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文并未立刻下城，反而上前一步，将嘴硬的红发剑士抵在箭楼被雨水打湿的冰冷石墙上。",
+      "next": "chda_n0455"
+    },
+    {
+      "id": "chda_n0455",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "他单手扣住她抱剑的手腕按在墙面，另一只手毫不客气地穿进那件宽大的羊毛斗篷之下，微凉的掌心贴上她紧实滚烫的腰腹马甲线，拇指缓缓摩挲着她最敏感的侧腰与束胸边缘。",
+      "next": "chda_n0456"
+    },
+    {
+      "id": "chda_n0456",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "卡莲·菲尔（整个人猛地一僵，头顶那对火红狐耳彻底失控地竖直轻颤，金色瞳孔里闪过一丝羞恼与溃败，却死死咬住他的披风边缘不肯示弱）：",
+      "next": "chda_n0457"
+    },
+    {
+      "id": "chda_n0457",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「喂、混蛋雷文！这儿是城墙箭楼……随时会有哨兵路过啊！唔……别、别捏腰侧，狐耳都要炸毛了……你这个趁火打劫的混账，松林里的账老娘早晚跟你算清！」",
+      "next": "chda_n0458"
+    },
+    {
+      "id": "chda_n0458",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "她呼吸急促滚烫，耳尖红得像烧透的炭，嘴上骂得凶狠，却终究没舍得挥开他按在腰间的手，只能僵着身子在风雨声里压抑住那一声泄气的低哼。",
+      "next": "chda_n0459"
+    },
+    {
+      "id": "chda_n0459",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chda_n0460"
+    },
+    {
+      "id": "chda_n0460",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文没有再逗她，转身走下南墙石阶，径直拐入了通往底层死牢入口的幽暗长廊。",
+      "next": "chda_n0461"
+    },
+    {
+      "id": "chda_n0461",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "长廊铁栅栏外的哨卡前，菲德莉娅·冯·凯特正笔直地立在风灯之下。",
+      "next": "chda_n0462"
+    },
+    {
+      "id": "chda_n0462",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "她身上穿着那套漆黑哑光、边缘铸着冷冽银刺的处刑官重铠，铠甲之内衬着高领深灰防磨紧身战衣，腰间系着宽版黑牛皮剑带，悬着那柄黑银长剑；双腿覆着暗钢护膝，脚下踩着六公分硬底黑皮骑兵长靴。银白色的长发用银环发扣一丝不苟地束成干练高马尾，冰蓝色的锐利眼眸正盯着手里刚递上来的城防换岗薄。",
+      "next": "chda_n0463"
+    },
+    {
+      "id": "chda_n0463",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "站在她身旁半步、提着巡夜风灯的百夫长汉斯见雷文走来，立刻收起脸上的疲惫，沉声抱拳行礼。",
+      "next": "chda_n0464"
+    },
+    {
+      "id": "chda_n0464",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "汉斯：",
+      "next": "chda_n0465"
+    },
+    {
+      "id": "chda_n0465",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「参见陛下！底层死牢各重铁锁完好，今晚无任何异动。」",
+      "next": "chda_n0466"
+    },
+    {
+      "id": "chda_n0466",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（摆了摆手示意汉斯退到十步外的廊口警戒，随后目光越过铁栅栏，往深不见底的死牢石阶下方瞥了一眼）：",
+      "next": "chda_n0467"
+    },
+    {
+      "id": "chda_n0467",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「下面那个穿红披风的小鬼，这半年还安分？」",
+      "next": "chda_n0468"
+    },
+    {
+      "id": "chda_n0468",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "菲德莉娅·冯·凯特（身姿挺直如雕塑，冰蓝色的眼眸目不斜视，嗓音冷硬平直得不带半点个人情绪）：",
+      "next": "chda_n0469"
+    },
+    {
+      "id": "chda_n0469",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「回陛下。囚犯诺亚左臂骨折已基本愈合，每日按令供给两顿黑麦面包与清水。除偶有口出狂言外，未有任何越狱或自残举动。城防营三百名旧部皆严格恪守军纪，绝无懈怠。」",
+      "next": "chda_n0470"
+    },
+    {
+      "id": "chda_n0470",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chda_n0471"
+    },
+    {
+      "id": "chda_n0471",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "没有人提起，那块每天准时递进铁栅栏里的黑麦面包旁边，总会被汉斯悄悄多塞进去半截干净的干稻草和偶尔顺出来的一块咸肉干；而作为最高防务指挥官的菲德莉娅，这半年来从未对此下过一次严查的命令。",
+      "next": "chda_n0472"
+    },
+    {
+      "id": "chda_n0472",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文何等敏锐，自然看得穿这层心照不宣的默契。他没有点破，反而慢条斯理地走近一步，停在距离菲德莉娅不足半尺的地方。",
+      "next": "chda_n0473"
+    },
+    {
+      "id": "chda_n0473",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "冰冷的秋雨气息与男人身上淡淡的酒香瞬间逼近。",
+      "next": "chda_n0474"
+    },
+    {
+      "id": "chda_n0474",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "菲德莉娅浑身肌肉本能地一紧，按在腰间黑银长剑剑柄上的手指骨节发白，却死死克制着没有后退半步。",
+      "next": "chda_n0475"
+    },
+    {
+      "id": "chda_n0475",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（抬起手指，极其自然地替她拂去银白额发边沾着的一滴细小雨水，声音压得很低）：",
+      "next": "chda_n0476"
+    },
+    {
+      "id": "chda_n0476",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「半年了，菲娅。你守着这身黑铠甲替我挡住了王城内外所有的麻烦，巴尔克元帅当年定下的城防法度，倒真让你一字不差地维持下来了。」",
+      "next": "chda_n0477"
+    },
+    {
+      "id": "chda_n0477",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chda_n0478"
+    },
+    {
+      "id": "chda_n0478",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "冰凉的指腹擦过额角与鬓边，那股近在咫尺的压迫感与这句真假难辨的赞许，瞬间击中了这位表面冷硬如铁、骨子里却极度纯情死板的骑士长。",
+      "next": "chda_n0479"
+    },
+    {
+      "id": "chda_n0479",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "菲德莉娅的耳根毫无征兆地泛起一抹压抑不住的薄红。屈辱、愧疚，以及连她自己都不敢深究的复杂情绪在胸口剧烈翻涌，让那双一向冷冽的冰蓝眼眸微微一颤。",
+      "next": "chda_n0480"
+    },
+    {
+      "id": "chda_n0480",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "她猛地垂下眼帘，黑皮骑兵长靴与暗钢护膝磕在冰冷的石板地面上，单膝重重跪落，将满腔翻涌的酸涩死死锁回铁甲之下。",
+      "next": "chda_n0481"
+    },
+    {
+      "id": "chda_n0481",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "菲德莉娅·冯·凯特（声音微哑，却字字坚定得近乎残忍）：",
+      "next": "chda_n0482"
+    },
+    {
+      "id": "chda_n0482",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「陛下言重了。只要城防营三百弟兄平安无事，只要下城百姓不再陷于战火，臣这把剑，便永远只听陛下号令。」",
+      "next": "chda_n0483"
+    },
+    {
+      "id": "chda_n0483",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（居高临下地看着跪在脚边的银发骑士长，沉默两秒后收回手）：",
+      "next": "chda_n0484"
+    },
+    {
+      "id": "chda_n0484",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「起来吧。换完这班岗就去偏殿歇着，别把身子熬垮了。」",
+      "next": "chda_n0485"
+    },
+    {
+      "id": "chda_n0485",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "话音虽轻，雷文却没有直接越过她离开。他绕到半跪的菲德莉娅身侧，单手冰冷而强势地扣住她的下颌，迫使这位银发骑士长不得不抬起那双极力压抑着屈辱的冰蓝眼眸直视自己。",
+      "next": "chda_n0486"
+    },
+    {
+      "id": "chda_n0486",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "另一只手顺着漆黑重铠的领口间隙探入，指腹擦过她微凉紧绷的锁骨与深灰紧身战衣，冰冷的金属护甲随着她克制不住的战栗发出细碎的磕碰声。",
+      "next": "chda_n0487"
+    },
+    {
+      "id": "chda_n0487",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "菲德莉娅·冯·凯特（双拳在身侧死死攥紧，指节泛白，却一寸也不敢后退——为了死牢外汉斯那三百个弟兄与半座王城的活人，她只能眼睁睁看着骑士的尊严被暴君一寸寸碾碎）：",
+      "next": "chda_n0488"
+    },
+    {
+      "id": "chda_n0488",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "「陛下……这里是死牢入口，巡夜的士兵随时会经过……唔……请自重……只要您信守承诺不动城防营旧部，臣的性命与一切……都任凭陛下处置。」",
+      "next": "chda_n0489"
+    },
+    {
+      "id": "chda_n0489",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "她闭上眼，长睫微颤，喉间溢出一声极轻、极痛楚的顺从低喘。雷文静静凝视了她两秒，松开手，转身迈步离开。",
+      "next": "chda_n0490"
+    },
+    {
+      "id": "chda_n0490",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "chda_n0491"
+    },
+    {
+      "id": "chda_n0491",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "走出幽暗潮湿的死牢长廊，王宫远处的报时钟正巧敲响了午夜前最后一声沉闷的钟鸣。整座永夜王宫即将彻底沉入最深沉的黑暗，而还有两道身影，正留在正殿与阴影的尽头等着他。",
+      "next": "chda_n0492"
+    },
+    {
+      "id": "chda_n0492",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "subtitle",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-05",
+      "text": "第六幕 · 《无光阴影与永夜茶会：零号体温与高塔女巫》",
+      "next": "chda_n0493"
+    },
+    {
+      "id": "chda_n0493",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "【时间】第 7 年 · 9 月 24 日 · 凌晨零点二十分（正殿后廊阴影及王座大殿右侧雕花立柱下）",
+      "next": "chda_n0494"
+    },
+    {
+      "id": "chda_n0494",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "【场景 / BG】BG-01_throne_hall_chaos_banquet.webp（午夜后的王座正殿空旷死寂，厚重猩红帷幔垂落，唯独角落几盏琉璃壁灯与石柱阴影里的茶炉还留着微弱暖光）",
+      "next": "chda_n0495"
+    },
+    {
+      "id": "chda_n0495",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "【BGM】BGM《永夜盛宴与丝竹》（极其清冷安静的钢琴单音，伴随窗外渐歇的秋雨滴答声）",
+      "next": "chda_n0496"
+    },
+    {
+      "id": "chda_n0496",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "旁白：",
+      "next": "chda_n0497"
+    },
+    {
+      "id": "chda_n0497",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "午夜钟声的余韵散尽在空荡荡的石廊里。",
+      "next": "chda_n0498"
+    },
+    {
+      "id": "chda_n0498",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "雷文踏入正殿后方那条连一盏壁灯都未点亮的幽暗通道。黑暗中，石壁旁一处不起眼的阴影极其轻微地晃动了一下。",
+      "next": "chda_n0499"
+    },
+    {
+      "id": "chda_n0499",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "一道纤细漆黑的身影毫无声息地迈出半步，单膝落在他前方两步处的黑曜石地砖上。",
+      "next": "chda_n0500"
+    },
+    {
+      "id": "chda_n0500",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "那是努尔·夏滕。银白色的短发贴在苍白的耳际，左眼覆着一枚哑光黑皮眼罩，露出的浅灰色右眼在昏暗微光里平直无波。",
+      "next": "chda_n0501"
+    },
+    {
+      "id": "chda_n0501",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "她身上穿着一套哑光黑高领无声夜行紧身衣，腋下与腰侧嵌着透气暗网，双臂与大腿上缠着整整齐齐的白色纯棉绷带，腰侧倒挂着两柄哑光黑短刃，脚下踏着一双软底无声黑布忍者鞋。",
+      "next": "chda_n0502"
+    },
+    {
+      "id": "chda_n0502",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "半年来，王宫内外不知换过多少批暗卫与内侍，唯独这位自愿留在新王阴影里的零号影卫，从未离开过王座方圆三十步之内。",
+      "next": "chda_n0503"
+    },
+    {
+      "id": "chda_n0503",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "努尔·夏滕（微垂着头，用一贯毫无起伏的平直语调汇报）：",
+      "next": "chda_n0504"
+    },
+    {
+      "id": "chda_n0504",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "「今夜内廷七处暗哨、东翼屋脊及下城排水闸门皆已巡检完毕。没有发现外敌潜入，也没有人试图越墙逃离。王女殿下在东城清理的那名马夫已按规矩处理，现场未留下血迹。」",
+      "next": "chda_n0505"
+    },
+    {
+      "id": "chda_n0505",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "雷文停下脚步，低头看着跪在冰冷阴影里的少女，沉默片刻后伸出手，握住她缠着白色纯棉绷带的右手腕，顺势将她从地上拉了起来。",
+      "next": "chda_n0506"
+    },
+    {
+      "id": "chda_n0506",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "指腹贴上她腕间皮肤的瞬间，那股熟悉而固执的微烫温度立刻传进雷文冰凉的掌心——三十七度四。无论外头的秋雨下得多冷，无论这座王宫里的算计有多深，这道零号影子的体温永远稳稳停在这一点上。",
+      "next": "chda_n0507"
+    },
+    {
+      "id": "chda_n0507",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "努尔·夏滕没有抽回手，只是顺从地站直身子，浅灰色的右眼极其认真地盯着雷文苍白的脸庞，随后微微偏了一下头。",
+      "next": "chda_n0508"
+    },
+    {
+      "id": "chda_n0508",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "努尔·夏滕（语调依然平板，带着她独有的直白与生活白痴式较真）：",
+      "next": "chda_n0509"
+    },
+    {
+      "id": "chda_n0509",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "「雷文，你的手指比刚才在书房里的时候冷了两度呢。心跳速度也比半年前慢。按照安妮玛医馆里的手册记录，这属于疲劳过度。为什么不回去睡觉呀？」",
+      "next": "chda_n0510"
+    },
+    {
+      "id": "chda_n0510",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "雷文（听着她一本正经地拿安妮玛的医护手册诊断暴君的失眠，唇角难得浮起一丝极淡的弧度）：",
+      "next": "chda_n0511"
+    },
+    {
+      "id": "chda_n0511",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "「因为王座上的位置太宽，躺上去反而不容易睡着。倒是你，努尔，半年来每天守在墙角暗影里，不闷吗？」",
+      "next": "chda_n0512"
+    },
+    {
+      "id": "chda_n0512",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "努尔·夏滕（极其坦然地摇了摇头，浅灰色右眼眨了一下，目光落在两人依然相握的手腕上）：",
+      "next": "chda_n0513"
+    },
+    {
+      "id": "chda_n0513",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "「不闷。以前在暗部训练营，墙角比这里潮湿，也没有暖气。在这里，只要你还在大殿里，我的胸口就不会发冷。如果你今晚睡不着，00号可以站在床头阴影里替你数雨滴，直到天亮。」",
+      "next": "chda_n0514"
+    },
+    {
+      "id": "chda_n0514",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "雷文（松开她的手腕，指尖轻轻拂过她冰凉的哑光黑眼罩边缘）：",
+      "next": "chda_n0515"
+    },
+    {
+      "id": "chda_n0515",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "「不必数雨滴。去后殿外廊替我盯着，别让布兰琪半夜又跑去招惹米蕾。」",
+      "next": "chda_n0516"
+    },
+    {
+      "id": "chda_n0516",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "努尔·夏滕（单手按在左胸口微微颔首，身形迅速如水墨般重新隐入厚重帷幔后的阴影之中）：",
+      "next": "chda_n0517"
+    },
+    {
+      "id": "chda_n0517",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "「遵命，雷文。」",
+      "next": "chda_n0518"
+    },
+    {
+      "id": "chda_n0518",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "在努尔即将融进阴影的刹那，雷文伸手一把扣住她冰凉纤细的手腕，将这位沉默的影卫直接按在猩红帷幔后的冰冷石柱上。",
+      "next": "chda_n0519"
+    },
+    {
+      "id": "chda_n0519",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "哑光黑夜行紧身衣的高领被他随手拉低半寸，露出颈侧一道极浅的旧痕。雷文低下头，滚烫的唇贴着她颈侧脉搏缓慢摩挲，手掌隔着薄薄的紧身衣料紧贴着她纤瘦紧绷的腰脊，清晰地感受着那具永远恒定在三十七度四的躯体在自己掌下一点点升温、发颤。",
+      "next": "chda_n0520"
+    },
+    {
+      "id": "chda_n0520",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "努尔·夏滕（浅灰色的右眼罕见地泛起一层极淡的水汽，一向平直毫无波澜的汇报声线，第一次出现了细微的错拍）：",
+      "next": "chda_n0521"
+    },
+    {
+      "id": "chda_n0521",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "「……雷文。体温升至三十八度六，心率失常……紧身衣领口松开了。如果这是新王对 00 号的检阅，我不会躲，也不会反抗……」",
+      "next": "chda_n0522"
+    },
+    {
+      "id": "chda_n0522",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "她没有闭眼，只是安静地仰起苍白的小脸，任由自己在雷文毫不掩饰的占有欲里彻底卸下所有警戒姿态。",
+      "next": "chda_n0523"
+    },
+    {
+      "id": "chda_n0523",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "旁白：",
+      "next": "chda_n0524"
+    },
+    {
+      "id": "chda_n0524",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "雷文绕过猩红帷幔，重新步入空旷寂静的王座正殿。",
+      "next": "chda_n0525"
+    },
+    {
+      "id": "chda_n0525",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "高台下方十步处，那尊锈死的【时间母盘】在幽暗灯光下泛着死铁般的冷光。而在大殿右侧最幽暗的那根雕花立柱阴影里，一张沉香木小圆桌上正亮着一盏微弱的酒精灯，银质小茶壶里冒出淡淡的白雾。",
+      "next": "chda_n0526"
+    },
+    {
+      "id": "chda_n0526",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "梅莫莉亚·萨布里埃独自坐在圆桌旁。她穿着那件宽大凌乱的暗紫天鹅绒哥特长法袍，宽大袖口垂落地面，领口斜滑露出一半白皙锁骨，胸前是交错系紧的黑色绑带，法袍底下搭着一条黑色半透薄纱衬裙。",
+      "next": "chda_n0527"
+    },
+    {
+      "id": "chda_n0527",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "及腰的黑紫微卷长发随意披散在肩头，一双白皙纤细的小脚丫依旧赤裸着踩在冰冷的大理石地砖上，脚趾涂着淡暗紫色的蔻丹。",
+      "next": "chda_n0528"
+    },
+    {
+      "id": "chda_n0528",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "听见雷文的脚步声，她慢条斯理地端起骨瓷茶杯啜了一口温热的大吉岭红茶，紫罗兰色的猫眼微眯起来，眼角那颗妖异的泪痣在壁灯微光里格外醒目。",
+      "next": "chda_n0529"
+    },
+    {
+      "id": "chda_n0529",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "梅莫莉亚·萨布里埃（放下茶杯，唇角勾起那抹观测了十三次轮回的毒舌嘲弄）：",
+      "next": "chda_n0530"
+    },
+    {
+      "id": "chda_n0530",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "「哟，我们勤劳的永夜暴君终于把十五个笼子全巡完一圈啦？怎么，今晚收获如何呀？有没有哪个不听话的小鸟在背后偷偷磨爪子呢？」",
+      "next": "chda_n0531"
+    },
+    {
+      "id": "chda_n0531",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "雷文（走过去在圆桌对面坐下，顺手拎起银茶壶给自己倒了半杯微凉的红茶，一口饮尽）：",
+      "next": "chda_n0532"
+    },
+    {
+      "id": "chda_n0532",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "「她们都很听话。奥蕾莉亚补齐了税款，蒂克塔改好了稳压阀，菲德莉娅和卡莲压住了边境，安妮玛配好了冬药。整座帝国比雷克斯活着的时候运转得还要稳。」",
+      "next": "chda_n0533"
+    },
+    {
+      "id": "chda_n0533",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "梅莫莉亚·萨布里埃（发出一声极轻的嗤笑，单手托起下巴，宽大法袍袖口滑落案边）：",
+      "next": "chda_n0534"
+    },
+    {
+      "id": "chda_n0534",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "「呵，是啊，稳得像一口用十五根金丝钉死的黑漆棺材嘛。」",
+      "next": "chda_n0535"
+    },
+    {
+      "id": "chda_n0535",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "雷文（指尖摩挲着微凉的骨瓷杯壁）：",
+      "next": "chda_n0536"
+    },
+    {
+      "id": "chda_n0536",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "「能用就行。」",
+      "next": "chda_n0537"
+    },
+    {
+      "id": "chda_n0537",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "梅莫莉亚·萨布里埃（微微前倾身子，胸前黑色交叉绑带随着呼吸轻颤，紫罗兰色猫眼毫不留情地穿透他的平静）：",
+      "next": "chda_n0538"
+    },
+    {
+      "id": "chda_n0538",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "「你以为把她们各自最在乎的东西捏在手里，就能换来一辈子的太平呀？给菲莉丝留着孤儿院的口粮，给奥蕾莉亚留着老管家的炭火，给蒂克塔留着师傅晒太阳的阳台，给伊芙蕾丝带一瓶治旧疤的药膏。」",
+      "next": "chda_n0539"
+    },
+    {
+      "id": "chda_n0539",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "雷文：",
+      "next": "chda_n0540"
+    },
+    {
+      "id": "chda_n0540",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "「交换筹码而已。」",
+      "next": "chda_n0541"
+    },
+    {
+      "id": "chda_n0541",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "梅莫莉亚·萨布里埃（嗓音轻缓却字字扎心）：",
+      "next": "chda_n0542"
+    },
+    {
+      "id": "chda_n0542",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "「雷文，你有没有发现一件事呀？半年过去了，你明明已经坐上了最残酷的暴君王座，却连一个真正把她们彻底碾碎成死灰的狠心都没有呢。你留着她们的软肋，同时也亲手给她们每个人留了一点活下去的念想。」",
+      "next": "chda_n0543"
+    },
+    {
+      "id": "chda_n0543",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "她微微偏头，眼角泪痣在暗影里泛着微光，指尖轻点着地牢的方向。",
+      "next": "chda_n0544"
+    },
+    {
+      "id": "chda_n0544",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "梅莫莉亚·萨布里埃：",
+      "next": "chda_n0545"
+    },
+    {
+      "id": "chda_n0545",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "「还有底层死牢里那个穿红披风的小鬼哦。你留着他的命，究竟是想嘲笑七年前愚蠢的自己，还是在暗地里等着哪一天，有人能再举着一把破铁剑冲上这座高台，替你把这场无聊透顶的戏彻底演完呀？」",
+      "next": "chda_n0546"
+    },
+    {
+      "id": "chda_n0546",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "旁白：",
+      "next": "chda_n0547"
+    },
+    {
+      "id": "chda_n0547",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "正殿里陷入了长久的寂静。只有茶壶底下微弱的酒精火苗轻轻跳动着。",
+      "next": "chda_n0548"
+    },
+    {
+      "id": "chda_n0548",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "雷文盯着骨瓷杯底残留的几片深褐色茶叶，良久没有接话。过了许久，他才缓缓抬起眼，目光落在梅莫莉亚眼角那颗妖异的泪痣上，语气平静得听不出半分波澜。",
+      "next": "chda_n0549"
+    },
+    {
+      "id": "chda_n0549",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "雷文：",
+      "next": "chda_n0550"
+    },
+    {
+      "id": "chda_n0550",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "「梅莉，走出无时之塔半年了。你现在每天早上照镜子的时候，有没有后悔跟着这腐烂的世界一起变老？」",
+      "next": "chda_n0551"
+    },
+    {
+      "id": "chda_n0551",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "梅莫莉亚·萨布里埃（闻言微微一怔，随即舒展眉尖，重新端起红茶轻笑了一声）：",
+      "next": "chda_n0552"
+    },
+    {
+      "id": "chda_n0552",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "「后悔？怎么会呢。在死水一样的高塔里困了一百年，好不容易能吹到真实的秋分冷风，喝到会变凉的红茶，还能坐在第一排看着你这个笨蛋勇者一边假装自己是无情恶龙、一边半夜顶着雨给十五个女人送炭送药嘛——这可比前十三个轮回精彩多了呀。去吧，你的小魔王还在寝殿门口等你呢，别让她把地毯哭湿了哦。」",
+      "next": "chda_n0553"
+    },
+    {
+      "id": "chda_n0553",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "雷文没有走向寝殿。",
+      "next": "chda_n0554"
+    },
+    {
+      "id": "chda_n0554",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "他忽然伸手扣住梅莫莉亚端着骨瓷茶杯的手腕，将茶杯轻放在桌面，顺势欺身将这位永远置身事外的高塔女巫压在了沉香木圆桌边缘。",
+      "next": "chda_n0555"
+    },
+    {
+      "id": "chda_n0555",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "宽大凌乱的暗紫天鹅绒哥特长法袍顺着桌沿滑落，胸前交错的黑色绑带在他指间松开，黑紫长发如泼墨般铺散在温热的茶具之间。雷文微凉的掌心扣住她赤裸纤细的脚踝与腰侧，带着破罐破摔般的阴郁与掌控欲，逼得那双永远冷静毒舌的紫罗兰猫眼终于泛起了措手不及的波澜。",
+      "next": "chda_n0556"
+    },
+    {
+      "id": "chda_n0556",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "梅莫莉亚·萨布里埃（赤裸的脚趾本能地微微蜷缩，眼角那颗妖异的泪痣在壁灯微光里发烫，毒舌的语调难得带上了一丝发颤的错愕）：",
+      "next": "chda_n0557"
+    },
+    {
+      "id": "chda_n0557",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "「唔……！笨蛋勇者，你疯了吗……红茶都要洒在法袍上了……放手，你手怎么这么烫……十三个轮回的笔记里，可从来没记过你会对观测者动手动脚啊……」",
+      "next": "chda_n0558"
+    },
+    {
+      "id": "chda_n0558",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "她嘴上还在抱怨，抵在雷文胸口的手却没有真正推开，反而在真实流逝的时间与体温里，发出了一声近乎叹息的轻颤。",
+      "next": "chda_n0559"
+    },
+    {
+      "id": "chda_n0559",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "终幕 · 《秋分黎明前的永夜王座》",
+      "next": "chda_n0560"
+    },
+    {
+      "id": "chda_n0560",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "【时间】第 7 年 · 9 月 24 日 · 凌晨四点半（秋雨渐歇，艾尔登王宫正殿与内殿寝宫）",
+      "next": "chda_n0561"
+    },
+    {
+      "id": "chda_n0561",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "【场景 / BG】BG-01_throne_hall_chaos_banquet.webp",
+      "next": "chda_n0562"
+    },
+    {
+      "id": "chda_n0562",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "【BGM】BGM《永夜盛宴与丝竹》（逐渐放缓、归于空洞深沉的尾奏）",
+      "next": "chda_n0563"
+    },
+    {
+      "id": "chda_n0563",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "旁白：",
+      "next": "chda_n0564"
+    },
+    {
+      "id": "chda_n0564",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "凌晨四点半，下了一整夜的秋分细雨终于渐渐停歇。",
+      "next": "chda_n0565"
+    },
+    {
+      "id": "chda_n0565",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "高耸的拱形彩绘落地窗外，东方天际线隐约透出一线极淡的灰白微光，却被艾尔登王宫正殿里厚重不透光的猩红丝绒帷幔死死挡在了高墙之外。",
+      "next": "chda_n0566"
+    },
+    {
+      "id": "chda_n0566",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "大殿之内，依然是永无止境的暖黄烛火与浓稠熏香。",
+      "next": "chda_n0567"
+    },
+    {
+      "id": "chda_n0567",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "speaker": "这一刻，王宫各翼早已重归沉寂",
+      "text": "西偏殿里，穿着黑金提花高腰蓬蓬小洋装的奥蕾莉亚合上了最后一本海外账册，隔着廊窗看了一眼老管家屋里未熄的炭火；地下工坊的铁桌前，还穿着深蓝粗帆布工装背带裤的蒂克塔把那串带着微温的二层阳台铜钥匙压在枕头底下沉沉睡去。",
+      "next": "chda_n0568"
+    },
+    {
+      "id": "chda_n0568",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "圣堂侧院里，安妮玛吹熄了研药桌前的微烛，将盖着赤金王印的冬药批文贴着洗白旧修女长袍的胸口收好；封闭玻璃花房的躺椅上，露娜赤着戴银铃铛的小脚把半边毛毯扯到早已羞累睡着的索莱尔肩上，睁着左金右紫的异色瞳望向无星的夜空。",
+      "next": "chda_n0569"
+    },
+    {
+      "id": "chda_n0569",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "北侧塔楼里，穿着做旧炭黑羊皮短背心的菲莉丝留着那盏明亮的落地烛台，握紧灰石院的冬粮批文闭上了眼睛；西侧静苑中，埃琳娜轻手轻脚替梦中仍紧皱眉头的克莱尔掖好被角；内廷私酿室的橡木桌边，裹着暗红天鹅绒露背长裙的伊芙蕾丝拧开那只温热的小瓷瓶，嗅着淡淡的药香露出了一抹苦涩的笑意。",
+      "next": "chda_n0570"
+    },
+    {
+      "id": "chda_n0570",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "南墙箭楼的寒风里，卡莲裹紧了那件干燥厚实的羊毛斗篷，压着火红兽耳靠着大剑闭目养神；死牢长廊外，身披漆黑银刺重铠的菲德莉娅按着黑银剑柄站完了最后一班夜岗，身后的地牢深处，诺亚正把那截洗不净血渍的残破红披风死死捂在胸口。",
+      "next": "chda_n0571"
+    },
+    {
+      "id": "chda_n0571",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "正殿后廊最深沉的阴影里，一袭哑光黑夜行紧身衣的努尔安静地贴着石壁矗立，缠着白棉布绷带的腕间保持着恒定的三十七度四；雕花立柱下，梅莫莉亚拢了拢暗紫天鹅绒法袍，盖上茶壶盖，赤足踩着冰冷地砖独自听着时间流逝的声音。",
+      "next": "chda_n0572"
+    },
+    {
+      "id": "chda_n0572",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "而在正殿高台最顶端的鎏金猩红王座上，雷文重新坐回了宽大冰冷的丝绒靠垫之中。",
+      "next": "chda_n0573"
+    },
+    {
+      "id": "chda_n0573",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "他左手边的扶手上，摆着王女布兰琪天亮前亲手抄录完毕、还带着一丝淡淡蔷薇香气的东城清洗名册。",
+      "next": "chda_n0574"
+    },
+    {
+      "id": "chda_n0574",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "而他的膝边，等了一整夜终于困极了的米蕾正穿着烟紫薄纱与黑紫蕾丝拼接吊带睡裙蜷缩在厚地毯上，胸前哑光黑丝绸束胸绷带随着均匀的呼吸轻轻起伏，柔顺的淡蓝紫色长发铺散在男人脚边，左额那枚暗紫色小角在烛光下泛着微光，小手依然死死攥着雷文暗红丝绒寝袍的一角，生怕一觉醒来哥哥就会不见。",
+      "next": "chda_n0575"
+    },
+    {
+      "id": "chda_n0575",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "雷文左手轻轻搭在米蕾微凉的发顶上，右手则缓缓从玄黑中衣内衬口袋里取出那只巴掌大的透明水晶小瓶，迎着暗红的烛火轻轻晃动。",
+      "next": "chda_n0576"
+    },
+    {
+      "id": "chda_n0576",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "玻璃瓶中，那一撮早已被风化殆尽的青铜色枯灰无声滑落、翻滚。",
+      "next": "chda_n0577"
+    },
+    {
+      "id": "chda_n0577",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "没有时间回溯，没有悔棋重来，也没有人能再推翻这座由十五道锁链、十五份软肋与无尽长夜共同筑起的阴影王座。",
+      "next": "chda_n0578"
+    },
+    {
+      "id": "chda_n0578",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "窗外的黎明终究没有照进大殿。",
+      "next": "chda_n0579"
+    },
+    {
+      "id": "chda_n0579",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "永夜的暴君合上双眸，在满室奢靡而死寂的熏香里，迎来了属于他的又一个没有尽头的白昼。",
+      "next": "chda_n0580"
+    },
+    {
+      "id": "chda_n0580",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "终章 · Chaos 轨道【永夜暴君 · 阴影王座 · 黑暗后宫后日谈】完结校验",
+      "next": "chda_n0581"
+    },
+    {
+      "id": "chda_n0581",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "* 全员出场核验（15/15 完整覆盖）：第一幕（米蕾、王女布兰琪）、第二幕（奥蕾莉亚、蒂克塔）、第三幕（安妮玛、索莱尔、露娜）、第四幕（菲莉丝、埃琳娜、克莱尔）、第五幕（伊芙蕾丝、卡莲、菲德莉娅）、第六幕（努尔、梅莫莉亚），并穿插汉斯、伏特大师、塞巴斯蒂安与死牢中的诺亚，全员均有独立对话、专属服饰白描与心理刻画。",
+      "next": "chda_n0581_end"
+    },
+    {
+      "id": "chda_n0581_end",
+      "section": "ENDING_CHAOS_D_AFTERSTORY",
+      "type": "chapter_end",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "混沌结局 D 后日谈完结",
+      "next": null
+    }
+  ]
+}

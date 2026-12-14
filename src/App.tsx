@@ -4,7 +4,6 @@ import { App as CapacitorApp } from '@capacitor/app';
 import {
   ACCESSORY_CATALOG,
   ASSIGNMENT_TASKS,
-  CHAPTER_CATALOG,
   CONSUMABLE_CATALOG,
   SANDBOX_TURNS,
   WEAPON_CATALOG,
@@ -17,6 +16,7 @@ import {
   enableVoluntaryNgPlus,
   evaluateConditionBranch,
   formatExactDate,
+  getBundledChapterFallback,
   getSoulWearSensoryWhisper,
   getStoryNode,
   isDirectorInstructionLine,
@@ -26,6 +26,16 @@ import {
   settleActiveAssignments,
   transitionToNextChapter,
 } from './engine/storyEngine';
+import {
+  StoryScriptNotFoundError,
+  TRUE_ENDING_1V1_SECTIONS,
+  getStoryRegistryEntry,
+  loadStoryScript,
+  resolveMidBranchBeAfterstoryTarget,
+  resolveNextLightHaremSection,
+  resolveStartNodeForSection,
+  type StoryRegistryEntry,
+} from './config/storyRegistry';
 import {
   applyRewindSoulWear,
   deleteManualSlot,
@@ -39,6 +49,7 @@ import {
 } from './utils/storage';
 import { preloadCoreAndChapterAssets, resolveBgAsset } from './config/assetRegistry';
 import { preloadChapterSilentBatched, preloadLookaheadForNode } from './utils/imagePreloader';
+import { audioManager, useAudioManager } from './utils/AudioManager';
 import { soundEngine } from './utils/soundEngine';
 import { ANDROID_BACK_MODAL_EVENT, resolveAndroidBackAction } from './utils/androidBackHandler';
 import { TitleScreen } from './components/TitleScreen';
@@ -49,8 +60,19 @@ import { ExpeditionStage } from './components/ExpeditionStage';
 import { TheaterQueueOverlay } from './components/TheaterQueueOverlay';
 import { StatusDrawer } from './components/StatusDrawer';
 import { SaveLoadModal } from './components/SaveLoadModal';
+import { DebugPanelModal } from './components/DebugPanelModal';
+import { MiliaWardrobeModal } from './components/MiliaWardrobeModal';
 import { EndingScreen } from './components/EndingScreen';
+import { BaroqueFrame } from './components/BaroqueFrame';
 import { MiliaSdSprite } from './components/MiliaSdSprite';
+import { TemporalGlitchOverlay } from './components/TemporalGlitchOverlay';
+import {
+  isTemporalGlitchExempt,
+  resolveAutoTemporalGlitch,
+  resolveDefeatRewindGlitch,
+  triggerTemporalGlitch,
+  type TemporalGlitchLevel,
+} from './utils/temporalGlitch';
 import {
   EXPEDITION_DEFS,
   INTERMISSION_SKIP_TARGETS,
@@ -92,13 +114,31 @@ export default function App() {
   const [activeSandboxTurnId, setActiveSandboxTurnId] = useState<string>('turn_1');
   const [history, setHistory] = useState<HistoryEntry[]>([]);
   const [showDossier, setShowDossier] = useState(false);
+  const [showDebugPanel, setShowDebugPanel] = useState(false);
+  const [showMiliaWardrobe, setShowMiliaWardrobe] = useState(false);
   const [saveModalMode, setSaveModalMode] = useState<null | 'save_and_load' | 'load_only'>(null);
-  const [muted, setMuted] = useState(false);
+  const audioSnap = useAudioManager();
+  const muted = audioSnap.muted;
   const [chapterLoadingTitle, setChapterLoadingTitle] = useState<string | null>(null);
+  const [chapterCompleteEntry, setChapterCompleteEntry] = useState<{
+    entry: StoryRegistryEntry;
+    completedSection?: string;
+    completedNodeId?: string;
+  } | null>(null);
+  const [missingScriptModal, setMissingScriptModal] = useState<{
+    entry: StoryRegistryEntry;
+    expectedPath: string;
+  } | null>(null);
   const [sensoryWhisper, setSensoryWhisper] = useState<string | null>(null);
   const [assignmentToast, setAssignmentToast] = useState<string | null>(null);
   const [exitPromptToast, setExitPromptToast] = useState<string | null>(null);
+  const [glitchShake, setGlitchShake] = useState<{ level: TemporalGlitchLevel | null; key: number }>({
+    level: null,
+    key: 0,
+  });
   const lastBackPressRef = useRef<number>(0);
+  const lastNodeRef = useRef<StoryNode | null>(null);
+  const lastAutoGlitchAtRef = useRef<number>(0);
 
   const showAssignmentSettlementToast = useCallback((msg: string) => {
     setAssignmentToast(msg);
@@ -127,6 +167,23 @@ export default function App() {
     let removeListener: (() => void) | null = null;
 
     void CapacitorApp.addListener('backButton', () => {
+      if (missingScriptModal) {
+        setMissingScriptModal(null);
+        return;
+      }
+      if (chapterCompleteEntry) {
+        setChapterCompleteEntry(null);
+        setScreen('title');
+        return;
+      }
+      if (showMiliaWardrobe) {
+        setShowMiliaWardrobe(false);
+        return;
+      }
+      if (showDebugPanel) {
+        setShowDebugPanel(false);
+        return;
+      }
       if (showDossier) {
         setShowDossier(false);
         return;
@@ -174,7 +231,7 @@ export default function App() {
       active = false;
       removeListener?.();
     };
-  }, [showDossier, saveModalMode]);
+  }, [showDossier, showDebugPanel, showMiliaWardrobe, saveModalMode, chapterCompleteEntry, missingScriptModal]);
 
   // Priority batched silent preloading + img.decode() for the entire active chapter (BGs, CGs, sprites)
   useEffect(() => {
@@ -202,25 +259,24 @@ export default function App() {
       screen === 'title' ? 'title' : screen === 'ending' ? 'gameover' : 'playing';
   }, [runState.uiTheme, screen]);
 
-  // Support ?autostart=1 for automated testing & quick boot
+  // Screen-level BGM transitions (Title / Map Hub); VN nodes & battles trigger their own BGM
   useEffect(() => {
-    const params = new URLSearchParams(window.location.search);
-    if (params.get('autostart') === '1') {
-      const chParam = (params.get('chapter') as ChapterId | null) || 'PROLOGUE';
-      startChapterFresh(chParam);
+    if (screen === 'title') {
+      void audioManager.playBgm('BGM-13');
+    } else if (screen === 'map_hub') {
+      void audioManager.playBgm('BGM-14');
     }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
+  }, [screen]);
 
   const persistAutoSave = useCallback((state: RunState) => {
-    const chInfo = CHAPTER_CATALOG.find((c) => c.id === state.chapterId);
+    const regEntry = getStoryRegistryEntry(state.chapterId);
     const node = getStoryNode(state.chapterId, state.currentNodeId);
     const bgTitle = resolveBgAsset(node?.bg).title;
     const record: SaveSlotRecord = {
       slotId: 'autosave',
       label: '自动存档',
       savedAt: new Date().toISOString(),
-      chapterTitle: chInfo?.title || state.chapterId,
+      chapterTitle: regEntry?.title || state.chapterId,
       dateLabel: formatExactDate(state.timeline),
       locationLabel: bgTitle,
       level: state.progression.level,
@@ -231,35 +287,88 @@ export default function App() {
     setAutoSave(record);
   }, []);
 
-  const flashChapterTransition = useCallback((label: string, callback: () => void) => {
-    setChapterLoadingTitle(label);
-    window.setTimeout(() => {
-      callback();
-      window.setTimeout(() => setChapterLoadingTitle(null), 420);
-    }, 320);
-  }, []);
+  const triggerGracefulChapterComplete = useCallback(
+    (
+      chapterId: ChapterId,
+      customSummary?: string,
+      nextChapterOverride?: ChapterId,
+      completedSection?: string,
+      completedNodeId?: string
+    ) => {
+      const baseEntry = getStoryRegistryEntry(chapterId) || {
+        id: chapterId,
+        category: 'mainline' as const,
+        filename: '',
+        shortLabel: chapterId,
+        title: chapterId,
+        subtitle: '本篇章已播放完毕',
+        eraLabel: '',
+      };
+      // Persist chapter completion milestone into MetaState for wardrobe & gallery unlocks
+      setMeta((prev) => {
+        const sceneMarker = `${chapterId}_COMPLETE`;
+        const nextSeen = (prev.seen_scenes || []).includes(sceneMarker)
+          ? prev.seen_scenes || []
+          : [...(prev.seen_scenes || []), sceneMarker];
+        const endingMarker = chapterId === 'CHAPTER_06A' ? 'CHAPTER_06A_CLEAR' : null;
+        const nextEndings =
+          endingMarker && !(prev.endings_unlocked || []).includes(endingMarker)
+            ? [...(prev.endings_unlocked || []), endingMarker]
+            : prev.endings_unlocked || [];
+        if (nextSeen === prev.seen_scenes && nextEndings === prev.endings_unlocked) {
+          return prev;
+        }
+        const updated: MetaState = {
+          ...prev,
+          seen_scenes: nextSeen,
+          endings_unlocked: nextEndings,
+        };
+        saveMetaState(updated);
+        return updated;
+      });
+      setChapterCompleteEntry({
+        entry: {
+          ...baseEntry,
+          subtitle: customSummary?.trim() || baseEntry.subtitle,
+          nextChapterId: nextChapterOverride || baseEntry.nextChapterId,
+        },
+        completedSection,
+        completedNodeId,
+      });
+    },
+    []
+  );
 
   /**
    * Enter a story node, auto-evaluating condition_branch, ng_plus_glitch skipping,
-   * sandbox_hub switching, battle triggers, and ending screens cleanly.
+   * sandbox_hub switching, battle triggers, graceful chapter_end / next: null completion, and ending screens cleanly.
    */
   const enterNode = useCallback(
-    (rawState: RunState, targetNodeId: string, currentMeta: MetaState) => {
+    (rawState: RunState, targetNodeId: string | null, currentMeta: MetaState) => {
       let state = { ...rawState };
       let nodeId: string | null = targetNodeId;
       let guard = 0;
 
-      while (nodeId && guard < 30) {
+      if (!nodeId) {
+        triggerGracefulChapterComplete(state.chapterId);
+        return;
+      }
+
+      while (nodeId && guard < 120) {
         guard++;
         const node = getStoryNode(state.chapterId, nodeId);
         if (!node) {
-          setScreen('title');
+          triggerGracefulChapterComplete(state.chapterId);
           return;
         }
 
         // Skip NG+ only nodes on first playthrough
         if (node.isNgPlusOnly && !currentMeta.ng_plus_active) {
           nodeId = node.next || null;
+          if (!nodeId) {
+            triggerGracefulChapterComplete(state.chapterId);
+            return;
+          }
           continue;
         }
 
@@ -270,6 +379,9 @@ export default function App() {
         if (node.theme) {
           state = { ...state, uiTheme: node.theme };
         }
+        if (node.bgm) {
+          void audioManager.playBgm(node.bgm);
+        }
         if (node.se && !muted) {
           soundEngine.playSfx(node.se);
         }
@@ -277,7 +389,36 @@ export default function App() {
         // Auto-evaluate condition_branch
         if (node.type === 'condition_branch') {
           nodeId = evaluateConditionBranch(state, node);
+          if (!nodeId) {
+            triggerGracefulChapterComplete(state.chapterId);
+            return;
+          }
           continue;
+        }
+
+        // Graceful v2.0 chapter_end node -> show Baroque chapter completion modal with closing summary
+        if (node.type === 'chapter_end') {
+          state = { ...state, currentNodeId: node.id };
+          setRunState(state);
+          persistAutoSave(state);
+          setScreen('vn');
+          const endGlitch = resolveAutoTemporalGlitch({
+            chapterId: state.chapterId,
+            node,
+            prevNode: lastNodeRef.current,
+          });
+          lastNodeRef.current = node;
+          if (endGlitch) {
+            triggerTemporalGlitch(endGlitch, { reason: `chapter_end:${node.id}` });
+          }
+          triggerGracefulChapterComplete(
+            state.chapterId,
+            node.text || node.title,
+            node.nextChapterId,
+            node.section,
+            node.id
+          );
+          return;
         }
 
         // Internal subtitle / Scene X-X-X markers and director instruction lines are index-only:
@@ -290,14 +431,13 @@ export default function App() {
             nodeId = node.next;
             continue;
           }
-          setScreen('title');
+          triggerGracefulChapterComplete(state.chapterId);
           return;
         }
 
         // Sandbox Hub node
         if (node.type === 'sandbox_hub' && node.sandboxTurnId) {
           const turnCfg = SANDBOX_TURNS[node.sandboxTurnId];
-          // Check if AP is depleted for this turn -> auto advance mainline!
           const isNewTurn = state.flags.active_sandbox_turn !== node.sandboxTurnId;
           if (isNewTurn && turnCfg) {
             state = {
@@ -329,12 +469,20 @@ export default function App() {
         }
 
         // Multi-Stage Expedition node (EXPEDITION_Y2_Y3)
-        if (node.type === 'expedition_trigger' && node.expeditionId && EXPEDITION_DEFS[node.expeditionId]) {
-          state = { ...state, currentNodeId: node.id };
-          setRunState(state);
-          persistAutoSave(state);
-          setActiveExpeditionId(node.expeditionId);
-          setScreen('expedition');
+        if (node.type === 'expedition_trigger') {
+          if (node.expeditionId && EXPEDITION_DEFS[node.expeditionId]) {
+            state = { ...state, currentNodeId: node.id };
+            setRunState(state);
+            persistAutoSave(state);
+            setActiveExpeditionId(node.expeditionId);
+            setScreen('expedition');
+            return;
+          }
+          if (node.next) {
+            nodeId = node.next;
+            continue;
+          }
+          triggerGracefulChapterComplete(state.chapterId, node.text, node.nextChapterId);
           return;
         }
 
@@ -363,12 +511,30 @@ export default function App() {
         // Ending node
         if (node.type === 'ending') {
           state = { ...state, currentNodeId: node.id };
+          if (!node.bgm) {
+            if (node.endingCategory === 'early_bad_end' || node.endingId === 'BAD_END_00') {
+              void audioManager.playBgm('STOP');
+            } else if (node.endingCategory === 'final_chapter') {
+              void audioManager.playBgm('BGM-15');
+            } else {
+              void audioManager.playBgm('BGM-05');
+            }
+          }
           const { meta: nextMeta } = resolveEndingMetaUpdate(currentMeta, node);
           setMeta(nextMeta);
           saveMetaState(nextMeta);
           setRunState(state);
           persistAutoSave(state);
           setScreen('ending');
+          const endingGlitch = resolveAutoTemporalGlitch({
+            chapterId: state.chapterId,
+            node,
+            prevNode: lastNodeRef.current,
+          });
+          lastNodeRef.current = node;
+          if (endingGlitch) {
+            triggerTemporalGlitch(endingGlitch, { reason: `ending:${node.id}` });
+          }
           return;
         }
 
@@ -391,34 +557,109 @@ export default function App() {
         setRunState(state);
         persistAutoSave(state);
         setScreen('vn');
+
+        // Auto-trigger Temporal Watch Snow Glitch (explicit vfxGlitch or chapter/keyword fallback; respects exemption)
+        const prevNode = lastNodeRef.current;
+        const isChapterStart = !prevNode || prevNode.chapterId !== state.chapterId;
+        const autoGlitch = resolveAutoTemporalGlitch({
+          chapterId: state.chapterId,
+          node,
+          prevNode,
+          isChapterStart,
+        });
+        lastNodeRef.current = node;
+        if (autoGlitch) {
+          const now = Date.now();
+          const isExplicitOrHeavy = Boolean(node.vfxGlitch) || autoGlitch === 'heavy';
+          if (isExplicitOrHeavy || now - lastAutoGlitchAtRef.current >= 1400) {
+            lastAutoGlitchAtRef.current = now;
+            triggerTemporalGlitch(autoGlitch, { reason: `node:${node.id}` });
+          }
+        }
         return;
       }
     },
-    [muted, persistAutoSave, showAssignmentSettlementToast]
+    [muted, persistAutoSave, showAssignmentSettlementToast, triggerGracefulChapterComplete]
+  );
+
+  /**
+   * Async lazy-loader for ALL 33 registered scripts (`public/data/<filename>`).
+   * Displays the Baroque Milia SD transition overlay while fetching/parsing,
+   * cleans up prior stage modals/expeditions, and handles missing hot-plug JSONs gracefully.
+   */
+  const launchRegisteredChapter = useCallback(
+    async (
+      chapterId: ChapterId,
+      options?: {
+        sectionKeyOrIndex?: string | number;
+        carryOverFromRun?: RunState;
+      }
+    ) => {
+      const regEntry = getStoryRegistryEntry(chapterId);
+      const loadingLabel = regEntry?.title || chapterId;
+      setChapterCompleteEntry(null);
+      setMissingScriptModal(null);
+      setActiveBattleId(null);
+      setActiveExpeditionId(null);
+      setPendingTheater(null);
+      setChapterLoadingTitle(loadingLabel);
+
+      const minTransition = new Promise((resolve) => window.setTimeout(resolve, 260));
+
+      try {
+        const [loaded] = await Promise.all([
+          loadStoryScript(chapterId, { fallbackProvider: getBundledChapterFallback }),
+          minTransition,
+        ]);
+
+        const startNodeId = resolveStartNodeForSection(loaded, options?.sectionKeyOrIndex);
+        const nextRun = options?.carryOverFromRun
+          ? transitionToNextChapter(options.carryOverFromRun, chapterId, meta)
+          : createInitialRunState(chapterId, meta);
+        nextRun.currentNodeId = startNodeId;
+
+        setHistory([]);
+        enterNode(nextRun, startNodeId, meta);
+        window.setTimeout(() => setChapterLoadingTitle(null), 220);
+      } catch (err) {
+        setChapterLoadingTitle(null);
+        if (err instanceof StoryScriptNotFoundError) {
+          setMissingScriptModal({ entry: err.entry, expectedPath: err.expectedPath });
+        } else if (regEntry) {
+          setMissingScriptModal({
+            entry: regEntry,
+            expectedPath: `public/data/${regEntry.filename}`,
+          });
+        }
+      }
+    },
+    [enterNode, meta]
   );
 
   const startChapterFresh = useCallback(
-    (chapterId: ChapterId) => {
-      const chInfo = CHAPTER_CATALOG.find((c) => c.id === chapterId);
-      if (!chInfo || !chInfo.playable) return;
-      flashChapterTransition(chInfo.title, () => {
-        const fresh = createInitialRunState(chapterId, meta);
-        setHistory([]);
-        enterNode(fresh, chInfo.entryNode, meta);
-      });
+    (chapterId: ChapterId, sectionKeyOrIndex?: string | number) => {
+      void launchRegisteredChapter(chapterId, { sectionKeyOrIndex });
     },
-    [enterNode, flashChapterTransition, meta]
+    [launchRegisteredChapter]
   );
 
-  const handleAdvanceChapter = (nextChapter: ChapterId) => {
-    const chInfo = CHAPTER_CATALOG.find((c) => c.id === nextChapter);
-    if (!chInfo || !chInfo.playable) return;
-    flashChapterTransition(chInfo.title, () => {
-      const nextState = transitionToNextChapter(runState, nextChapter, meta);
-      setHistory([]);
-      enterNode(nextState, chInfo.entryNode, meta);
-    });
-  };
+  const handleAdvanceChapter = useCallback(
+    (nextChapter: ChapterId) => {
+      void launchRegisteredChapter(nextChapter, { carryOverFromRun: runState });
+    },
+    [launchRegisteredChapter, runState]
+  );
+
+  // Support ?autostart=1&chapter=<id>&section=<key> for automated testing & quick boot
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    if (params.get('autostart') === '1') {
+      const chParam = (params.get('chapter') as ChapterId | null) || 'PROLOGUE';
+      const secParam = params.get('section') || undefined;
+      void launchRegisteredChapter(chParam, { sectionKeyOrIndex: secParam });
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   // Pure NG1 rewind from Early Bad End (0 soul wear, no NG+ mutation)
   const handleRewindToChoice = (targetNodeId: string) => {
@@ -463,6 +704,15 @@ export default function App() {
 
     if (currentNode.next) {
       enterNode(nextState, currentNode.next, meta);
+    } else {
+      // Defensive graceful completion when dynamically loaded script reaches `next: null`
+      triggerGracefulChapterComplete(
+        nextState.chapterId,
+        undefined,
+        currentNode.nextChapterId,
+        currentNode.section,
+        currentNode.id
+      );
     }
   };
 
@@ -481,7 +731,7 @@ export default function App() {
     if (choice.theme) {
       nextState = { ...nextState, uiTheme: choice.theme };
     }
-    enterNode(nextState, choice.next, meta);
+    enterNode(nextState, choice.next || null, meta);
   };
 
   // Map Hub Handlers
@@ -683,9 +933,16 @@ export default function App() {
   };
 
   const handleRewindDefeatRetry = () => {
-    const isPreCh4 = runState.chapterId !== 'CHAPTER_04' && runState.chapterId !== 'CHAPTER_05';
+    const isPreCh4 =
+      runState.chapterId !== 'CHAPTER_04' &&
+      !runState.chapterId.startsWith('CHAPTER_05') &&
+      !runState.chapterId.startsWith('CHAPTER_06');
     const next = applyRewindSoulWear(runState, isPreCh4);
     setRunState(next);
+    const defeatGlitch = resolveDefeatRewindGlitch(runState.chapterId);
+    if (defeatGlitch) {
+      triggerTemporalGlitch(defeatGlitch, { reason: 'defeat_rewind' });
+    }
     if (isPreCh4) {
       setSensoryWhisper(getSoulWearSensoryWhisper(next.protagonist.soul_wear));
       window.setTimeout(() => setSensoryWhisper(null), 4600);
@@ -720,13 +977,13 @@ export default function App() {
 
   // Manual Save / Load (Strictly 0 soul wear cost!)
   const handleSaveSlot = (slotId: string) => {
-    const chInfo = CHAPTER_CATALOG.find((c) => c.id === runState.chapterId);
+    const regEntry = getStoryRegistryEntry(runState.chapterId);
     const node = getStoryNode(runState.chapterId, runState.currentNodeId);
     const record: SaveSlotRecord = {
       slotId,
       label: slotId,
       savedAt: new Date().toISOString(),
-      chapterTitle: chInfo?.title || runState.chapterId,
+      chapterTitle: regEntry?.title || runState.chapterId,
       dateLabel: formatExactDate(runState.timeline),
       locationLabel: resolveBgAsset(node?.bg).title,
       level: runState.progression.level,
@@ -736,35 +993,56 @@ export default function App() {
     setManualSlots(saveToManualSlot(slotId, record));
   };
 
-  const handleLoadRecord = (record: SaveSlotRecord) => {
+  const handleLoadRecord = async (record: SaveSlotRecord) => {
     setSaveModalMode(null);
+    setChapterCompleteEntry(null);
+    const chId = record.runState.chapterId;
+    if (!getStoryNode(chId, record.runState.currentNodeId)) {
+      try {
+        await loadStoryScript(chId, { fallbackProvider: getBundledChapterFallback });
+      } catch (err) {
+        if (err instanceof StoryScriptNotFoundError) {
+          setMissingScriptModal({ entry: err.entry, expectedPath: err.expectedPath });
+          return;
+        }
+      }
+    }
     setRunState(record.runState);
     enterNode(record.runState, record.runState.currentNodeId, meta);
   };
 
   const handleToggleMute = () => {
-    setMuted((m) => {
-      soundEngine.setMuted(!m);
-      return !m;
-    });
+    audioManager.toggleMute();
   };
 
   const activeTurnConfig = SANDBOX_TURNS[activeSandboxTurnId] || SANDBOX_TURNS.turn_1;
+  const isGlitchExemptZone = isTemporalGlitchExempt(runState.chapterId, currentNode);
+  const stageGlitchShakeClass =
+    glitchShake.level === 'heavy'
+      ? 'fx-temporal-shake-heavy'
+      : glitchShake.level === 'medium'
+      ? 'fx-temporal-shake-medium'
+      : '';
 
   return (
     <div className="mobile-safe-shell flex items-center justify-center bg-[#060304] p-0 lg:p-2">
       {/* Centered 16:9 Baroque Game Stage Container on Desktop, Full-Viewport Landscape on Mobile */}
-      <main className="relative h-full w-full max-w-[1600px] overflow-hidden border-[#D4AF37]/30 bg-[#0B0507] shadow-[0_0_70px_rgba(0,0,0,0.95)] lg:aspect-video lg:h-auto lg:max-h-[96dvh] lg:border">
+      <main
+        className={`relative h-full w-full max-w-[1600px] overflow-hidden border-[#D4AF37]/30 bg-[#0B0507] shadow-[0_0_70px_rgba(0,0,0,0.95)] lg:aspect-video lg:h-auto lg:max-h-[96dvh] lg:border ${stageGlitchShakeClass}`}
+      >
         {screen === 'title' && (
           <TitleScreen
             meta={meta}
+            runState={runState}
             autoSave={autoSave}
             hasAnyManualSave={Object.keys(manualSlots).length > 0}
             muted={muted}
             onStartNewGame={() => startChapterFresh('PROLOGUE')}
-            onContinueGame={() => autoSave && handleLoadRecord(autoSave)}
+            onContinueGame={() => autoSave && void handleLoadRecord(autoSave)}
             onOpenLoadModal={() => setSaveModalMode('load_only')}
             onJumpChapter={startChapterFresh}
+            onOpenMiliaWardrobe={() => setShowMiliaWardrobe(true)}
+            onOpenDebugPanel={() => setShowDebugPanel(true)}
             onResetNgPlus={() => setMeta(resetMetaState())}
             onToggleMute={handleToggleMute}
           />
@@ -782,8 +1060,13 @@ export default function App() {
             onSelectChoice={handleSelectChoice}
             onOpenDossier={() => setShowDossier(true)}
             onOpenSaveLoad={() => setSaveModalMode('save_and_load')}
+            onOpenMiliaWardrobe={() => setShowMiliaWardrobe(true)}
+            onOpenDebugPanel={() => setShowDebugPanel(true)}
             onToggleMute={handleToggleMute}
-            onReturnTitle={() => setScreen('title')}
+            onReturnTitle={() => {
+              setChapterCompleteEntry(null);
+              setScreen('title');
+            }}
             onSkipSeenIntermission={handleSkipSeenIntermission}
           />
         )}
@@ -851,6 +1134,13 @@ export default function App() {
           <EndingScreen
             node={currentNode}
             ngPlusActive={meta.ng_plus_active}
+            metaState={meta}
+            runState={runState}
+            beAfterstoryTarget={resolveMidBranchBeAfterstoryTarget(
+              runState.chapterId,
+              currentNode.section || currentNode.id
+            )}
+            onLaunchAfterstory={(cid, sec) => startChapterFresh(cid, sec)}
             onAdvanceChapter={handleAdvanceChapter}
             onReturnTitle={() => setScreen('title')}
             onRewindToChoice={handleRewindToChoice}
@@ -883,6 +1173,256 @@ export default function App() {
           />
         )}
 
+        {/* Global Debug Panel (All 38 Scripts Quick Jump & Dev Toggles) */}
+        {showDebugPanel && (
+          <DebugPanelModal
+            activeChapterId={runState.chapterId}
+            onLaunchScript={startChapterFresh}
+            onOpenMiliaWardrobe={() => setShowMiliaWardrobe(true)}
+            onClose={() => setShowDebugPanel(false)}
+          />
+        )}
+
+        {/* Global Milia Growth Wardrobe Modal (6-Stage Pseudo-Live2D & Spoiler Guard) */}
+        {showMiliaWardrobe && (
+          <MiliaWardrobeModal
+            metaState={meta}
+            runState={runState}
+            onClose={() => setShowMiliaWardrobe(false)}
+          />
+        )}
+
+        {/* Graceful Baroque Chapter Complete Modal (with True Ending 6-A Dual-Track Isolation & Mid-Branch BE Auto-Continuation) */}
+        {chapterCompleteEntry &&
+          (() => {
+            const { entry, completedSection, completedNodeId } = chapterCompleteEntry;
+            const isTrueEnding6A = entry.id === 'CHAPTER_06A';
+            const isIsolated1v1 = entry.id === 'TRUE_ENDING_1V1_AFTERSTORIES';
+            const isIsolatedLightHarem = entry.id === 'LIGHT_HAREM_AFTERSTORY';
+            const beAfterstoryTarget = resolveMidBranchBeAfterstoryTarget(
+              entry.id,
+              completedSection || completedNodeId
+            );
+            const nextLightHaremPart = isIsolatedLightHarem
+              ? resolveNextLightHaremSection(completedSection || completedNodeId)
+              : null;
+
+            return (
+              <div
+                data-testid="chapter-complete-modal"
+                className="absolute inset-0 z-50 flex items-center justify-center bg-black/82 p-4 md:p-6"
+              >
+                <BaroqueFrame
+                  crimsonHighlight
+                  className={`w-full ${isTrueEnding6A ? 'max-w-3xl' : 'max-w-lg'} max-h-[90vh] overflow-y-auto p-5 text-center md:p-6`}
+                >
+                  <div className="font-latin text-[11px] tracking-[0.34em] text-[#D4AF37]">
+                    {isTrueEnding6A
+                      ? 'TRUE ENDING · DUAL-TRACK EPILOGUE'
+                      : isIsolated1v1
+                      ? 'TRUE ENDING · 1V1 WORLDLINE COMPLETE'
+                      : isIsolatedLightHarem
+                      ? 'TRUE ENDING · LIGHT HAREM CHRONICLE'
+                      : beAfterstoryTarget
+                      ? 'MID-BRANCH ENDING COMPLETE'
+                      : 'CHRONICLE CHAPTER COMPLETE'}
+                  </div>
+                  <h3 className="mt-2 font-display text-2xl font-bold tracking-[0.16em] text-[#FFF4DC]">
+                    {isTrueEnding6A ? '终章 · 绯红破晓 完结' : '本篇章完结'}
+                  </h3>
+                  <p className="mt-1.5 font-display text-sm text-[#F5DE98]">{entry.title}</p>
+                  <div className="mx-auto my-3.5 h-[1px] w-44 bg-gradient-to-r from-transparent via-[#D4AF37] to-transparent" />
+                  <p className="font-story text-xs leading-relaxed text-[#D8C7B2]">
+                    {entry.subtitle || '命运的齿轮已记录下这一段篇章，您可以返回目录或继续推进下一章。'}
+                  </p>
+
+                  {/* TRUE ENDING 6-A STRICT DUAL-TRACK SELECTOR (1v1 Worldline vs Light Harem Worldline) */}
+                  {isTrueEnding6A && (
+                    <div
+                      data-testid="true-ending-dual-track"
+                      className="mt-4 grid grid-cols-1 gap-3 text-left md:grid-cols-12"
+                    >
+                      {/* Track 1: Strictly Isolated 1v1 Personal Afterstories */}
+                      <div className="rounded-sm border border-[#D4AF37]/60 bg-[#17070C]/92 p-3.5 md:col-span-8">
+                        <div className="flex items-center justify-between gap-2">
+                          <span className="font-display text-sm font-bold tracking-wider text-[#FFF4DC]">
+                            轨道 A · 单人 1v1 个人后日谈（15 线）
+                          </span>
+                          <span className="font-ui text-[10px] text-[#F5DE98]">独立单人世界线</span>
+                        </div>
+                        <p className="mt-1 font-story text-[11px] text-[#CBBBA6]">
+                          仅与 1 位倾心女主缔结终局羁绊；进入后与光明后宫线完全隔离，永久豁免时空故障。
+                        </p>
+                        <div className="mt-2.5 grid max-h-44 grid-cols-3 gap-1.5 overflow-y-auto pr-1">
+                          {TRUE_ENDING_1V1_SECTIONS.map((sec) => {
+                            const rel = sec.heroineId ? runState.heroines[sec.heroineId] : undefined;
+                            const isQualified = Boolean(
+                              sec.heroineId === 'milia' ||
+                                (rel && (rel.affection >= 30 || rel.trust >= 30 || rel.recruited))
+                            );
+                            return (
+                              <button
+                                key={sec.key}
+                                type="button"
+                                data-testid={`te6a-1v1-${sec.key}`}
+                                onClick={() => {
+                                  setChapterCompleteEntry(null);
+                                  void launchRegisteredChapter('TRUE_ENDING_1V1_AFTERSTORIES', {
+                                    sectionKeyOrIndex: sec.key,
+                                    carryOverFromRun: runState,
+                                  });
+                                }}
+                                className={[
+                                  'baroque-interactive flex items-center justify-between gap-1 rounded-sm border px-2 py-1.5 text-left font-ui text-[11px] cursor-pointer',
+                                  isQualified
+                                    ? 'border-[#F3D98B]/85 bg-[#2B0C14]/95 text-[#FFF5E2]'
+                                    : 'border-[#A8842E]/45 bg-[#1B080D]/85 text-[#D8C7B2] hover:border-[#D4AF37]',
+                                ].join(' ')}
+                              >
+                                <span className="truncate font-medium">{sec.label}</span>
+                                {isQualified && (
+                                  <span className="shrink-0 font-ui text-[9px] text-[#F3D98B]">已达标</span>
+                                )}
+                              </button>
+                            );
+                          })}
+                        </div>
+                      </div>
+
+                      {/* Track 2: Strictly Isolated Light Harem Afterstory */}
+                      <div className="flex flex-col justify-between rounded-sm border border-[#F3D98B]/70 bg-gradient-to-b from-[#2A0B14]/95 to-[#15060A]/95 p-3.5 md:col-span-4">
+                        <div>
+                          <div className="font-display text-sm font-bold tracking-wider text-[#FFF4DC]">
+                            轨道 B · 光明后宫线
+                          </div>
+                          <div className="mt-0.5 font-ui text-[10px] text-[#F5DE98]">
+                            全员后日谈（12 篇）
+                          </div>
+                          <p className="mt-2 font-story text-[11px] leading-relaxed text-[#E5D5C0]">
+                            与全员共同迎来破晓之后的新秩序。本轨道与单人 1v1 路线互不混杂、互不互通，全程无时空雪花干扰。
+                          </p>
+                        </div>
+                        <button
+                          type="button"
+                          data-testid="te6a-light-harem-btn"
+                          onClick={() => {
+                            setChapterCompleteEntry(null);
+                            void launchRegisteredChapter('LIGHT_HAREM_AFTERSTORY', {
+                              sectionKeyOrIndex: 'LH_ACT_01',
+                              carryOverFromRun: runState,
+                            });
+                          }}
+                          className="baroque-interactive mt-3 w-full rounded-sm border border-[#F3D98B] bg-gradient-to-r from-[#7C1424] via-[#9E1B32] to-[#7C1424] px-3 py-2.5 font-display text-xs font-bold tracking-[0.14em] text-[#FFF7E2] shadow-[0_6px_18px_rgba(158,27,50,0.45)] cursor-pointer"
+                        >
+                          进入光明后宫后日谈 ▸
+                        </button>
+                      </div>
+                    </div>
+                  )}
+
+                  {/* Action Buttons */}
+                  <div className="mt-5 flex flex-wrap items-center justify-center gap-3">
+                    <button
+                      type="button"
+                      data-testid="chapter-complete-return-btn"
+                      onClick={() => {
+                        setChapterCompleteEntry(null);
+                        setScreen('title');
+                      }}
+                      className="baroque-interactive rounded-sm border border-[#A8842E]/80 bg-[#1B090E] px-5 py-2.5 font-display text-sm font-bold tracking-[0.14em] text-[#F5ECE0] cursor-pointer"
+                    >
+                      返回目录
+                    </button>
+
+                    {/* Mid-Branch BE Auto-Continuation -> Exact matching Tragic Afterstory */}
+                    {beAfterstoryTarget && (
+                      <button
+                        type="button"
+                        data-testid="continue-be-afterstory-btn"
+                        onClick={() => {
+                          setChapterCompleteEntry(null);
+                          void launchRegisteredChapter(beAfterstoryTarget.chapterId, {
+                            sectionKeyOrIndex: beAfterstoryTarget.sectionKey,
+                            carryOverFromRun: runState,
+                          });
+                        }}
+                        className="baroque-interactive rounded-sm border border-[#E11D48]/90 bg-gradient-to-r from-[#580B19] via-[#8F192D] to-[#580B19] px-6 py-2.5 font-display text-sm font-bold tracking-[0.14em] text-[#FFF4DC] shadow-[0_6px_22px_rgba(158,27,50,0.55)] cursor-pointer"
+                      >
+                        继续阅读：悲剧后日谈（{beAfterstoryTarget.label}）▸
+                      </button>
+                    )}
+
+                    {/* Light Harem Sequential Continuation (strictly within LIGHT_HAREM_AFTERSTORY, never links to 1v1) */}
+                    {nextLightHaremPart && (
+                      <button
+                        type="button"
+                        data-testid="continue-light-harem-btn"
+                        onClick={() => {
+                          setChapterCompleteEntry(null);
+                          void launchRegisteredChapter('LIGHT_HAREM_AFTERSTORY', {
+                            sectionKeyOrIndex: nextLightHaremPart.key,
+                            carryOverFromRun: runState,
+                          });
+                        }}
+                        className="baroque-interactive rounded-sm border border-[#F3D98B] bg-gradient-to-r from-[#7C1424] via-[#9E1B32] to-[#7C1424] px-6 py-2.5 font-display text-sm font-bold tracking-[0.14em] text-[#FFF7E2] shadow-[0_6px_20px_rgba(158,27,50,0.5)] cursor-pointer"
+                      >
+                        继续下一篇：{nextLightHaremPart.label} ▸
+                      </button>
+                    )}
+
+                    {/* Standard Next Chapter (skipped on isolated 1v1 / Light Harem / 6-A dual-track) */}
+                    {!isTrueEnding6A && !isIsolated1v1 && !isIsolatedLightHarem && entry.nextChapterId && (
+                      <button
+                        type="button"
+                        data-testid="chapter-complete-next-btn"
+                        onClick={() => {
+                          const nextId = entry.nextChapterId!;
+                          setChapterCompleteEntry(null);
+                          handleAdvanceChapter(nextId);
+                        }}
+                        className="baroque-interactive rounded-sm border border-[#F3D98B] bg-gradient-to-r from-[#7C1424] via-[#9E1B32] to-[#7C1424] px-6 py-2.5 font-display text-sm font-bold tracking-[0.16em] text-[#FFF7E2] shadow-[0_6px_20px_rgba(158,27,50,0.5)] cursor-pointer"
+                      >
+                        进入下一章 ▸
+                      </button>
+                    )}
+                  </div>
+                </BaroqueFrame>
+              </div>
+            );
+          })()}
+
+        {/* Graceful Hot-Plug Missing Script JSON Modal (Zero Crash!) */}
+        {missingScriptModal && (
+          <div
+            data-testid="missing-script-modal"
+            className="absolute inset-0 z-50 flex items-center justify-center bg-black/82 p-6"
+          >
+            <BaroqueFrame crimsonHighlight className="w-full max-w-lg p-6 text-center">
+              <div className="font-latin text-[11px] tracking-[0.32em] text-[#D4AF37]">
+                HOT-PLUG SCRIPT STANDBY
+              </div>
+              <h3 className="mt-2 font-display text-xl font-bold tracking-[0.14em] text-[#FFF4DC]">
+                {missingScriptModal.entry.title}
+              </h3>
+              <div className="mx-auto my-3.5 h-[1px] w-40 bg-gradient-to-r from-transparent via-[#D4AF37] to-transparent" />
+              <p className="font-story text-sm leading-relaxed text-[#F5ECE0]">
+                该剧本入口已完成注册，但尚未在本地目录检测到对应的 JSON 剧本文件。放入文件后无需重新编译即可直接热插拔游玩：
+              </p>
+              <div className="mt-3 rounded-sm border border-[#A8842E]/55 bg-[#120609] px-3 py-2 font-mono text-xs text-[#F5DE98] break-all">
+                {missingScriptModal.expectedPath}
+              </div>
+              <button
+                type="button"
+                data-testid="close-missing-script-btn"
+                onClick={() => setMissingScriptModal(null)}
+                className="baroque-interactive mt-5 rounded-sm border border-[#F3D98B]/90 bg-[#8F192D] px-7 py-2 font-display text-sm font-bold tracking-[0.16em] text-[#FFF7E2] cursor-pointer"
+              >
+                知道了 · 返回目录
+              </button>
+            </BaroqueFrame>
+          </div>
+        )}
+
         {/* Turn-End Automatic Strategic Assignment Settlement Banner */}
         {assignmentToast && (
           <div
@@ -913,7 +1453,7 @@ export default function App() {
             manualSlots={manualSlots}
             hiddenSoulWear={runState.protagonist.soul_wear}
             onSaveSlot={handleSaveSlot}
-            onLoadRecord={handleLoadRecord}
+            onLoadRecord={(rec) => void handleLoadRecord(rec)}
             onDeleteSlot={(slotId) => setManualSlots(deleteManualSlot(slotId))}
             onClose={() => setSaveModalMode(null)}
           />
@@ -921,8 +1461,17 @@ export default function App() {
 
         {/* Chapter Transition Loading Overlay with Animated 4-Frame Milia SD */}
         {chapterLoadingTitle && (
-          <div className="absolute inset-0 z-50 flex flex-col items-center justify-center bg-[#090305]/96 text-center">
-            <MiliaSdSprite adultAwakened={Boolean(runState.flags.milia_adult_awakened)} interactive={false} size="lg" />
+          <div
+            data-testid="chapter-loading-overlay"
+            className="absolute inset-0 z-50 flex flex-col items-center justify-center bg-[#090305]/96 text-center"
+          >
+            <MiliaSdSprite
+              adultAwakened={Boolean(runState.flags.milia_adult_awakened)}
+              metaState={meta}
+              runState={runState}
+              interactive={false}
+              size="lg"
+            />
             <div className="mt-4 font-latin text-[11px] tracking-[0.34em] text-[#D4AF37]">
               NOW LOADING CHRONICLE
             </div>
@@ -931,6 +1480,12 @@ export default function App() {
             </div>
           </div>
         )}
+
+        {/* Global Temporal Pocket-Watch Soul-Wear Snow Glitch Overlay (z-[70], strictly diegetic & pointer-events-none) */}
+        <TemporalGlitchOverlay
+          exempt={isGlitchExemptZone}
+          onActiveLevelChange={(level, id) => setGlitchShake({ level, key: id })}
+        />
       </main>
     </div>
   );

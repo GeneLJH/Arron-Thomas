@@ -1,0 +1,2115 @@
+{
+  "schemaVersion": "2.0-aistudio-baroque-crimson",
+  "version": "2.0.0-latest",
+  "chapterId": "CHAPTER_05B",
+  "title": "第五章 B（混沌线）：【铁血政变与染血王冠】",
+  "sourceFile": "ch5b_main.txt",
+  "entryNode": "c5b_n0001",
+  "nodes": [
+    {
+      "id": "c5b_n0001",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "《绯红刻痕 ～逆时勇者与幼年魔王的弑王谭～》第五章 · 副路线【Chaos 暗黑轨道（5-B）：阴影加冕】",
+      "next": "c5b_n0002"
+    },
+    {
+      "id": "c5b_n0002",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "章节元信息与路线架构",
+      "next": "c5b_n0003"
+    },
+    {
+      "id": "c5b_n0003",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "* 路线定位：主线第五章副路线之二（承接第四章第五节《裂隙尽头的三大岔路》选项 5-B【Chaos 幕后黑手线】）",
+      "next": "c5b_n0004"
+    },
+    {
+      "id": "c5b_n0004",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "* 触发条件：黑化值 corruption ≥ 70（不可逆锁入 Chaos 轨道），或一周目灵魂严重磨损后在第四章末彻底失控坠入暗黑控制欲",
+      "next": "c5b_n0005"
+    },
+    {
+      "id": "c5b_n0005",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "* 核心叙事基调：反爽感 · 冷峻讽刺 · 空虚支配——雷文在赢下每一场血腥博弈的同时，亲手扼杀昔日盟友的生机、掏空米蕾眼里的光亮，一步步活成序章第一幕里自己最厌恶的暴君模样",
+      "next": "c5b_n0006"
+    },
+    {
+      "id": "c5b_n0006",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "* 时间跨度：",
+      "next": "c5b_n0007"
+    },
+    {
+      "id": "c5b_n0007",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "* 承接第 5 年 · 3 月 22 日（春分焚信黑化）；跳过第 5 年温馨换季间章八～十，以猩红高压简记过渡第 5 年夏～第 6 年初夏；",
+      "next": "c5b_n0008"
+    },
+    {
+      "id": "c5b_n0008",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "* 本卷（第一部分）：第 6 年 · 7 月 12 日（盛夏闷雷夜）— 第 6 年 · 9 月 18 日（血月政变夜），跨度 68 天（严格恪守单节/单章 ≤ 1 季度铁律）",
+      "next": "c5b_n0009"
+    },
+    {
+      "id": "c5b_n0009",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "* 人物形态锚点：",
+      "next": "c5b_n0010"
+    },
+    {
+      "id": "c5b_n0010",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "* 米蕾（Chaos 限定 17～18 岁暗黑沙漏态）：因长期吸收提炼的高阶魔物血核与高压禁锢，身高被压制在 149cm / 45kg，却被暴虐魔血强行催熟出胸围破百、纤腰丰臀的极致暗黑沙漏身材（B104(I) / W52 / H96），战力超限，生理本能与情感依恋皆极度高涨且以雷文为唯一依靠，化作听命于「哥哥」的空壳魔王",
+      "next": "c5b_n0011"
+    },
+    {
+      "id": "c5b_n0011",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "* 后续收束预告（待第二部分续写）：中段失控结局 【反噬】，以及猩红沙盘双分流——【血腥清场 · 独坐枯骨王座】 与 【王座捕猎 · 阴影收编（暗黑 15 人后宫前置）】",
+      "next": "c5b_n0012"
+    },
+    {
+      "id": "c5b_n0012",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "序幕过渡 · 猩红沙盘的血腥筹备（第 5 年 · 夏至第 6 年 · 初夏）",
+      "next": "c5b_n0013"
+    },
+    {
+      "id": "c5b_n0013",
+      "section": "CHAPTER_05B",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "speaker": "[演出提示",
+      "text": "原木色沙盘 UI 彻底切换为暗红铁锈与枯骨边框；无温馨换季日常，三段猩红高压日志伴随着低沉失真的心跳声切过]第 5 年 · 6 月 11 日 · 黑沼深处 · 血核采掘",
+      "next": "c5b_n0014"
+    },
+    {
+      "id": "c5b_n0014",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文带着被强行收编的影鸦残部，在没有通知任何下城盟友的情况下血洗了赤锤会藏在矿坑外围的秘密补给站——他抢走了赤锤会秘藏在矿坑外围的唯一底牌——那枚由矿工自废弃古矿最深处偶然掘出、能够强行锚定垂死脏腑并调和狂暴魔力的古魔导生命稳态结晶【初阳髓核】。领队阻拦的老矿工死在泥水里，临死前难以置信地瞪着那件沾满黑泥的红披风。第 5 年 · 10 月 28 日 · 东翼蔷薇温室 · 毒契合流",
+      "next": "c5b_n0015"
+    },
+    {
+      "id": "c5b_n0015",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "王女布兰琪在猩红月色下接过了雷文递来的密约。这位早已在地下实验室里百毒不侵的王女殿下没有流露半分惊讶，只是掩唇轻笑：「你终于不再装那个天真的好人了，雷文。很好——父王的御膳房与内殿水道，我替你喂饱鸩毒。」第 6 年 · 4 月 5 日 · 城西地下铅窖 · 魔血提纯",
+      "next": "c5b_n0016"
+    },
+    {
+      "id": "c5b_n0016",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "高阶魔物的暗紫血核在炼金坩埚里沸腾出刺鼻的铁腥气。雷文站在炉火阴影里，面无表情地把最后一滴提纯浓缩的魔血原液封进水晶瓶。他亲眼见过七年后王座火海里那个被魔焰吞噬的蓝发身影，也从梅莫莉亚口中听过那条原生悲剧线的结局：流落荒野、濒死吞食魔物残骸、最终堕落成灭世狂澜。而这一次，他决定亲手把这场地狱搬到自己可控的屋檐下。",
+      "next": "c5b_n0017"
+    },
+    {
+      "id": "c5b_n0017",
+      "section": "CHAPTER_05B",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "第一节 · 《猩红坩埚：喂给幼鸟的魔血与失色的眼眸》",
+      "next": "c5b_n0018"
+    },
+    {
+      "id": "c5b_n0018",
+      "section": "CHAPTER_05B",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "speaker": "场景环境",
+      "text": "第 6 年 · 7 月 12 日 · 深夜十一点 ｜ 城西废弃酒窖改建的密室（BG-32_chaos_cellar.webp） ｜ 盛夏的雷声闷沉地滚过地底。石墙渗着冷汗般的水汽，正中央的炼金木桌上点着两支苍白的尸蜡，映出一只盛着粘稠暗紫色液体的细颈水晶杯，以及旁边那枚散发着柔和金光的古魔导生命稳态结晶【初阳髓核】。",
+      "next": "c5b_n0019"
+    },
+    {
+      "id": "c5b_n0019",
+      "section": "CHAPTER_05B",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "speaker": "背景音乐",
+      "text": "BGM《空壳与蜜糖》（极其缓慢、带着诡异八音盒走音感的钢琴独奏，柔和却令人脊背发凉）。",
+      "next": "c5b_n0020"
+    },
+    {
+      "id": "c5b_n0020",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "密室里没有窗，只有头顶一道窄小的通风铁栅。",
+      "next": "c5b_n0021"
+    },
+    {
+      "id": "c5b_n0021",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "米蕾坐在铺着暗红天鹅绒的窄床边。她已经比一年前清瘦了许多，常年不见阳光的皮肤苍白得像一层薄纸，唯有左额那枚淡蓝紫色的小角因为屋里过于浓烈的魔力气息，正不安地散发着一明一暗的幽光。",
+      "next": "c5b_n0022"
+    },
+    {
+      "id": "c5b_n0022",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "她穿着一件略显宽大的素白睡裙，双手不安地攥着裙角，蓝紫色的眼睛一眨不眨地盯着门轴。",
+      "next": "c5b_n0023"
+    },
+    {
+      "id": "c5b_n0023",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "门开了。",
+      "next": "c5b_n0024"
+    },
+    {
+      "id": "c5b_n0024",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文端着一只银质托盘走了进来。托盘里放着那杯粘稠得像凝固夜空的暗紫色魔血原液，旁边是一碟特意从王城甜点铺买来的蜂蜜焦糖杏仁饼。",
+      "next": "c5b_n0025"
+    },
+    {
+      "id": "c5b_n0025",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "他脸上的神情没有半分狰狞，甚至比过去一年里任何时候都要温和。他走到床边坐下，习惯性地抬手，极轻地替她把垂在颊边的一缕淡蓝紫色碎发别到耳后。",
+      "next": "c5b_n0026"
+    },
+    {
+      "id": "c5b_n0026",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（声音低沉柔软，带着足以让任何绝望的人放下防备的耐心）：",
+      "next": "c5b_n0027"
+    },
+    {
+      "id": "c5b_n0027",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「外面打雷了，吵得睡不着吗，米蕾？」",
+      "next": "c5b_n0028"
+    },
+    {
+      "id": "c5b_n0028",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "米蕾（被他掌心的温度碰到的瞬间，原本僵硬的肩膀立刻软了下来，像只久等主人归家的幼兽一样轻轻蹭了蹭他的手腕，小声回答）：",
+      "next": "c5b_n0029"
+    },
+    {
+      "id": "c5b_n0029",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「……嗯。屋子里好冷，而且雷文你今天去了好久。……托盘里，又是要喝的药吗？」",
+      "next": "c5b_n0030"
+    },
+    {
+      "id": "c5b_n0030",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "她的目光落在那只细颈水晶杯上，身体本能地极其轻微地抖了一下。过去三个月里，雷文已经陆续喂她服下过七次低剂量的魔血稀释液——每一次喝完，她的五脏六腑都像被无数根烧红的铁针反复穿刺，整个人在剧痛与高烧中昏厥整整两天，醒来时只觉得胸口沉甸甸地发闷，身形却在诡异的灼热中一点点发生着连她自己都感到害怕的剧变。",
+      "next": "c5b_n0031"
+    },
+    {
+      "id": "c5b_n0031",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "而今晚这一杯，颜色深紫得近乎发黑，连杯壁都结了一层细碎的霜。",
+      "next": "c5b_n0032"
+    },
+    {
+      "id": "c5b_n0032",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "米蕾（声音细若蚊呐，蓝紫色的眸子里还残存着最后一点乞求与畏惧）：",
+      "next": "c5b_n0033"
+    },
+    {
+      "id": "c5b_n0033",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「哥哥……今晚这杯，闻起来好腥。我喝完以后，会不会又像上次那样，骨头缝里像着了火一样疼、怎么喊都喊不出声音来？」",
+      "next": "c5b_n0034"
+    },
+    {
+      "id": "c5b_n0034",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文没有催促，也没有露出一丝不耐烦。",
+      "next": "c5b_n0035"
+    },
+    {
+      "id": "c5b_n0035",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "他伸手把托盘放到床头，反手把她微凉的小手捧进掌心，用大拇指极温柔地摩挲着她的指节，语气轻缓得像在讲一个睡前童话。",
+      "next": "c5b_n0036"
+    },
+    {
+      "id": "c5b_n0036",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文：",
+      "next": "c5b_n0037"
+    },
+    {
+      "id": "c5b_n0037",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「会疼一会儿。但我就在床边握着你的手，一步也不离开。……米蕾，你记得去年冬天，城防军差点把我们逼死在北巷吗？巴尔克的铁骑就在王城高墙后面，只要我手里没有足够掀翻整座王宫的力量，明天、后天，随时都会有人闯进来把你从我身边拖走。」",
+      "next": "c5b_n0038"
+    },
+    {
+      "id": "c5b_n0038",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "他微微俯身，漆黑的眼眸沉静如深潭，一字一句轻轻落在少女毫无设防的心口上：",
+      "next": "c5b_n0039"
+    },
+    {
+      "id": "c5b_n0039",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文：",
+      "next": "c5b_n0040"
+    },
+    {
+      "id": "c5b_n0040",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「这世上没有别人会真正护着你了，米蕾。只有哥哥。只要喝下这最后一杯，再加上这枚【初阳髓核】护住心脉，以后就再也没有任何骑士、任何大主教、任何国王能碰你一根头发。……你不想永远和哥哥待在一起吗？」",
+      "next": "c5b_n0041"
+    },
+    {
+      "id": "c5b_n0041",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "空气死寂了几息。",
+      "next": "c5b_n0042"
+    },
+    {
+      "id": "c5b_n0042",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "米蕾低头看着那杯翻涌着暗紫微光的魔血，又抬头看着雷文近在咫尺、温柔得没有一丝瑕疵的脸。她眼底最后那一点属于普通少女的清明与挣扎，在这番裹着蜜糖的冰冷话术里，无声地碎裂了。",
+      "next": "c5b_n0043"
+    },
+    {
+      "id": "c5b_n0043",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "她轻轻闭了闭眼，再睁开时，那双曾经像初春泉水般澄澈的蓝紫色眼眸，彻底蒙上了一层空洞而顺从的雾气。",
+      "next": "c5b_n0044"
+    },
+    {
+      "id": "c5b_n0044",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "米蕾（乖顺地伸出颤抖的双手，接过了那只冰冷的水晶杯）：",
+      "next": "c5b_n0045"
+    },
+    {
+      "id": "c5b_n0045",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「……只要哥哥不离开我，米蕾什么都听哥哥的。」",
+      "next": "c5b_n0046"
+    },
+    {
+      "id": "c5b_n0046",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "[分支选择 1：当米蕾饮下魔血原液、被撕裂脏腑的剧痛折磨得蜷缩倒地时，雷文的操控手段（本抉择直接判定支配控制力与后续是否触发【反噬】）]",
+      "next": "c5b_n0047"
+    },
+    {
+      "id": "c5b_n0047",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "选项 1-A（打一巴掌给甜枣 · 温柔锁死）：在捏碎【初阳髓核】吊住她心脉的瞬间，紧紧将剧烈抽搐的她拥进怀里，在她耳边一遍遍低语「做得很好，只有哥哥最爱你」",
+      "next": "c5b_n0048"
+    },
+    {
+      "id": "c5b_n0048",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "粘稠的暗紫魔血滑入喉咙的第三息，米蕾发出一声凄厉却压抑在喉间的闷哼！血管在苍白的皮肤下暴起暗紫色的诡异纹路，剧痛瞬间吞没了她的理智。雷文精准地捏碎那枚【初阳髓核】，璀璨的金光与狂暴的暗紫魔血在她体内轰然对撞、强行融合！",
+      "next": "c5b_n0049"
+    },
+    {
+      "id": "c5b_n0049",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "在这场堪比剥皮拆骨的蜕变炼狱里，雷文没有后退半步。他任由少女失去理智的手指死死抓破自己肩头的布料、抠出淋漓的血痕，反而收紧双臂将她滚烫颤抖的娇躯死死按进怀中，嘴唇贴着她被冷汗浸透的耳廓，用近乎催眠般温柔低沉的嗓音一遍遍重复：",
+      "next": "c5b_n0050"
+    },
+    {
+      "id": "c5b_n0050",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「忍过去，米蕾……哥哥在这里。你做得很好，真的非常听话。等痛过去了，整座王城都会跪在你脚下，哥哥会永远把你留在身边，谁也抢不走。」",
+      "next": "c5b_n0051"
+    },
+    {
+      "id": "c5b_n0051",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "极致的痛苦与极致的温柔抚慰在神经深处彻底绞死成解不开的死结。半个时辰后，抽搐渐渐平息。米蕾大口喘息着软倒在他怀里，眼底所有的痛苦都被一种病态而炽热的依恋取代——哪怕理智已被掏空大半，她本能地仰起苍白潮红的小脸，用沙哑的声音轻轻蹭着他的颈窝问：「哥哥……米蕾刚才，没有让你失望吧？」",
+      "next": "c5b_n0052"
+    },
+    {
+      "id": "c5b_n0052",
+      "section": "CHAPTER_05B",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "speaker": "[选择结算",
+      "text": "选项 1-A]",
+      "next": "c5b_n0053"
+    },
+    {
+      "id": "c5b_n0053",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "corruption +15, dominance_control +25, affection['milia'] +10（病态依恋成型，稳固锁定控制权，避免【反噬】；偏向终章【空壳的护盾】/【阴影王座】）",
+      "next": "c5b_n0054"
+    },
+    {
+      "id": "c5b_n0054",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "选项 1-B（冷酷打压 · 纯粹兵器化）：冷静按住她挣扎的手腕灌完最后半滴，面无表情地捏碎【初阳髓核】，冷声告诫「别像个废物一样哭喊，记住是谁给了你活下去的资格」",
+      "next": "c5b_n0055"
+    },
+    {
+      "id": "c5b_n0055",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "魔血入喉的剧痛刚一爆发，米蕾本能地想呕吐挣扎，却被雷文铁钳般的左手死死按住下颌，不容抗拒地咽下了最后半滴原液。紧接着雷文面无表情地捏碎【初阳髓核】，任由金紫交错的狂暴魔力在她体内横冲直撞。",
+      "next": "c5b_n0056"
+    },
+    {
+      "id": "c5b_n0056",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「闭嘴，忍着。」雷文垂下眼，目光像是在审视一件正在淬火的危险兵器，「哭喊换不来半寸活路。既然喝下了它，就学会把痛咽回肚子里——别忘了，没有我，你早就死在五年前的垃圾堆里了。」",
+      "next": "c5b_n0057"
+    },
+    {
+      "id": "c5b_n0057",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "米蕾蜷缩在冰冷的石砖上，牙齿把下唇咬得鲜血淋漓。剧痛折磨着她的肉身，而雷文那双毫无温度的黑色眼睛，则将她心里最后一丝对「哥哥」的幻想碾得粉碎。风暴平息后，她缓缓撑起身子，没有再像从前那样往他怀里钻，只是垂下长长的睫毛，用冷得像死水一样的声音轻声应道：「……是，我知道了。」",
+      "next": "c5b_n0058"
+    },
+    {
+      "id": "c5b_n0058",
+      "section": "CHAPTER_05B",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "speaker": "[选择结算",
+      "text": "选项 1-B]",
+      "next": "c5b_n0059"
+    },
+    {
+      "id": "c5b_n0059",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "corruption +20, dominance_control +10, affection['milia'] -20, trust['milia'] -25（纯粹高压支配；若后续手段继续失衡，将直接引爆中段 Bad End*【反噬】，或导向终章【侧身放行】**）*",
+      "next": "c5b_n0060"
+    },
+    {
+      "id": "c5b_n0060",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "[分支合流 · 暗黑沙漏的蜕变]",
+      "next": "c5b_n0061"
+    },
+    {
+      "id": "c5b_n0061",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "两个月后的初秋，密室的石门再次敞开。",
+      "next": "c5b_n0062"
+    },
+    {
+      "id": "c5b_n0062",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "站在苍白烛光下的米蕾，已彻底看不出昔日那副单薄瘦弱的模样。",
+      "next": "c5b_n0063"
+    },
+    {
+      "id": "c5b_n0063",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "因为长年高浓度魔血的沉重反噬与密室压抑，她的身形被死死压制在娇小纤弱的模样；可那股过量涌入体内的暴虐生命力与魔核精华，却畸形而极端地催熟了她的躯体——宽大的黑紫蕾丝长裙之下，勾勒出极富冲击力、纤腰丰腴的惊人暗黑沙漏曲线。她左额那枚淡蓝紫色的小角变得幽暗而锋利，垂落的淡蓝紫色长发泛着冷冽的暗芒；每当雷文走近，她眼底都会本能地泛起一层极度渴求与空洞顺从交织的雾气，温顺地将微凉的脸颊贴上他的掌心。雷文粗糙的拇指停在她冰凉的眼尾，极轻地摩挲了一下。指尖触到的温度比铁还凉，可他偏偏松了口气——留在这座大殿里，留在他伸手就能碰到的地方，圣殿也好、王室也好，就谁也别想再把她抢走了。他垂眼看着自己虎口洗不干净的暗褐血渍，五指却一点点收拢，没有松开。",
+      "next": "c5b_n0064"
+    },
+    {
+      "id": "c5b_n0064",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "一件足以正面撕碎大元帅巴尔克铁壁防线的完美人形兵器，已经铸成了。",
+      "next": "c5b_n0065"
+    },
+    {
+      "id": "c5b_n0065",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文看着镜子里她那张美得惊心动魄、却再也找不回十一岁那年啃着发霉面包也会对着自己笑的空洞脸庞，心口没有任何波澜，只是抬手替她扣好黑紫披风的银扣。",
+      "next": "c5b_n0066"
+    },
+    {
+      "id": "c5b_n0066",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「走吧，米蕾。今晚，去把那把椅子拿过来。」",
+      "next": "c5b_n0067"
+    },
+    {
+      "id": "c5b_n0067",
+      "section": "CHAPTER_05B",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "第二节 · 《血夜闪电政变：弑君、枯灰子盘与阴影王冠》",
+      "next": "c5b_n0068"
+    },
+    {
+      "id": "c5b_n0068",
+      "section": "CHAPTER_05B",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "speaker": "场景环境",
+      "text": "第 6 年 · 9 月 18 日 · 深夜十一点半 ｜ 艾尔登王城正门长阶 → 王座大殿（BG-01_throne_hall_bloodmoon.webp） ｜ 罕见的血月悬在王城观星高塔正上方。东翼蔷薇温室暗门悄然洞开，王宫外围驻军营地陷入无声的鸩毒麻痹，唯有王座大殿前的大理石长阶上火光冲天。",
+      "next": "c5b_n0069"
+    },
+    {
+      "id": "c5b_n0069",
+      "section": "CHAPTER_05B",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "speaker": "背景音乐",
+      "text": "BGM《猩红加冕礼》（压抑狂暴的管风琴重低音与金属崩裂声，毫无英雄气概，唯有森冷与残酷的宿命碾压）。",
+      "next": "c5b_n0070"
+    },
+    {
+      "id": "c5b_n0070",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "政变从爆发到踏破外城，只用了不到半个时辰。",
+      "next": "c5b_n0071"
+    },
+    {
+      "id": "c5b_n0071",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "王女布兰琪兑现了她的每一句承诺。御膳房与换防营地的水井早在傍晚便被她亲手调配的无色鸩毒彻底渗透，近半数王城禁卫军甚至没来得及拔出佩剑，便已软倒在营房地板上；东翼蔷薇温室的秘密甬道敞开在血月之下，王女殿下披着一袭暗红绒袍站在暗门阴影里，微笑着朝步入王宫的雷文欠了欠身，指尖绕着几缕泛着暗红幽光的魔化毒丝。",
+      "next": "c5b_n0072"
+    },
+    {
+      "id": "c5b_n0072",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "王女布兰琪：",
+      "next": "c5b_n0073"
+    },
+    {
+      "id": "c5b_n0073",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「前厅已经替你清干净了，雷文。……不过大殿长阶上那头最顽固的老狮子，可没喝过我赐的酒。」",
+      "next": "c5b_n0074"
+    },
+    {
+      "id": "c5b_n0074",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "c5b_n0075"
+    },
+    {
+      "id": "c5b_n0075",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "大殿长阶之上，火把映出一道巍然不动的魁梧身影。",
+      "next": "c5b_n0076"
+    },
+    {
+      "id": "c5b_n0076",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "c5b_n0077"
+    },
+    {
+      "id": "c5b_n0077",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "铁血大元帅巴尔克横刀立在白玉石阶正中。银白须发被夜风吹乱，重铠沾满烟灰与血污，身后三十余名亲卫死士死死顶盾架戟，寸步不退。",
+      "next": "c5b_n0078"
+    },
+    {
+      "id": "c5b_n0078",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "巴尔克（声震广场，双目怒睁）：",
+      "next": "c5b_n0079"
+    },
+    {
+      "id": "c5b_n0079",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「叛逆雷文！勾结毒妇、携妖魔夜袭王宫——想进大殿，先从老夫骨头上踩过去！」",
+      "next": "c5b_n0080"
+    },
+    {
+      "id": "c5b_n0080",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "c5b_n0081"
+    },
+    {
+      "id": "c5b_n0081",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文甚至没去按腰间剑柄。他只是微微偏头，朝身侧披着黑紫斗篷的娇小身影轻声吐出四个字。",
+      "next": "c5b_n0082"
+    },
+    {
+      "id": "c5b_n0082",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（声音平静得没有一丝波澜）：",
+      "next": "c5b_n0083"
+    },
+    {
+      "id": "c5b_n0083",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「米蕾，清路。」",
+      "next": "c5b_n0084"
+    },
+    {
+      "id": "c5b_n0084",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "米蕾（空洞的淡蓝紫眸子顺从地眨了眨）：",
+      "next": "c5b_n0085"
+    },
+    {
+      "id": "c5b_n0085",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「是，哥哥。」",
+      "next": "c5b_n0086"
+    },
+    {
+      "id": "c5b_n0086",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "【SE】SE_FIRE_BLAST + SE_ARMOR_CLANK（广场温度骤降冰点，漆黑紫焰狂潮自少女掌心轰然炸开！）",
+      "next": "c5b_n0087"
+    },
+    {
+      "id": "c5b_n0087",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "【特效】暗紫强光闪屏 + 重震（SHAKE_HEAVY, 0.6s）",
+      "next": "c5b_n0088"
+    },
+    {
+      "id": "c5b_n0088",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "c5b_n0089"
+    },
+    {
+      "id": "c5b_n0089",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "没有咏唱，没有试探——超限魔血化作贴地横推的漆黑紫焰，直吞整条白玉长阶！",
+      "next": "c5b_n0090"
+    },
+    {
+      "id": "c5b_n0090",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "巴尔克（暴喝，双手重剑狠狠插进石阶撑起斗气铁壁）：",
+      "next": "c5b_n0091"
+    },
+    {
+      "id": "c5b_n0091",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「死士营——顶盾！绝不后退半步！」",
+      "next": "c5b_n0092"
+    },
+    {
+      "id": "c5b_n0092",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "【SE】SE_METAL_SHATTER（第一息，前排重盾齐齐发出不堪重负的尖锐哀鸣！）",
+      "next": "c5b_n0093"
+    },
+    {
+      "id": "c5b_n0093",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "【特效】红闪 + 重震（SHAKE_MEDIUM）",
+      "next": "c5b_n0094"
+    },
+    {
+      "id": "c5b_n0094",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "c5b_n0095"
+    },
+    {
+      "id": "c5b_n0095",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "第一息，三名亲卫被紫焰掀飞，重铠在半空焦黑扭曲！",
+      "next": "c5b_n0096"
+    },
+    {
+      "id": "c5b_n0096",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "c5b_n0097"
+    },
+    {
+      "id": "c5b_n0097",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "第二息，巴尔克咬牙踏前顶住缺口，千锤百炼的斗气在绝对暴力下寸寸龟裂，虎口鲜血顺着剑柄狂涌！",
+      "next": "c5b_n0098"
+    },
+    {
+      "id": "c5b_n0098",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "【SE】SE_SHIELD_BREAK + SE_METAL_CLASH（第三息，重剑应声崩断！）",
+      "next": "c5b_n0099"
+    },
+    {
+      "id": "c5b_n0099",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "【特效】全屏闪白 + 重震（SHAKE_HEAVY, 0.6s）",
+      "next": "c5b_n0100"
+    },
+    {
+      "id": "c5b_n0100",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "c5b_n0101"
+    },
+    {
+      "id": "c5b_n0101",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "第三息——重铠撕裂，精钢重剑断成两截！巴尔克单膝砸裂纯白石阶，嘴角涌出大片鲜血。",
+      "next": "c5b_n0102"
+    },
+    {
+      "id": "c5b_n0102",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "巴尔克（死死瞪着从身旁冷漠走过的雷文，喉间滚出最后一声沙哑不甘）：",
+      "next": "c5b_n0103"
+    },
+    {
+      "id": "c5b_n0103",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「……菲德莉娅……快走……」",
+      "next": "c5b_n0104"
+    },
+    {
+      "id": "c5b_n0104",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "【SE】SE_HEAVY_DOOR（鎏金大门轰然推开，靴底踩过尚未冷却的鲜血）",
+      "next": "c5b_n0105"
+    },
+    {
+      "id": "c5b_n0105",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "c5b_n0106"
+    },
+    {
+      "id": "c5b_n0106",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "殿内丝竹早已逃散一空。首席魔导师莫尔斯脸色惨白，连滚带爬扑向王座旁的法阵控制台！",
+      "next": "c5b_n0107"
+    },
+    {
+      "id": "c5b_n0107",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "莫尔斯（嘶声厉吼，枯爪死拍【时间母盘】底座）：",
+      "next": "c5b_n0108"
+    },
+    {
+      "id": "c5b_n0108",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「陛下！快按下去！把这七年全抹掉——！」",
+      "next": "c5b_n0109"
+    },
+    {
+      "id": "c5b_n0109",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "【SE】SE_BLADE_FLASH + SE_FLESH_IMPACT（黑紫空间裂刃擦过雷文肩头，瞬间贯胸！）",
+      "next": "c5b_n0110"
+    },
+    {
+      "id": "c5b_n0110",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "【特效】暗紫闪白 + 轻震（SHAKE_LIGHT）",
+      "next": "c5b_n0111"
+    },
+    {
+      "id": "c5b_n0111",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "c5b_n0112"
+    },
+    {
+      "id": "c5b_n0112",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "最后半段咒文卡死在喉咙里。莫尔斯短促惨嚎，仰面摔下法坛，鲜血喷溅在冰冷的母盘底座上。",
+      "next": "c5b_n0113"
+    },
+    {
+      "id": "c5b_n0113",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "c5b_n0114"
+    },
+    {
+      "id": "c5b_n0114",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "王座之上，胖国王雷克斯王冠滚落，肥硕身躯抖个不停，双手死死扒住鎏金扶手尖叫求饶。",
+      "next": "c5b_n0115"
+    },
+    {
+      "id": "c5b_n0115",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷克斯（嗓音彻底劈叉）：",
+      "next": "c5b_n0116"
+    },
+    {
+      "id": "c5b_n0116",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「别杀朕！雷文！朕封你当大元帅、摄政王！你要什么女人、多少金币朕都——」",
+      "next": "c5b_n0117"
+    },
+    {
+      "id": "c5b_n0117",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "【SE】SE_SWORD_THRUST（咔嚓——星银长剑干脆利落贯穿咽喉）",
+      "next": "c5b_n0118"
+    },
+    {
+      "id": "c5b_n0118",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "【特效】红闪 + 轻震（SHAKE_LIGHT）",
+      "next": "c5b_n0119"
+    },
+    {
+      "id": "c5b_n0119",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旁白：",
+      "next": "c5b_n0120"
+    },
+    {
+      "id": "c5b_n0120",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "肥硕身躯抽搐两下，彻底歪倒在猩红天鹅绒软垫上，浑浊双眼死瞪穹顶，断绝生息。",
+      "next": "c5b_n0121"
+    },
+    {
+      "id": "c5b_n0121",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "大殿骤然陷入死一般的寂静。",
+      "next": "c5b_n0122"
+    },
+    {
+      "id": "c5b_n0122",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "就在胖国王雷克斯咽下最后一口气的刹那——",
+      "next": "c5b_n0123"
+    },
+    {
+      "id": "c5b_n0123",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「滋……哗啦……」",
+      "next": "c5b_n0124"
+    },
+    {
+      "id": "c5b_n0124",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "一阵极轻、却令人毛骨悚然的细碎剥落声，骤然在雷文左胸内衬里响起。",
+      "next": "c5b_n0125"
+    },
+    {
+      "id": "c5b_n0125",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文动作微微一顿，伸手探入怀中。",
+      "next": "c5b_n0126"
+    },
+    {
+      "id": "c5b_n0126",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "无论怀中收存的是完好无损的青铜子盘怀表，还是那包在灰雪长街砸碎的青铜子盘残片——此刻，当他的手指将它取出来摊在掌心时，那块曾束缚了历代十三任勇者、维系着无数次时间回溯的古铜秘宝，正以肉眼可见的速度失去一切金属光泽，在血月照进大殿的冷光中，无声无息地风化成了一捧冰冷死寂的枯灰！",
+      "next": "c5b_n0127"
+    },
+    {
+      "id": "c5b_n0127",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "夜风从破开的大殿门洞吹进来，将他指缝间的枯灰吹散了大半。",
+      "next": "c5b_n0128"
+    },
+    {
+      "id": "c5b_n0128",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "【因果闭环彻底锁定：母盘唯一契约宿主身死，生魂血契彻底断裂，母盘坠入休眠、青铜子盘永久失效！】",
+      "next": "c5b_n0129"
+    },
+    {
+      "id": "c5b_n0129",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "（系统警告：本存档「时间回溯 / 读档重来」机能已永久烧毁。从这一刻起，王座之上再无退路，唯有生与死的单行道。）",
+      "next": "c5b_n0130"
+    },
+    {
+      "id": "c5b_n0130",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文静静盯着掌心残留的那一点灰白粉末，沉默了足足三息。随后，他缓缓甩手抖落指尖的枯灰，转身一步一步踏上沾满鲜血的王座高阶，把胖国王的尸体一脚踢下台阶，自己缓缓坐进了那张宽大、冰冷、染着血腥气的鎏金王座。",
+      "next": "c5b_n0131"
+    },
+    {
+      "id": "c5b_n0131",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "米蕾顺从地走上台阶，安静地跪坐在他脚边，仰起那张苍白娇艳却空洞无神的脸庞，双手轻轻扶住他的膝盖；台阶下方，王女布兰琪举起一只从地上捡起的半满红酒杯，对着王座上的新暴君优雅致意。",
+      "next": "c5b_n0132"
+    },
+    {
+      "id": "c5b_n0132",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "窗外血月高悬，照亮了满殿横陈的尸骸。",
+      "next": "c5b_n0133"
+    },
+    {
+      "id": "c5b_n0133",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文单手支着下颌，俯视着空旷死寂、却已被自己彻底握进掌心的艾尔登王城，眼底没有半分大仇得报的畅快，只有一片深不见底的冰冷虚无。",
+      "next": "c5b_n0134"
+    },
+    {
+      "id": "c5b_n0134",
+      "section": "CHAPTER_05B",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "第三节 · 《猩红王座的统治：反噬、枯骨清场与阴影收编》",
+      "next": "c5b_n0135"
+    },
+    {
+      "id": "c5b_n0135",
+      "section": "CHAPTER_05B",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "speaker": "场景环境",
+      "text": "第 6 年 · 9 月 28 日 — 第 6 年 · 12 月 12 日（跨度 75 天，严格恪守单节 ≤ 1 季度铁律） ｜ 艾尔登王宫正殿与全城六区猩红沙盘（BG-01_throne_hall_bloodmoon.webp） ｜ 血月政变平息后的艾尔登王城没有迎来黎明，而是彻底沉入了压抑、森冷的永夜统治。",
+      "next": "c5b_n0136"
+    },
+    {
+      "id": "c5b_n0136",
+      "section": "CHAPTER_05B",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "speaker": "背景音乐",
+      "text": "BGM《永夜王座与铁锈》（沉重迟缓的管风琴与低音大提琴，夹杂着锁链轻响与远处压抑的哭号）。",
+      "next": "c5b_n0137"
+    },
+    {
+      "id": "c5b_n0137",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "旧王已死，子盘化灰。王座大殿的血迹被宫廷仆从用滚烫的碱水刷洗了三遍，却依然在雕花白玉缝隙里留下一层洗不掉的暗褐铁锈色。",
+      "next": "c5b_n0138"
+    },
+    {
+      "id": "c5b_n0138",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文披上了改制过的暗绯红滚黑金边披风。猩红沙盘在他面前的长案上缓缓展开——城中所有尚未低头的反抗火种、昔日并肩作战却已分道扬镳的旧友与女主坐标，此刻全部化作沙盘上刺目的猩红光点，等待着新王落下最终裁决。",
+      "next": "c5b_n0139"
+    },
+    {
+      "id": "c5b_n0139",
+      "section": "CHAPTER_05B",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "speaker": "[支配判定前置检测",
+      "text": "若第一节选择了冷酷打压且累计 dominance_control < 20、affection['milia'] < 30，则立刻强制触发中段失控结局【反噬】；否则开放猩红沙盘双分流决策]",
+      "next": "c5b_n0140"
+    },
+    {
+      "id": "c5b_n0140",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "中段失控结局 · 【反噬】（支配失败 · 造物弑主 Bad End）",
+      "next": "c5b_n0141"
+    },
+    {
+      "id": "c5b_n0141",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "触发条件：Chaos 轨道中，dominance_control < 20 且 affection['milia'] < 30（手段不够狠辣或话术露馅，压不住暴涨的魔血恨意）。",
+      "next": "c5b_n0142"
+    },
+    {
+      "id": "c5b_n0142",
+      "section": "CHAPTER_05B",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "speaker": "发生时间",
+      "text": "第 6 年 · 9 月 28 日 · 深夜（政变后第十夜）。",
+      "next": "c5b_n0143"
+    },
+    {
+      "id": "c5b_n0143",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "大殿的偏厅里，炉火烧得很旺，却怎么也烘不暖空气里渗骨的寒意。",
+      "next": "c5b_n0144"
+    },
+    {
+      "id": "c5b_n0144",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文正与王女布兰琪站在地图长案前低声商议下城扫荡的部署。因为连日失眠与灵魂磨损带来的神经麻木，他甚至没有察觉屏风后方那道娇小而无声的身影早已端着安神药盏站了足足半刻钟。",
+      "next": "c5b_n0145"
+    },
+    {
+      "id": "c5b_n0145",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "王女布兰琪（用银匙轻搅着红酒，眼波流转着残忍的兴味）：",
+      "next": "c5b_n0146"
+    },
+    {
+      "id": "c5b_n0146",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「米蕾这具身体，魔血过载得比我预想还快呢。照这个消耗速度，最多再撑两年，她的脏腑就会彻底烧穿吧？雷文，等扫平下城那群老鼠，你打算怎么处置这件快报废的兵器？」",
+      "next": "c5b_n0147"
+    },
+    {
+      "id": "c5b_n0147",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（头也不抬，冷漠地用红笔划掉地图上一处街区）：",
+      "next": "c5b_n0148"
+    },
+    {
+      "id": "c5b_n0148",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「能撑到稳住王位就够了。真到了彻底失控那天，用你实验室里的镇魂毒锁死内殿，换一批新的防线便是。」",
+      "next": "c5b_n0149"
+    },
+    {
+      "id": "c5b_n0149",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「啪嗒。」",
+      "next": "c5b_n0150"
+    },
+    {
+      "id": "c5b_n0150",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "一只白瓷药盏摔碎在屏风后的地砖上，苦涩的褐色药汁溅湿了少女黑紫色的裙摆。",
+      "next": "c5b_n0151"
+    },
+    {
+      "id": "c5b_n0151",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文骤然抬头，手本能地按向腰间剑柄。",
+      "next": "c5b_n0152"
+    },
+    {
+      "id": "c5b_n0152",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "屏风被一股无形而狂暴的暗紫气浪震得粉碎！暗黑沙漏态的米蕾站在漫天木屑之中，娇小纤细的身躯微微发颤，那双原本空洞顺从的蓝紫色眼眸里，此刻不再有半点蒙昧的雾气，唯剩被撕得血肉模糊的清醒与焚天恨意。",
+      "next": "c5b_n0153"
+    },
+    {
+      "id": "c5b_n0153",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "米蕾（声音极轻，却冷得像从深渊最底端吹上来的风）：",
+      "next": "c5b_n0154"
+    },
+    {
+      "id": "c5b_n0154",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「……兵器？……快报废的容器？原来你每天晚上摸着我的头发说『只有哥哥最爱你』，全都是为了让我乖乖替你去咬死外面那些人，等我没用了，再把我锁进地窖里等死吗？」",
+      "next": "c5b_n0155"
+    },
+    {
+      "id": "c5b_n0155",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（脸色微变，强压心悸试图重新启用安抚话术）：",
+      "next": "c5b_n0156"
+    },
+    {
+      "id": "c5b_n0156",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「米蕾，你听错了，我刚才是在应付布兰琪——」",
+      "next": "c5b_n0157"
+    },
+    {
+      "id": "c5b_n0157",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「闭嘴！！」",
+      "next": "c5b_n0158"
+    },
+    {
+      "id": "c5b_n0158",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "少女凄厉的尖啸震碎了整座偏厅的彩绘琉璃窗！",
+      "next": "c5b_n0159"
+    },
+    {
+      "id": "c5b_n0159",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "王女布兰琪反应极快，毒丝一卷便从碎窗翻身遁走，将整个修罗场留给了雷文一人。狂暴到远超人类极限的暗紫魔焰轰然倾泻，雷文仓促拔出五阶长剑抵挡，却在魔焰触及剑脊的瞬间便被震裂虎口、长剑脱手！",
+      "next": "c5b_n0160"
+    },
+    {
+      "id": "c5b_n0160",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "他曾亲手用魔血和圣物把她铸成天下无敌的怪物，如今这头怪物终于把獠牙对准了它的锻造者。",
+      "next": "c5b_n0161"
+    },
+    {
+      "id": "c5b_n0161",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "暗紫色的魔力利刃毫不留情地贯穿了雷文的胸膛，将他死死钉在冰冷的鎏金王座扶手上。",
+      "next": "c5b_n0162"
+    },
+    {
+      "id": "c5b_n0162",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "剧痛吞没视线的最后一刻，雷文下意识地伸出染血的左手去摸左胸内衬——摸到的，却只有一撮早已在十天前胖国王断气时便彻底风化的冰冷枯灰。",
+      "next": "c5b_n0163"
+    },
+    {
+      "id": "c5b_n0163",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "再也没有下一次重来了。",
+      "next": "c5b_n0164"
+    },
+    {
+      "id": "c5b_n0164",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "米蕾站在燃烧的王座前，低头看着渐渐失去气息的青年，一滴滚烫而漆黑的泪水滑落苍白的脸颊，砸在冰冷的地砖上无声熄灭。",
+      "next": "c5b_n0165"
+    },
+    {
+      "id": "c5b_n0165",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "【结局达成 · 反噬】",
+      "next": "c5b_n0166"
+    },
+    {
+      "id": "c5b_n0166",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "• 结局性质：Chaos 暗黑轨道 · 中段失控 Bad End",
+      "next": "c5b_n0167"
+    },
+    {
+      "id": "c5b_n0167",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "• 跨周目记忆刻痕：soul_wear +25；系统提示——「既想以魔血铸造怪物，又没能彻底锁死她的心。失去退路的伪暴君，终将被自己的造物吞噬。」",
+      "next": "c5b_n0168"
+    },
+    {
+      "id": "c5b_n0168",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "猩红沙盘双分流决策（支配稳固 · 正式进入新王统治期）",
+      "next": "c5b_n0169"
+    },
+    {
+      "id": "c5b_n0169",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "[决策节点 · 第 6 年 · 10 月 1 日 · 王座大殿猩红沙盘]",
+      "next": "c5b_n0170"
+    },
+    {
+      "id": "c5b_n0170",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "• 分流 5-B-1（常规暗黑路线 · 纯血腥清场）：下达全城大清洗令——斩草除根，处决下城反抗首脑、剿灭所有潜在叛逆据点，以尸山血海铸就无人敢仰视的枯骨王座 → 进入 【暗黑分支 A：血腥清场 · 独坐枯骨王座】（衔接终章 【侧身放行】/【空壳的护盾】/【燃烧王座的共舞】）",
+      "next": "c5b_n0171"
+    },
+    {
+      "id": "c5b_n0171",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "• 分流 5-B-2（终极暗黑后宫路线 · 需 dominance_control ≥ 25）：不杀昔日离队与残存的旧友，而是以至高王权、人质筹码与精密软肋拿捏，开启【王座捕猎 · 阴影收编】计划，将全员 15 位女主悉数逼回阴影王宫 → 进入 【暗黑分支 B：王座捕猎 · 阴影收编】（衔接终章 【永夜暴君 · 阴影王座 15 人后宫 End】）",
+      "next": "c5b_n0172"
+    },
+    {
+      "id": "c5b_n0172",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "暗黑分支 A · 【血腥清场 · 独坐枯骨王座】",
+      "next": "c5b_n0173"
+    },
+    {
+      "id": "c5b_n0173",
+      "section": "CHAPTER_05B",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "speaker": "时间跨度",
+      "text": "第 6 年 · 10 月 5 日 — 第 6 年 · 11 月 29 日。",
+      "next": "c5b_n0174"
+    },
+    {
+      "id": "c5b_n0174",
+      "section": "CHAPTER_05B",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "speaker": "演出基调",
+      "text": "没有任何胜利凯歌，只有令人胃部发冷的死寂与自我毁灭般的空虚。",
+      "next": "c5b_n0175"
+    },
+    {
+      "id": "c5b_n0175",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "1. 灰铁广场绞刑架（10 月 5 日 · 处决赤锤会）",
+      "next": "c5b_n0176"
+    },
+    {
+      "id": "c5b_n0176",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "秋雨冰冷地浇透了灰铁广场的青石板。",
+      "next": "c5b_n0177"
+    },
+    {
+      "id": "c5b_n0177",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "昔日曾拍着雷文肩膀大笑、在寒冬里分给他热铁锅炖菜的赤锤会领袖布鲁诺与独臂老兵加雷斯，此刻被沉重的精钢镣铐锁在湿滑的木头刑台上。台下是被王城铁骑用长戟逼着围观、敢怒不敢言的数千下城百姓。",
+      "next": "c5b_n0178"
+    },
+    {
+      "id": "c5b_n0178",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文披着黑金滚边的暗红披风站在高台雨棚之下，神色冷漠得像一尊石像。",
+      "next": "c5b_n0179"
+    },
+    {
+      "id": "c5b_n0179",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "布鲁诺（浑身鞭痕却硬挺着脊梁，一口带血的唾沫狠狠啐在雷文靴前，声音嘶哑得像生锈的锯条）：",
+      "next": "c5b_n0180"
+    },
+    {
+      "id": "c5b_n0180",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「雷文……当年你在贫民窟替老弱挡刀子的时候，眼神可不是现在这副烂透了的死样！换了张皮坐上那把椅子，你和以前那个胖猪猡有什么两样？！杀吧！你杀得完我们两个，你杀得完这条街上所有活不下去的孩子吗？！」",
+      "next": "c5b_n0181"
+    },
+    {
+      "id": "c5b_n0181",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "雷文没有回答，只是极其平淡地抬起右手，向下轻轻一挥。",
+      "next": "c5b_n0182"
+    },
+    {
+      "id": "c5b_n0182",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "沉重的断头斧寒光闪过。雨水中溅起刺目的殷红。台下人群里爆发出一阵压抑到极致的抽泣，而在人群最阴暗的角落里，清瘦倔强的少年诺亚死死攥紧了怀里半截生锈的铁管，漆黑的眼眸在冰冷的秋雨中彻底燃起了不死不休的复仇烈焰。",
+      "next": "c5b_n0183"
+    },
+    {
+      "id": "c5b_n0183",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "2. 灰石院旧巷火海（10 月 24 日 · 剿杀菲莉丝）",
+      "next": "c5b_n0184"
+    },
+    {
+      "id": "c5b_n0184",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "下城地下孤儿院的暗门终究没能瞒过影鸦的追查。",
+      "next": "c5b_n0185"
+    },
+    {
+      "id": "c5b_n0185",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "当雷文率兵封锁灰石院旧巷时，那位总是笑嘻嘻地自称「只贪财不卖命」的橘发黑市大盗菲莉丝，独自一人横着双短刃挡在了通往地下排污渠的狭窄拱门前。她身后的暗道里，十几个衣衫单薄的孤儿正顺着绳梯拼命往外逃。",
+      "next": "c5b_n0186"
+    },
+    {
+      "id": "c5b_n0186",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "菲莉丝（碧绿色的猫瞳里没有了往日的狡黠，只剩被最信任的人背叛后的苦涩与决绝，颈间那枚银铃在夜风里轻响）：",
+      "next": "c5b_n0187"
+    },
+    {
+      "id": "c5b_n0187",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「我就猜到你会找来这里……毕竟这世上知道灰石院暗门的人，除了我自己，就只有你了呀，雷文。」",
+      "next": "c5b_n0188"
+    },
+    {
+      "id": "c5b_n0188",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "短刃交错的瞬间，雷文甚至比她自己还熟悉她每一招的收手破绽。",
+      "next": "c5b_n0189"
+    },
+    {
+      "id": "c5b_n0189",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "长剑刺穿肩胛的闷响里，菲莉丝踉跄着退后半步，却依然死死用背脊顶住沉重的铁闸门，直到最后一声暗渠落锁的轻响传来，她才缓缓滑落在地。颈间的银铃崩断了系绳，滚落进满是灰烬的泥水里，发出清脆而短促的绝响。",
+      "next": "c5b_n0190"
+    },
+    {
+      "id": "c5b_n0190",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "3. 城南地下医馆焚毁（11 月 29 日 · 绝灭安妮玛）",
+      "next": "c5b_n0191"
+    },
+    {
+      "id": "c5b_n0191",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "初冬的第一场雪落下前，雷文下令彻底封锁下城所有草药通道，并对私藏反抗军伤员的城南地下医馆执行火攻清剿。",
+      "next": "c5b_n0192"
+    },
+    {
+      "id": "c5b_n0192",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "烈火吞没了那间永远飘着薄荷与甘菊香气的地下室。手握古树法杖的大地修女安妮玛拼尽最后一丝自然魔力撑开翠绿光幕，将最后三名卧床的老人推出气窗，自己却在坍塌的燃烧木梁下闭上了清澈的眼眸。",
+      "next": "c5b_n0193"
+    },
+    {
+      "id": "c5b_n0193",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "烧焦的药草味在王城上空飘了整整三天三夜。",
+      "next": "c5b_n0194"
+    },
+    {
+      "id": "c5b_n0194",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "自那以后，艾尔登王城再也没有响起过公开的反抗呼声。",
+      "next": "c5b_n0195"
+    },
+    {
+      "id": "c5b_n0195",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "王座大殿之上，雷文独自坐在冰冷宽大的鎏金椅背里，空壳米蕾安静地蜷缩在他脚边，王女布兰琪在阶下轻晃着毒酒杯。赢了天下，杀尽了旧敌也杀尽了旧友，可每到午夜梦回，耳畔回荡的却只有灰石院滚落的银铃、灰铁广场的雨声，以及掌心永远抓不住的枯灰。",
+      "next": "c5b_n0196"
+    },
+    {
+      "id": "c5b_n0196",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "【暗黑分支 A 收束完毕 · 正式衔接终章《王座的轮回》】",
+      "next": "c5b_n0197"
+    },
+    {
+      "id": "c5b_n0197",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "• 第 7 年攻城日，当年在灰铁广场刑台下攥紧铁管的少年诺亚将披上残破红披风率义军杀入王座大殿；",
+      "next": "c5b_n0198"
+    },
+    {
+      "id": "c5b_n0198",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "• 依米蕾与王女布兰琪好感状态，直接进入终章三结局：【侧身放行】（米蕾低好感）、【空壳的护盾】（米蕾高好感）或 【燃烧王座的共舞】（王女布兰琪满好感且米蕾低好感）。",
+      "next": "c5b_n0199"
+    },
+    {
+      "id": "c5b_n0199",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "暗黑分支 B · 【王座捕猎 · 阴影收编（暗黑 15 人后宫前置）】",
+      "next": "c5b_n0200"
+    },
+    {
+      "id": "c5b_n0200",
+      "section": "CHAPTER_05B",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "speaker": "时间跨度",
+      "text": "第 6 年 · 10 月 1 日 — 第 6 年 · 12 月 12 日。",
+      "next": "c5b_n0201"
+    },
+    {
+      "id": "c5b_n0201",
+      "section": "CHAPTER_05B",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "speaker": "核心逻辑",
+      "text": "不杀昔日离队与残存的任何一位女主，而是彻底发挥新王手握军权、律法、粮药渠道与人质的至高霸权，一寸寸精准拿捏软肋，将全员 15 人尽数锁入阴影王宫，织就比旧王更加无解、更加华丽腐朽的永夜牢笼。",
+      "next": "c5b_n0202"
+    },
+    {
+      "id": "c5b_n0202",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "1. 王宫核心三人 · 共犯与最初的锁链（10 月初）",
+      "next": "c5b_n0203"
+    },
+    {
+      "id": "c5b_n0203",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "• 米蕾（01 · 空壳魔王）：作为新王最锋利也最温顺的王牌，她娇小却极富反差的暗黑沙漏身躯披着奢华的黑紫天鹅绒长袍，日夜寸步不离地守在王座侧畔，唯雷文之命是从。",
+      "next": "c5b_n0204"
+    },
+    {
+      "id": "c5b_n0204",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "• 王女布兰琪（12 · 阴影王后 / 暗网共犯）：弑父政变的最大功臣。王女殿下优雅地接管了原属犹大的王廷秘密情报网，用蔷薇温室的暗红魔化毒丝替雷文编织起覆盖全城的耳目与鸩毒铁律，微笑着与他共享这座沾满鲜血的阴影王权。",
+      "next": "c5b_n0205"
+    },
+    {
+      "id": "c5b_n0205",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "• 努尔（13 · 无声影刺）：影鸦总管科尔沃已在政变夜被雷文借机肃清。失去旧枷锁却又无处可去的银白短发少女，在王座阶下沉默地单膝跪地，将短刃横举过顶——雷文没有替她摘下左眼的黑眼罩，反而亲手替她重新系紧了阴影近卫的暗纹披风。",
+      "next": "c5b_n0206"
+    },
+    {
+      "id": "c5b_n0206",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "2. 军方与圣殿折翼 · 善意绑架与双子囚笼（10 月中下旬）",
+      "next": "c5b_n0207"
+    },
+    {
+      "id": "c5b_n0207",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "• 菲德莉娅（02 · 折翼冷血处刑官）：",
+      "next": "c5b_n0208"
+    },
+    {
+      "id": "c5b_n0208",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "大元帅巴尔克战死在王座长阶后，这位银白高马尾的近卫骑士长在军营里几乎崩溃拔剑自刎。雷文独自一人走进她的帅帐，没有动用武力，只是平静地把两份文书放在她面前——一份是城防营里追随她与汉斯的三百名旧部处决令，另一份是下城贫民窟的全面血洗预案。",
+      "next": "c5b_n0209"
+    },
+    {
+      "id": "c5b_n0209",
+      "section": "CHAPTER_05B",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "speaker": "雷文",
+      "text": "「巴尔克元帅一生最看重的，是王城不乱。你现在死了很容易，菲德莉娅——可你死后，汉斯那三百个弟兄明天就会上绞刑架，而没有你压阵，我也不敢保证米蕾会不会失控烧平半座下城。穿上这身黑银铠甲，替我稳住城防、处决乱党。只要你乖乖听话，你恩师守了一辈子的城池，至少还能留一半活人。」",
+      "speakerId": "reven",
+      "next": "c5b_n0210"
+    },
+    {
+      "id": "c5b_n0210",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "这是最恶毒的「善意绑架」。菲德莉娅死死咬破嘴唇，滚烫的泪水砸在冰冷的文书上，最终缓缓跪下，亲手折断了象征纯白荣耀的旧佩剑，接过了那套冰冷的黑银处刑官重铠，彻底沦为新王手中最沉默、最锋利的冷血裁决者。",
+      "next": "c5b_n0211"
+    },
+    {
+      "id": "c5b_n0211",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "• 索莱尔 & 露娜（14 & 15 · 圣殿双子内宫囚蝶）：",
+      "next": "c5b_n0212"
+    },
+    {
+      "id": "c5b_n0212",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "大主教多米尼克在政变夜被王女布兰琪的毒丝无声处决。雷文全面接管纯白大教堂后，第一时间派人「请」走了城郊阳光花房里尚在静养的露娜，将其安置于王宫内殿最深处的纯金琉璃偏阁，并掌握了维系她体质的全部安神药剂。台前孤傲圣洁的大圣女索莱尔为了保住妹妹不受丝毫折磨，含泪褪下日耀炽冕，主动步入阴影王宫俯首称臣；而直球早熟的露娜看着姐姐为自己低头的模样，左金右紫的异色瞳里闪过一丝复杂的寒光，却反而主动勾住雷文的衣袖轻笑，自愿与姐姐一同化作拱卫新王座的光暗结界。",
+      "next": "c5b_n0213"
+    },
+    {
+      "id": "c5b_n0213",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "3. 下城与荒野收网 · 软肋铁链（11 月上中旬）",
+      "next": "c5b_n0214"
+    },
+    {
+      "id": "c5b_n0214",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "• 安妮玛（04 · 阴影王宫安魂修女）：雷文封锁了全城草药行会，仅留王宫内库一条供给线。当地下医馆里数十名重病贫民即将断药咽气时，仁慈的大地修女终究无法眼睁睁看着无辜者死去——她亲手交出医馆钥匙，踏入王宫高墙，换取了下城每月的定量药材配给，自己则沦为新王夜间头痛与灵魂磨损发作时，只能温顺跪在榻边施展安神治愈术的专属安魂修女。",
+      "next": "c5b_n0215"
+    },
+    {
+      "id": "c5b_n0215",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "• 菲莉丝（05 · 银铃项圈的夜贼）：雷文没有烧毁灰石院地下孤儿院，反而派重兵「保护」了起来，并当着菲莉丝的面签发了三十余名孤儿的合法市民户籍与口粮拨款单——唯一的条件，是她亲手摘下流浪贼猫的自由，重新戴上那枚由新王亲手扣紧、系着细银链的银铃项圈，成为只供新王驱使与把玩的掌中夜猫。",
+      "next": "c5b_n0216"
+    },
+    {
+      "id": "c5b_n0216",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "• 卡莲（07 · 锁链上的赤红猎犬）：王廷骑兵围住了城外荒野中收留亚人流民的秘密聚落。雷文单枪匹马走进松林，把免剿特赦令递到气得浑身发抖的火红女剑士面前。为了保住那些毫无战力的同族老弱，一向天不怕地不怕的傲娇剑士死死咬着牙，火红兽耳屈辱地向后压平，最终将沉重的双手大剑重重插进雷文脚前，被迫低头入驻王宫外廷，成了替新王斩杀一切挑衅者的赤红猎犬。",
+      "next": "c5b_n0217"
+    },
+    {
+      "id": "c5b_n0217",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "4. 贵族、商界、酒馆与孤塔终局收编（11 月下旬 — 12 月 12 日）",
+      "next": "c5b_n0218"
+    },
+    {
+      "id": "c5b_n0218",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "• 埃琳娜 & 克莱尔（09 & 10 · 笼中贵族母女）：以彻底平反瓦尔海特家冤案、归还庄园与保全母女彼此性命为筹码，雷文轻而易举地将端庄隐忍的伯爵夫人埃琳娜与傲娇不屈的千金克莱尔双双纳入阴影内宫；母女俩为了护住对方不受苛待，只能在雷文冷漠的注视下，一点点收起贵族的骄傲与尖刺，沦为王殿宴席旁最温顺美艳的侍奉者。",
+      "next": "c5b_n0219"
+    },
+    {
+      "id": "c5b_n0219",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "• 奥蕾莉亚（06 · 阴影王庭的金库掌管者）：新王一纸政令扣押了多尔商会全部出海秘银商船与老管家塞巴斯蒂安的身家性命。曾经不可一世、嘴上总骂雷文是穷光蛋的傲慢雌小鬼商会继承人，在王座阶下红着眼眶咬碎银牙，终究只能屈辱地献出整个商业帝国的账册与印鉴，成为替新王源源不断输血供养暗黑王庭的专属女财相。",
+      "next": "c5b_n0220"
+    },
+    {
+      "id": "c5b_n0220",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "• 伊芙蕾丝（08 · 黑夜酒馆老板娘）：雷文亲临黑夜酒馆地下铅窖，将前朝密探旧部花名册放在吧台上。这位见惯世态炎凉的美艳老板娘没有哭闹，只是给自己和雷文各倒了一杯陈年烈酒，苦笑着饮尽，随后顺从地关了酒馆大门，随新王入宫替他打理内廷暗账与酒宴侍奉。",
+      "next": "c5b_n0221"
+    },
+    {
+      "id": "c5b_n0221",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "• 蒂克塔（03 · 地下深层工坊的机巧囚徒）：雷文将年迈的伏特大宗师「礼请」进王宫软禁疗养，同时向蒂克塔敞开了整座王室宝库的神代矿料。在恩师安危与无限研究资源的双重牢笼下，棕卷丸子头的发明家少女红着眼眶被迫放下自由梦想，日夜在王宫地下深层工坊里为阴影帝国锻造最高阶的魔导重武与结界堡垒。",
+      "next": "c5b_n0222"
+    },
+    {
+      "id": "c5b_n0222",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "• 梅莫莉亚（11 · 时间盲区的冷眼见证者）：",
+      "next": "c5b_n0223"
+    },
+    {
+      "id": "c5b_n0223",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "12 月 12 日初雪之夜，雷文亲自来到西翼禁书库。莫尔斯既死，困住女巫十年的血脉结界早已寸寸碎裂。铅门敞开，雷文没有用任何威胁，只是安静地把那一小撮早已风化成枯灰的青铜子盘残骸，倒在了她惯用的沉香木圆桌上。",
+      "next": "c5b_n0224"
+    },
+    {
+      "id": "c5b_n0224",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "梅莫莉亚（紫罗兰色的眼眸静静注视着桌上那捧彻底失去轮回可能的冷灰，又抬眼看了看眼前这个浑身散发着暴君死气的青年，许久才发出一声既悲哀又慵懒的轻笑）：",
+      "next": "c5b_n0225"
+    },
+    {
+      "id": "c5b_n0225",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "「……连重来的路都被你自己烧干净了啊，小狗。既如此，这间关了我百年的破书库也没什么好守的了。」",
+      "next": "c5b_n0226"
+    },
+    {
+      "id": "c5b_n0226",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "她端起那套描金大吉岭红茶具，百年来第一次走出高塔，没有顺从也没有反抗，只是以最清醒、最冷漠的旁观者姿态，坐进了阴影王座最幽静的那一侧，亲眼见证着这位屠龙的勇者如何一步步沉入永夜深渊。",
+      "next": "c5b_n0227"
+    },
+    {
+      "id": "c5b_n0227",
+      "section": "CHAPTER_05B",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "第五章 · 副路线【Chaos 暗黑轨道（5-B）】完结总结与终章衔接",
+      "next": "c5b_n0228"
+    },
+    {
+      "id": "c5b_n0228",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "• 完整度：序幕过渡 + 第一节《猩红坩埚》+ 第二节《血夜闪电政变》+ 第三节《猩红王座的统治》（含中段失控结局 【反噬】、暗黑分支 A 【血腥清场 · 独坐枯骨王座】 与暗黑分支 B 【王座捕猎 · 阴影收编 · 全员 15 人收网】）100% 完稿。",
+      "next": "c5b_n0229"
+    },
+    {
+      "id": "c5b_n0229",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "• 终章衔接：",
+      "next": "c5b_n0230"
+    },
+    {
+      "id": "c5b_n0230",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "- 走分支 A（血腥清场）→ 直接切入终章第 7 年攻城日 【侧身放行】/【空壳的护盾】/【燃烧王座的共舞】；",
+      "next": "c5b_n0231"
+    },
+    {
+      "id": "c5b_n0231",
+      "section": "CHAPTER_05B",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "- 走分支 B（全员 15 人收编完成）→ 直接切入终章第 7 年攻城日 【永夜暴君 · 阴影王座 15 人后宫 End】（诺亚率义军杀至王城广场被暗黑后宫军团联手镇压，王殿内丝竹声声、15 位女主以各自不同姿态簇拥猩红王座，雷文把玩枯灰残骸露出与第一幕胖国王如出一辙的慵懒冷笑）。",
+      "next": "c5b_n0231_end"
+    },
+    {
+      "id": "c5b_n0231_end",
+      "section": "CHAPTER_05B",
+      "type": "chapter_end",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-07",
+      "text": "第五章 B 完结",
+      "next": null
+    }
+  ]
+}

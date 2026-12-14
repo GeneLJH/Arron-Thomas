@@ -220,18 +220,9 @@
       "section": "PROLOGUE_01",
       "type": "dialogue",
       "bg": "BG-20_throne_burning",
-      "cg": null,
+      "cg": "CG-P01a",
+      "hideSprites": true,
       "se": "SE_METAL_DROP",
-      "sprites": [
-        {
-          "id": "SPR_REVEN_SERIOUS",
-          "pos": "left"
-        },
-        {
-          "id": "SPR_REX_SNEER",
-          "pos": "right"
-        }
-      ],
       "speaker": "雷克斯（胖国王）",
       "text": "睁大眼睛看清楚！这是先祖传下的时空秘宝『子盘怀表』，已经锁定了窗外那头怪物的灵魂波长！启动它回到七年前，趁她还是个弱小幼崽，一剑捅穿她的喉咙！",
       "next": "p1_007"
@@ -241,6 +232,8 @@
       "section": "PROLOGUE_01",
       "type": "dialogue",
       "bg": "BG-20_throne_burning",
+      "cg": "CG-P01a",
+      "hideSprites": true,
       "se": "SE_WATCH_HUM",
       "speaker": "旁白",
       "text": "话音未落，掌心的黄铜怀表骤然传来一阵针扎似的冰凉。",
@@ -251,6 +244,8 @@
       "section": "PROLOGUE_01",
       "type": "dialogue",
       "bg": "BG-20_throne_burning",
+      "cg": "CG-P01a",
+      "hideSprites": true,
       "speaker": "旁白",
       "text": "一道微弱电流直冲眉心——原本盘旋在心底对王室的怨怼与迟疑，仿佛被一只无形的手轻轻抹平，只剩下奇异而灼热的清明感。",
       "next": "p1_008"
@@ -260,16 +255,8 @@
       "section": "PROLOGUE_01",
       "type": "dialogue",
       "bg": "BG-20_throne_burning",
-      "sprites": [
-        {
-          "id": "SPR_REVEN_SERIOUS",
-          "pos": "left"
-        },
-        {
-          "id": "SPR_REX_SNEER",
-          "pos": "right"
-        }
-      ],
+      "cg": "CG-P01b",
+      "hideSprites": true,
       "speaker": "雷克斯（胖国王）",
       "text": "记牢了！绝不准在七年前的我面前暴露穿越者身份！拿着这枚『赤金密令』，对外你就是『王室秘令特派官』，凭它调兵查案没人敢拦你。",
       "next": "p1_008_p2"
@@ -279,16 +266,8 @@
       "section": "PROLOGUE_01",
       "type": "dialogue",
       "bg": "BG-20_throne_burning",
-      "sprites": [
-        {
-          "id": "SPR_REVEN_SERIOUS",
-          "pos": "left"
-        },
-        {
-          "id": "SPR_REX_SNEER",
-          "pos": "right"
-        }
-      ],
+      "cg": "CG-P01b",
+      "hideSprites": true,
       "speaker": "雷克斯（胖国王）",
       "text": "只要幼年魔王一断气，子盘自会把你拽回大殿！",
       "next": "p1_008_react"
@@ -298,16 +277,8 @@
       "section": "PROLOGUE_01",
       "type": "dialogue",
       "bg": "BG-20_throne_burning",
-      "sprites": [
-        {
-          "id": "SPR_REVEN_SERIOUS",
-          "pos": "left"
-        },
-        {
-          "id": "SPR_REX_SNEER",
-          "pos": "right"
-        }
-      ],
+      "cg": "CG-P01b",
+      "hideSprites": true,
       "speaker": "雷文",
       "text": "……我知道了。可殿外那股魔压——！",
       "next": "p1_009"
@@ -317,6 +288,8 @@
       "section": "PROLOGUE_01",
       "type": "dialogue",
       "bg": "BG-20_throne_burning",
+      "cg": "CG-P01b",
+      "hideSprites": true,
       "bgm": "STOP",
       "se": "SE_GLASS_SHATTER",
       "fx": "shake_heavy",
@@ -329,6 +302,8 @@
       "section": "PROLOGUE_01",
       "type": "dialogue",
       "bg": "BG-20_throne_burning",
+      "cg": "CG-P01b",
+      "hideSprites": true,
       "se": "SE_WATCH_CLICK",
       "fx": "time_freeze",
       "speaker": "旁白",
@@ -340,6 +315,8 @@
       "section": "PROLOGUE_01",
       "type": "dialogue",
       "bg": "BG-20_throne_burning",
+      "cg": "CG-P01b",
+      "hideSprites": true,
       "speaker": "旁白",
       "text": "坠入漆黑时空裂隙的最后一瞬，窗外高塔上的蓝发剪影骤然侧首——那双冰冷的蓝眸撞上雷文胸口亮起绯红光芒的怀表时，竟极轻、极哀伤地颤动了一下。",
       "next": "p2_001"
@@ -482,6 +459,7 @@
       "type": "dialogue",
       "bg": "BG-02_slum_street",
       "cg": "CG-M03_FILTER",
+      "hideSprites": true,
       "bgm": "BGM-06",
       "se": "SE_CROWD_SCREAM",
       "fx": "shake_light",
@@ -494,6 +472,7 @@
       "section": "PROLOGUE_02",
       "type": "dialogue",
       "cg": "CG-M03_FILTER",
+      "hideSprites": true,
       "se": "SE_SWORD_DRAW",
       "speaker": "雷文",
       "text": "可恶……居然光天化日就在王都眼皮底下袭击百姓、抢夺口粮！退后！有我在这里，绝不会让这些肮脏的怪物再伤你们一根毫毛！",
@@ -696,7 +675,9 @@
       "id": "p3_branch_c",
       "section": "PROLOGUE_03",
       "type": "dialogue",
-      "cg": "CG-P02a",
+      "bg": "BG-01_slum_alley_rain",
+      "cg": "CG-P02c",
+      "hideSprites": true,
       "bgm": "STOP",
       "speaker": "雷文",
       "text": "……对不起。如果放过你，七年后整座王都成千上万的人都要葬身火海……我是勇者，我只能这么选。",

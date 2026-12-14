@@ -2,8 +2,9 @@ import React, { useEffect, useState } from 'react';
 import {
   resolveBgAsset,
   resolveCgAsset,
+  resolveCharacterBySpeakerId,
+  resolveMobAsset,
   CHARACTER_REGISTRY,
-  MOB_REGISTRY,
   UI_ASSETS,
   isRealAssetAvailable,
   type CharacterAssetEntry,
@@ -18,6 +19,7 @@ interface SmartAssetProps {
   kind: SmartAssetKind;
   assetKey?: string;
   srcOverride?: string;
+  fallbackSrc?: string;
   characterOverride?: CharacterAssetEntry | null;
   alt?: string;
   caption?: string;
@@ -39,22 +41,37 @@ interface SeamlessImageState {
  * Decode-before-swap image hook backed by the global persistent Image Preloader.
  * - Never clears or unmounts the current <img> when switching expressions or backgrounds.
  * - Waits for `preloadAndDecodeImage(nextSrc)` (`img.decode()`) before swapping,
- *   retaining `prevSrc` briefly underneath for a crisp 120ms flicker-free crossfade.
+ *   retaining `prevSrc` briefly underneath for a crisp 180ms flicker-free crossfade.
+ * - Automatically falls back to `fallbackSrc` (e.g. character base portrait) if an expression WebP fails to load.
  */
-function useSeamlessImage(src?: string, enableDoubleBuffer = false): SeamlessImageState {
+function useSeamlessImage(
+  src?: string,
+  enableDoubleBuffer = false,
+  fallbackSrc?: string
+): SeamlessImageState {
+  const isUsable = (candidate?: string): candidate is string =>
+    Boolean(candidate && isRealAssetAvailable(candidate) && !isImageFailed(candidate));
+
+  const resolveInitialSrc = () => {
+    if (isUsable(src)) return src;
+    if (isUsable(fallbackSrc)) return fallbackSrc;
+    return undefined;
+  };
+
   const [state, setState] = useState<SeamlessImageState>(() => {
-    if (!src || !isRealAssetAvailable(src) || isImageFailed(src)) {
+    const initial = resolveInitialSrc();
+    if (!initial) {
       return { status: 'missing', activeSrc: undefined, prevSrc: undefined };
     }
-    return { status: 'ok', activeSrc: src, prevSrc: undefined };
+    return { status: 'ok', activeSrc: initial, prevSrc: undefined };
   });
 
   useEffect(() => {
-    if (!src || !isRealAssetAvailable(src)) {
-      setState({ status: 'missing', activeSrc: undefined, prevSrc: undefined });
-      return;
-    }
-    if (isImageFailed(src)) {
+    const primary = isUsable(src) ? src : undefined;
+    const backup = isUsable(fallbackSrc) && fallbackSrc !== primary ? fallbackSrc : undefined;
+    const desired = primary || backup;
+
+    if (!desired) {
       setState({ status: 'missing', activeSrc: undefined, prevSrc: undefined });
       return;
     }
@@ -68,7 +85,9 @@ function useSeamlessImage(src?: string, enableDoubleBuffer = false): SeamlessIma
         if (cur.status === 'ok' && cur.activeSrc === nextUrl) {
           return cur;
         }
-        const canCrossfade = Boolean(enableDoubleBuffer && cur.status === 'ok' && cur.activeSrc && cur.activeSrc !== nextUrl);
+        const canCrossfade = Boolean(
+          enableDoubleBuffer && cur.status === 'ok' && cur.activeSrc && cur.activeSrc !== nextUrl
+        );
         if (canCrossfade) {
           settleTimer = window.setTimeout(() => {
             if (!cancelled) {
@@ -76,7 +95,7 @@ function useSeamlessImage(src?: string, enableDoubleBuffer = false): SeamlessIma
                 latest.activeSrc === nextUrl ? { ...latest, prevSrc: undefined } : latest
               );
             }
-          }, 140);
+          }, 200);
         }
         return {
           status: 'ok',
@@ -87,8 +106,8 @@ function useSeamlessImage(src?: string, enableDoubleBuffer = false): SeamlessIma
     };
 
     // Fast path: already loaded & decoded in persistent memory Map -> instant zero-flicker swap!
-    if (isImageDecoded(src)) {
-      commitSwap(src);
+    if (isImageDecoded(desired)) {
+      commitSwap(desired);
       return () => {
         cancelled = true;
         if (settleTimer !== undefined) window.clearTimeout(settleTimer);
@@ -101,27 +120,42 @@ function useSeamlessImage(src?: string, enableDoubleBuffer = false): SeamlessIma
       if (cur.status === 'ok' && cur.activeSrc) {
         return cur;
       }
-      return { status: 'ok', activeSrc: src, prevSrc: undefined };
+      return { status: 'ok', activeSrc: desired, prevSrc: undefined };
     });
 
-    void preloadAndDecodeImage(src).then((ok) => {
+    void preloadAndDecodeImage(desired).then((ok) => {
       if (cancelled) return;
       if (ok) {
-        commitSwap(src);
-      } else {
-        setState((cur) =>
-          !cur.activeSrc || cur.activeSrc === src
-            ? { status: 'missing', activeSrc: undefined, prevSrc: undefined }
-            : cur
-        );
+        commitSwap(desired);
+        return;
       }
+      if (backup && desired !== backup) {
+        void preloadAndDecodeImage(backup).then((backupOk) => {
+          if (cancelled) return;
+          if (backupOk) {
+            commitSwap(backup);
+          } else {
+            setState((cur) =>
+              !cur.activeSrc || cur.activeSrc === desired
+                ? { status: 'missing', activeSrc: undefined, prevSrc: undefined }
+                : cur
+            );
+          }
+        });
+        return;
+      }
+      setState((cur) =>
+        !cur.activeSrc || cur.activeSrc === desired
+          ? { status: 'missing', activeSrc: undefined, prevSrc: undefined }
+          : cur
+      );
     });
 
     return () => {
       cancelled = true;
       if (settleTimer !== undefined) window.clearTimeout(settleTimer);
     };
-  }, [src, enableDoubleBuffer]);
+  }, [src, fallbackSrc, enableDoubleBuffer]);
 
   return state;
 }
@@ -260,6 +294,7 @@ export const SmartAsset: React.FC<SmartAssetProps> = ({
   kind,
   assetKey,
   srcOverride,
+  fallbackSrc,
   characterOverride,
   alt = '',
   caption,
@@ -272,8 +307,10 @@ export const SmartAsset: React.FC<SmartAssetProps> = ({
 }) => {
   const bgEntry = kind === 'bg' ? resolveBgAsset(assetKey) : null;
   const charEntry =
-    kind === 'sprite' ? characterOverride || (assetKey ? CHARACTER_REGISTRY[assetKey] : null) : null;
-  const mobEntry = kind === 'mob' && assetKey ? MOB_REGISTRY[assetKey] : null;
+    kind === 'sprite'
+      ? characterOverride || (assetKey ? CHARACTER_REGISTRY[assetKey] || resolveCharacterBySpeakerId(assetKey, false, alt) : null)
+      : null;
+  const mobEntry = kind === 'mob' && assetKey ? resolveMobAsset(assetKey) : null;
   const cgEntry = kind === 'cg' ? resolveCgAsset(assetKey, caption) : null;
 
   const targetSrc =
@@ -287,11 +324,17 @@ export const SmartAsset: React.FC<SmartAssetProps> = ({
     (kind === 'cg' && cgEntry?.src) ||
     undefined;
 
+  const effectiveFallbackSrc = fallbackSrc || (kind === 'sprite' ? charEntry?.src : undefined);
   const enableDoubleBuffer = kind === 'bg' || (kind === 'sprite' && !compactCard);
-  const { status, activeSrc, prevSrc } = useSeamlessImage(targetSrc, enableDoubleBuffer);
+  const { status, activeSrc, prevSrc } = useSeamlessImage(targetSrc, enableDoubleBuffer, effectiveFallbackSrc);
+  const [runtimeFallbackSrc, setRuntimeFallbackSrc] = useState<string | null>(null);
+  useEffect(() => {
+    setRuntimeFallbackSrc(null);
+  }, [activeSrc]);
+  const displaySrc = runtimeFallbackSrc || activeSrc;
   const posClass = /\b(absolute|fixed|sticky)\b/.test(className) ? '' : 'relative';
 
-  if (status === 'ok' && activeSrc) {
+  if (status === 'ok' && displaySrc) {
     const isTransparentFullPortrait = kind === 'sprite' && !compactCard;
     const isTransparentFullMob = kind === 'mob' && !compactCard;
     const isTitleEmblem = kind === 'title_emblem';
@@ -327,9 +370,9 @@ export const SmartAsset: React.FC<SmartAssetProps> = ({
         } ${className}`}
         data-real-portrait={isTransparentFullPortrait ? charEntry?.id || 'true' : undefined}
         data-real-mob={isTransparentFullMob ? mobEntry?.id || 'true' : undefined}
-        data-real-asset={activeSrc}
+        data-real-asset={displaySrc}
       >
-        {isSwapping && prevSrc && (
+        {isSwapping && prevSrc && !runtimeFallbackSrc && (
           <img
             key={`prev-${prevSrc}`}
             src={prevSrc}
@@ -343,12 +386,17 @@ export const SmartAsset: React.FC<SmartAssetProps> = ({
           />
         )}
         <img
-          key={activeSrc}
-          src={activeSrc}
+          key={displaySrc}
+          src={displaySrc}
           alt={alt || bgEntry?.title || charEntry?.name || mobEntry?.name || cgEntry?.title || ''}
+          onError={() => {
+            if (effectiveFallbackSrc && displaySrc !== effectiveFallbackSrc) {
+              setRuntimeFallbackSrc(effectiveFallbackSrc);
+            }
+          }}
           className={[
             baseImgClasses,
-            isSwapping ? 'portrait-swap-in relative z-[1]' : '',
+            isSwapping && !runtimeFallbackSrc ? 'portrait-swap-in relative z-[1]' : '',
           ]
             .filter(Boolean)
             .join(' ')}

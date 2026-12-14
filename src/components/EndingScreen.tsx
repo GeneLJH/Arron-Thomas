@@ -1,16 +1,20 @@
 import React, { useEffect, useState } from 'react';
-import { ArrowRight, Home, RotateCcw, Lock, Sparkles } from 'lucide-react';
-import { CHAPTER_CATALOG } from '../data/gameCatalog';
+import { ArrowRight, Home, RotateCcw, Sparkles } from 'lucide-react';
 import { SmartAsset } from './SmartAsset';
 import { ParticleCanvas } from './ParticleCanvas';
 import { BaroqueFrame } from './BaroqueFrame';
 import { MiliaSdSprite } from './MiliaSdSprite';
-import type { ChapterId, StoryNode } from '../types/game';
+import type { ChapterId, MetaState, RunState, StoryNode } from '../types/game';
+import type { AfterstoryTarget } from '../config/storyRegistry';
 
 interface EndingScreenProps {
   node: StoryNode;
   ngPlusActive: boolean;
+  metaState?: MetaState;
+  runState?: RunState;
+  beAfterstoryTarget?: AfterstoryTarget | null;
   onAdvanceChapter: (nextChapter: ChapterId) => void;
+  onLaunchAfterstory?: (chapterId: ChapterId, sectionKey?: string) => void;
   onReturnTitle: () => void;
   onRewindToChoice: (targetNodeId: string) => void;
   onEnableVoluntaryNgPlus: () => void;
@@ -20,7 +24,11 @@ interface EndingScreenProps {
 export const EndingScreen: React.FC<EndingScreenProps> = ({
   node,
   ngPlusActive,
+  metaState,
+  runState,
+  beAfterstoryTarget,
   onAdvanceChapter,
+  onLaunchAfterstory,
   onReturnTitle,
   onRewindToChoice,
   onEnableVoluntaryNgPlus,
@@ -51,7 +59,6 @@ export const EndingScreen: React.FC<EndingScreenProps> = ({
     return () => window.clearTimeout(timer);
   }, [isEarlyBadEnd, node.id]);
 
-  const reservedChapters = CHAPTER_CATALOG.filter((c) => !c.playable);
   const rewindTarget = node.rewindTargetNodeId || 'p3_four_choice';
 
   return (
@@ -146,22 +153,10 @@ export const EndingScreen: React.FC<EndingScreenProps> = ({
           </div>
         )}
 
-        {/* Reserved Ch3-Ch5 Hot-Plug Slots Preview after Expedition Y2-Y3 Clear */}
+        {/* Seamless Chapter 3 Preview after Expedition Y2-Y3 Clear */}
         {isExpeditionClear && (
-          <div className="mt-4 grid grid-cols-3 gap-2 text-left">
-            {reservedChapters.map((ch) => (
-              <div
-                key={ch.id}
-                className="rounded-sm border border-[#D4AF37]/30 bg-[#130609]/85 p-2.5 text-[11px] text-[#CBBBA6]"
-              >
-                <div className="flex items-center justify-between font-display font-bold text-[#F3D98B]">
-                  <span>{ch.shortLabel}</span>
-                  <Lock className="h-3 w-3 opacity-70" />
-                </div>
-                <div className="mt-0.5 truncate text-[10px]">{ch.title.split('：')[1]}</div>
-                <div className="mt-1 text-[10px] text-[#8E7D6C]">热插拔接口已预留</div>
-              </div>
-            ))}
+          <div className="mx-auto mt-4 max-w-lg rounded-sm border border-[#D4AF37]/55 bg-[#1B090E]/92 px-4 py-2.5 text-xs text-[#F5DE98]">
+            ✦ 四座战功远征与四季换季间章已全部收官，王宫偏殿受诏觐见在即——第三章主线现已开放。
           </div>
         )}
 
@@ -199,6 +194,17 @@ export const EndingScreen: React.FC<EndingScreenProps> = ({
                 <ArrowRight className="h-4 w-4" />
               </button>
             )}
+            {isExpeditionClear && (
+              <button
+                type="button"
+                data-testid="advance-to-ch3-btn"
+                onClick={() => onAdvanceChapter('CHAPTER_03')}
+                className="baroque-interactive flex items-center gap-2 rounded-sm border border-[#F3D98B] bg-gradient-to-r from-[#7C1424] to-[#A61E35] px-6 py-2.5 font-display text-sm font-bold tracking-[0.14em] text-white cursor-pointer"
+              >
+                <span>进入第三章：沙漏的裂纹与白衣之毒</span>
+                <ArrowRight className="h-4 w-4" />
+              </button>
+            )}
             {isEarlyBadEnd && (
               <button
                 type="button"
@@ -211,6 +217,19 @@ export const EndingScreen: React.FC<EndingScreenProps> = ({
             )}
             {isMidBranch && (
               <>
+                {beAfterstoryTarget && onLaunchAfterstory && (
+                  <button
+                    type="button"
+                    data-testid="continue-be-afterstory-btn"
+                    onClick={() =>
+                      onLaunchAfterstory(beAfterstoryTarget.chapterId, beAfterstoryTarget.sectionKey)
+                    }
+                    className="baroque-interactive flex items-center gap-2 rounded-sm border border-[#F3D98B] bg-gradient-to-r from-[#6E1020] via-[#9E1B32] to-[#6E1020] px-5 py-2.5 font-display text-sm font-bold tracking-[0.12em] text-[#FFF7E2] shadow-[0_6px_20px_rgba(158,27,50,0.55)] cursor-pointer"
+                  >
+                    <span>继续阅读：悲剧后日谈</span>
+                    <ArrowRight className="h-4 w-4" />
+                  </button>
+                )}
                 <button
                   type="button"
                   onClick={() => onRewindToChoice(rewindTarget)}
@@ -259,7 +278,7 @@ export const EndingScreen: React.FC<EndingScreenProps> = ({
         {/* Cute Milia SD cheering in corner on non-bad endings */}
         {!isEarlyBadEnd && (
           <div className="pointer-events-none absolute -right-2 -bottom-2 hidden md:block">
-            <MiliaSdSprite interactive={false} size="sm" />
+            <MiliaSdSprite metaState={metaState} runState={runState} interactive={false} size="sm" />
           </div>
         )}
       </BaroqueFrame>

@@ -1,0 +1,5648 @@
+{
+  "schemaVersion": "2.0-aistudio-baroque-crimson",
+  "version": "1.0.0",
+  "chapterId": "EXPEDITION_Y5",
+  "title": "第 5 年：远征间章与终战前夜日常",
+  "sourceFile": "y5_expedition_verified.txt",
+  "entryNode": "y5_n0001",
+  "nodes": [
+    {
+      "id": "y5_n0001",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "《绯红刻痕 ～逆时勇者与幼年魔王的弑王谭～》第 5 年：双终极战备副本与换季废萌间章",
+      "next": "y5_n0002"
+    },
+    {
+      "id": "y5_n0002",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "卷首说明与系统联动架构",
+      "next": "y5_n0003"
+    },
+    {
+      "id": "y5_n0003",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "本卷紧密衔接 剧本：第四章【碎裂的滤镜与地牢之月】（故事止于第 5 年 3 月 22 日春分），承继 第 4 年：双高阶战备副本与换季废萌间章 确立的阶梯式远征规约，将探索规模从前期的 9 → 10 关正式升级为终极战备规制：11 关 → 12 关，共 23 关。",
+      "next": "y5_n0004"
+    },
+    {
+      "id": "y5_n0004",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "精确历法编排（严格单次跨度 ≤ 1 季度）",
+      "next": "y5_n0005"
+    },
+    {
+      "id": "y5_n0005",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 第 5 年 5 月 10 日（暮春）：换季废萌间章八（INT_Y5_SPRING_08）《花房里的偷溜太阳与直球弯月》",
+      "next": "y5_n0006"
+    },
+    {
+      "id": "y5_n0006",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 第 5 年 6 月 18 日（盛夏）：副本七【灰铁兵工厂 · 王廷重装补给线奇袭】（11 关连续作战）",
+      "next": "y5_n0007"
+    },
+    {
+      "id": "y5_n0007",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 第 5 年 8 月 26 日（晚夏）：换季废萌间章九（INT_Y5_SUMMER_09）《铅墙地窖的冰镇麦芽酒与发条调试夜》",
+      "next": "y5_n0008"
+    },
+    {
+      "id": "y5_n0008",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 第 5 年 11 月 12 日（晚秋）：副本八【沉星旧垒 · 影鸦与教廷联防要塞突袭】（12 关深度突进）",
+      "next": "y5_n0009"
+    },
+    {
+      "id": "y5_n0009",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 第 5 年 12 月 24 日（岁末冬至前夜）：换季废萌间章十（INT_Y5_WINTER_10）《旧红披风的新补丁与岁末热炖菜宴》",
+      "next": "y5_n0010"
+    },
+    {
+      "id": "y5_n0010",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 第 6 年初春：全状态闭环，无缝接入主线第五章【群星汇聚 / 阴影加冕】决战链。",
+      "next": "y5_n0011"
+    },
+    {
+      "id": "y5_n0011",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "数值平衡与防膨胀约束",
+      "next": "y5_n0012"
+    },
+    {
+      "id": "y5_n0012",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 换季废萌间章基准：严格锚定 0 好感 / 0 信任 / 0 银币 产出原则，不投放超模战力数值，专注于精神调剂与生活切片，固定提供单次 soul_wear -10 的战术休整效益，用以化解前线连续作战积累的心智损耗。",
+      "next": "y5_n0013"
+    },
+    {
+      "id": "y5_n0013",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 终极副本休整与直通机制：",
+      "next": "y5_n0014"
+    },
+    {
+      "id": "y5_n0014",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 两座副本均配置三座「战地休整营地」（位于各中 BOSS 击破点），提供单次完全恢复及 3 选 1 临时作战增益。",
+      "next": "y5_n0015"
+    },
+    {
+      "id": "y5_n0015",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 二周目【精英直通】：已通关玩家可直接跳过外围道中杂兵战，仅挑战关键守门中 BOSS 与关底大 BOSS（副本七：第 3、6、9、11 关；副本八：第 3、6、9、12 关），极大缩短刷取周期。",
+      "next": "y5_n0016"
+    },
+    {
+      "id": "y5_n0016",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 决战冲刺面板：本年度全队装备阶段锁定在【五阶星银锻钢】并解锁【终极战技二阶槽位】，确保数值模型精准对齐第 6 年第五章连续讨伐莫尔斯、犹大、科尔沃、戈尔德、多米尼克以及终章大元帅巴尔克的严苛硬核门槛。",
+      "next": "y5_n0017"
+    },
+    {
+      "id": "y5_n0017",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "双轨世界状态与破盾反馈机制",
+      "next": "y5_n0018"
+    },
+    {
+      "id": "y5_n0018",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 真·反叛破局线（二周目破妄后）：全队破盾（Break）判定进阶为【劝降 / 破妄策反】。在副本遭遇被王廷强制征调的底层军工匠人、工兵或城防动员新兵时，削尽护盾即可触发无害化缴械，战斗结算免除人员伤亡，并依战场表现追加 slum_morale +5~+15 或带来 royal_alert -5~-10 的暗流隐蔽效果。",
+      "next": "y5_n0019"
+    },
+    {
+      "id": "y5_n0019",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 一周目 / 孤勇 / Chaos 线：遵循常规破甲击溃逻辑，专注破盾压制与强攻歼灭，核心军备材料、资金及永久成长词条全额保留，不影响核心战力成型。",
+      "next": "y5_n0020"
+    },
+    {
+      "id": "y5_n0020",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "副本七",
+      "text": "【灰铁兵工厂 · 王廷重装补给线奇袭】",
+      "next": "y5_n0021"
+    },
+    {
+      "id": "y5_n0021",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "战役背景与作战目标",
+      "next": "y5_n0022"
+    },
+    {
+      "id": "y5_n0022",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "隐匿于王都西郊深谷裂缝内的「灰铁兵工厂」，是王廷重装军团的核心军工基地，夜以继日地为多米尼克统领的审判圣殿骑兵铸造附魔重铠，并为犹大的近卫暗卫试制高压魔导重弩。",
+      "next": "y5_n0023"
+    },
+    {
+      "id": "y5_n0023",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "菲德莉娅利用禁卫军中营调防空隙，设法送出工匠换岗时刻表与布防盲区图。雷文率队借盛夏雷雨掩护突入厂区，目标是摧毁重装装配线、瘫痪补给网络，并强夺制造【母盘逆向频率干扰器】不可或缺的核心元器件——【星银共鸣线圈】。",
+      "next": "y5_n0024"
+    },
+    {
+      "id": "y5_n0024",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "11 关完整战术配置表",
+      "next": "y5_n0025"
+    },
+    {
+      "id": "y5_n0025",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "关卡编号",
+      "next": "y5_n0026"
+    },
+    {
+      "id": "y5_n0026",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "场景名称",
+      "next": "y5_n0027"
+    },
+    {
+      "id": "y5_n0027",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "敌方组合",
+      "next": "y5_n0028"
+    },
+    {
+      "id": "y5_n0028",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "敌方生命值 (HP)",
+      "next": "y5_n0029"
+    },
+    {
+      "id": "y5_n0029",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "护盾格数",
+      "next": "y5_n0030"
+    },
+    {
+      "id": "y5_n0030",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "弱点属性",
+      "next": "y5_n0031"
+    },
+    {
+      "id": "y5_n0031",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "核心战术机制与行为模式",
+      "next": "y5_n0032"
+    },
+    {
+      "id": "y5_n0032",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第 1 关",
+      "next": "y5_n0033"
+    },
+    {
+      "id": "y5_n0033",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "外围运矿轨道盲区",
+      "next": "y5_n0034"
+    },
+    {
+      "id": "y5_n0034",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "巡逻重弩守卫 ×2巡逻猎犬 ×2",
+      "next": "y5_n0035"
+    },
+    {
+      "id": "y5_n0035",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "守卫各 1,200猎犬各 800",
+      "next": "y5_n0036"
+    },
+    {
+      "id": "y5_n0036",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "守卫 4 格猎犬 2 格",
+      "next": "y5_n0037"
+    },
+    {
+      "id": "y5_n0037",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "突刺/破甲、斩击",
+      "next": "y5_n0038"
+    },
+    {
+      "id": "y5_n0038",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "猎犬开局施加【扑咬撕裂】流血状态；守卫在掩体后蓄力射击。反叛线可快速破盾驱逐猎犬并劝退守卫，使 royal_alert 不上升。",
+      "next": "y5_n0039"
+    },
+    {
+      "id": "y5_n0039",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第 2 关",
+      "next": "y5_n0040"
+    },
+    {
+      "id": "y5_n0040",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "沉渣倾倒斜坡",
+      "next": "y5_n0041"
+    },
+    {
+      "id": "y5_n0041",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "灰铁锻造杂工 ×2武装监工 ×1",
+      "next": "y5_n0042"
+    },
+    {
+      "id": "y5_n0042",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "杂工各 1,000监工 1,800",
+      "next": "y5_n0043"
+    },
+    {
+      "id": "y5_n0043",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "杂工 3 格监工 5 格",
+      "next": "y5_n0044"
+    },
+    {
+      "id": "y5_n0044",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "斩击、心理/威压",
+      "next": "y5_n0045"
+    },
+    {
+      "id": "y5_n0045",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "监工每回合强制驱使杂工发动【过载投掷】，造成范围火属性溅射。优先击破监工护盾可打断其号令逻辑；反叛线破盾可令杂工反戈倒戈。",
+      "next": "y5_n0046"
+    },
+    {
+      "id": "y5_n0046",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第 3 关【中 BOSS 1】",
+      "next": "y5_n0047"
+    },
+    {
+      "id": "y5_n0047",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "高炉外回廊闸门",
+      "next": "y5_n0048"
+    },
+    {
+      "id": "y5_n0048",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "重装熔炉督造官 ×1附魔铁傀儡 ×2",
+      "next": "y5_n0049"
+    },
+    {
+      "id": "y5_n0049",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "督造官 3,200傀儡各 2,000",
+      "next": "y5_n0050"
+    },
+    {
+      "id": "y5_n0050",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "督造官 8 格傀儡各 6 格",
+      "next": "y5_n0051"
+    },
+    {
+      "id": "y5_n0051",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "突刺/破甲、魔导/震荡",
+      "next": "y5_n0052"
+    },
+    {
+      "id": "y5_n0052",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "督造官持有【熔钢护体】，傀儡存活时其受伤害降低 50%。傀儡周期性释放【重力锤击】伴随护甲削弱。督造官在半血后激活高炉喷气，每回合产生全场持续热灼灼伤。击破奖励：全员永久 HP +80、防御 +10；激活【战地营地 1】（全员生命值回满，可自选 1 项临时战术增益）。",
+      "next": "y5_n0053"
+    },
+    {
+      "id": "y5_n0053",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第 4 关",
+      "next": "y5_n0054"
+    },
+    {
+      "id": "y5_n0054",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "粗炼钢渣冷却池",
+      "next": "y5_n0055"
+    },
+    {
+      "id": "y5_n0055",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "重装持盾兵 ×2喷火工兵 ×1",
+      "next": "y5_n0056"
+    },
+    {
+      "id": "y5_n0056",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "盾兵各 1,600工兵 1,300",
+      "next": "y5_n0057"
+    },
+    {
+      "id": "y5_n0057",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "盾兵 6 格工兵 3 格",
+      "next": "y5_n0058"
+    },
+    {
+      "id": "y5_n0058",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "突刺/破甲、斩击",
+      "next": "y5_n0059"
+    },
+    {
+      "id": "y5_n0059",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "持盾兵架起【铁壁坚阵】拦截物理单体伤害；工兵在后排持续喷射锥形火焰。雷文可用破甲重劈直接撕开正面防御，配合蒂克塔的魔导震爆弹快速点杀工兵。",
+      "next": "y5_n0060"
+    },
+    {
+      "id": "y5_n0060",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第 5 关",
+      "next": "y5_n0061"
+    },
+    {
+      "id": "y5_n0061",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "军备吊装轨道栈桥",
+      "next": "y5_n0062"
+    },
+    {
+      "id": "y5_n0062",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "轨道哨戒悬浮球 ×2附魔弩手 ×2",
+      "next": "y5_n0063"
+    },
+    {
+      "id": "y5_n0063",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "悬浮球各 1,100弩手各 1,400",
+      "next": "y5_n0064"
+    },
+    {
+      "id": "y5_n0064",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "悬浮球 4 格弩手 4 格",
+      "next": "y5_n0065"
+    },
+    {
+      "id": "y5_n0065",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "魔导/震荡、突刺/破甲",
+      "next": "y5_n0066"
+    },
+    {
+      "id": "y5_n0066",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "悬浮球每 2 回合施展【强光致盲】，降低我方全队命中率 30%；弩手借高台地形优势对脆弱后排展开定点狙击。需优先使用魔导/震荡群体战技使悬浮球瘫痪。",
+      "next": "y5_n0067"
+    },
+    {
+      "id": "y5_n0067",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第 6 关【中 BOSS 2】",
+      "next": "y5_n0068"
+    },
+    {
+      "id": "y5_n0068",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "兵工厂中央火车站道",
+      "next": "y5_n0069"
+    },
+    {
+      "id": "y5_n0069",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "王廷魔导炮阵指挥官 ×1连发破甲弩车 ×2",
+      "next": "y5_n0070"
+    },
+    {
+      "id": "y5_n0070",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "指挥官 3,600弩车各 2,400",
+      "next": "y5_n0071"
+    },
+    {
+      "id": "y5_n0071",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "指挥官 9 格弩车各 7 格",
+      "next": "y5_n0072"
+    },
+    {
+      "id": "y5_n0072",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "突刺/破甲、魔导/震荡",
+      "next": "y5_n0073"
+    },
+    {
+      "id": "y5_n0073",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "指挥官每 3 回合引导【地毯式覆盖炮轰】（致命范围伤害），连发弩车施加定点【重创穿甲】。需在指挥官倒数结束前打碎其 9 格护盾实施打断。击破奖励：全员永久攻击力 +12、速度 +3；激活【战地营地 2】（生命全复，解锁第二轮战地补给整备）。",
+      "next": "y5_n0074"
+    },
+    {
+      "id": "y5_n0074",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第 7 关",
+      "next": "y5_n0075"
+    },
+    {
+      "id": "y5_n0075",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "精密铸造内车间",
+      "next": "y5_n0076"
+    },
+    {
+      "id": "y5_n0076",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "兵工厂机动禁卫 ×2魔能检修技工 ×2",
+      "next": "y5_n0077"
+    },
+    {
+      "id": "y5_n0077",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "禁卫各 1,800技工各 1,100",
+      "next": "y5_n0078"
+    },
+    {
+      "id": "y5_n0078",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "禁卫 5 格技工 3 格",
+      "next": "y5_n0079"
+    },
+    {
+      "id": "y5_n0079",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "突刺/破甲、心理/威压",
+      "next": "y5_n0080"
+    },
+    {
+      "id": "y5_n0080",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "技工每回合修复禁卫 500 点生命值并填补 1 格护盾。必须使用心理/威压或控制战技打断技工的维修循环，反叛线可直接缴械技工获取零件情报。",
+      "next": "y5_n0081"
+    },
+    {
+      "id": "y5_n0081",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第 8 关",
+      "next": "y5_n0082"
+    },
+    {
+      "id": "y5_n0082",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "淬火药剂调制室",
+      "next": "y5_n0083"
+    },
+    {
+      "id": "y5_n0083",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "炼金装药师 ×2重装生化护卫 ×2",
+      "next": "y5_n0084"
+    },
+    {
+      "id": "y5_n0084",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "药师各 1,300护卫各 2,100",
+      "next": "y5_n0085"
+    },
+    {
+      "id": "y5_n0085",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "药师 4 格护卫 6 格",
+      "next": "y5_n0086"
+    },
+    {
+      "id": "y5_n0086",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "斩击、突刺/破甲",
+      "next": "y5_n0087"
+    },
+    {
+      "id": "y5_n0087",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "药师投掷【神经迟滞酸雾】，使我方行动条后移并附加中毒；生化护卫死后会自爆引发毒雾扩散。需控制击杀节律或利用破盾虚弱机制化解自爆冲击。",
+      "next": "y5_n0088"
+    },
+    {
+      "id": "y5_n0088",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第 9 关【中 BOSS 3】",
+      "next": "y5_n0089"
+    },
+    {
+      "id": "y5_n0089",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "终末装配线龙门吊下",
+      "next": "y5_n0090"
+    },
+    {
+      "id": "y5_n0090",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "审判所重甲护炉长 ×1白银狂热武僧 ×2",
+      "next": "y5_n0091"
+    },
+    {
+      "id": "y5_n0091",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "护炉长 4,000武僧各 2,200",
+      "next": "y5_n0092"
+    },
+    {
+      "id": "y5_n0092",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "护炉长 8 格武僧各 5 格",
+      "next": "y5_n0093"
+    },
+    {
+      "id": "y5_n0093",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "突刺/破甲、奥术/圣光/时流",
+      "next": "y5_n0094"
+    },
+    {
+      "id": "y5_n0094",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "护炉长身披【神圣重铅甲】，免疫绝大多数减益；武僧施展【狂热祷文】使护炉长每回合暴击率提升 10%。在武僧被击破前，护炉长具有反击判定。击破奖励：全员永久防御 +12%、暴击率 +4%；激活【战地营地 3】（全员满状态，准备迎击终极试炼）。",
+      "next": "y5_n0095"
+    },
+    {
+      "id": "y5_n0095",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第 10 关",
+      "next": "y5_n0096"
+    },
+    {
+      "id": "y5_n0096",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "核心熔炉进料气闸",
+      "next": "y5_n0097"
+    },
+    {
+      "id": "y5_n0097",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "精英兵工厂卫戍队长 ×1自律破甲刃机 ×2",
+      "next": "y5_n0098"
+    },
+    {
+      "id": "y5_n0098",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "队长 2,800刃机各 1,500",
+      "next": "y5_n0099"
+    },
+    {
+      "id": "y5_n0099",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "队长 7 格刃机 4 格",
+      "next": "y5_n0100"
+    },
+    {
+      "id": "y5_n0100",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "突刺/破甲、斩击",
+      "next": "y5_n0101"
+    },
+    {
+      "id": "y5_n0101",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "气闸环境极其狭窄，刃机每回合高速穿刺随机目标，卫戍队长发动【防卫嘲讽】强制吸引单体技能。需依靠强力范围雷电法术同时削减三者护盾。",
+      "next": "y5_n0102"
+    },
+    {
+      "id": "y5_n0102",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第 11 关【关底大 BOSS】",
+      "next": "y5_n0103"
+    },
+    {
+      "id": "y5_n0103",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "地下大熔炉核芯台座",
+      "next": "y5_n0104"
+    },
+    {
+      "id": "y5_n0104",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "灰铁总锻造长 · 赫菲斯托斯式重装魔导机甲【铁砧巨像】",
+      "next": "y5_n0105"
+    },
+    {
+      "id": "y5_n0105",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "阶段一",
+      "text": "5,400阶段二：5,400（总计 10,800）",
+      "next": "y5_n0106"
+    },
+    {
+      "id": "y5_n0106",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "阶段一",
+      "text": "9 格阶段二：9 格",
+      "next": "y5_n0107"
+    },
+    {
+      "id": "y5_n0107",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "阶段一",
+      "text": "突刺/破甲、魔导/震荡阶段二：奥术/圣光/时流、突刺/破甲",
+      "next": "y5_n0108"
+    },
+    {
+      "id": "y5_n0108",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "终极决战机制详述见下文。必须在熔炉临界前完成阶段转换与核心破坏，反叛线可触发特殊战术指令破坏能量回流。",
+      "next": "y5_n0109"
+    },
+    {
+      "id": "y5_n0109",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第 11 关：【铁砧巨像】阶段转换与深度机制",
+      "next": "y5_n0110"
+    },
+    {
+      "id": "y5_n0110",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 阶段一（标准要塞构型 · 护盾 9 格）：巨像双臂搭载巨型锻锤与魔导喷射器。每 2 回合交替施展【崩山重锤】（造成高额单体物理压制与眩晕）与【过热燃气横扫】（全场灼烧减益）。当护盾被打破时，机体散热口弹开，受到魔导/震荡攻击将直接蒸发其蓄力进度。",
+      "next": "y5_n0111"
+    },
+    {
+      "id": "y5_n0111",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 阶段二（熔炉过载暴走态 · 护盾 9 格）：生命归零后，驾驶舱总锻造长直接引燃地下熔池，巨像外壳剥落显露出赤红晶核，获得【熔火天灾】环境光环（每回合结束对我方全员造成固定最大生命值 8% 的真实伤害）。在第 3 回合开始前，巨像进入 2 回合的【终末熔渣喷发】蓄力引导。",
+      "next": "y5_n0112"
+    },
+    {
+      "id": "y5_n0112",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 机制应对：必须在蓄力期间集中多段突刺与魔导/奥术伤害击碎其 9 格护盾。",
+      "next": "y5_n0113"
+    },
+    {
+      "id": "y5_n0113",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 反叛破局线专属交互：若此前达成了破妄前置并破除外围工匠威胁，蒂克塔与伏特将联手启动场内吊机缆索切断冷却剂管道，触发弱点暴露，使巨像护盾直接削减 4 格，熔岩伤害减半，顺利完成斩首收尾。",
+      "next": "y5_n0114"
+    },
+    {
+      "id": "y5_n0114",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "通关产出与直通配置",
+      "next": "y5_n0115"
+    },
+    {
+      "id": "y5_n0115",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 二周目【精英直通】节点：第 3 关（督造官）→ 第 6 关（炮阵指挥官）→ 第 9 关（护炉长）→ 第 11 关（铁砧巨像）。",
+      "next": "y5_n0116"
+    },
+    {
+      "id": "y5_n0116",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 副本关底综合结算收益：",
+      "next": "y5_n0117"
+    },
+    {
+      "id": "y5_n0117",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 战备军费：funds +850。",
+      "next": "y5_n0118"
+    },
+    {
+      "id": "y5_n0118",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 单兵武装进化：全队主武器与防具正式进阶为【五阶星银锻钢】规格（基础攻击 +25，基础防御 +18）。",
+      "next": "y5_n0119"
+    },
+    {
+      "id": "y5_n0119",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 关键战略物资：获得【星银共鸣线圈 ×1】（用于组装逆向频率干扰器）。",
+      "next": "y5_n0120"
+    },
+    {
+      "id": "y5_n0120",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 剧情演进权：解锁并推入战后剧场队列槽位 S7。",
+      "next": "y5_n0121"
+    },
+    {
+      "id": "y5_n0121",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "副本八",
+      "text": "【沉星旧垒 · 影鸦与教廷联防要塞突袭】",
+      "next": "y5_n0122"
+    },
+    {
+      "id": "y5_n0122",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "战役背景与作战目标",
+      "next": "y5_n0123"
+    },
+    {
+      "id": "y5_n0123",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "矗立于王都北面荒凉山脊的「沉星旧垒」，原为数个世纪前的旧朝前哨，如今已被暗中改建为拱卫王宫圣血母盘的外围魔力中继枢纽。此处由死士教官科尔沃麾下的「影鸦外围暗部」与多米尼克派遣的「教廷圣殿执纪防线」联手把守，双重结界互相交叠，森严可怖。",
+      "next": "y5_n0124"
+    },
+    {
+      "id": "y5_n0124",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "努尔根据儿时在阴影中穿行的记忆，拼凑出要塞通风排水暗渠的坐标盲区。雷文率全队在晚秋浓雾掩护下实施纵深突袭，目标是全面拔除这处王廷外围中继桩，并在实战中对蒂克塔组装的干扰器原型机进行极限过载测试，为决战削弱王都母盘屏障撕开缺口。",
+      "next": "y5_n0125"
+    },
+    {
+      "id": "y5_n0125",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "12 关完整战术配置表",
+      "next": "y5_n0126"
+    },
+    {
+      "id": "y5_n0126",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "关卡编号",
+      "next": "y5_n0127"
+    },
+    {
+      "id": "y5_n0127",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "场景名称",
+      "next": "y5_n0128"
+    },
+    {
+      "id": "y5_n0128",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "敌方组合",
+      "next": "y5_n0129"
+    },
+    {
+      "id": "y5_n0129",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "敌方生命值 (HP)",
+      "next": "y5_n0130"
+    },
+    {
+      "id": "y5_n0130",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "护盾格数",
+      "next": "y5_n0131"
+    },
+    {
+      "id": "y5_n0131",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "弱点属性",
+      "next": "y5_n0132"
+    },
+    {
+      "id": "y5_n0132",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "核心战术机制与行为模式",
+      "next": "y5_n0133"
+    },
+    {
+      "id": "y5_n0133",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第 1 关",
+      "next": "y5_n0134"
+    },
+    {
+      "id": "y5_n0134",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "枯叶深堑外围哨卡",
+      "next": "y5_n0135"
+    },
+    {
+      "id": "y5_n0135",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "影鸦斥候 ×2教廷前哨卫兵 ×2",
+      "next": "y5_n0136"
+    },
+    {
+      "id": "y5_n0136",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "斥候各 1,300卫兵各 1,700",
+      "next": "y5_n0137"
+    },
+    {
+      "id": "y5_n0137",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "斥候 4 格卫兵 5 格",
+      "next": "y5_n0138"
+    },
+    {
+      "id": "y5_n0138",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "突刺/破甲、斩击",
+      "next": "y5_n0139"
+    },
+    {
+      "id": "y5_n0139",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "斥候起手进入【残影伪装】，回避率提升 40%；卫兵举盾掩护斥候。反叛线可借盲区暗杀迅速破盾，无声解除守备。",
+      "next": "y5_n0140"
+    },
+    {
+      "id": "y5_n0140",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第 2 关",
+      "next": "y5_n0141"
+    },
+    {
+      "id": "y5_n0141",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "沉星堑道暗渠死角",
+      "next": "y5_n0142"
+    },
+    {
+      "id": "y5_n0142",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "伏地影蛛傀儡 ×3暗渠巡查死士 ×1",
+      "next": "y5_n0143"
+    },
+    {
+      "id": "y5_n0143",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "傀儡各 1,100死士 1,900",
+      "next": "y5_n0144"
+    },
+    {
+      "id": "y5_n0144",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "傀儡 3 格死士 5 格",
+      "next": "y5_n0145"
+    },
+    {
+      "id": "y5_n0145",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "魔导/震荡、突刺/破甲",
+      "next": "y5_n0146"
+    },
+    {
+      "id": "y5_n0146",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "影蛛傀儡死亡时施加【蛛丝禁锢】封锁移动力；死士专挑被禁锢角色施展【暗影割喉】（造成翻倍暴击）。优先利用大范围火焰法术扫清蛛群。",
+      "next": "y5_n0147"
+    },
+    {
+      "id": "y5_n0147",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第 3 关【中 BOSS 1】",
+      "next": "y5_n0148"
+    },
+    {
+      "id": "y5_n0148",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "断头瓮城刑场平台",
+      "next": "y5_n0149"
+    },
+    {
+      "id": "y5_n0149",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "影鸦外围暗杀教头 ×1影刃死士 ×2",
+      "next": "y5_n0150"
+    },
+    {
+      "id": "y5_n0150",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "教头 3,800死士各 2,000",
+      "next": "y5_n0151"
+    },
+    {
+      "id": "y5_n0151",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "教头 8 格死士各 5 格",
+      "next": "y5_n0152"
+    },
+    {
+      "id": "y5_n0152",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "斩击、突刺/破甲",
+      "next": "y5_n0153"
+    },
+    {
+      "id": "y5_n0153",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "教头掌握【幻影步】，每回合在阴影间跃迁并留下虚假分身；死士攻击必定附带【致盲盲区】。必须破开教头 8 格护盾方能破除其暗影潜行状态。击破奖励：全员永久速度 +5、闪避率 +4%；激活【战地营地 1】（生命全复，提供专属战地战术补给选项）。",
+      "next": "y5_n0154"
+    },
+    {
+      "id": "y5_n0154",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第 4 关",
+      "next": "y5_n0155"
+    },
+    {
+      "id": "y5_n0155",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "外侧环状箭塔残垣",
+      "next": "y5_n0156"
+    },
+    {
+      "id": "y5_n0156",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "影鸦狙击死士 ×2圣殿重弩武士 ×2",
+      "next": "y5_n0157"
+    },
+    {
+      "id": "y5_n0157",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "狙击各 1,400武士各 1,800",
+      "next": "y5_n0158"
+    },
+    {
+      "id": "y5_n0158",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "狙击 4 格武士 6 格",
+      "next": "y5_n0159"
+    },
+    {
+      "id": "y5_n0159",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "突刺/破甲、斩击",
+      "next": "y5_n0160"
+    },
+    {
+      "id": "y5_n0160",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "居高临下的交叉射击阵位。狙击死士施展【影袭贯通】击退我方战线，重弩武士释放【圣光附魔矢】压制法系。需雷文顶盾前压，掩护后排集中突刺破除。",
+      "next": "y5_n0161"
+    },
+    {
+      "id": "y5_n0161",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第 5 关",
+      "next": "y5_n0162"
+    },
+    {
+      "id": "y5_n0162",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "弃置日晷下层回廊",
+      "next": "y5_n0163"
+    },
+    {
+      "id": "y5_n0163",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "狂乱影鸦死灵 ×2教廷忏悔神官 ×2",
+      "next": "y5_n0164"
+    },
+    {
+      "id": "y5_n0164",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "死灵各 1,600神官各 1,500",
+      "next": "y5_n0165"
+    },
+    {
+      "id": "y5_n0165",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "死灵 5 格神官 4 格",
+      "next": "y5_n0166"
+    },
+    {
+      "id": "y5_n0166",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "奥术/圣光/时流、斩击",
+      "next": "y5_n0167"
+    },
+    {
+      "id": "y5_n0167",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "神官持续吟诵【不屈圣歌】，令死灵生命值锁定无法低于 1 点；死灵濒死时发动自杀式【怨魂冲击】。核心战术是利用破妄或突刺直取后排神官打断吟诵。",
+      "next": "y5_n0168"
+    },
+    {
+      "id": "y5_n0168",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第 6 关【中 BOSS 2】",
+      "next": "y5_n0169"
+    },
+    {
+      "id": "y5_n0169",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "圣血中继第一蓄压室",
+      "next": "y5_n0170"
+    },
+    {
+      "id": "y5_n0170",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "教廷圣光壁垒主教代理 ×1炽盾圣殿骑士 ×2",
+      "next": "y5_n0171"
+    },
+    {
+      "id": "y5_n0171",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "主教代理 4,200骑士各 2,600",
+      "next": "y5_n0172"
+    },
+    {
+      "id": "y5_n0172",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "主教代理 8 格骑士各 6 格",
+      "next": "y5_n0173"
+    },
+    {
+      "id": "y5_n0173",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "奥术/圣光/时流、突刺/破甲",
+      "next": "y5_n0174"
+    },
+    {
+      "id": "y5_n0174",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "骑士交替使用【圣盾殉难】分摊主教伤害；主教代理每回合为全场套上【真理之壁】（吸收 800 点全伤害）。需利用破甲与奥术强行击穿前排，快速震慑枢机核心。击破奖励：全员永久 HP +100、防御 +12%；激活【战地营地 2】（全员完全治愈，战术状态重置）。",
+      "next": "y5_n0175"
+    },
+    {
+      "id": "y5_n0175",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第 7 关",
+      "next": "y5_n0176"
+    },
+    {
+      "id": "y5_n0176",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "裂隙导流地宫",
+      "next": "y5_n0177"
+    },
+    {
+      "id": "y5_n0177",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "晶化魔导守卫 ×2影鸦暗毒使 ×2",
+      "next": "y5_n0178"
+    },
+    {
+      "id": "y5_n0178",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "守卫各 2,200毒使各 1,500",
+      "next": "y5_n0179"
+    },
+    {
+      "id": "y5_n0179",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "守卫 6 格毒使 4 格",
+      "next": "y5_n0180"
+    },
+    {
+      "id": "y5_n0180",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "突刺/破甲、魔导/震荡",
+      "next": "y5_n0181"
+    },
+    {
+      "id": "y5_n0181",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "守卫体内含有中继晶石，受击时反弹 15% 魔法伤害；毒使释放【血竭毒云】降低全队受治疗效果 50%。应由物理近战迅速撕开毒使防线。",
+      "next": "y5_n0182"
+    },
+    {
+      "id": "y5_n0182",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第 8 关",
+      "next": "y5_n0183"
+    },
+    {
+      "id": "y5_n0183",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "吊桥绞盘机械齿轮厅",
+      "next": "y5_n0184"
+    },
+    {
+      "id": "y5_n0184",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "重装要塞工兵 ×2机关连弩塔 ×2",
+      "next": "y5_n0185"
+    },
+    {
+      "id": "y5_n0185",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "工兵各 2,000弩塔各 1,800",
+      "next": "y5_n0186"
+    },
+    {
+      "id": "y5_n0186",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "工兵 5 格弩塔 6 格",
+      "next": "y5_n0187"
+    },
+    {
+      "id": "y5_n0187",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "魔导/震荡、突刺/破甲",
+      "next": "y5_n0188"
+    },
+    {
+      "id": "y5_n0188",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "弩塔属于固定机械单位，具有【连环扫射】机制，受到魔导/震荡攻击会短暂瘫痪 1 回合；工兵会优先尝试修复弩塔。反叛线可直接破坏中枢齿轮跳过弩塔战意。",
+      "next": "y5_n0189"
+    },
+    {
+      "id": "y5_n0189",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第 9 关【中 BOSS 3】",
+      "next": "y5_n0190"
+    },
+    {
+      "id": "y5_n0190",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "双子协同殉道祭坛",
+      "next": "y5_n0191"
+    },
+    {
+      "id": "y5_n0191",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "影鸦断魂刺客 ×1圣殿裁决炮手 ×1",
+      "next": "y5_n0192"
+    },
+    {
+      "id": "y5_n0192",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "刺客 3,600炮手 3,600",
+      "next": "y5_n0193"
+    },
+    {
+      "id": "y5_n0193",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "刺客 8 格炮手 8 格",
+      "next": "y5_n0194"
+    },
+    {
+      "id": "y5_n0194",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "突刺/破甲、斩击",
+      "next": "y5_n0195"
+    },
+    {
+      "id": "y5_n0195",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "双子协同阵",
+      "text": "两人共享战术光环。刺客负责近身施展【影狱封喉】封锁技能释放，炮手在后方施放【裁决圣火炮】轰击受控目标。两者被击破的间隔不能超过 2 回合，否则存活者将狂暴并吸收亡者全部生命值。击破奖励：全员永久攻击力 +15、破盾效率 +1（全技能削盾值固定提升 1 格）；激活【战地营地 3】。",
+      "next": "y5_n0196"
+    },
+    {
+      "id": "y5_n0196",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第 10 关",
+      "next": "y5_n0197"
+    },
+    {
+      "id": "y5_n0197",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "核心前导盲道中枢",
+      "next": "y5_n0198"
+    },
+    {
+      "id": "y5_n0198",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "影鸦秘术护法 ×2教廷裁决行刑官 ×1",
+      "next": "y5_n0199"
+    },
+    {
+      "id": "y5_n0199",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "护法各 1,800行刑官 2,800",
+      "next": "y5_n0200"
+    },
+    {
+      "id": "y5_n0200",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "护法 5 格行刑官 8 格",
+      "next": "y5_n0201"
+    },
+    {
+      "id": "y5_n0201",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "突刺/破甲、斩击",
+      "next": "y5_n0202"
+    },
+    {
+      "id": "y5_n0202",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "行刑官具有【斩杀斩击】（对生命值低于 35% 的目标造成致死伤害），护法则在后方不断布置虚空减速法阵。需要保持团队血线处于健康状态并打断法阵引导。",
+      "next": "y5_n0203"
+    },
+    {
+      "id": "y5_n0203",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第 11 关",
+      "next": "y5_n0204"
+    },
+    {
+      "id": "y5_n0204",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "沉星塔核心气压悬桥",
+      "next": "y5_n0205"
+    },
+    {
+      "id": "y5_n0205",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "联防要塞精锐执事 ×2自律浮游中继石 ×2",
+      "next": "y5_n0206"
+    },
+    {
+      "id": "y5_n0206",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "执事各 2,400中继石各 1,400",
+      "next": "y5_n0207"
+    },
+    {
+      "id": "y5_n0207",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "执事 6 格中继石 4 格",
+      "next": "y5_n0208"
+    },
+    {
+      "id": "y5_n0208",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "魔导/震荡、突刺/破甲",
+      "next": "y5_n0209"
+    },
+    {
+      "id": "y5_n0209",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "悬桥狂风使远程攻击命中率降低 20%；中继石持续为前排执事充能使其攻击附带真实闪电链。集中火力优先打落浮游中继石可解除充能链条。",
+      "next": "y5_n0210"
+    },
+    {
+      "id": "y5_n0210",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第 12 关【关底大 BOSS】",
+      "next": "y5_n0211"
+    },
+    {
+      "id": "y5_n0211",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "沉星塔穹顶 · 中继星盘",
+      "next": "y5_n0212"
+    },
+    {
+      "id": "y5_n0212",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "沉星中继枢机 · 魔导双翼守望者【阿斯特拉】",
+      "next": "y5_n0213"
+    },
+    {
+      "id": "y5_n0213",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "阶段一",
+      "text": "6,800阶段二：6,800（总计 13,600）",
+      "next": "y5_n0214"
+    },
+    {
+      "id": "y5_n0214",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "阶段一",
+      "text": "10 格阶段二：10 格",
+      "next": "y5_n0215"
+    },
+    {
+      "id": "y5_n0215",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "阶段一",
+      "text": "突刺/破甲、魔导/震荡阶段二：奥术/圣光/时流、突刺/破甲",
+      "next": "y5_n0216"
+    },
+    {
+      "id": "y5_n0216",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "终极要塞决战机制详述见下文。双重属性屏障轮转，原型干扰器实战接入，终末要塞拔除。",
+      "next": "y5_n0217"
+    },
+    {
+      "id": "y5_n0217",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第 12 关：【魔导双翼守望者 · 阿斯特拉】机制解析",
+      "next": "y5_n0218"
+    },
+    {
+      "id": "y5_n0218",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 阶段一（双极构装形态 · 护盾 10 格）：",
+      "next": "y5_n0219"
+    },
+    {
+      "id": "y5_n0219",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 机制轮转：守望者左翼为影鸦之黑羽，右翼为圣殿之秘银。每 2 回合在【影鸦隐匿幕】（闪避率提升 80%，需用心理/威压战技驱散）与【圣光反伤壁】（反弹 30% 受到的所有直击伤害，需用魔导/突刺强行震碎）之间切换。",
+      "next": "y5_n0220"
+    },
+    {
+      "id": "y5_n0220",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 行动轴：在转换间隙释放全屏重力技【星落陨石】，造成全队百分比压制，并施加【魔力枯竭】状态。",
+      "next": "y5_n0221"
+    },
+    {
+      "id": "y5_n0221",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 阶段二（中继过载共鸣态 · 护盾 10 格）：",
+      "next": "y5_n0222"
+    },
+    {
+      "id": "y5_n0222",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 终极过载：生命归零后，阿斯特拉背部的王宫母盘共鸣中继桩彻底暴走，进入绝对武装状态，全场空间重力颠倒，全员每回合损失 15% 护盾与行动力。",
+      "next": "y5_n0223"
+    },
+    {
+      "id": "y5_n0223",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 时限绝杀：守望者开始进行为期 2 回合的【沉星聚爆】引导，若未能在 2 回合内破尽其 10 格护盾，将直接触发全灭级别的母盘天罚轰炸。",
+      "next": "y5_n0224"
+    },
+    {
+      "id": "y5_n0224",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 原型机实战战术指令：此阶段激活蒂克塔制造的【逆向频率干扰器原型机】。消耗我方 1 回合集体行动指令，可强制使阿斯特拉的过载频率逆流，瞬间削去其 4 格护盾并封印其 1 回合蓄力，为雷文、努尔及全队爆发集火赢得破盾斩首的决胜窗口。",
+      "next": "y5_n0225"
+    },
+    {
+      "id": "y5_n0225",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "通关产出与直通配置",
+      "next": "y5_n0226"
+    },
+    {
+      "id": "y5_n0226",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 二周目【精英直通】节点：第 3 关（暗杀教头）→ 第 6 关（主教代理）→ 第 9 关（双子协同阵）→ 第 12 关（守望者阿斯特拉）。",
+      "next": "y5_n0227"
+    },
+    {
+      "id": "y5_n0227",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 副本关底综合结算收益：",
+      "next": "y5_n0228"
+    },
+    {
+      "id": "y5_n0228",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 巨额军费注入：funds +1,000。",
+      "next": "y5_n0229"
+    },
+    {
+      "id": "y5_n0229",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 战技突破：全队正式解锁【终极战技二阶槽位】（允许装配核心超限大招）。",
+      "next": "y5_n0230"
+    },
+    {
+      "id": "y5_n0230",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 永久全维突破：全员数值正式达到迎战第 6 年第五章严苛高压门槛标准。",
+      "next": "y5_n0231"
+    },
+    {
+      "id": "y5_n0231",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 关键战略战果：【王廷外围母盘中继网络彻底瘫痪】——第 5 年末至终章决战期间，王宫整体结界防御永久削弱 -15%，直接剥离大元帅巴尔克与王廷各大主教的一层庇护护盾。",
+      "next": "y5_n0232"
+    },
+    {
+      "id": "y5_n0232",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 剧情演进权：解锁并推入战后剧场队列槽位 S8。",
+      "next": "y5_n0233"
+    },
+    {
+      "id": "y5_n0233",
+      "section": "EXPEDITION_Y5",
+      "type": "subtitle",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-05",
+      "text": "第二部分：第 5 年换季废萌日常间章",
+      "next": "y5_n0234"
+    },
+    {
+      "id": "y5_n0234",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-05",
+      "speaker": "换季间章八",
+      "text": "《花房里的偷溜太阳与直球弯月》",
+      "next": "y5_n0235"
+    },
+    {
+      "id": "y5_n0235",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-05",
+      "text": "* 时间锚点：第 5 年 · 5 月 10 日（暮春晴日 · 午后一时至黄昏）",
+      "next": "y5_n0236"
+    },
+    {
+      "id": "y5_n0236",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-05",
+      "text": "* 场景舞台：王都城郊 · 密林环抱的安妮玛草药花房（玻璃温室）",
+      "next": "y5_n0237"
+    },
+    {
+      "id": "y5_n0237",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-05",
+      "text": "* 战术休整结算：0 好感 / 0 信任 / 0 银币，精神损耗抚平 soul_wear -10。",
+      "next": "y5_n0238"
+    },
+    {
+      "id": "y5_n0238",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-05",
+      "text": "* 出场人物：露娜·维尔（19岁）、索莱尔·维尔（19岁）、雷文、安妮玛、努尔（18岁）。",
+      "next": "y5_n0239"
+    },
+    {
+      "id": "y5_n0239",
+      "section": "EXPEDITION_Y5",
+      "type": "subtitle",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "【序幕 · 花房微光与晃动的脚丫】",
+      "next": "y5_n0240"
+    },
+    {
+      "id": "y5_n0240",
+      "section": "EXPEDITION_Y5",
+      "type": "subtitle",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "text": "【场景 / BG】：城郊草药温室内部 · 晴朗午后阳光穿透交错的琉璃穹顶，细小的草木尘埃在金色光柱中慢悠悠地打转，四周爬满了嫩绿的攀援金银花与含苞的月见草，空气中弥漫着清甜的薄荷与烘焙麦香。",
+      "next": "y5_n0241"
+    },
+    {
+      "id": "y5_n0241",
+      "section": "EXPEDITION_Y5",
+      "type": "subtitle",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "text": "【BGM】：《阳光穿透水雾的摇篮调》（轻柔舒缓的木吉他与低音大提琴拨弦，间隙伴随风铃轻响）",
+      "next": "y5_n0242"
+    },
+    {
+      "id": "y5_n0242",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "text": "【SE】：藤编摇椅轻微的嘎吱晃动声、瓷茶匙碰触杯沿的清响、温室窗外林鸟啁啾。",
+      "next": "y5_n0243"
+    },
+    {
+      "id": "y5_n0243",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "text": "午后一点一刻，阳光正斜斜倾泻在花房中央那张铺着厚棉垫的藤编大摇椅上。",
+      "next": "y5_n0244"
+    },
+    {
+      "id": "y5_n0244",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "text": "获救两个月有余的露娜·维尔，正舒舒服服地整个人陷在软垫深处。",
+      "next": "y5_n0245"
+    },
+    {
+      "id": "y5_n0245",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "text": "脱离了暗无天日的地下牢狱与冰冷实验锁链，少女原本苍白如纸的脸颊早已养出了健康的淡粉血色。她上身套着一件略显宽大的男款棉麻白衬衫——显然是雷文换洗下来的干净备用衣裳，下摆垂落恰好遮到大腿中部，露出一双匀称白皙、正随着微风一晃一晃的光溜溜小腿。",
+      "next": "y5_n0246"
+    },
+    {
+      "id": "y5_n0246",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "text": "她左眼剔透澄澈的金芒与右眼流转着神秘幽辉的紫瞳在光影里熠熠生辉。那并非盲眼，而是能看清世间每一缕微尘与魔力波动的敏锐双眸。此刻，少女白皙的脚趾正调皮地勾着一根垂落的翠绿藤蔓，轻轻一荡，又一荡。",
+      "next": "y5_n0247"
+    },
+    {
+      "id": "y5_n0247",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "speaker": "露娜",
+      "text": "「唔……三点钟方向，两百步外的老松树桠上，飘来的是薄荷叶混着风干肉干的气息。那是努尔在嚼干粮，心跳沉稳，每分钟四十二下，像块认真的小冰雕。」",
+      "speakerId": "luna",
+      "next": "y5_n0248"
+    },
+    {
+      "id": "y5_n0248",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "text": "雷文（坐在旁边的木工矮凳上，低头削着一根备用的坚木花架榫头，无奈失笑）：「人家努尔是在尽职尽责地给整座花房放哨。你倒好，躺在这里把她当成固定气味标本数心跳。」",
+      "next": "y5_n0249"
+    },
+    {
+      "id": "y5_n0249",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "text": "露娜（歪过头，银白色的蓬松长发顺着藤椅边沿滑落如瀑，小恶魔般弯起唇角）：「有什么关系嘛，雷文大叔。我不仅知道努尔在树上数松果，我还知道你在偷看我的脚踝。刚才你的刻刀在同一根榫头上多刮了整整三刀哦？」",
+      "next": "y5_n0250"
+    },
+    {
+      "id": "y5_n0250",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "speaker": "雷文",
+      "text": "「别胡闹。安妮玛刚刚交代过，你的脚心穴位虽然经络复原得差不多，但初夏地气还没回暖，不准光脚乱晃，快把棉袜套上。」",
+      "speakerId": "reven",
+      "next": "y5_n0251"
+    },
+    {
+      "id": "y5_n0251",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "text": "露娜（把赤足缩进宽大的白衬衫衣摆底下，只探出圆润粉嫩的脚趾尖，笑得眼角弯弯）：「偏不。除非大叔你亲手帮我穿——就像两个月前在马车里喂我吃第一勺热山药粥那样？」",
+      "next": "y5_n0252"
+    },
+    {
+      "id": "y5_n0252",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "speaker": "雷文",
+      "text": "「你这丫头，刚在安妮玛的草药浴里泡回点元气，怎么性格比在牢里时还要胆大包天……」",
+      "speakerId": "reven",
+      "next": "y5_n0253"
+    },
+    {
+      "id": "y5_n0253",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "text": "露娜（忽然止住了晃动，鼻翼微微一颤，右眼的深紫瞳孔里泛起一丝戏谑的微光）：「嘘。别出声。来了。」",
+      "next": "y5_n0254"
+    },
+    {
+      "id": "y5_n0254",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "speaker": "雷文",
+      "text": "「巡逻教兵？」",
+      "speakerId": "reven",
+      "next": "y5_n0255"
+    },
+    {
+      "id": "y5_n0255",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "speaker": "露娜",
+      "text": "「怎么可能～空气里那股甜丝丝又死要面子的没药熏香，还夹杂着圣水蒸馏后特有的干涩冷意，隔着两道篱笆门我都能闻出来……某个全王都最神圣、最威严、走到哪里都有六名重甲骑士开道的大圣女殿下，正像只偷摸翻进后院的小松鼠一样，蹑手蹑脚地在踩枯落叶呢。」",
+      "speakerId": "luna",
+      "next": "y5_n0256"
+    },
+    {
+      "id": "y5_n0256",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "text": "【中段 · 偷溜进门的日耀大圣女与姐妹互揭老底】",
+      "next": "y5_n0257"
+    },
+    {
+      "id": "y5_n0257",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "text": "【SE】：花房后门被极轻微地推开一条缝隙的吱呀声、粗糙斗篷摩擦荆棘的沙沙声、急促而小心翼翼的靴子踩踏声。",
+      "next": "y5_n0258"
+    },
+    {
+      "id": "y5_n0258",
+      "section": "EXPEDITION_Y5",
+      "type": "subtitle",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "text": "【场景 / BG】：温室后侧的爬藤小门被一只戴着白色丝质手套、手背绣着太阳纹章的纤手轻轻推开。一道裹在宽大土灰色粗亚麻旅行斗篷里的身影闪了进来，警惕地左右张望，随后反手将门闩死死扣上。",
+      "next": "y5_n0259"
+    },
+    {
+      "id": "y5_n0259",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "text": "那斗篷明显是修道院低等行脚苦修士穿的旧货，肥大而粗粝。直到咔哒一声门闩落锁，来人才像卸下千斤重担般长舒了一口气，纤细的手指掀开兜帽——",
+      "next": "y5_n0260"
+    },
+    {
+      "id": "y5_n0260",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "text": "刹那间，宛如将正午最耀眼的太阳藏入这方简陋花房。璀璨如日光般的白金色及腰长直发从斗篷内散落，精致绝伦的容颜上是一对灿金色眼眸。正是王廷万众敬仰的日耀大圣女——索莱尔·维尔。",
+      "next": "y5_n0261"
+    },
+    {
+      "id": "y5_n0261",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "text": "然而，此刻这位在教廷高位上永远清冷孤傲的圣女，额角却沾着一小片翠绿的花房青苔，脸颊因为一路小跑而浮现出一抹诱人的潮红，怀里还死死抱着一个用油纸包得严严实实的纸袋，胸口正微微起伏着。",
+      "next": "y5_n0262"
+    },
+    {
+      "id": "y5_n0262",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "speaker": "索莱尔",
+      "text": "「雷文！露娜！外面……外面没有教会的眼线跟着吧？我趁着多米尼克大主教派去监督我的四名随行祭司在下林修道院清点奉纳麦穗的空隙，从地窖告解室的排烟管道翻出来的……」",
+      "speakerId": "soleil",
+      "next": "y5_n0263"
+    },
+    {
+      "id": "y5_n0263",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "speaker": "雷文",
+      "text": "「堂堂圣殿支柱，翻排烟管道？索莱尔，你那身价值三千金币的织金神官礼服要是被烟道刮破一个口子，多米尼克明早晨祷时非得把整个教区翻过来不可。」",
+      "speakerId": "reven",
+      "next": "y5_n0264"
+    },
+    {
+      "id": "y5_n0264",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "speaker": "索莱尔",
+      "text": "「我、我用高阶神圣守护结界把衣服整个包裹住了！连一点烟灰都没沾上！这不是重点……露娜呢？露娜今天咳嗽好些了吗？我听说这两天王都郊外返寒……」",
+      "speakerId": "soleil",
+      "next": "y5_n0265"
+    },
+    {
+      "id": "y5_n0265",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "text": "话音未落，藤椅上的露娜忽然发出一声微弱细小的呜咽。",
+      "next": "y5_n0266"
+    },
+    {
+      "id": "y5_n0266",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "text": "只见银发少女整个人瘫软在椅垫上，原本灵动的异色瞳半阖着，一只手虚弱地捂着心口，娇躯在宽大的白衬衫里瑟瑟发抖，声音微弱得仿佛下一秒就要随风散去。",
+      "next": "y5_n0267"
+    },
+    {
+      "id": "y5_n0267",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "speaker": "露娜",
+      "text": "「姐……姐姐？是你吗……头好晕……刚才心口突然像被针扎一样疼……是不是牢里的旧毒又要发作了……」",
+      "speakerId": "luna",
+      "next": "y5_n0268"
+    },
+    {
+      "id": "y5_n0268",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "text": "【SE】：油纸袋跌落在干草堆上的闷响、重重扑倒在摇椅边的脚步声。",
+      "next": "y5_n0269"
+    },
+    {
+      "id": "y5_n0269",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "text": "索莱尔（脸色瞬间煞白，高傲神态荡然无存，连滚带爬地扑到摇椅旁，声音直接带上了哭腔）：「露娜？！怎么会这样！安妮玛呢？雷文！你不是说她已经能自己走动吃干饭了吗！露娜你别吓姐姐……手怎么这么凉……神圣治愈！耀日——」",
+      "next": "y5_n0270"
+    },
+    {
+      "id": "y5_n0270",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "text": "索莱尔慌慌张张地一把扯下手套，白皙的掌心瞬间爆发出柔和而炽烈的金色圣光，颤抖着就要往妹妹的心口按去。她整个人趴在摇椅边，金发凌乱地散落在露娜的衣襟上，眼眶里早已蓄满了大颗大颗晶莹的泪珠，眼看就要决堤。",
+      "next": "y5_n0271"
+    },
+    {
+      "id": "y5_n0271",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "text": "然而下一瞬，那只原本软绵绵捂在胸口的雪白小手，突然闪电般探出，一把捏住了索莱尔挺翘娇嫩的鼻尖！",
+      "next": "y5_n0272"
+    },
+    {
+      "id": "y5_n0272",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "text": "【SE】：极其清脆的「啵」的一声捏鼻音。",
+      "next": "y5_n0273"
+    },
+    {
+      "id": "y5_n0273",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "text": "露娜（异色双瞳骤然睁得滚圆，哪里还有半点虚弱病态，整个人笑得像只偷到腥的小狐狸）：「抓到笨蛋姐姐了！」",
+      "next": "y5_n0274"
+    },
+    {
+      "id": "y5_n0274",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "text": "索莱尔（手掌上的金光戛然而止，挂在睫毛上的眼泪硬生生停在半空，整个人彻底僵住）：「……诶？」",
+      "next": "y5_n0275"
+    },
+    {
+      "id": "y5_n0275",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "text": "露娜（顺势伸出双手，环住索莱尔白皙的脖颈，整个人像只软体八爪鱼一样赖进姐姐怀里，亲昵地用脸颊蹭着索莱尔发烫的颈窝）：「笨～蛋～姐～姐！我都好了两个月了，每天能吃三大碗安妮玛熬的燕麦排骨粥，刚才还能光着脚勾藤条呢！你怎么还是跟七岁时一样，我只要吸吸鼻子装哭，你就连神圣法杖都拿不稳啊？」",
+      "next": "y5_n0276"
+    },
+    {
+      "id": "y5_n0276",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "text": "索莱尔（脑子足足宕机了三秒，原本煞白的绝美俏脸以肉眼可见的速度从脖子根一路红到了晶莹的耳尖，整个人像只快要冒烟的水壶）：「露……露娜·维尔！！你、你居然敢拿旧伤骗我！！」",
+      "next": "y5_n0277"
+    },
+    {
+      "id": "y5_n0277",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "text": "露娜（不仅不松手，反而把索莱尔抱得更紧，甚至挑衅地冲一旁的雷文眨了眨那只紫色的右眼）：「谁让姐姐一进门就端着那副‘我很成熟威严我是教廷救世主’的臭架子。",
+      "next": "y5_n0278"
+    },
+    {
+      "id": "y5_n0278",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "text": "雷文大叔，你不知道吧？我姐姐小时候可胆小了！七岁那年王都郊外下暴雨打响雷，她吓得抱着枕头钻进我的被窝，一边哭一边把鼻涕蹭在我新洗的裙子上，还硬逼着我发誓‘以后一定要当保护姐姐的大骑士’呢！」",
+      "next": "y5_n0279"
+    },
+    {
+      "id": "y5_n0279",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "text": "索莱尔（羞耻得眼泪终于掉下来了，不过这次纯粹是羞恼交加，手忙脚乱地去捂妹妹的嘴）：「闭嘴！不准说！雷文你转过去！不准听！那是……那是十一年前的事了！而且那天明明是你先说害怕床底下有泥巴怪物的！！」",
+      "next": "y5_n0280"
+    },
+    {
+      "id": "y5_n0280",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "speaker": "露娜",
+      "text": "「还有还有！她刚被选进教廷当见习修女那年，每次背诵《光明赞美诗第三卷》都会咬到舌头！",
+      "speakerId": "luna",
+      "next": "y5_n0281"
+    },
+    {
+      "id": "y5_n0281",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "text": "一咬到舌头就偷偷躲在后院花坛里哭，还要我拿偷藏的麦芽糖去哄！雷文大叔，你平时在神殿广场看她布道，是不是觉得特别庄严圣洁？其实她袖子里面肯定藏着写满小抄的白手绢——」",
+      "next": "y5_n0282"
+    },
+    {
+      "id": "y5_n0282",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "speaker": "索莱尔",
+      "text": "「啊啊啊！露娜！我不许你再说了！那是圣殿神圣教理速记法！不是小抄！不是！！」",
+      "speakerId": "soleil",
+      "next": "y5_n0283"
+    },
+    {
+      "id": "y5_n0283",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "text": "【SE】：姐妹俩在宽大藤椅上滚作一团的嬉闹声、棉垫的噗噗声、露娜银铃般的求饶大笑声。",
+      "next": "y5_n0284"
+    },
+    {
+      "id": "y5_n0284",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "text": "雷文靠在木柱旁，双手抱胸，唇角忍不住微微上扬。",
+      "next": "y5_n0285"
+    },
+    {
+      "id": "y5_n0285",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "text": "他看着阳光下扭打嬉闹的一金一银两头长发，原本在漫长暗夜与严苛战备中紧绷如弓弦的心神，不知不觉间彻底松弛了下来。这种没有血腥、没有破盾计算、没有算计与牺牲的片刻宁静，正是他们赌上一切拔剑前行所要守护的归宿。",
+      "next": "y5_n0286"
+    },
+    {
+      "id": "y5_n0286",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "text": "【高潮 · 三明治与热茶争宠、直球妹妹教纯情姐姐如何「犒劳共犯」】",
+      "next": "y5_n0287"
+    },
+    {
+      "id": "y5_n0287",
+      "section": "EXPEDITION_Y5",
+      "type": "subtitle",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "【场景 / BG】：花房中央的小木桌旁。安妮玛端着一只大木托盘掀帘而入，托盘上放着几碟热气腾腾的茶点，浓郁的药草清香与黄油烤麦香顿时压过了花房里的吵闹。",
+      "next": "y5_n0288"
+    },
+    {
+      "id": "y5_n0288",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "speaker": "安妮玛",
+      "text": "「好了好了，两位圣女大人，要是把这把老藤椅折腾塌了，下午雷文可没空再给你们编一把新的。趁热尝尝吧，刚出炉的烤栗子酥，还有用紫苏、红枣和鲜薄荷煨的热姜茶。」",
+      "speakerId": "anima",
+      "next": "y5_n0289"
+    },
+    {
+      "id": "y5_n0289",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "索莱尔（像触电一样立刻从妹妹身上弹起来，手忙脚乱地理了理凌乱的金发和斗篷领口，强行端正坐姿，轻咳一声试图找回大圣女的威仪）：「咳……安妮玛修女，午安。失礼了，让您见笑了。」",
+      "next": "y5_n0290"
+    },
+    {
+      "id": "y5_n0290",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "然而，她那泛着艳丽桃红的脸颊与微微急促的呼吸，彻底出卖了她此刻内心的兵荒马乱。",
+      "next": "y5_n0291"
+    },
+    {
+      "id": "y5_n0291",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "安妮玛走上前，极其自然地伸手握住索莱尔垂在身侧的右手，眉头微微蹙起：「怎么手心这么冰？指节甚至泛着微青。索莱尔，你最近是不是又在圣殿顶层的寒玉祭坛替那些老主教顶班守夜了？」",
+      "next": "y5_n0292"
+    },
+    {
+      "id": "y5_n0292",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "speaker": "索莱尔",
+      "text": "「只是……多米尼克大主教说最近星象晦暗，需要高位纯净光属性能量昼夜洗炼圣血结界……我是唯一的日耀血脉，不能推脱……」",
+      "speakerId": "soleil",
+      "next": "y5_n0293"
+    },
+    {
+      "id": "y5_n0293",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "露娜（脸上的笑容收敛了几分，异色瞳里闪过一丝心疼与不悦，直接伸手把姐姐冰凉的手拉过来，一把塞进雷文的大手里）：「大叔，你手热，快给她暖暖！她从小就这样，一受委屈就自己扛着，还非要装出一副拯救全大陆的救世主模样给外人看，其实手脚冷得跟冰镇雪梨一样！」",
+      "next": "y5_n0294"
+    },
+    {
+      "id": "y5_n0294",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "索莱尔（手背猝不及防触碰到雷文布满老茧、却炽热温暖的宽厚手掌，整个人如同被雷劈了一般狠狠一颤，灿金色的眼眸瞬间睁得极大，舌头直接打结）：「等等！露、露娜！你在干什么啊！雷、雷文大人……不，不是，我、我自己运转光能就能驱寒的，快放开……」",
+      "next": "y5_n0295"
+    },
+    {
+      "id": "y5_n0295",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "雷文没有放手。他微微加重了力道，将那只冰雕般的纤细小手完全包裹在自己掌心里，沉浑纯正的战气与气血热流顺着掌心穴位缓缓渡了过去。",
+      "next": "y5_n0296"
+    },
+    {
+      "id": "y5_n0296",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "雷文看着索莱尔那张慌乱得不知该往哪里看的俏脸，语气沉稳而温和：「别逞强。教廷的寒玉是专门吸纳人精神力的阴刻石，光靠你自己的魔力只会越耗越虚。听安妮玛的，坐下喝茶。」",
+      "next": "y5_n0297"
+    },
+    {
+      "id": "y5_n0297",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "索莱尔（被那股源源不断的热力裹住，手掌的僵冷迅速化解，整个人像只被按住后颈皮的温顺猫咪，睫毛剧烈颤抖着，乖乖低着头坐在小圆凳上，连反驳的声音都细如蚊呐）：「……哦。谢谢雷文……」",
+      "next": "y5_n0298"
+    },
+    {
+      "id": "y5_n0298",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "露娜（在旁边看得津津有味，冷不丁把脑袋凑到索莱尔耳边，用所有人都能听清的‘悄悄话’戏谑道）：「哎呀呀，姐姐，你的耳朵尖怎么比花房里的红天竺葵还要红？刚才大主教翻烟道都没见你脸红成这样，雷文大叔只是握了你一只手，你头顶都要冒圣光蒸汽了哦？」",
+      "next": "y5_n0299"
+    },
+    {
+      "id": "y5_n0299",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "speaker": "索莱尔",
+      "text": "「露、娜！！」",
+      "speakerId": "soleil",
+      "next": "y5_n0300"
+    },
+    {
+      "id": "y5_n0300",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "露娜（灵巧地缩回身子，顺手把刚才索莱尔掉在地上的油纸包捡了起来，吸了吸鼻子）：「哇！好香！这是西街那家‘老麦穗烘焙坊’的烤牛肉黑松露软法三明治？！全王都每天只供应二十个、清晨五点就得排队的那个？」",
+      "next": "y5_n0301"
+    },
+    {
+      "id": "y5_n0301",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "索莱尔（找到了转移话题的救命稻草，连忙挺直腰杆，满脸期待又矜持地看着妹妹）：「对！是我今早特意让换班的圣殿侍从去排队买的！用保温结界温了一上午，外皮还酥脆着呢。露娜，你尝尝看，我记得你以前最喜欢吃这种带点蒜香黑椒的调味……」",
+      "next": "y5_n0302"
+    },
+    {
+      "id": "y5_n0302",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "露娜撕开油纸，咬了一大口，外焦里嫩的牛肉汁与浓郁的芝士瞬间在口中迸发。银发少女幸福地眯起了眼睛，含糊不清地连连点头：「唔！太好吃了！满分！」",
+      "next": "y5_n0303"
+    },
+    {
+      "id": "y5_n0303",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "索莱尔灿金色的眼眸里瞬间盛满了温柔的笑意，嘴角不自觉地扬起骄傲的小弧度，就像小时候每一次成功保护了妹妹一样满足。",
+      "next": "y5_n0304"
+    },
+    {
+      "id": "y5_n0304",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "然而下一秒，小恶魔露娜眼珠子一转，忽然切下一大块最肥嫩多汁的牛肉三明治，高高举起，直接递到了正低头喝茶的雷文嘴边！",
+      "next": "y5_n0305"
+    },
+    {
+      "id": "y5_n0305",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "speaker": "露娜",
+      "text": "「雷文大叔～张嘴！啊——这段时间你天天在熔炉和靶场忙战备，还要照顾我们，辛苦啦，第一大口犒劳你！」",
+      "speakerId": "luna",
+      "next": "y5_n0306"
+    },
+    {
+      "id": "y5_n0306",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "speaker": "雷文",
+      "text": "「这可是你姐姐特意翻烟道给你带的……」",
+      "speakerId": "reven",
+      "next": "y5_n0307"
+    },
+    {
+      "id": "y5_n0307",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "speaker": "露娜",
+      "text": "「姐姐带来的就是我的，我的就是大叔的！快咬嘛，不然我要举酸了！」",
+      "speakerId": "luna",
+      "next": "y5_n0308"
+    },
+    {
+      "id": "y5_n0308",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "speaker": "雷文失笑，只得低头咬了一大口",
+      "text": "「嗯，火候确实不错，黑松露味道很正。」",
+      "speakerId": "reven",
+      "next": "y5_n0309"
+    },
+    {
+      "id": "y5_n0309",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "坐在对面的索莱尔，整个人瞬间定格了。",
+      "next": "y5_n0310"
+    },
+    {
+      "id": "y5_n0310",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "日耀大圣女呆呆地看着自己千辛万苦、冒着被异端裁判所发现的风险偷运出来的爱心三明治，居然第一口进了雷文的肚子里！而自己的亲妹妹正一脸享受地嚼着第二口，还笑吟吟地冲她挑眉毛！",
+      "next": "y5_n0311"
+    },
+    {
+      "id": "y5_n0311",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "索莱尔（握着茶杯的指关节微微泛白，腮帮子微微鼓起，眼神里写满了委屈与难以置信的幽怨）：「露、娜……那是我特意买给你的……」",
+      "next": "y5_n0312"
+    },
+    {
+      "id": "y5_n0312",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "speaker": "露娜",
+      "text": "「怎么啦姐姐？你吃醋啦？你在吃雷文大叔的醋，还是在吃我的醋呀？」",
+      "speakerId": "luna",
+      "next": "y5_n0313"
+    },
+    {
+      "id": "y5_n0313",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "speaker": "索莱尔",
+      "text": "「咳咳咳！我、我才没有吃醋！什么乱七八糟的！」",
+      "speakerId": "soleil",
+      "next": "y5_n0314"
+    },
+    {
+      "id": "y5_n0314",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "speaker": "露娜",
+      "text": "「笨蛋姐姐，这叫战术分享！雷文大叔冒着掉脑袋的风险，在城郊帮安妮玛建起这座藏身花房，又把我从地牢里偷出来，接下来还要陪你一起对付多米尼克和巴尔克。人家大叔这么劳苦功高，你作为被保护的圣女殿下，难道不应该好好犒劳犒劳我们的‘共犯先生’吗？」",
+      "speakerId": "luna",
+      "next": "y5_n0315"
+    },
+    {
+      "id": "y5_n0315",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "speaker": "索莱尔",
+      "text": "「犒……犒劳？可……教廷的奉纳银币我又不能随便动用……而且雷文大人根本不需要那些虚饰的神殿圣物……」",
+      "speakerId": "soleil",
+      "next": "y5_n0316"
+    },
+    {
+      "id": "y5_n0316",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "露娜（小恶魔般坏笑起来，身体前倾，伸出一根纤细的手指点在索莱尔发烫的脸颊上）：「谁说要那些冷冰冰的银币啦？笨死啦！雷文大叔缺的是关心呀！来，妹妹现在现场教你第一课——把安妮玛刚刚端上来的热栗子酥剥开，亲手吹凉了递到大叔手里，然后再温温柔柔地说一句‘雷文，这段时间辛苦你了，今晚也要注意身体哦’。快，做一遍给我看！」",
+      "next": "y5_n0317"
+    },
+    {
+      "id": "y5_n0317",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "索莱尔（整个人如遭雷击，整张脸腾地一下烧成了熟透的晚霞，连修长白皙的脖颈都染上了一层艳丽的绯红，结结巴巴语无伦次）：「什……什么？！亲、亲手喂？！还要说……说那种……露娜！你、你到底从哪里学来的这些放肆胡话！！圣典上根本没有这种规矩！！」",
+      "next": "y5_n0318"
+    },
+    {
+      "id": "y5_n0318",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "露娜（耸了耸肩，一脸‘真拿你没办法’的表情，顺手剥了一颗热栗子丢进自己嘴里）：「圣典圣典，圣典能帮你把手焐热吗？圣典能在你被多米尼克刁难时替你挡刀吗？",
+      "next": "y5_n0319"
+    },
+    {
+      "id": "y5_n0319",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "姐姐，你就是太古板了！你信不信，要是换成我先遇到大叔，我现在都已经躺在他腿上让他帮我剥完一整盘栗子了！」",
+      "next": "y5_n0320"
+    },
+    {
+      "id": "y5_n0320",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "索莱尔（又急又气，偏偏心底又莫名涌起一股连她自己都未曾察觉的危机感，竟然真的鬼使神差地伸出颤抖的纤手，抓起了一枚温热饱满的烤栗子酥）：「我……我才没有古板！谁说我不会关心人的！！」",
+      "next": "y5_n0321"
+    },
+    {
+      "id": "y5_n0321",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "speaker": "雷文",
+      "text": "「等等，索莱尔，露娜只是在拿你寻开心，你别听她——」",
+      "speakerId": "reven",
+      "next": "y5_n0322"
+    },
+    {
+      "id": "y5_n0322",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "然而，平日里威严神圣的大圣女，此刻已经被妹妹的激将法彻底逼入了绝境。",
+      "next": "y5_n0323"
+    },
+    {
+      "id": "y5_n0323",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "索莱尔死死咬着下唇，灿金色的眼眸里闪烁着近乎悲壮的决绝光芒。她屏住呼吸，小心翼翼地剥开焦香酥脆的栗子壳，露出金黄滚烫的栗子肉，然后极其笨拙地低头吹了两口微风，颤巍巍地把栗子递到了雷文嘴边不到三寸的地方。",
+      "next": "y5_n0324"
+    },
+    {
+      "id": "y5_n0324",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "索莱尔（闭上眼睛不敢看雷文的脸，声音细微颤抖得像一片秋风中的落叶，字句卡顿，耳根子红得几乎要滴出血）：「雷……雷文大人……辛、辛苦您了……请……请用……」",
+      "next": "y5_n0325"
+    },
+    {
+      "id": "y5_n0325",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "【SE】：温室里瞬间陷入了一片绝对的死寂。只有窗外林鸟的叫声格外清晰。",
+      "next": "y5_n0326"
+    },
+    {
+      "id": "y5_n0326",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "一旁的安妮玛忍不住用茶托遮住了嘴角的温柔笑意，而始作俑者露娜更是笑得直接倒在摇椅里捶打棉垫，眼泪都快笑出来了。",
+      "next": "y5_n0327"
+    },
+    {
+      "id": "y5_n0327",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "雷文看着面前闭着眼、宛如等待受刑般壮烈的大圣女，心中苦笑不得，却又被那份笨拙真挚的温柔深深触动。他没有推拒，微微倾身，就着索莱尔颤抖的指尖，将那颗滚烫香甜的栗子一口含了进去。",
+      "next": "y5_n0328"
+    },
+    {
+      "id": "y5_n0328",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "粗糙的嘴唇不经意间轻轻擦过了索莱尔柔软冰凉的指尖。",
+      "next": "y5_n0329"
+    },
+    {
+      "id": "y5_n0329",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "【SE】：轻微的心跳重音加速声。",
+      "next": "y5_n0330"
+    },
+    {
+      "id": "y5_n0330",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "索莱尔猛地睁开眼，像触电般缩回了手，两只手紧紧捂住自己滚烫的脸颊，整个人几乎要把脑袋埋进桌子底下，连一句完整的话都说不出来了。",
+      "next": "y5_n0331"
+    },
+    {
+      "id": "y5_n0331",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "speaker": "雷文",
+      "text": "「很甜，火候刚好。谢谢你，索莱尔。」",
+      "speakerId": "reven",
+      "next": "y5_n0332"
+    },
+    {
+      "id": "y5_n0332",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "索莱尔（把头埋在臂弯里，只露出一双红透的耳尖和一缕金发，发出一声细若蚊蝇的呜咽）：「……呜。」",
+      "next": "y5_n0333"
+    },
+    {
+      "id": "y5_n0333",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "speaker": "露娜",
+      "text": "「哇！大成功！姐姐你好棒哦，虽然表情僵硬得像神殿门口的石膏天使，但至少踏出了历史性的一大步！接下来是不是该轮到拥抱——」",
+      "speakerId": "luna",
+      "next": "y5_n0334"
+    },
+    {
+      "id": "y5_n0334",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "speaker": "索莱尔",
+      "text": "「露娜·维尔！把嘴闭上吃你的面包！！」",
+      "speakerId": "soleil",
+      "next": "y5_n0335"
+    },
+    {
+      "id": "y5_n0335",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "【尾声 · 黄昏换装回城与树梢投喂】",
+      "next": "y5_n0336"
+    },
+    {
+      "id": "y5_n0336",
+      "section": "EXPEDITION_Y5",
+      "type": "subtitle",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "【场景 / BG】：黄昏时分 · 暮春的落日将整片城郊树林染成了绚丽的金红与暖紫相间的晚霞。微凉的傍晚晚风拂过花房外的灌木丛，带起一片清脆的树叶沙沙声。",
+      "next": "y5_n0337"
+    },
+    {
+      "id": "y5_n0337",
+      "section": "EXPEDITION_Y5",
+      "type": "subtitle",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "【BGM】：《归鸦与长阶的晚祷》（宁静悠扬的爱尔兰风笛与大提琴合奏，带着淡淡的温馨与眷恋）",
+      "next": "y5_n0338"
+    },
+    {
+      "id": "y5_n0338",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "【SE】：衣物整理的细微窸窣声、马蹄在远处官道行走的轻响、风吹林涛声。",
+      "next": "y5_n0339"
+    },
+    {
+      "id": "y5_n0339",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "欢闹的时光总是流逝得极快。不知不觉间，斜阳已沉入地平线半截，圣殿晚祷钟声隐隐约约从数里外的王都穹顶方向随风传来。",
+      "next": "y5_n0340"
+    },
+    {
+      "id": "y5_n0340",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "花房内，索莱尔已经重新整理好了那身宽大的行脚苦修士斗篷，将璀璨夺目的金发完完全全塞进了兜帽深处。安妮玛走上前，将两只缝制得极其结实、散发着浓郁温热草药芬芳的粗布暖囊塞进了索莱尔宽大的斗篷内袋里。",
+      "next": "y5_n0341"
+    },
+    {
+      "id": "y5_n0341",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "speaker": "安妮玛",
+      "text": "「里面装了炒热的艾草、粗盐与透骨草。你回去后把它们压在睡榻的被角下，或者绑在后腰处。寒玉祭坛的阴气极重，你虽然身负日耀权能，但肉体凡胎终究经不起经年累月的蚀刻。千万照顾好自己。」",
+      "speakerId": "anima",
+      "next": "y5_n0342"
+    },
+    {
+      "id": "y5_n0342",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "索莱尔（感激地握了握安妮玛的手，神色已恢复了大半大圣女平日里的庄重，但眉宇间多了几分在圣殿里绝见不到的柔和与温润）：「多谢安妮玛修女。我会记住的。」",
+      "next": "y5_n0343"
+    },
+    {
+      "id": "y5_n0343",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "她转过身，走向藤椅旁的露娜。",
+      "next": "y5_n0344"
+    },
+    {
+      "id": "y5_n0344",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "此时的露娜已经乖乖穿上了雷文找出来的厚羊毛长袜，正盘腿坐在摇椅上，怀里抱着一只装着烤栗子和桂花蜜糕的小食盒。见姐姐走过来，银发少女收起了方才无法无天的小恶魔嘴脸，仰起小脸，异色瞳在落日余晖中清澈如水。",
+      "next": "y5_n0345"
+    },
+    {
+      "id": "y5_n0345",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "speaker": "露娜",
+      "text": "「姐姐，回去的路上小心点。别走大道，多米尼克的眼线在东巡检司设了暗哨，你让马车在西郊的葡萄园岔道停下，步行回修道院更安全。」",
+      "speakerId": "luna",
+      "next": "y5_n0346"
+    },
+    {
+      "id": "y5_n0346",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "speaker": "索莱尔",
+      "text": "「知道了，小管家婆。刚才欺负我的时候那么嚣张，现在知道担心我啦？」",
+      "speakerId": "soleil",
+      "next": "y5_n0347"
+    },
+    {
+      "id": "y5_n0347",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "speaker": "露娜",
+      "text": "「谁欺负你了……我是在教你生存智慧！下次你翻烟道出来，我要吃南街的那家草莓奶油软糕，记住了没有？」",
+      "speakerId": "luna",
+      "next": "y5_n0348"
+    },
+    {
+      "id": "y5_n0348",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "speaker": "索莱尔",
+      "text": "「好，给你带最大的那盒。」",
+      "speakerId": "soleil",
+      "next": "y5_n0349"
+    },
+    {
+      "id": "y5_n0349",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "姐妹俩相视一笑。索莱尔拉紧兜帽，遮住了整张面容，在雷文的护送下快步穿过花房后院的小径。",
+      "next": "y5_n0350"
+    },
+    {
+      "id": "y5_n0350",
+      "section": "EXPEDITION_Y5",
+      "type": "subtitle",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "【场景 / BG】：花房后院的老松树下。暮色苍茫，枝桠交错。",
+      "next": "y5_n0351"
+    },
+    {
+      "id": "y5_n0351",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "雷文正要护送索莱尔穿过灌木篱笆，老松树繁密的枝叶间忽然无声无息地倒挂下一道娇小敏捷的身影。",
+      "next": "y5_n0352"
+    },
+    {
+      "id": "y5_n0352",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "银白色的凌乱短发，左眼蒙着漆黑皮质眼罩，身着贴身暗灰皮甲的影卫少女努尔，宛如一只警惕的小猎隼般轻巧落地，没有发出一丝声响。",
+      "next": "y5_n0353"
+    },
+    {
+      "id": "y5_n0353",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "speaker": "努尔",
+      "text": "「报告队长。方圆一点五公里范围内，除两只野兔和三队常规换岗的林区樵夫外，未发现任何教廷裁决所暗探踪迹。撤离路线安全百分之百。」",
+      "speakerId": "null",
+      "next": "y5_n0354"
+    },
+    {
+      "id": "y5_n0354",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "雷文（伸手拍了拍影卫少女的肩膀，把手里一直拿着的一只小油纸包递了过去）：「辛苦了，努尔。这是花房里刚烤好的桂花蜜糕，露娜特意让我给你留了一份厚切的。」",
+      "next": "y5_n0355"
+    },
+    {
+      "id": "y5_n0355",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "努尔（浅灰右眼眨了眨，面无表情地伸出双手接过来，拆开油纸，看着晶莹剔透、泛着桂花甜香的软糯蜜糕）：「……甜食？」",
+      "next": "y5_n0356"
+    },
+    {
+      "id": "y5_n0356",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "speaker": "雷文",
+      "text": "「嗯，趁热吃点。高强度潜伏很耗体力。」",
+      "speakerId": "reven",
+      "next": "y5_n0357"
+    },
+    {
+      "id": "y5_n0357",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "努尔（一本正经地咬了一大口，腮帮子顿时像仓鼠一样鼓了起来，嚼了三秒后，冷着小脸认真分析道）：「糖分摄入：极高。脂肪与淀粉配比：优秀。根据影鸦暗部训练条例第三条，高糖高热量补给能使神经突触传导速率提升 8.3%，并在极端环境下延长潜伏耐受力两小时。结论：这是一份高优先级的战术物资。感谢队长。感谢露娜小姐。」",
+      "next": "y5_n0358"
+    },
+    {
+      "id": "y5_n0358",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "索莱尔（在兜帽下忍不住噗嗤一声笑了出来，原本紧绷的神经彻底放松，从斗篷里掏出一枚小小的圣殿护身符塞进努尔手里）：「努尔，辛苦你一直保护大家了。这个是用纯净金石雕的，能辟除林间湿气。下次我再偷溜出来，给你带王都最好的坚果糖。」",
+      "next": "y5_n0359"
+    },
+    {
+      "id": "y5_n0359",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "努尔（握着温热的护身符，浅灰右眼里泛起一丝极少见的柔和光彩，再次认真点头）：「收到。坚果糖含有更浓缩的油脂与糖分，战术耐饿评级高于蜜糕。我会期待下一次撤离护送任务。」",
+      "next": "y5_n0360"
+    },
+    {
+      "id": "y5_n0360",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "speaker": "雷文",
+      "text": "「好了，别在这讨论战术卡路里了。索莱尔，走吧，换乘的干草马车已经在林道外等候了。」",
+      "speakerId": "reven",
+      "next": "y5_n0361"
+    },
+    {
+      "id": "y5_n0361",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "三人穿过灌木林。在踏上林间碎石路的转角处，索莱尔停下脚步，隔着数十步的距离回过头，望向那座在暮色与薄雾中闪烁着橘红色暖光的花房温室。",
+      "next": "y5_n0362"
+    },
+    {
+      "id": "y5_n0362",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "琉璃窗前，银发少女正趴在窗台上，赤着脚，手里举着一块啃了半截的栗子酥，用力的冲这边挥着手。",
+      "next": "y5_n0363"
+    },
+    {
+      "id": "y5_n0363",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "隔着微光的玻璃，露娜抬起另一只手，在自己胸前悄悄比出了一个弯弯的月牙手势——那是她们儿时在孤儿院被罚站时，独属于双生姐妹之间「明天太阳出来时再见」的秘密暗号。",
+      "next": "y5_n0364"
+    },
+    {
+      "id": "y5_n0364",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "索莱尔站在微凉的暮风中，藏在斗篷深处的右手轻轻抬起，在胸口比出了一轮圆圆的小太阳，随后温婉一笑，将兜帽彻底拉下，转身轻盈地没入了暮色苍茫的林荫深道。",
+      "next": "y5_n0365"
+    },
+    {
+      "id": "y5_n0365",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "【换季废萌间章八（INT_Y5_SPRING_08）· 完】",
+      "next": "y5_n0366"
+    },
+    {
+      "id": "y5_n0366",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "speaker": "换季间章九",
+      "text": "《铅墙地窖的冰镇麦芽酒与发条调试夜》",
+      "next": "y5_n0367"
+    },
+    {
+      "id": "y5_n0367",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "* 时间锚点：第 5 年 · 8 月 26 日（晚夏闷热之夜 · 晚九点至午夜）",
+      "next": "y5_n0368"
+    },
+    {
+      "id": "y5_n0368",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "* 场景舞台：王都黑街 · 伊芙蕾丝黑夜酒馆地下的前朝防魔铅墙地窖（秘密工坊）",
+      "next": "y5_n0369"
+    },
+    {
+      "id": "y5_n0369",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "* 战术休整结算：0 好感 / 0 信任 / 0 银币，精神损耗抚平 soul_wear -10。",
+      "next": "y5_n0370"
+    },
+    {
+      "id": "y5_n0370",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "* 出场人物：蒂克塔·芬克（丸子头工装发明家）、伏特大宗师、奥蕾莉亚·多尔（19岁）、塞巴斯蒂安、伊芙蕾丝·米努伊（28岁）、米蕾·桑德尔（15岁半）、努尔·夏滕（18岁）、雷文。",
+      "next": "y5_n0371"
+    },
+    {
+      "id": "y5_n0371",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "【开场 · 盛夏地窖的「桑拿房」与彩烟乌龙】",
+      "next": "y5_n0372"
+    },
+    {
+      "id": "y5_n0372",
+      "section": "EXPEDITION_Y5",
+      "type": "subtitle",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "【场景 / BG】：黑夜酒馆地下二层 · 前朝防魔铅墙地窖。沉重厚实的铅板封死四壁，隔绝外界一切魔力窥探。工坊长桌上堆满精金嵌齿轮、游标卡尺、羊皮纸设计草图与铜制螺栓，中央安放着方盒状的【母盘逆向频率干扰器】主机。八月盛夏热浪积压在地窖，空气炽热而干燥。",
+      "next": "y5_n0373"
+    },
+    {
+      "id": "y5_n0373",
+      "section": "EXPEDITION_Y5",
+      "type": "subtitle",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "【BGM】：《发条与焊枪的夏夜狂想》（轻快诙谐的木管跳音伴随轻度打击乐，活泼急促）",
+      "next": "y5_n0374"
+    },
+    {
+      "id": "y5_n0374",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "【SE】：螺丝刀拧紧精密螺纹的咔嗒声、游丝发条轻快抖动的嗡鸣、伏特大宗师喝闷酒的砸嘴声。",
+      "next": "y5_n0375"
+    },
+    {
+      "id": "y5_n0375",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "八月下旬的盛夏闷热得宛如一座倒扣的密封陶炉，王都连夜无风。黑夜酒馆地下数十英尺的铅墙地窖里，温度更是直逼蒸笼。",
+      "next": "y5_n0376"
+    },
+    {
+      "id": "y5_n0376",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "两盏充能魔导吊灯垂在正中，散发着炽白的光晕。",
+      "next": "y5_n0377"
+    },
+    {
+      "id": "y5_n0377",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "长条木桌前，蒂克塔·芬克把那一头杂乱的棕色卷发紧紧盘成高耸的丸子头，鼻梁上架着圆滚滚的大号防护平光镜，身穿沾满机油印子的土黄工装背带裤。此刻，少女整个人弓在操作台前，鼻尖浸透晶莹的细汗，嘴里叼着一柄极细的淬火镊子，两手稳若磐石地握着两枚星银触针。",
+      "next": "y5_n0378"
+    },
+    {
+      "id": "y5_n0378",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "在机器正中，正是两个月前在灰铁兵工厂舍命缴获的战利品——【星银共鸣线圈】。六圈淡银色的回路在铅盒基座里流淌着宛如液态月光般的冷辉。",
+      "next": "y5_n0379"
+    },
+    {
+      "id": "y5_n0379",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "speaker": "蒂克塔",
+      "text": "「左转三点五度……星轨微调阀闭合……对齐第三谐振柱……咔！」",
+      "speakerId": "tickta",
+      "next": "y5_n0380"
+    },
+    {
+      "id": "y5_n0380",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "【SE】：极清脆悦耳的金属机簧咬合声。",
+      "next": "y5_n0381"
+    },
+    {
+      "id": "y5_n0381",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "蒂克塔（猛地吐出镊子，双手高高扬起扳手，在窄小的木板过道上原地蹦跶，工装裤口袋里的螺母撞得叮当乱响）：「接上了！装上了！师父！雷文大叔！你们看啊！灰铁厂那群老顽固设计的星银共鸣线圈，不仅完全兼容我的双极反向滤波腔，甚至把频宽直接拉高了百分之四十二！本天才简直就是魔导工程学史上的奇迹转世！」",
+      "next": "y5_n0382"
+    },
+    {
+      "id": "y5_n0382",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "伏特（光着精壮黝黑的膀子，脖子上挂着条湿透的粗麻毛巾，大马金刀地坐在重装木桶上，手里攥着大号陶土酒杯，没好气地翻了个白眼）：「喊什么喊！毛躁丫头！老子在熔炉边淬钢三十年，就没见过哪个自封奇迹的家伙不被自己的螺丝钉崩到脑门！底座的散热排气导流槽你验压了没有？减震簧片上油了没有？」",
+      "next": "y5_n0383"
+    },
+    {
+      "id": "y5_n0383",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "speaker": "蒂克塔",
+      "text": "「师父，您那套早过时啦！老古董才用齿轮油，本天才用的是双重风压循环自冷系统！只要拉下启动闸，风道能在半秒内把核心热量全排出去！来，见证划时代的瞬间——空载排气，启——动！」",
+      "speakerId": "tickta",
+      "next": "y5_n0384"
+    },
+    {
+      "id": "y5_n0384",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "雷文（穿着短袖亚麻粗布衫，手里正拿着两块浸过井水的湿凉布，正准备递给一旁累得满脸通红的工匠，眼角余光突然扫到操作台底座侧面的蜂窝状进风口，脸色骤然一变）：「等等！蒂克塔！风道侧面——」",
+      "next": "y5_n0385"
+    },
+    {
+      "id": "y5_n0385",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "雷文的提醒终究慢了半拍。",
+      "next": "y5_n0386"
+    },
+    {
+      "id": "y5_n0386",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "只听蒂克塔兴奋地一掌拍下黄铜拉杆，干扰器底座内部的魔导微型离心风轮瞬间暴起一阵尖锐的高速呼啸！狂暴的气流呼啸着卷入进风栅格，恰好将雷文先前顺手放在排风口旁防蚊用的半捆干艾草与特制薄荷熏卷一股脑吸了进去！",
+      "next": "y5_n0387"
+    },
+    {
+      "id": "y5_n0387",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "【SE】：高速风刃绞碎干燥草药的沉闷噗噗声、离心风道卡壳的刺耳摩擦声、浓烟喷薄的呼啸声。",
+      "next": "y5_n0388"
+    },
+    {
+      "id": "y5_n0388",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "滋滋滋——轰！",
+      "next": "y5_n0389"
+    },
+    {
+      "id": "y5_n0389",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "伴随着一声沉闷的咳嗽般的爆响，主机顶部的四个排气孔并没有吹出预想中的冰凉清风，反而像连发礼炮一样，噗噗噗地向着天花板喷出了一大团混合着翠绿、粉紫与浓黑的绚丽彩烟！",
+      "next": "y5_n0390"
+    },
+    {
+      "id": "y5_n0390",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "一瞬间，浓郁刺鼻的辛辣薄荷味夹杂着滚烫的焦艾草气息，如同爆炸般席卷了封闭的铅墙地窖！",
+      "next": "y5_n0391"
+    },
+    {
+      "id": "y5_n0391",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "蒂克塔（整张圆脸被彩烟熏得一片漆黑，两只大圆眼镜的镜片上只留下两圈滑稽的白圈，呆滞在原地）：「咳咳咳咳……阿嚏！！怎、怎么会有薄荷味？！我的机器成精变牙膏了吗？！」",
+      "next": "y5_n0392"
+    },
+    {
+      "id": "y5_n0392",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "伏特（被迎面扑来的浓烈草药烟呛得胡子直抖，猛烈咳嗽着把陶土杯重重砸在桌上，抄起手边的木尺就往徒弟屁股上招呼）：「咳咳咳！你个败家徒弟！老子就说你毛躁！让你别乱吸气！咳咳咳……老子的胡子都要被你熏成绿毛草了！！」",
+      "next": "y5_n0393"
+    },
+    {
+      "id": "y5_n0393",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "speaker": "蒂克塔",
+      "text": "「师父饶命！咳咳咳！阿嚏！这不是我的设计失误！是风道它自己有食欲吃进去的！雷文大叔救命呀！」",
+      "speakerId": "tickta",
+      "next": "y5_n0394"
+    },
+    {
+      "id": "y5_n0394",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "雷文（无奈地抬手捂住口鼻，抄起一块大湿布猛力挥散浓烟，顺手把跳脚的矮个子少女拎到身后）：「是我刚才顺手把防蚊草药放在进风滤网旁边了，怨不得她。好了大宗师，机器本身没炸，线圈冷光还稳着呢。」",
+      "next": "y5_n0395"
+    },
+    {
+      "id": "y5_n0395",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "伏特（瞪着眼瞅了瞅机器底部的星银冷辉，嘴里骂咧，紧握木尺的手却迅速收了回去，嘟囔着）：「哼，也就是线圈坚挺，换了劣质铜芯，今天这一炉非把地窖给烧穿不可！笨丫头，还不去擦你的滤网！」",
+      "next": "y5_n0396"
+    },
+    {
+      "id": "y5_n0396",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "【中段 · 大小姐查账式送冰块与伊芙蕾丝的晚夏宵夜局】",
+      "next": "y5_n0397"
+    },
+    {
+      "id": "y5_n0397",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "【SE】：铅墙重门外传来沉重的铜铃摇动声、重物被滑轮缆车缓缓放下的铰链嘎吱声、清脆的皮靴踏阶声。",
+      "next": "y5_n0398"
+    },
+    {
+      "id": "y5_n0398",
+      "section": "EXPEDITION_Y5",
+      "type": "subtitle",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "【场景 / BG】：铅墙地窖沉重的防爆铁门向两侧拉开，一股清凉纯净的冷气先一步涌入窒闷的室内。紧接着，一抹耀眼的金发与华贵衣裙的光彩瞬间点亮了昏暗脏乱的地下工坊。",
+      "next": "y5_n0399"
+    },
+    {
+      "id": "y5_n0399",
+      "section": "EXPEDITION_Y5",
+      "type": "subtitle",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "【BGM】：《傲娇猫咪的下午茶巡视》（华丽高雅的长笛与钢琴交织，带着俏皮的华尔兹节拍）",
+      "next": "y5_n0400"
+    },
+    {
+      "id": "y5_n0400",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "烟雾尚未散尽，地窖厚重的防爆铅门发出一阵沉重的轴承转动声。门轴刚滑开一人宽的缝隙，一道清脆骄傲、带着浓浓嫌弃却又掩不住焦急的少女娇斥便从门外砸了进来。",
+      "next": "y5_n0401"
+    },
+    {
+      "id": "y5_n0401",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "奥蕾莉亚（单手用一把缀满蕾丝的精巧折扇半掩着口鼻，另一只手提着轻巧的浅紫缎面洋伞，踩着小巧的羊皮短靴噔噔噔走下旋梯）：「咳咳！这是什么鬼地方？你们在地底下偷偷烤地瓜还是炼制剧毒炼金药剂？！整条通风暗道全是一股烧焦的薄荷草药味！塞巴斯蒂安，快把门撑开！本小姐要是被熏花了妆容，多尔商会下个月的军备折让直接扣光！」",
+      "next": "y5_n0402"
+    },
+    {
+      "id": "y5_n0402",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "金发螺旋双马尾随着步伐轻盈跃动，那一对如极品红宝石般晶莹剔透的猫瞳警惕地在狼藉的地窖里滴溜溜打转。正是多尔商会实际掌舵人——奥蕾莉亚·多尔。",
+      "next": "y5_n0403"
+    },
+    {
+      "id": "y5_n0403",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "在她身后，头发梳理得一丝不苟的老管家塞巴斯蒂安推着一辆铺着双层棉垫的平板重型手推车，从容优雅地迈入地窖。",
+      "next": "y5_n0404"
+    },
+    {
+      "id": "y5_n0404",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "手推车上赫然整整齐齐码放着三只直径半米的大号橡木桶，桶盖敞开，里面赫然是冒着森白寒气、晶莹剔透的极品高山深窖天然冰块！在冰桶中央，还镇着几只细瓷密封罐和两张散发着草木清香的细织凉席。",
+      "next": "y5_n0405"
+    },
+    {
+      "id": "y5_n0405",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "奥蕾莉亚（下巴微微扬起，折扇啪地一声合拢，红宝石般的猫眼在满头大汗的雷文和蒂克塔身上扫了一圈，傲慢地轻哼一声）：「噗噗～瞧瞧你们这群穷酸杂鱼的狼狈相！一个个热得像刚从滚水锅里捞出来的红虾，居然还在这种密闭得像蒸笼一样的铅皮盒子里敲打铁块？本小姐今天只是例行路过黑街，亲自过来审计多尔商会赞助你们的秘银备件与工模损耗记录！塞巴斯蒂安，把损耗记录板拿出来——」",
+      "next": "y5_n0406"
+    },
+    {
+      "id": "y5_n0406",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "speaker": "塞巴斯蒂安",
+      "text": "「大小姐，您出发前吩咐准备的‘审计物资’已经悉数运抵。包括城北万年冰窖直供的特等无暇冰块三石，城南‘甜雨坊’午间现熬的深井冰镇蜜桃白玉布丁八盅，以及用南境水芦苇手工编制的去火凉席两床。请问现在需要清点损耗吗？」",
+      "next": "y5_n0407"
+    },
+    {
+      "id": "y5_n0407",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "奥蕾莉亚（被老管家毫不留情地当场拆台，白皙如玉的鹅蛋脸腾地一下飞起两抹艳丽的绯红，猫眼瞪得圆圆的，气急败坏地跺脚）：「塞巴斯蒂安！多嘴的毛病扣你本月红利！谁、谁说是特意准备的！那些冰块只是商会运送南洋鲜鱼顺带剩下来的边角料！放着也是化成废水，本小姐只是不想浪费物资，才顺手施舍给你们这群连冰窖都租不起的穷鬼罢了！」",
+      "next": "y5_n0408"
+    },
+    {
+      "id": "y5_n0408",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "米蕾（十五岁半的少女穿着一身干净整洁的水蓝碎花围裙，手里端着装有冰镇拧干毛巾的水盆，从后方小厨房里轻快地跑出来，纯净无暇的大眼睛笑成了两弯月牙）：「哇！奥蕾莉亚姐姐！您真的太棒了！我们刚才还在发愁地窖太热，发条齿轮因为热胀冷缩快要卡模了呢！您送来的冰块简直就像及时雨一样！」",
+      "next": "y5_n0409"
+    },
+    {
+      "id": "y5_n0409",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "米蕾毫不犹豫地把一条冰凉柔软的湿毛巾递到奥蕾莉亚手里，又极其自然地从塞巴斯蒂安手里接过蜜桃布丁瓷罐，脸上挂满了毫不作伪的崇拜与亲近。",
+      "next": "y5_n0410"
+    },
+    {
+      "id": "y5_n0410",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "奥蕾莉亚（握着凉丝丝的毛巾，看着米蕾那张毫无心机、纯粹可爱的俏脸，原本高傲冰冷的架子瞬间坍塌了大半，有些别扭地转过脸，耳尖红红地小声咕哝）：「哼……算、算你这小丫头识相！本小姐才没有特意关照你们，只是身为投资方，必须确保核心工匠不至于中暑死在决战前夕罢了……」",
+      "next": "y5_n0411"
+    },
+    {
+      "id": "y5_n0411",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "伊芙蕾丝（慵懒地斜靠在铅门内侧的酒红色软椅上，一袭剪裁得体的暗紫色高开叉丝绒长裙勾勒出成熟曼妙的线条，手里端着一只盛满琥珀色酒液的细颈高脚杯，红唇轻扬，似笑非笑）：「哎呀呀，多尔大小姐还真是一如既往的‘顺路’呢。老娘这黑夜酒馆开在王都最偏僻混乱的死胡同深处，商会的运鱼马车要是能顺路顺到这里来，那只怕是整条护城河里的鱼都长了腿，自己跳进酒馆锅里了呢～」",
+      "next": "y5_n0412"
+    },
+    {
+      "id": "y5_n0412",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "奥蕾莉亚（像被踩了尾巴的猫一样浑身毛发倒竖，金发双马尾猛烈晃动，指着伊芙蕾丝）：「伊芙蕾丝！你这个黑心酒馆老板娘！闭嘴！再阴阳怪气，明天我就让商会联合行会切断你后厨的优质麦芽和果木炭供应！」",
+      "next": "y5_n0413"
+    },
+    {
+      "id": "y5_n0413",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "speaker": "伊芙蕾丝",
+      "text": "「咯咯咯，大小姐行行好，老娘小本经营，可经不起您吓唬。不过看在您拉来这么大三桶上好冰块的份上，今晚的盛夏特供宵夜，老娘就免费给你加一份双倍蜂蜜脆皮烤肋排好了。」",
+      "speakerId": "ivresse",
+      "next": "y5_n0414"
+    },
+    {
+      "id": "y5_n0414",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "【SE】：厚重大木托盘稳稳砸在工坊小矮桌上的钝响、诱人的烤肉油脂滋滋爆响声、冰块与麦芽酒水撞击的清脆冰裂声。",
+      "next": "y5_n0415"
+    },
+    {
+      "id": "y5_n0415",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "话音刚落，伊芙蕾丝拍了拍玉手，两名身强力壮但步伐极轻的酒馆心腹侍从便合力抬进了一只硕大的胡桃木深托盘。",
+      "next": "y5_n0416"
+    },
+    {
+      "id": "y5_n0416",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "托盘正中，是一大扇烤得外焦里嫩、通体泛着诱人焦糖红褐色的秘制熏烤果木猪肋排，浓烈醇厚的黑胡椒、迷迭香与野蜂蜜香气在热腾腾的油脂中肆意蒸腾。",
+      "next": "y5_n0417"
+    },
+    {
+      "id": "y5_n0417",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "四周则错落有致地摆放着两排磨砂厚玻璃马克杯：左边四杯是泛着深沉黑褐色泡沫、麦香浓稠冲鼻的冰镇黑麦陈酿；右边四杯则是泛着澄亮金黄微光、无数细小密集气泡正从杯底疯狂往上翻滚的无酒精冰镇金黄麦芽气泡饮！",
+      "next": "y5_n0418"
+    },
+    {
+      "id": "y5_n0418",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "蒂克塔（鼻子像小狗一样用力嗅了嗅，两只眼睛瞬间瞪大，连滚带爬地扑向小桌）：「肉！是肋排！还有冰镇冒泡的甜汽水！伊芙蕾丝姐姐万岁！米蕾妹妹快帮我擦擦手，本天才要把第三根骨头整根啃下来！」",
+      "next": "y5_n0419"
+    },
+    {
+      "id": "y5_n0419",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "米蕾（噗嗤一笑，温柔地抓起湿毛巾，细致地把蒂克塔满是油污和墨迹的十根小手擦得干干净净，顺手叉起一整块冰凉嫩滑的粉红蜜桃白玉布丁递到蒂克塔嘴边）：「蒂克塔姐姐，慢点吃，小心烫嘴。先吃一块奥蕾莉亚姐姐带来的冰蜜桃布丁降降温吧，你看你的额头都要冒汗泡了。」",
+      "next": "y5_n0420"
+    },
+    {
+      "id": "y5_n0420",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "蒂克塔（一口把整勺布丁裹进嘴里，幸福得腮帮子鼓成小皮球，含含糊糊地直哼哼）：「呜哇……冰冰凉凉甜丝丝的！桃子汁爆开了！奥蕾莉亚大小姐，虽然你脾气差得像坏掉的减压阀，但这布丁真的太绝了！」",
+      "next": "y5_n0421"
+    },
+    {
+      "id": "y5_n0421",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "speaker": "奥蕾莉亚",
+      "text": "「哼，毫无仪态的机修杂鱼！甜雨坊的御用糕点师可是被本小姐重金包揽的，市面上那些平民点心怎么能比得上？」",
+      "speakerId": "aurelia",
+      "next": "y5_n0422"
+    },
+    {
+      "id": "y5_n0422",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "伏特（此时早已抛开了木尺，抓起一大杯足有两升容量的冰镇黑麦啤酒，咕咚咕咚猛灌了一大半，冰凉泛黄的泡沫沾满了浓密的大胡子，长长哈出一口舒爽至极的凉气）：「哈啊——！！痛快！这才是男人夏天该喝的东西！伊芙蕾丝，你这桶黑麦比上个月那批带劲多了！够烈，麦芽焦香十足！雷文，接着！」",
+      "next": "y5_n0423"
+    },
+    {
+      "id": "y5_n0423",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "【SE】：盛满厚重黑啤的玻璃杯在空中划过一条弧线，雷文稳稳伸手接住。",
+      "next": "y5_n0424"
+    },
+    {
+      "id": "y5_n0424",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "雷文（碰了碰老矮人工匠的酒杯，仰头饮下一大口，冰凉顺滑、略带一丝焦苦回甘的液体瞬间浇灭了胸腔中的燥热与紧绷）：「确实是极品。多亏了奥蕾莉亚小姐的冰块，不然再好的酒在这铅房里放半个时辰也得变温水。」",
+      "next": "y5_n0425"
+    },
+    {
+      "id": "y5_n0425",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "奥蕾莉亚（听到雷文亲口道谢，眼神微妙地晃动了一下，耳根又是一热，有些慌张地用扇子敲了敲桌面）：「喂！雷文！你别以为喝了本小姐顺路的冰块就可以敷衍了事！下半年的账务流水和物资分配，等回了地面本小姐还要一项一项严格清查！」",
+      "next": "y5_n0426"
+    },
+    {
+      "id": "y5_n0426",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "speaker": "雷文",
+      "text": "「随时恭候大小姐查核。」",
+      "speakerId": "reven",
+      "next": "y5_n0427"
+    },
+    {
+      "id": "y5_n0427",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "【高潮 · 干扰器空载低频试鸣成功 + 努尔首尝气泡水名场面】",
+      "next": "y5_n0428"
+    },
+    {
+      "id": "y5_n0428",
+      "section": "EXPEDITION_Y5",
+      "type": "subtitle",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "【场景 / BG】：铅墙地窖右侧幽暗的备用逃生暗门旁。高大的深色橡木酒桶阴影下，银白短发少女静静盘腿端坐在桶顶。工坊中央热火朝天的喧闹仿佛与她隔着一层无形的水幕，但她眼眸中专注的警戒却未曾松懈分毫。",
+      "next": "y5_n0429"
+    },
+    {
+      "id": "y5_n0429",
+      "section": "EXPEDITION_Y5",
+      "type": "subtitle",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "【BGM】：《暗影中的气泡交响曲》（幽默滑稽的小提琴断音与单簧管二重奏，节奏轻巧明快）",
+      "next": "y5_n0430"
+    },
+    {
+      "id": "y5_n0430",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "【SE】：杯中碳酸气泡密集碎裂的滋滋微响、指尖在皮质记事本上飞速书写的沙沙声。",
+      "next": "y5_n0431"
+    },
+    {
+      "id": "y5_n0431",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "与中央桌台欢腾吵闹的气氛不同，地窖最角落的一处旧酒桶上，十八岁的影卫少女努尔·夏滕自始至终宛如一尊无声无息的雕塑。",
+      "next": "y5_n0432"
+    },
+    {
+      "id": "y5_n0432",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "她身穿轻便透气的贴身夜行亚麻背心，银白色的凌乱短发被打理得干脆利落，左眼的黑色皮眼罩衬得右侧那只玻璃珠般清澈冷淡的浅灰色眸子格外深邃。",
+      "next": "y5_n0433"
+    },
+    {
+      "id": "y5_n0433",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "她膝上横放着一柄开过血槽的精钢短刃，正目不斜视地监视着整座地窖唯一的通风隐蔽暗道。",
+      "next": "y5_n0434"
+    },
+    {
+      "id": "y5_n0434",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "直到雷文拿着一杯插着麦秆、装满金黄气泡饮的厚玻璃杯，迈着沉稳的步子走到酒桶旁。",
+      "next": "y5_n0435"
+    },
+    {
+      "id": "y5_n0435",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "speaker": "雷文",
+      "text": "「努尔，下来休息会儿。铅墙外有酒馆的三重幻阵，塞巴斯蒂安的人也在地面望风，方圆五百米内连一只带魔力的苍蝇都飞不进来。」",
+      "speakerId": "reven",
+      "next": "y5_n0436"
+    },
+    {
+      "id": "y5_n0436",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "努尔（浅灰右眼眨了眨，视线从暗门转回到雷文脸上，又低头看了看那只玻璃杯。杯壁上凝结着大颗大颗滚落的冰水珠，杯中那金黄色的液体正疯狂翻滚着数以万计的细碎银白气泡，发出宛如蚕食桑叶般的嘶嘶响声）：「队长。目标物体呈现非自然剧烈沸腾状态。根据影鸦生存手册第七条，常温下剧烈析出气体的液体有百分之七十六点四概率含有挥发性神经毒素或腐蚀酸液。建议封存送验。」",
+      "next": "y5_n0437"
+    },
+    {
+      "id": "y5_n0437",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "speaker": "雷文",
+      "text": "「不是毒药。这是伊芙蕾丝用焦糖麦芽熬制浓浆，借由蒂克塔的高压气泵打进深井冰水做出来的麦芽气泡水。无酒精，完全是甜的。天气这么闷，喝点冰的解暑。」",
+      "speakerId": "reven",
+      "next": "y5_n0438"
+    },
+    {
+      "id": "y5_n0438",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "努尔（看着雷文喉结滚动吞咽下去，眼中的戒备才褪去，双手极其郑重地接过大马克杯。少女微微皱眉，将精致小巧的鼻尖凑近杯口嗅了嗅）：「无刺鼻硫磺味。气味分子包含烘烤大麦、柠檬草以及蜂蜜成分。初步排除剧毒物。」",
+      "next": "y5_n0439"
+    },
+    {
+      "id": "y5_n0439",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "在全场众人的注视下，三无影卫少女像执行特级潜入任务一般，深吸一口气，抿紧薄唇，小心翼翼地把麦秆含入口中，用力一吸——",
+      "next": "y5_n0440"
+    },
+    {
+      "id": "y5_n0440",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "【SE】：麦秆吸入大量液体的咕噜声、紧接着是一连串剧烈而压抑的呛咳声。",
+      "next": "y5_n0441"
+    },
+    {
+      "id": "y5_n0441",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "努尔（整个人如遭电击般剧烈一颤，纤细的脊背瞬间绷得笔直，两只白皙小手猛地捂住自己的嘴唇，左侧眼罩险些被震歪）：「唔——！咳、咳咳！咳咳咳！！」",
+      "next": "y5_n0442"
+    },
+    {
+      "id": "y5_n0442",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "伴随着极力克制的呛咳，少女原本白皙清冷的脸颊以肉眼可见的速度染上一层宛如晚霞般的绯红，右眼眼角甚至硬生生被逼出了两滴生理性晶莹的泪花！",
+      "next": "y5_n0443"
+    },
+    {
+      "id": "y5_n0443",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "speaker": "雷文",
+      "text": "「别咽那么急！气泡水就是这样，里面的气体会刺激口腔和喉咙！」",
+      "speakerId": "reven",
+      "next": "y5_n0444"
+    },
+    {
+      "id": "y5_n0444",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "努尔（足足平复了五秒钟，胸口起伏着，右眼瞪得极圆，死死盯着杯子里那些依然欢快跳跃的气泡，右手闪电般从腰间掏出一本巴掌大的小皮质记事本和炭铅笔，极速在纸上写画）：「记录……敌性液体样本……代号‘咬舌甜水’……」",
+      "next": "y5_n0445"
+    },
+    {
+      "id": "y5_n0445",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "speaker": "伏特",
+      "text": "「哈哈哈哈哈！咬舌甜水！小丫头居然被碳酸气泡给刺杀了！老子活了六十年第一次见有人能被汽水吓成这样！」",
+      "next": "y5_n0446"
+    },
+    {
+      "id": "y5_n0446",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "speaker": "奥蕾莉亚",
+      "text": "「矮人老头你懂什么！努尔从小在那种暗无天日的杀手营里长大，哪里接触过这种平民夏天喝的怪异饮料！」",
+      "speakerId": "aurelia",
+      "next": "y5_n0447"
+    },
+    {
+      "id": "y5_n0447",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "努尔（面无表情地抬起头，炭笔在笔记本上沙沙疾走，神情严肃得宛如在向暗部统领汇报军情）：「更正描述。初接触时，液体内含数十万个微型爆炸冲击波，能在零点一秒内对舌尖神经末梢发动密集贯通突刺，引发喉部黏膜痉挛；但在冲击波消退后，口腔内残留大量高浓度糖分与回甘麦香，多巴胺分泌速率提升百分之二十……综合评定：这是一种能麻痹刺客警惕性、具备成瘾倾向的高威胁度战术甜味武器。」",
+      "next": "y5_n0448"
+    },
+    {
+      "id": "y5_n0448",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "speaker": "蒂克塔",
+      "text": "「努尔妹妹！别光分析啦！大口喝真的超爽的！你再喝两口，舌头习惯了那种小爆炸，整个人就像大热天跳进山泉水一样舒服！」",
+      "speakerId": "tickta",
+      "next": "y5_n0449"
+    },
+    {
+      "id": "y5_n0449",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "努尔（迟疑了片刻，浅灰右眼再次瞄向杯中翻腾的气泡，终于再次抿住麦秆，小口小口地吸吮了起来。这一次，少女的眉毛微微舒展，原本紧绷清冷的神色在清凉甜润的滋味中不知不觉彻底融化）：「……舌头的刺痛感，正在转化为降温反应。确认战术休整效益成立。」",
+      "next": "y5_n0450"
+    },
+    {
+      "id": "y5_n0450",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "伊芙蕾丝（掩唇娇笑，端着酒杯走上前，用纤细的手指轻轻抚了抚努尔有些凌乱的银白短发）：「小家伙，喝吧，今晚在这里没人是你的敌人，把那本小本子收起来，好好享受夏天。」",
+      "next": "y5_n0451"
+    },
+    {
+      "id": "y5_n0451",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "正当地窖内的欢闹达到顶点时，工坊中央的操作台突然传来一阵异样的轻响。",
+      "next": "y5_n0452"
+    },
+    {
+      "id": "y5_n0452",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "【SE】：纯粹、深沉、悠远宛如古寺铜钟被微风拂过的低频嗡鸣声。",
+      "next": "y5_n0453"
+    },
+    {
+      "id": "y5_n0453",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "嗡——————",
+      "next": "y5_n0454"
+    },
+    {
+      "id": "y5_n0454",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "那不是彩烟的噪音，而是一种极其悦耳、平稳且充满秩序美感的蜂鸣。长桌上，被清洗干净滤网、重新校准了全部簧片的【母盘逆向频率干扰器】主机，在三桶高山冰块散发出的冷雾环绕下，悄然自检完成！",
+      "next": "y5_n0455"
+    },
+    {
+      "id": "y5_n0455",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "主机外壳上，三圈复杂的秘银蚀刻纹路如水波般逐层亮起，中心的那枚【星银共鸣线圈】不再散发暴躁的高热，而是稳定而优雅地荡漾开一层又一层的淡银色光环。光环穿透了空气，在铅墙上投射出宛如星宿轨迹般的曼妙倒影。",
+      "next": "y5_n0456"
+    },
+    {
+      "id": "y5_n0456",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "伏特（脸上的戏谑笑容倏然收敛，大步走上前，浑浊的老眼里射出精亮的光芒，粗糙厚实的大手轻轻按在机壳上感受着震颤）：「谐振频率零点八五……无偏角漂移……气流温控完全压在三十度以下……蒂克塔，你这笨丫头，这次倒真没给老子丢人。」",
+      "next": "y5_n0457"
+    },
+    {
+      "id": "y5_n0457",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "蒂克塔（眼镜片后的大眼睛瞬间湿润了，揉了揉满是机油的小鼻子，一把抱住老矮人的胳膊）：「师父！成功了对不对？空载低频共鸣完全锁死了王都母盘的三号频段！」",
+      "next": "y5_n0458"
+    },
+    {
+      "id": "y5_n0458",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "speaker": "伏特",
+      "text": "「成了！只要带到沉星旧垒的外围高点进行实载过载测试，教廷那帮老杂毛引以为傲的结界，在这玩意儿面前就跟糊窗户的烂纸片没区别！」",
+      "next": "y5_n0459"
+    },
+    {
+      "id": "y5_n0459",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "蒂克塔一听师父夸奖，干劲瞬间爆棚，转身又呼哧呼哧从墙角帆布底下推出来一门黑漆漆、焊满黄铜箍的巨型魔导攻城臼炮，炮口冷不防直直对准了地窖天花板：「顺便一提！我还拿灰铁厂剩下的边角料攒了这门大家伙，要不要顺手试射一发——」",
+      "next": "y5_n0460"
+    },
+    {
+      "id": "y5_n0460",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "雷文眼疾手快一把按低炮管，哭笑不得：「姑奶奶，你这门工坊土造大炮先收一收！真轰穿了伊芙蕾丝姐的酒馆地板咱们今晚全得露宿街头——等开春真正攻城那天，我再喊你把炮拉上来！」满屋众人顿时笑作一团。",
+      "next": "y5_n0461"
+    },
+    {
+      "id": "y5_n0461",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "【尾声 · 午夜微风与全员约定深秋拔除沉星旧垒】",
+      "next": "y5_n0462"
+    },
+    {
+      "id": "y5_n0462",
+      "section": "EXPEDITION_Y5",
+      "type": "subtitle",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-05",
+      "text": "【场景 / BG】：午夜零点 · 黑夜酒馆后巷暗井天井。铅墙工坊顶部的防雨天窗被缓缓摇开，晚夏午夜夹杂着秋意的一缕微凉夜风徐徐吹入地窖，吹散了积郁一整晚的燥热与烤肉香气。天井上方，深蓝色的夜空缀满了疏朗的夏夜群星。",
+      "next": "y5_n0463"
+    },
+    {
+      "id": "y5_n0463",
+      "section": "EXPEDITION_Y5",
+      "type": "subtitle",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "【BGM】：《炉火余温与夜空深处》（悠长柔和的尼龙吉他独奏，伴随静谧悠扬的手风琴，温情而坚定）",
+      "next": "y5_n0464"
+    },
+    {
+      "id": "y5_n0464",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "【SE】：夏夜纺织娘在砖缝间的微弱鸣叫、风吹动天窗铁链的叮当轻响、冰块融化成水滴落桶底的滴答声。",
+      "next": "y5_n0465"
+    },
+    {
+      "id": "y5_n0465",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "午夜已过，沸腾喧闹的地窖终于归于安宁。",
+      "next": "y5_n0466"
+    },
+    {
+      "id": "y5_n0466",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "排骨被啃得只剩光溜溜的骨架，大号木桶里的高山寒冰也融化了大半，只剩下浮冰在清澈的冷水中轻轻晃荡，散发着沁人心脾的幽凉。",
+      "next": "y5_n0467"
+    },
+    {
+      "id": "y5_n0467",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "米蕾早已在铺开的水苇细凉席上缩成小小一团，手里还搂着盛空布丁的瓷罐，发出甜甜均匀的微鼾；蒂克塔则直接趴在操作台边沿，脑袋枕着厚厚的图纸，大圆眼镜歪斜地挂在一只耳朵上，嘴里还时不时嘟囔着「三号滤波阀……加倍……」的梦话。",
+      "next": "y5_n0468"
+    },
+    {
+      "id": "y5_n0468",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "塞巴斯蒂安静默无声地为熟睡的少女们盖上轻薄的棉毯，将空盘收拾整齐，推着手推车退回地窖门外的阴影中。",
+      "next": "y5_n0469"
+    },
+    {
+      "id": "y5_n0469",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "雷文、伏特、奥蕾莉亚与伊芙蕾丝四人，各自端着残酒，倚靠在天窗投下的那一束微白月光前。",
+      "next": "y5_n0470"
+    },
+    {
+      "id": "y5_n0470",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "奥蕾莉亚（优雅地轻摇折扇，吹着头顶垂落的夜风，红宝石般的猫眼静静望着天窗外的繁星，语气少有地褪去了白日的尖锐与傲气）：「还有不到三个月，盛夏就要过去了呢。」",
+      "next": "y5_n0471"
+    },
+    {
+      "id": "y5_n0471",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "speaker": "雷文",
+      "text": "「嗯。十一月中旬，晚秋大雾起的时候，沉星旧垒的魔力中继阵会进入年度例行换相周期。那是拔除这根毒刺的唯一窗口期。」",
+      "speakerId": "reven",
+      "next": "y5_n0472"
+    },
+    {
+      "id": "y5_n0472",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "speaker": "伏特",
+      "text": "「十二道关卡。影鸦那群阴沟里的耗子，加上多米尼克豢养的狂热圣殿重铠，不会比灰铁兵工厂容易啃。尤其是守望者阿斯特拉那台双极魔导翼……要是没有这台原型干扰器，咱们就算全员五阶星银武装，也得脱一层皮。」",
+      "next": "y5_n0473"
+    },
+    {
+      "id": "y5_n0473",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "speaker": "伊芙蕾丝",
+      "text": "「只要拔掉了沉星旧垒，王宫那座不可一世的母盘结界就会被撕开第一道裂缝。到时候……大元帅巴尔克的丧钟，也就该敲响了吧？」",
+      "speakerId": "ivresse",
+      "next": "y5_n0474"
+    },
+    {
+      "id": "y5_n0474",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "奥蕾莉亚（收起折扇，侧过身看着雷文，绝美的脸颊在月光下泛着瓷白的光晕，神色无比认真）：「多尔商会后续筹措的全部高纯度星银晶核与重装攻城器械，会在入秋前分批运抵西郊仓库。雷文，我不允许你们输。更不允许我投资的精工机械，碎在那种荒凉的破城堡里。听懂了吗？」",
+      "next": "y5_n0475"
+    },
+    {
+      "id": "y5_n0475",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "雷文（转过头，看着眼前这群性格各异、却在无尽长夜中将后背彼此托付的同伴，神情坚毅如铁，嘴角扬起一抹沉稳而温暖的笑意）：「放心吧。这个夏天我们流下的每一滴汗水，喝下的每一口凉酒，都算数。深秋之时，沉星旧垒必破。」",
+      "next": "y5_n0476"
+    },
+    {
+      "id": "y5_n0476",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "在他们身后的阴影中，坐在酒桶上的努尔悄悄收起了写满记录的小本子，小心地将已经喝得精光、只剩几粒细碎冰晶的马克杯稳稳放在木架上。",
+      "next": "y5_n0477"
+    },
+    {
+      "id": "y5_n0477",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "少女抚了抚腰间的短刃，右眼在夜色中闪烁着清冷而坚决的光芒。",
+      "next": "y5_n0478"
+    },
+    {
+      "id": "y5_n0478",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "晚风吹过天窗，拂动着所有人的发丝与衣角，带着晚夏最后的热意，悄然迎向即将到来的决战深秋。",
+      "next": "y5_n0479"
+    },
+    {
+      "id": "y5_n0479",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "【换季废萌间章九（INT_Y5_SUMMER_09）· 完】",
+      "next": "y5_n0480"
+    },
+    {
+      "id": "y5_n0480",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "speaker": "换季间章十",
+      "text": "《旧红披风的新补丁与岁末热炖菜宴》",
+      "next": "y5_n0481"
+    },
+    {
+      "id": "y5_n0481",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "* 时间锚点：第 5 年 · 12 月 24 日（岁末初雪夜 · 傍晚六点至深夜）",
+      "next": "y5_n0482"
+    },
+    {
+      "id": "y5_n0482",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "* 场景舞台：王都下城贫民窟 · 避风暗巷深处的安全屋前屋与炭炉长餐桌",
+      "next": "y5_n0483"
+    },
+    {
+      "id": "y5_n0483",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "* 战术休整结算：0 好感 / 0 信任 / 0 银币，精神损耗抚平 soul_wear -10。",
+      "next": "y5_n0484"
+    },
+    {
+      "id": "y5_n0484",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "* 出场人物：雷文、米蕾·桑德尔（15 岁半）、卡莲·菲尔（火红高马尾间藏赤红兽耳）、菲莉丝（19 岁，颈系细黑皮带银铃铛项圈的人类少女）、埃琳娜·瓦尔海特、克莱尔·瓦尔海特、努尔·夏滕（18 岁）。",
+      "next": "y5_n0485"
+    },
+    {
+      "id": "y5_n0485",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "* 隔空送礼致意（场外暗线）：菲德莉娅（近卫军中营）、梅莫莉亚（王立禁书库）、布兰琪（王宫东翼深殿）、安妮玛、索莱尔与露娜（城郊草药花房）。",
+      "next": "y5_n0486"
+    },
+    {
+      "id": "y5_n0486",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "【开场 · 暖炉、针线与旧红披风的新补丁】",
+      "next": "y5_n0487"
+    },
+    {
+      "id": "y5_n0487",
+      "section": "EXPEDITION_Y5",
+      "type": "subtitle",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-05",
+      "text": "【场景 / BG】：王都下城贫民窟安全屋前屋。厚重粗粝的深灰防寒毛毡门帘将门外的凛冽朔风与漫天初雪严实隔绝。室内正中央的一口双层红砖壁炉里，果木炭正烧得噼啪作响，橘红色的暖光伴随松脂清香弥漫开来。长条杉木餐桌上铺着干净的蓝白格子棉布，擦洗得锃亮的黄铜吊灯悬在屋顶，照亮了屋内质朴而温馨的每一寸角落。窗棂外积起了一层毛茸茸的白雪，偶有夜风掠过破旧窄巷，带起呜呜的呼啸，愈发衬得屋内宁谧温暖。",
+      "next": "y5_n0488"
+    },
+    {
+      "id": "y5_n0488",
+      "section": "EXPEDITION_Y5",
+      "type": "subtitle",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "【BGM】：《冬夜炉火与旧呢绒》（舒缓轻柔的木吉他分解和弦伴随大提琴低音铺底，静谧、温情而绵长）",
+      "next": "y5_n0489"
+    },
+    {
+      "id": "y5_n0489",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "【SE】：壁炉内木柴爆裂的轻微噼啪声、灶台上厚铁锅里浓稠汤汁咕嘟咕嘟翻滚的冒泡声、锋利铜剪刀剪断粗线头的清脆咔嚓声。",
+      "next": "y5_n0490"
+    },
+    {
+      "id": "y5_n0490",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "傍晚六点一刻，十二月岁末的初雪将整座王都的房顶、窄巷与残垣尽数染白。",
+      "next": "y5_n0491"
+    },
+    {
+      "id": "y5_n0491",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "安全屋的长木桌旁，十五岁半的纯人类少女米蕾·桑德尔正端坐在一张结实的小圆凳上。",
+      "next": "y5_n0492"
+    },
+    {
+      "id": "y5_n0492",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "少女身上套着洗得干干净净的水蓝色碎花棉围裙，两截挽起的小臂白皙柔软，柔顺的淡蓝紫色长发梳成了一条规整的粗麻花辫，柔柔顺顺地垂在胸前。她低垂着眼眸，纤细十指捏着一枚小巧的银顶针和一根穿透了暗红棉线的粗骨针，神情专注得宛如在雕琢一件传世艺术品。",
+      "next": "y5_n0493"
+    },
+    {
+      "id": "y5_n0493",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "平铺在她膝头与桌案上的，是一件承载了漫长岁月与无数硝烟战痕的暗红色羊毛大披风。",
+      "next": "y5_n0494"
+    },
+    {
+      "id": "y5_n0494",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "那是雷文披挂了数个年头、走过无尽暗巷与死境的标志性外袍。在过去的半年里，经历盛夏灰铁兵工厂的崩山重锤火花迸射，又硬抗了晚秋沉星旧垒守望者阿斯特拉的陨石风暴与利刃撕扯，这件历经沧桑的旧披风左肩与下摆边沿已磨损得近乎抽丝，赫然裂开了三道狰狞的口子。",
+      "next": "y5_n0495"
+    },
+    {
+      "id": "y5_n0495",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "米蕾正用一块从多尔商会残料里挑出的高密度深绯色羊毛绒布，裁切成规整利落的厚实补丁，覆在磨损最严重的面料底层，细密平整地挑起锁边针脚。每一针穿过硬挺的呢绒，骨针都会在顶针铜面上发出极其轻微的叮叮脆响。",
+      "next": "y5_n0496"
+    },
+    {
+      "id": "y5_n0496",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "雷文坐在壁炉对侧的一张旧木摇椅上，赤着一双宽大且布满厚茧的大手，正在用粗油布擦拭着五阶星银阔剑的护手与剑刃卡槽。",
+      "next": "y5_n0497"
+    },
+    {
+      "id": "y5_n0497",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "男人身上只穿了一件宽松质朴的深灰毛线衫，棱角分明的侧脸在炭火照耀下透着几分难得的松弛，眼眸低敛，呼吸沉稳悠长。",
+      "next": "y5_n0498"
+    },
+    {
+      "id": "y5_n0498",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "雷文（擦拭剑脊的动作微微一顿，抬眼看着少女指尖不停穿梭的针线，眼底掠过一丝温和的笑意）：「米蕾，差不多收尾就行了。那件披风跟了我五年，本就是挡泥溅血用的粗笨家当，边缘再怎么抽丝也防不住重锤劈砍，不用缝得像教廷高级司铎的锦袍一样精细。」",
+      "next": "y5_n0499"
+    },
+    {
+      "id": "y5_n0499",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "米蕾（头也不抬，鼓着两腮，手里的骨针极稳当又敏捷地挑过一圈回针，声音温软却带着不容商量的认真）：「才不是粗笨家当呢。雷文先生每次冲在最前头的时候，所有人只要在浓烟和大雾里看见这一抹暗红色，心里就会踏实下来。它不仅是防风的袍子，还是咱们全队的帅旗呢！要是破破烂烂地漏着冷风，大叔在雪地里巡逻脖子会受凉的。」",
+      "next": "y5_n0500"
+    },
+    {
+      "id": "y5_n0500",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "speaker": "雷文",
+      "text": "「我好歹是中阶高位战气锻体，哪怕在暴风雪里站三个时辰，气血运转起来也不会着凉。」",
+      "speakerId": "reven",
+      "next": "y5_n0501"
+    },
+    {
+      "id": "y5_n0501",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "米蕾（咔嚓一声，极其熟练地咬断了棉线，小心翼翼地把最后一记隐蔽线结收紧在内衬下，抬起那双清澈透亮的大眼睛认真地看着他）：「战气是战气，保暖是保暖，安妮玛修女反复叮嘱过，寒冬腊月最容易耗损心脉元气。好啦，您瞧！新补丁用了双重交叠锁线，里头我还特意垫了一层鞣制过的防风鹿皮软衬，又暖和又耐磨，就算再碰到阿斯特拉那种大风刃，也休想轻易吹透它！」",
+      "next": "y5_n0502"
+    },
+    {
+      "id": "y5_n0502",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "少女站起身，两手托起宽大厚重的披风抖开。橘红色的壁炉火光照耀下，原本破损抽丝的边缘被工整扎实的新补丁填补完好，针脚细密得如同一列列列阵整齐的小士兵，沉稳、厚重而温暖。",
+      "next": "y5_n0503"
+    },
+    {
+      "id": "y5_n0503",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "雷文（接过披风披在肩头试了试，领口与肩部的贴合感严丝合缝，沉甸甸的暖意顺着脖颈缓缓渗入胸膛）：「手艺确实越来越精湛了。辛苦你了，米蕾。」",
+      "next": "y5_n0504"
+    },
+    {
+      "id": "y5_n0504",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "米蕾（白皙的小脸被炉火映得粉扑扑的，开心地把骨针插回针线包里，旋即像想起什么要紧事一样惊呼一声，提着裙角哒哒哒地跑向灶台）：「呀！我的慢火浓汤！可千万不能糊底！」",
+      "next": "y5_n0505"
+    },
+    {
+      "id": "y5_n0505",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "灶台上的大号铸铁深锅里，随着锅盖掀开一道缝隙，滚烫浓郁的香气如同积压已久的洪流瞬间炸裂开来！",
+      "next": "y5_n0506"
+    },
+    {
+      "id": "y5_n0506",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "那是一锅用牛棒骨与老母鸡熬制了整整三个时辰的高汤打底，投入了足足四大块肥瘦相间、慢炖至酥烂脱骨的优质牛胸腩，搭配拳头大小的黄心粉土豆、甜胡萝卜块、切碎的紫皮洋葱、整颗甜蒜头与大把新鲜迷迭香与月桂叶，最后倾入小半坛微酸解腻的干红葡萄酒焖煮出来的岁末热炖菜。",
+      "next": "y5_n0507"
+    },
+    {
+      "id": "y5_n0507",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "粘稠滚烫的红褐色浓汁咕嘟冒泡，每一块牛肉都在浓汁包裹下泛着琥珀色的光泽，土豆沙糯微化，香气浓郁得几乎能顺着门缝钻出三条街去。",
+      "next": "y5_n0508"
+    },
+    {
+      "id": "y5_n0508",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "speaker": "米蕾",
+      "text": "「土豆已经完全酥软了，牛肉用筷子一戳就能穿透。雷文先生，等卡莲姐姐和菲莉丝她们过来，正好可以直接开席！」",
+      "speakerId": "milia",
+      "next": "y5_n0509"
+    },
+    {
+      "id": "y5_n0509",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "speaker": "雷文",
+      "text": "「那两个丫头只要闻到肉味，比王宫猎犬跑得还快，估计这会儿已经在巷子口了。」",
+      "speakerId": "reven",
+      "next": "y5_n0510"
+    },
+    {
+      "id": "y5_n0510",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "【中段 · 不请自来的大胃王与岁末串门潮】",
+      "next": "y5_n0511"
+    },
+    {
+      "id": "y5_n0511",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "【SE】：门外积雪被沉重皮靴踩得嘎吱作响的飞奔脚步声、清脆急促的银铃铛乱响声、木门被猛烈拍打的砰砰声。",
+      "next": "y5_n0512"
+    },
+    {
+      "id": "y5_n0512",
+      "section": "EXPEDITION_Y5",
+      "type": "subtitle",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "【场景 / BG】：门帘被一只裹着皮毛手套的手猛力掀开，伴随着一股夹杂着雪沫的凌冽夜风，两道浑身冒着腾腾热气的矫健身影一前一后冲了进来。厚毛毡帘落下，风雪被严严实实挡在门外，门后挂着的一串铜风铃被带得叮咚乱颤。",
+      "next": "y5_n0513"
+    },
+    {
+      "id": "y5_n0513",
+      "section": "EXPEDITION_Y5",
+      "type": "subtitle",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "【BGM】：《冬夜踏雪归家》（欢快跳跃的爱尔兰锡哨与手风琴二重奏，充满浓浓的市井烟火气与喧闹欢腾）",
+      "next": "y5_n0514"
+    },
+    {
+      "id": "y5_n0514",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "卡莲（头顶那对藏在蓬松火红高马尾间的赤红兽耳敏锐地抖了抖，整个人像只嗅到鱼干的大猫，一进门就趴在空气中猛吸两口，亮澄澄的金黄色兽瞳瞬间爆发出狼一样的绿光）：「肉！是整块炖牛腩的味道！雷文！米蕾！我们冲破了贫民窟三条被积雪封死的烂泥巴路，连靴子底都快跑脱胶了，快给我来一大碗！我感觉我的胃袋快要自我消化了！！」",
+      "next": "y5_n0515"
+    },
+    {
+      "id": "y5_n0515",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "少女一把扯下厚厚的羊毛围巾，火红的长马尾随意地甩在肩头，那对藏在发丝里的赤红毛茸茸兽耳因为极度亢奋而在头顶左右摇晃，耳尖冻得微红，鼻尖还沾着两点晶莹未化的细雪。",
+      "next": "y5_n0516"
+    },
+    {
+      "id": "y5_n0516",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "菲莉丝（十九岁的人类少女有着一头蓬松利落的橘红短发，脖颈上系着那条从不离身的细黑皮带银铃铛项圈，此刻正一边跺着靴子上的积雪，一边死死抱紧怀里的皮质大包，气喘吁吁地推开卡莲的屁股）：「卡莲姐！你别像头野猪一样横冲直撞挡在门口！米蕾，我平安完成任务回来了！呜呜呜，外面简直要冻死人了，北风刮在脸上像刀子割一样！」",
+      "next": "y5_n0517"
+    },
+    {
+      "id": "y5_n0517",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "菲莉丝颈间的银铃铛随着她跺脚的动作发出清脆悦耳的叮当声。她虽然也是一头橘红亮发，但头顶光洁整齐，是货真价实的人类少女，绝无兽耳特征，身形娇小灵动，一双杏眼骨碌碌地盯着热锅，直咽口水。",
+      "next": "y5_n0518"
+    },
+    {
+      "id": "y5_n0518",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "卡莲（解下腰间的大剑咔哒一声靠在门背后的武器架上，两步蹿到灶台前，爪子刚想往锅盖上伸）：「菲莉丝少废话！刚才在东区桥头你还非要停下来看杂耍，要不是老娘拎着你的领子跑，咱们早半个时辰就能坐在这吃肉了！米蕾妹子，先给我盛那块最大的带筋牛腩！」",
+      "next": "y5_n0519"
+    },
+    {
+      "id": "y5_n0519",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "菲莉丝（像护食的幼崽一样瞬间挤到锅前，双手张开护住灶台，杏眼瞪得圆圆的）：「凭什么你先吃最大的！今天去城南孤儿院送冬衣和炭火，明明是我背的东西最多！而且我还带回了超重要的战略机密！雷文大叔，你看！」",
+      "next": "y5_n0520"
+    },
+    {
+      "id": "y5_n0520",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "菲莉丝骄傲地从怀里小心翼翼掏出一叠用粗麻绳扎得规规整整的厚羊皮纸片，献宝似地拍在雷文面前的木桌上。",
+      "next": "y5_n0521"
+    },
+    {
+      "id": "y5_n0521",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "speaker": "雷文",
+      "text": "「这是？」",
+      "speakerId": "reven",
+      "next": "y5_n0522"
+    },
+    {
+      "id": "y5_n0522",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "speaker": "菲莉丝",
+      "text": "「是孤儿院那群小豆丁们亲手画的新年贺卡！他们听说‘红披风大剑士大叔’和‘红尾巴怪力姐姐’又要去打大坏蛋了，连夜用木炭头和压榨的甜菜汁画的！老院长让我务必亲手交到雷文大叔手里！」",
+      "speakerId": "felis",
+      "next": "y5_n0523"
+    },
+    {
+      "id": "y5_n0523",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "最上面的一张粗纸上，用歪歪扭扭的黑色木炭线条勾勒出一个披着硕大红色三角斗篷、扛着一柄比人还高的大剑的方脑袋小人；在小人身边，画着一个头顶长着两只尖尖红耳朵、正在张牙舞爪吞吃整头烤猪的长发小人；底下还用稚嫩的炭笔字迹歪歪扭扭地写着一行大字：《祝红披风大英雄与大胃王红耳朵姐姐岁末吃饱饱！新年把坏公爵打趴下！》",
+      "next": "y5_n0524"
+    },
+    {
+      "id": "y5_n0524",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "卡莲（原本火热的手指瞬间僵在半空，金黄兽瞳死死盯着画里那个吃烤猪的形象，赤红兽耳噌地一下竖得笔直）：「菲莉丝！！什么叫大胃王红耳朵姐姐？！这头猪画得比我的脑袋还大两倍！这是污蔑！老娘的食量明明优雅得很！」",
+      "next": "y5_n0525"
+    },
+    {
+      "id": "y5_n0525",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "speaker": "菲莉丝",
+      "text": "「略略略！小豆丁们看得最清楚了，上次去院里，是谁一口气把三个大列巴和半盆奶油豌豆泥舔得干干净净连盘子都不用洗的？」",
+      "speakerId": "felis",
+      "next": "y5_n0526"
+    },
+    {
+      "id": "y5_n0526",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "speaker": "米蕾",
+      "text": "「好啦好啦，两位姐姐快别吵了。锅里的肉管够，我整整炖了十磅牛腩呢！快去洗手，先喝一碗热苹果醋暖暖身子。」",
+      "speakerId": "milia",
+      "next": "y5_n0527"
+    },
+    {
+      "id": "y5_n0527",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "正当两只小野猫在灶台前闹腾不休时，门帘外再次传来了沉稳而优雅的叩门声。两轻一重，节律分明。",
+      "next": "y5_n0528"
+    },
+    {
+      "id": "y5_n0528",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "【SE】：门帘掀开，伴随着一阵极清雅诱人的黄油烘焙甜香与肉桂果香。",
+      "next": "y5_n0529"
+    },
+    {
+      "id": "y5_n0529",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "埃琳娜（瓦尔海特家主母身着一袭剪裁素雅端庄的深蓝细绒斗篷，发髻高挽，神态温柔端庄，手里稳稳端着一只被厚棉巾包裹着的白瓷大烤盘）：「雷文先生，米蕾，大家晚上好。远远闻着巷子口的炖肉香，就知道你们这儿已经热火朝天了。」",
+      "next": "y5_n0530"
+    },
+    {
+      "id": "y5_n0530",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "克莱尔（跟在母亲身后，十九岁的贵族少女穿着一身利落保暖的鹿皮猎装短袍，金棕色的长卷发扎成俏皮的半马尾，双手提着一只小巧精致的漆木提盒，精致的下巴微微昂起，眼神有些别扭地扫过满屋的喧闹）：「轻咳……先声明，我可不是为了吃炖肉特意跑过来的。只是今天西区烘焙坊送来了最新鲜的焦糖青苹果，母亲非要烤成苹果派，我只是顺路充当车夫帮她搬运礼盒罢了。」",
+      "next": "y5_n0531"
+    },
+    {
+      "id": "y5_n0531",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "卡莲（一眼瞄到了埃琳娜掀开棉巾后露出的金黄酥脆大烤派，兽耳激动地前后扑闪）：「哇！是埃琳娜夫人亲手烤的千层肉桂苹果派！克莱尔你别装了，你的眼睛刚才在门外就一直往铁锅里瞄，我都听见你咽口水的声音了！」",
+      "next": "y5_n0532"
+    },
+    {
+      "id": "y5_n0532",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "克莱尔（像被踩了尾巴一样白皙的俏脸瞬间浮现一层薄红，狠狠瞪了赤耳少女一眼）：「谁、谁咽口水了！卡莲你这只野蛮粗鲁的红狐狸，不准用你那双刚摸过剑柄的脏爪子碰我的派！」",
+      "next": "y5_n0533"
+    },
+    {
+      "id": "y5_n0533",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "speaker": "埃琳娜",
+      "text": "「好了克莱尔，明明在马车上还念叨着不知道米蕾炖汤的火候够不够呢。米蕾，我带了加了肉豆蔻与丁香的糖渍红茶汁，等会儿加两勺到苹果派上，给大伙儿解解腻。」",
+      "speakerId": "elena",
+      "next": "y5_n0534"
+    },
+    {
+      "id": "y5_n0534",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "speaker": "米蕾",
+      "text": "「太好了埃琳娜夫人！您的苹果派永远是全王都最酥脆的！克莱尔姐姐快坐，炉火边最暖和！」",
+      "speakerId": "milia",
+      "next": "y5_n0535"
+    },
+    {
+      "id": "y5_n0535",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "克莱尔撇了撇嘴，嘴上哼了一声，身体却极其顺从地在米蕾拉开的木椅上坐下，双手凑近橘红色的炭火，舒服地长舒了一口白气。",
+      "next": "y5_n0536"
+    },
+    {
+      "id": "y5_n0536",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "speaker": "雷文",
+      "text": "「少了一个人。」",
+      "speakerId": "reven",
+      "next": "y5_n0537"
+    },
+    {
+      "id": "y5_n0537",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "speaker": "卡莲",
+      "text": "「谁？蒂克塔和伏特老头在酒馆铅房喝黑啤，奥蕾莉亚大小姐回商会总部主持岁末账目……还有谁？」",
+      "speakerId": "karen",
+      "next": "y5_n0538"
+    },
+    {
+      "id": "y5_n0538",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "speaker": "米蕾",
+      "text": "「是努尔姐姐！她一个时辰前说要去屋顶巡查贫民窟周边的暗哨动向，到现在还没进屋！外面可是正下着大暴雪呢！」",
+      "speakerId": "milia",
+      "next": "y5_n0539"
+    },
+    {
+      "id": "y5_n0539",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "【高潮 · 四方盟友的隔空节礼与爆笑炖菜抢肉大战】",
+      "next": "y5_n0540"
+    },
+    {
+      "id": "y5_n0540",
+      "section": "EXPEDITION_Y5",
+      "type": "subtitle",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-05",
+      "text": "【场景 / BG】：安全屋门外侧狭窄的屋檐暗角。狂风裹挟着细碎的干雪漫天席卷，屋檐下挂满了尖锐的冰棱。",
+      "next": "y5_n0541"
+    },
+    {
+      "id": "y5_n0541",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-05",
+      "text": "一道娇小单薄的身影宛如无声的黑影，正静静蜷缩在背风处的房梁横木上。她身上披着一层厚厚的雪粉，只有右眼那一点清澈如冰的浅灰眸光，在风雪中冷静监视着死巷尽头的每一个动静。",
+      "next": "y5_n0542"
+    },
+    {
+      "id": "y5_n0542",
+      "section": "EXPEDITION_Y5",
+      "type": "subtitle",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-07",
+      "text": "【BGM】：《雪夜中的冰霜与火种》（空灵纯净的竖琴声逐渐转入温暖明亮的长笛与弦乐齐奏）",
+      "next": "y5_n0543"
+    },
+    {
+      "id": "y5_n0543",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-07",
+      "text": "【SE】：嘎吱一声，木门被大力推开，温暖耀眼的橘黄火光直直射入幽暗冰冷的雪地中。",
+      "next": "y5_n0544"
+    },
+    {
+      "id": "y5_n0544",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-07",
+      "text": "呼啦——！",
+      "next": "y5_n0545"
+    },
+    {
+      "id": "y5_n0545",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-07",
+      "text": "雷文披着刚缝好的暗红披风大步踏出屋门，米蕾紧随其后，手里还端着一碗冒着滚烫热气的牛肉浓汤。雷文抬头望向屋檐阴影，沉声开口：「努尔，下来。」",
+      "next": "y5_n0546"
+    },
+    {
+      "id": "y5_n0546",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-07",
+      "text": "横木上的小黑影微微一晃，甚至没有带落一片雪花，银白短发少女便轻若鸿毛地落在雪地上，左眼的漆黑皮质眼罩遮挡着旧痕，右眼平静无波。",
+      "next": "y5_n0547"
+    },
+    {
+      "id": "y5_n0547",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-07",
+      "speaker": "努尔",
+      "text": "「报告队长。下城西区外围三处教廷眼线均已处于醉酒状态，方圆八百米无任何敌性魔力波动反应。防守任务进行中，我保持警戒……」",
+      "speakerId": "null",
+      "next": "y5_n0548"
+    },
+    {
+      "id": "y5_n0548",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（不等她说罢，直接伸出一只铁钳般的大手，一把扣住少女纤细的肩膀，不由分说地把她往屋里拽）：「今天的防守任务取消。进屋，吃肉。」",
+      "next": "y5_n0549"
+    },
+    {
+      "id": "y5_n0549",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-07",
+      "speaker": "米蕾",
+      "text": "「努尔姐姐！睫毛上都结霜花了！今天可是岁末团聚夜，哪有让人在大雪地里挨冻看门的道理！快进屋烤火！」",
+      "speakerId": "milia",
+      "next": "y5_n0550"
+    },
+    {
+      "id": "y5_n0550",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-07",
+      "text": "努尔（整个人被雷文强大的力道半拎半拽进屋，右眼里浮现出一丝前所未有的迷茫与无措，两只小手僵硬地护在胸前）：「等等……根据影鸦暗部保密条例，影卫不可与主体目标同席进食，会降低对刺杀意图的……唔！」",
+      "next": "y5_n0551"
+    },
+    {
+      "id": "y5_n0551",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-07",
+      "text": "话未说完，门帘刚落锁，一块被木签串着的滚烫香脆烤土豆已经被卡莲直接塞进了少女微张的嘴里！",
+      "next": "y5_n0552"
+    },
+    {
+      "id": "y5_n0552",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-07",
+      "speaker": "卡莲",
+      "text": "「少拿你那套死板条例念经了！进门就是一家人，再敢往外跑，老娘就把你绑在椅子上喂你吃三碗炖牛腩！」",
+      "speakerId": "karen",
+      "next": "y5_n0553"
+    },
+    {
+      "id": "y5_n0553",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-07",
+      "text": "热腾腾的土豆在口中散发出黄油与焦香，驱散了唇齿间积攒了一整夜的严寒。努尔含着土豆，右眼愣愣地看着眼前热气蒸腾的餐桌，整个人呆坐在壁炉旁特意为她拉开的软垫木椅上，原本紧绷如铁的脊背在满屋的欢声笑语中悄悄松软了下来。",
+      "next": "y5_n0554"
+    },
+    {
+      "id": "y5_n0554",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-07",
+      "text": "【SE】：窗外突然传来扑棱棱的翅膀拍击声，伴随着气窗小锁簧片微弱的咔哒开启声。",
+      "next": "y5_n0555"
+    },
+    {
+      "id": "y5_n0555",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-07",
+      "text": "众人目光齐刷刷抬起。只见安全屋高处用于换气的斜角小木窗被推开了一条缝隙，一道散发着微弱暗紫光芒的影子轻盈地滑翔而入，啪嗒一声稳稳落在了长桌中央的一只空杯沿上。",
+      "next": "y5_n0556"
+    },
+    {
+      "id": "y5_n0556",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-07",
+      "text": "那是一只用深紫色古旧羊皮纸折叠而成的魔法纸鸦，双眼是用两粒细小的黑曜石点缀而成，羽翼边缘还闪烁着某种高深隐秘的禁书结界流光。",
+      "next": "y5_n0557"
+    },
+    {
+      "id": "y5_n0557",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-07",
+      "speaker": "菲莉丝",
+      "text": "「有敌袭？！暗部传信傀儡？！」",
+      "speakerId": "felis",
+      "next": "y5_n0558"
+    },
+    {
+      "id": "y5_n0558",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-07",
+      "speaker": "雷文",
+      "text": "「别紧张。这是禁书库的特异回音信使。」",
+      "speakerId": "reven",
+      "next": "y5_n0559"
+    },
+    {
+      "id": "y5_n0559",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-07",
+      "text": "纸鸦歪了歪脑袋，嘴里衔着的一根细银丝松开，一只巴掌大小、通体绘着精致金色蔷薇花纹的密封黑锡茶叶罐稳稳落在桌上。紧接着，纸鸦身上的暗紫光华流转，一段清冷孤高、带着典型禁书库特有傲娇与毒舌的女声在空气中幽幽回荡开来：",
+      "next": "y5_n0560"
+    },
+    {
+      "id": "y5_n0560",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-07",
+      "text": "梅莫莉亚（透过纸鸦传音，语气依旧冰冷高贵，但背景音隐隐能听到羊皮古卷翻动的沙沙声）：「雷文，还有你们那群吵闹的杂鱼同伙。别以为躲在下城地下就能擅自把本席排除在岁末餐桌之外。多米尼克的眼线虽然把禁书库顶层的重力锁加固到了十二重，但这种劣质神圣锁链连本席的一只纸鸦都拦不住。罐子里是前朝皇家珍藏的特级萨布里埃烘焙红茶，配你们那些粗鄙油腻的炖肉正好。明年春分前，把母盘的第三偏振拓扑图送过来，要是敢在决战前死了，本席会把你们所有人的名字写在无回深渊的诅咒石碑最顶端。新年平安，愚蠢的共犯们。」",
+      "next": "y5_n0561"
+    },
+    {
+      "id": "y5_n0561",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-07",
+      "text": "话音刚落，紫色纸鸦噗的一声化作一团无害的淡紫烟尘，只留下一张折叠整齐的羊皮纸条和那罐价值连城的顶级红茶。",
+      "next": "y5_n0562"
+    },
+    {
+      "id": "y5_n0562",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-07",
+      "speaker": "卡莲",
+      "text": "「嘴上说得跟要杀人一样，送的茶罐比谁都大！那个死傲娇书呆子魔女，果然也是闲得发慌！」",
+      "speakerId": "karen",
+      "next": "y5_n0563"
+    },
+    {
+      "id": "y5_n0563",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-07",
+      "text": "还没等卡莲笑完，门外走廊的暗格小木门再次发出轻微的绳索牵引声。那是安全屋专门用于接收外界隐秘死信箱的隐蔽滑轮装置。",
+      "next": "y5_n0564"
+    },
+    {
+      "id": "y5_n0564",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-07",
+      "text": "【SE】：滑轮吱嘎转动，两只包裹严密的竹藤礼篮顺着轨道缓缓滑入室内暗格。",
+      "next": "y5_n0565"
+    },
+    {
+      "id": "y5_n0565",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-07",
+      "speaker": "克莱尔",
+      "text": "「这是什么？没有署名，但绑着近卫军的暗记火漆！」",
+      "speakerId": "claire",
+      "next": "y5_n0566"
+    },
+    {
+      "id": "y5_n0566",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-07",
+      "text": "雷文走上前拆开第一个沉甸甸的竹篮。里面整整齐齐码放着两整条熏制得色泽油亮、散发着浓郁松木烟熏香气的北境极品鹿肉干，旁边还塞着两坛用红泥封口的军营烈性蜂蜜老酒。",
+      "next": "y5_n0567"
+    },
+    {
+      "id": "y5_n0567",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-07",
+      "text": "在酒坛颈部，系着一张用刚硬工整的军用笔迹书写的硬纸卡片：",
+      "next": "y5_n0568"
+    },
+    {
+      "id": "y5_n0568",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-07",
+      "speaker": "菲德莉娅",
+      "text": "「大营换防交接完毕。多米尼克与巴尔克昨夜在枢密院发生激烈争吵，王廷外围调防漏洞已记录归档。军中特级配给熏肉与北境蜜酒，供战友们暖胃壮行。第 6 年开春，静待信风。——菲德莉娅敬上。」",
+      "speakerId": "fidelia",
+      "next": "y5_n0569"
+    },
+    {
+      "id": "y5_n0569",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-07",
+      "text": "而在第二个铺着干草与白色棉布的柳条篮里，则是一整盒用精美水晶罐封装的王宫东翼秘制蔷薇浸白蜜饯，以及大包用红绳扎好、散发着幽微草药清香的安神暖身药草浴包。",
+      "next": "y5_n0570"
+    },
+    {
+      "id": "y5_n0570",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-07",
+      "text": "两封截然不同风格的卡片并排躺在棉布上：",
+      "next": "y5_n0571"
+    },
+    {
+      "id": "y5_n0571",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-07",
+      "speaker": "布兰琪",
+      "text": "「东翼深殿一切如常，犹大安插的暗桩已被尽数拔除或收买，安心备战。随礼附上王室贡品蔷薇蜜饯，愿甜意驱散冬寒。」",
+      "speakerId": "blanche",
+      "next": "y5_n0572"
+    },
+    {
+      "id": "y5_n0572",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-07",
+      "text": "露娜与索莱尔、安妮玛（附在草药包上的卡片，字迹前半段娟秀，后半段则画着一个张牙舞爪的小恶魔笑脸）：「安妮玛修女特制的透骨驱寒药包，给大叔和大家泡脚解乏～姐姐在神殿替大家祈福（其实她被大主教罚抄经文脱不开身，嘻嘻！）。雷文大叔，别忘了明年的草莓软糕哦！——爱你的直球小月亮露娜敬上。」",
+      "next": "y5_n0573"
+    },
+    {
+      "id": "y5_n0573",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-07",
+      "text": "看着摊开在餐桌上的茶罐、鹿肉干、蜜酒、蔷薇糖与草药包，整个屋子里的气氛彻底沸腾了。",
+      "next": "y5_n0574"
+    },
+    {
+      "id": "y5_n0574",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-07",
+      "speaker": "埃琳娜",
+      "text": "「虽各处险境，心意却从未断绝。真好啊，这就是我们走过五年的成果。」",
+      "speakerId": "elena",
+      "next": "y5_n0575"
+    },
+    {
+      "id": "y5_n0575",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-07",
+      "speaker": "米蕾",
+      "text": "「好啦！四方盟友的心意全都到齐了！开席！今晚谁都不准客气，把锅里的肉和派全部吃光！」",
+      "speakerId": "milia",
+      "next": "y5_n0576"
+    },
+    {
+      "id": "y5_n0576",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-07",
+      "speaker": "卡莲",
+      "text": "「抢肉啦——！那块最大的带筋牛腩是我的！！」",
+      "speakerId": "karen",
+      "next": "y5_n0577"
+    },
+    {
+      "id": "y5_n0577",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-07",
+      "text": "菲莉丝（项圈上的银铃铛疯狂乱晃，身法敏捷得宛如小猴子，从侧面用木叉精准拦截）：「休想！卡莲姐你休想得逞！那块是留给雷文大叔的！看我的回马叉！！」",
+      "next": "y5_n0578"
+    },
+    {
+      "id": "y5_n0578",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-07",
+      "speaker": "克莱尔",
+      "text": "「喂！你们两个别在锅里搅来搅去！土豆全被你们捣成泥了！母亲，快帮我按住卡莲的胳膊！」",
+      "speakerId": "claire",
+      "next": "y5_n0579"
+    },
+    {
+      "id": "y5_n0579",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-07",
+      "text": "卡莲（兽耳狂抖，身子一扭避开拦截，得意洋洋地把那块足有拳头大小、油光水滑的极品牛腩捞了起来，然而刚要往自己碗里送，却手腕一抖，极其自然地把肉稳稳放进了缩在炉边发愣的努尔碗里）：「哼，本王牌剑士才不跟你们小丫头抢！小影卫，看你瘦得跟柴火棍似的，这块大肉赏你了！敢剩下一口，明天就罚你跟我对练两百刀！」",
+      "next": "y5_n0580"
+    },
+    {
+      "id": "y5_n0580",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-07",
+      "text": "努尔（捧着几乎把整张脸挡住的沉甸甸大木碗，右眼看着碗里冒着滚烫热气的巨大牛腩，鼻翼微微一酸，极力保持着平稳机械的声音）：「……接收到高优先级高热量战术补给。根据战场分配原则……确认接受。」",
+      "next": "y5_n0581"
+    },
+    {
+      "id": "y5_n0581",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-07",
+      "text": "少女拿起木筷，小心翼翼地咬下一大口。酥烂浓郁的牛肉汁混合着葡萄酒的香醇瞬间在口腔中融化，滚烫的暖意顺着喉咙一路滑入空荡冰凉的胃腹。努尔默默咀嚼着，长长的睫毛低垂，嘴角不可遏制地扬起了一抹极淡、却无比真实的满足弧度。",
+      "next": "y5_n0582"
+    },
+    {
+      "id": "y5_n0582",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-07",
+      "text": "木桌旁，米蕾给每人盛满了浓稠的土豆牛腩汤，埃琳娜切开金黄酥脆的烤苹果派，克莱尔忙着倒热气腾腾的肉桂红茶，菲莉丝和卡莲为争夺最后一块鹿肉干划拳耍赖，满屋欢声雷动，暖意融融。",
+      "next": "y5_n0583"
+    },
+    {
+      "id": "y5_n0583",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-07",
+      "text": "【尾声 · 细雪中的碰杯约定，平稳过渡至第 6 年第五章】",
+      "next": "y5_n0584"
+    },
+    {
+      "id": "y5_n0584",
+      "section": "EXPEDITION_Y5",
+      "type": "subtitle",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "【场景 / BG】：深夜十一点半。残酒已热，肉锅已空，桌上的空盘与空茶罐收拾得井井有条。壁炉里的红炭依然散发着柔和深沉的余温。前屋通往小天井的后门被推开了一道缝隙，雷文身披缝着结实新补丁的暗红披风，独自一人倚靠在廊檐下的积雪木柱旁。夜空深沉，细雪静静落在大地上，王都万籁俱寂，远方的王宫穹顶在夜色中如同一座沉睡的巍峨阴影。",
+      "next": "y5_n0585"
+    },
+    {
+      "id": "y5_n0585",
+      "section": "EXPEDITION_Y5",
+      "type": "subtitle",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "【BGM】：《初雪消融的黎明前夜》（沉稳宏大的低音管弦乐渐入，悠扬的风笛在高音区盘旋，庄严、深邃，孕育着风暴前夜的坚毅与破晓的曙光）",
+      "next": "y5_n0586"
+    },
+    {
+      "id": "y5_n0586",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "【SE】：窗外雪落无声的静谧声、靴子踩在薄雪上的轻微沙沙声、陶土酒杯与木杯轻轻相撞的醇厚脆响。",
+      "next": "y5_n0587"
+    },
+    {
+      "id": "y5_n0587",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "吃饱喝足的众人此刻正围在壁炉前。菲莉丝已经抱着抱枕倒在厚地毯上沉沉睡去，项圈上的小铃铛随着平缓的呼吸偶尔发出一声轻响；",
+      "next": "y5_n0588"
+    },
+    {
+      "id": "y5_n0588",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "卡莲揉着饱胀的肚子瘫在摇椅里，赤红兽耳放松地耷拉着，有一搭没一搭地跟埃琳娜聊着开春的粮秣储备；米蕾则在厨房清洗着餐具，嘴里轻轻哼着轻柔的摇篮小调。",
+      "next": "y5_n0589"
+    },
+    {
+      "id": "y5_n0589",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "细微的脚步声在廊檐下响起。",
+      "next": "y5_n0590"
+    },
+    {
+      "id": "y5_n0590",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "努尔手里捧着两只倒满了热蜂蜜酒的粗陶大杯，无声无息地走到了雷文身边，将其中一杯递到了男人手中。",
+      "next": "y5_n0591"
+    },
+    {
+      "id": "y5_n0591",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "speaker": "雷文",
+      "text": "「今晚吃得惯吗？」",
+      "speakerId": "reven",
+      "next": "y5_n0592"
+    },
+    {
+      "id": "y5_n0592",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "speaker": "努尔",
+      "text": "「嗯。牛肉的糖原转化效率极高，是我从出生以来……吃过最好的一顿饭。」",
+      "speakerId": "null",
+      "next": "y5_n0593"
+    },
+    {
+      "id": "y5_n0593",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（低头抿了一口热腾腾的蜜酒，醇烈的酒香伴随着蜂蜜的甜意在胸膛荡漾开来）：「还有两个月，春分一到，就是第 6 年了。」",
+      "next": "y5_n0594"
+    },
+    {
+      "id": "y5_n0594",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "努尔（转过身，右眼望向王都正北方向隐隐矗立的王宫轮廓，语气平静却如刀锋般锐利）：「莫尔斯、犹大、科尔沃、戈尔德、多米尼克……以及大元帅巴尔克。所有的阴影，都将在明年初春彻底合拢。」",
+      "next": "y5_n0595"
+    },
+    {
+      "id": "y5_n0595",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（抬手抚了抚肩头那块厚实结实的暗红羊毛新补丁，感受着布料下细密的针脚与流淌的暖意，深邃的目光仿佛穿透了茫茫落雪，看到了前十三任勇者血火轮回的终点）：「我们筹备了五年。每一座工坊的齿轮，每一处要塞的裂缝，每一个在长夜中苏醒的灵魂……都已经就位了。」",
+      "next": "y5_n0596"
+    },
+    {
+      "id": "y5_n0596",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "咯吱。",
+      "next": "y5_n0597"
+    },
+    {
+      "id": "y5_n0597",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "身后的屋门再次被推开。米蕾擦干净手走了出来，手里拿着一条厚厚的毛绒披肩给努尔裹上；卡莲揉着眼睛晃晃悠悠走出来靠在门框边；克莱尔与埃琳娜也站在了走廊的微光中。",
+      "next": "y5_n0598"
+    },
+    {
+      "id": "y5_n0598",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "所有人的目光在漫天初雪中汇聚在了一起。",
+      "next": "y5_n0599"
+    },
+    {
+      "id": "y5_n0599",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "没有恐惧，没有迟疑，只有在漫长严冬中被炉火与热汤彻底抚平的创痛，以及被真挚羁绊浇筑得坚不可摧的从容意志。",
+      "next": "y5_n0600"
+    },
+    {
+      "id": "y5_n0600",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "雷文（高高举起手中的热蜂蜜酒杯，迎向茫茫夜空与飘落的飞雪，嘴角扬起一抹沉稳而从容的弧度）：「敬今夜的暖汤与新补丁。敬所有在暴风雪中守望前路的同行者。」",
+      "next": "y5_n0601"
+    },
+    {
+      "id": "y5_n0601",
+      "section": "EXPEDITION_Y5",
+      "type": "dialogue",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "speaker": "卡莲、米蕾、克莱尔、埃琳娜、努尔",
+      "text": "「敬新年！敬明春的拂晓决战！」",
+      "speakerId": "milia",
+      "next": "y5_n0602"
+    },
+    {
+      "id": "y5_n0602",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "叮——",
+      "next": "y5_n0603"
+    },
+    {
+      "id": "y5_n0603",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "清脆纯净的碰杯声在寂静的雪夜中远远荡开，伴随着廊檐下菲莉丝梦中无意识触动的银铃清响，悠扬不绝。",
+      "next": "y5_n0604"
+    },
+    {
+      "id": "y5_n0604",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "初雪覆盖了残破的贫民窟，积雪之下，春草的根系正在黑暗与寒冷中默默积蓄力量。",
+      "next": "y5_n0605"
+    },
+    {
+      "id": "y5_n0605",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "第 5 年的全状态休整闭环正式完成。",
+      "next": "y5_n0606"
+    },
+    {
+      "id": "y5_n0606",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "长夜终将破晓，前方等待着他们的，将是真正撼动王座与高塔的最终决战。",
+      "next": "y5_n0607"
+    },
+    {
+      "id": "y5_n0607",
+      "section": "EXPEDITION_Y5",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "【换季废萌间章十（INT_Y5_WINTER_10）· 全卷完】",
+      "next": "y5_n0607_end"
+    },
+    {
+      "id": "y5_n0607_end",
+      "section": "EXPEDITION_Y5",
+      "type": "chapter_end",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-07",
+      "text": "第 5 年远征间章完结",
+      "next": null
+    }
+  ]
+}

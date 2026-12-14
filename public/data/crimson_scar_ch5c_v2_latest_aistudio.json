@@ -1,0 +1,1595 @@
+{
+  "schemaVersion": "2.0-aistudio-baroque-crimson",
+  "version": "2.0.0-latest",
+  "chapterId": "CHAPTER_05C",
+  "title": "第五章 C（孤狼线）：【窑口血战与孤身殿后】",
+  "sourceFile": "ch5c_main.txt",
+  "entryNode": "c5c_n0001",
+  "nodes": [
+    {
+      "id": "c5c_n0001",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "《绯红刻痕 ～逆时勇者与幼年魔王的弑王谭～》第五章 · 副路线【孤勇守护线（5-C）：孤狼的红披风】",
+      "next": "c5c_n0002"
+    },
+    {
+      "id": "c5c_n0002",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "章节元信息与路线架构",
+      "next": "c5c_n0003"
+    },
+    {
+      "id": "c5c_n0003",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 路线定位：主线第五章副路线之一（承接第四章第五节《裂隙尽头的三大岔路》选项 5-C【孤勇守护线】）",
+      "next": "c5c_n0004"
+    },
+    {
+      "id": "c5c_n0004",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 触发条件：觉醒度不足，或一周目铁幕下未破妄、又未踏入 Chaos 黑化轨道，决意烧毁联络网、以孤狼之姿独自护佑米蕾并硬撼高塔铁壁",
+      "next": "c5c_n0005"
+    },
+    {
+      "id": "c5c_n0005",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 时间跨度：",
+      "next": "c5c_n0006"
+    },
+    {
+      "id": "c5c_n0006",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 承接第 5 年 · 3 月 22 日（春分焚信）；跳过第 5 年换季废萌间章八～十，以高压游击简记过渡第 5 年夏～冬；",
+      "next": "c5c_n0007"
+    },
+    {
+      "id": "c5c_n0007",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 本卷（第一部分）：第 6 年 · 1 月 14 日（大寒前夜）— 第 6 年 · 2 月 9 日（立春后雪夜），跨度 26 天（严格恪守单节/单章 ≤ 1 季度铁律）",
+      "next": "c5c_n0008"
+    },
+    {
+      "id": "c5c_n0008",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 人物年龄锚点：米蕾步入 16 岁（尚处第 6 年成长期，清瘦却已显出少女轮廓，左额淡蓝紫色小角尚存）",
+      "next": "c5c_n0009"
+    },
+    {
+      "id": "c5c_n0009",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 独立分岔终局外链归档（已全部拆出扩写对齐至「角色结局」目录）：",
+      "next": "c5c_n0010"
+    },
+    {
+      "id": "c5c_n0010",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 米蕾核心双结局：【红披风的继承者】（低觉醒 + 高好感，经典宿命闭环） / 【错过的救赎】（低觉醒 + 低好感）",
+      "next": "c5c_n0011"
+    },
+    {
+      "id": "c5c_n0011",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 伴侣专属分支：卡莲【红莲下的并肩】 / 梅莫莉亚【时间尽头的茶会】（需二周目盲区交底）",
+      "next": "c5c_n0012"
+    },
+    {
+      "id": "c5c_n0012",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "序幕过渡 · 烧断的九个月（第 5 年 · 春分至隆冬）",
+      "next": "c5c_n0013"
+    },
+    {
+      "id": "c5c_n0013",
+      "section": "CHAPTER_05C",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "[演出提示",
+      "text": "无温馨换季日常，黑底白字配风雪、马蹄与刀剑入鞘声效，三段高压战备剪影快速切过]第 5 年 · 4 月 19 日 · 城南灰铁旧巷",
+      "next": "c5c_n0014"
+    },
+    {
+      "id": "c5c_n0014",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文亲手拆除了安全屋所有通往黑夜酒馆与旧修道院的暗记。王廷的通缉令贴满了下城每一块砖墙，悬赏金从五百银币一路涨到两千。他带着米蕾退入外城废弃的砖窑与河滩芦苇荡，每在一处落脚绝不超过七天。第 5 年 · 8 月 3 日 · 枯河渡口夜战",
+      "next": "c5c_n0015"
+    },
+    {
+      "id": "c5c_n0015",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "影鸦斥候与圣殿巡骑在暴雨夜合围渡口。雷文没有向任何人发信号，单凭一口从生死险地硬仗里磨出来的铁肺与五阶星银旧剑，硬生生在齐膝深的泥水里连斩六名重甲骑兵，左肋划开一道半尺长的血口，自己咬着麻布缝了七针。第 5 年 · 11 月 27 日 · 初雪断粮夜",
+      "next": "c5c_n0016"
+    },
+    {
+      "id": "c5c_n0016",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "严冬比往年早来了半个月。城门封锁、商道盘查严得连一只麻雀都飞不过去。米蕾悄悄把最后半块硬黑麦饼推回雷文碗里，说自己不饿。雷文盯着她瘦得发尖的下巴，第一次清晰地听见自己骨头缝里传来疲惫的咯吱声——但他还是把那件早已洗得发白、边缘全是剑口与焦痕的旧红披风，重新裹紧在了女孩肩上。",
+      "next": "c5c_n0017"
+    },
+    {
+      "id": "c5c_n0017",
+      "section": "CHAPTER_05C",
+      "type": "subtitle",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第一节 · 《大寒前夜：雪地里的孤狼与截断的退路》",
+      "next": "c5c_n0018"
+    },
+    {
+      "id": "c5c_n0018",
+      "section": "CHAPTER_05C",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "场景环境",
+      "text": "第 6 年 · 1 月 14 日 · 深夜十一点 ｜ 艾尔登王城北郊 · 废弃旧砖窑外围冰林（BG-31_north_kiln_snow.webp） ｜ 鹅毛大雪压弯了枯松枝桠，积雪没过脚踝。远方王城高塔的探照魔导光柱每隔三十息便冷冷扫过北坡雪原，像一双永不闭上的巨眼。残破砖窑的烟囱不敢生明火，只靠窑洞最深处一小盆闷烧的无烟木炭维持着勉强不结冰的微温。",
+      "next": "c5c_n0019"
+    },
+    {
+      "id": "c5c_n0019",
+      "section": "CHAPTER_05C",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "背景音乐",
+      "text": "BGM《独行者的残烬》（孤寂沙哑的大提琴独奏，伴随着寒风卷雪声与远处极轻微的马蹄踏冰回响）。",
+      "next": "c5c_n0020"
+    },
+    {
+      "id": "c5c_n0020",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雪下得很大，把白日里留下的马蹄印和车辙一点点填平。",
+      "next": "c5c_n0021"
+    },
+    {
+      "id": "c5c_n0021",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文蹲在砖窑外百步远的一块风化青石后，呼出的白气刚离嘴唇便被北风扯散。他身上那件暗沉的旧披风沾满了霜雪，冻得像一块硬铁皮；右手握着的长剑剑锋已有两处细小的崩口——自从去年春分烧掉那堆联络密信、独自扛起这副担子以来，他再也没有回过城里的铁匠铺，也再没有踏进过伏特大宗师的工坊半步。",
+      "next": "c5c_n0022"
+    },
+    {
+      "id": "c5c_n0022",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "坡下的官道上，一队十二人的王廷轻骑正举着防风油灯缓步巡逻。马蹄碾碎冻土，发出沉闷的「咔嚓」声。",
+      "next": "c5c_n0023"
+    },
+    {
+      "id": "c5c_n0023",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "【一周目铁幕差分（metaState.ng_plus_active === false）】",
+      "next": "c5c_n0024"
+    },
+    {
+      "id": "c5c_n0024",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文左手无意识地按住左胸内衬。隔着厚重的旧棉衣，那枚完好无损的青铜怀表此刻正散发着一股阴冷而古怪的钝痛，表芯齿轮隔几息便发出一下生涩的「咔哒」声。自从去年冬天贫民窟那一役与菲德莉娅、安妮玛分道扬镳后，他夜里总是做着支离破碎的噩梦——梦里满地都是叫不出名字的红披风残片，醒来时太阳穴像被钝锤敲过一样发胀。他弄不明白王廷到底在怕什么，也弄不明白为什么自己明明想护住这孩子，却偏偏被全城当成最凶恶的叛逆追杀。他只知道一件事：不能再把任何人拖进这潭浑水里，只要自己还喘着气，就不能让米蕾落进那些红袍人和铁甲兵手里。",
+      "next": "c5c_n0025"
+    },
+    {
+      "id": "c5c_n0025",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "【二周目孤狼差分（metaState.ng_plus_active === true）】",
+      "next": "c5c_n0026"
+    },
+    {
+      "id": "c5c_n0026",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文左手按住左胸内衬里那只用油布包紧的小布包——里面装着去年在灰雪长街上亲手砸碎的青铜子盘残片。从西翼禁书库里那些断剑和染血日记，再到夜里反复闪回、怎么也抹不掉的残碎梦魇——满地碎裂的红披风、被火舌吞没的下城屋檐、以及压在骨头缝里挥之不去的血腥寒意——他比谁都清楚高塔里藏着什么，也清楚巴尔克的重骑与莫尔斯的法阵有多吃人。正因为太清楚，他才在去年春分亲手点着了那把火。那些零碎却真实到发痛的警告一直在心口敲着警钟：一旦把身边的人拖进这场死局，谁都未必能活着走出冬天。如果反抗的代价是把她们推进绞肉机，那宁可由他这件烂透了的红披风一个人撞上去，哪怕撞得粉身碎骨，至少能替她们多挡一冬的风雪。",
+      "next": "c5c_n0027"
+    },
+    {
+      "id": "c5c_n0027",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "巡逻轻骑的灯火渐渐远去。",
+      "next": "c5c_n0028"
+    },
+    {
+      "id": "c5c_n0028",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文正要起身回窑，左侧三十步外的枯松林里忽然传来一声极轻的雪枝折断声——不是野兔，也不是风吹落雪，而是靴底压在冻枝上、紧接着立刻卸力的脚步声。",
+      "next": "c5c_n0029"
+    },
+    {
+      "id": "c5c_n0029",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文手腕微沉，长剑无声滑出半截剑鞘，人如伏虎般贴紧石壁：「出来。」",
+      "next": "c5c_n0030"
+    },
+    {
+      "id": "c5c_n0030",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "松影晃动，一团在雪夜里格外刺眼的火红色跃出树干。",
+      "next": "c5c_n0031"
+    },
+    {
+      "id": "c5c_n0031",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "来人把那把沉重的双手大剑斜扛在肩头，火红的高马尾在寒风里甩得猎猎作响，发丝间那对灵敏的赤红兽耳因为冻得发僵而微微往后抿着，呼出一大团白雾。",
+      "next": "c5c_n0032"
+    },
+    {
+      "id": "c5c_n0032",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "是卡莲。",
+      "next": "c5c_n0033"
+    },
+    {
+      "id": "c5c_n0033",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "她身上那件单薄的旅人皮甲沾满泥雪，护腕上还留着一道新划开的刀口。一双琥珀色的锐利眼眸死死盯着青石后的雷文，气得连鼻尖都冻红了，开口就是劈头盖脸的怒喝——却又本能地压低了音量，生怕惊动官道上的巡骑。",
+      "next": "c5c_n0034"
+    },
+    {
+      "id": "c5c_n0034",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "卡莲：",
+      "next": "c5c_n0035"
+    },
+    {
+      "id": "c5c_n0035",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「好啊雷文！你可真能躲！去年春分一声不吭烧了安全屋的信，害老娘沿着北城河滩找了你整整三个月！你知不知道下城现在传你传成什么样了？连黑市的耗子都说你早冻死在北坡雪沟里了！」",
+      "next": "c5c_n0036"
+    },
+    {
+      "id": "c5c_n0036",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "她大步走过来，根本不顾雷文半出鞘的剑锋，抬手就把怀里揣着的一个油纸包狠狠砸进他胸口。油纸包还带着她体温捂出来的微温，里面是两块切得厚实的烤鹿肉干和一卷干净的止血细麻布。",
+      "next": "c5c_n0037"
+    },
+    {
+      "id": "c5c_n0037",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "卡莲（瞪着他左肩那道早已发黑的旧血迹，火红兽耳气得直颤）：",
+      "next": "c5c_n0038"
+    },
+    {
+      "id": "c5c_n0038",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「怎么？真把自己当成话本里那个一个人扛下天塌地陷的苦情大英雄了？连顿热饭都吃不上、连崩了口的破剑都没地方修，你拿什么去撞王城的铁门？拿你这副快冻成冰棍的骨头吗？！」",
+      "next": "c5c_n0039"
+    },
+    {
+      "id": "c5c_n0039",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文接住那包还温热的肉干，指尖微微一僵。雪片落在他的眉骨上，很快融成冰凉的水珠。",
+      "next": "c5c_n0040"
+    },
+    {
+      "id": "c5c_n0040",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文（声音沙哑，却带着近乎固执的平静）：",
+      "next": "c5c_n0041"
+    },
+    {
+      "id": "c5c_n0041",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「你不该追过来，卡莲。大元帅巴尔克的轻骑营已经封死了北郊三条官道，被他们咬住行踪，连你也脱不了身。」",
+      "next": "c5c_n0042"
+    },
+    {
+      "id": "c5c_n0042",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "卡莲（冷笑一声，抬脚把脚边一块冻雪踢得粉碎）：",
+      "next": "c5c_n0043"
+    },
+    {
+      "id": "c5c_n0043",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「脱不了身？老娘当年连耶格那帮捕奴杂碎的围剿都没怕过，会怕几条王室看门狗？……雷文，我只问你一句。你把我推开，把安妮玛、菲莉丝全都推开，是觉得我们打不动了，还是觉得我们怕死？」",
+      "next": "c5c_n0044"
+    },
+    {
+      "id": "c5c_n0044",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "她的声音最后半句低了下去，雪夜的寒风灌进衣领，那双总是张扬骄傲的琥珀色眸子里，罕见地透出一丝被狠狠刺伤后的倔强与委屈。",
+      "next": "c5c_n0045"
+    },
+    {
+      "id": "c5c_n0045",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "[分支选择 1：面对冒雪追来的卡莲，雷文的回应]",
+      "next": "c5c_n0046"
+    },
+    {
+      "id": "c5c_n0046",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "选项 1-A（嘴硬推开 · 坚持孤狼独行）：「不是怕你死，是我已经没有余力护住任何人了。拿上你的剑回南城去，别再跟过来。」",
+      "next": "c5c_n0047"
+    },
+    {
+      "id": "c5c_n0047",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文垂下眼睑，避开了卡莲那双亮得烫人的眼睛。他没有把油纸包还回去——他知道米蕾在窑里已经两天没沾过肉星了——但他却顺手把剑重新推回鞘中，转过身，只留给卡莲一个被雪雾裹住的瘦削背影。",
+      "next": "c5c_n0048"
+    },
+    {
+      "id": "c5c_n0048",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「肉干和麻布我收下了，算我欠你的。」雷文的声音冷得像结了冰的河面，「但到此为止，卡莲。北郊很快会变成死地，我不需要帮手，也不想再多看一个人因为我流血。趁官道换防还有半个时辰，往南走，别回头。」",
+      "next": "c5c_n0049"
+    },
+    {
+      "id": "c5c_n0049",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "卡莲站在雪地里，胸口剧烈起伏着。她死死攥着双手大剑的剑柄，指节捏得发白，火红兽耳在风雪里僵硬地竖着，半晌才从牙缝里挤出一声咬牙切齿的低骂：「……你这个死脑筋的混蛋！迟早有一天你会因为这副臭脾气把命搭进去！」",
+      "next": "c5c_n0050"
+    },
+    {
+      "id": "c5c_n0050",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "她狠狠瞪着雷文的背影，终究没有强行跟进砖窑，只是把腰间半壶烈酒重重往雪地里一插，转身大步没入枯松林深处。但在她消失在雪幕前，那双火红兽耳分明又往砖窑方向偏了偏——她根本没打算走远，只是退到了山脊外围的暗风口里守着。",
+      "next": "c5c_n0051"
+    },
+    {
+      "id": "c5c_n0051",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "选项 1-A 结算条目",
+      "next": "c5c_n0052"
+    },
+    {
+      "id": "c5c_n0052",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "状态变更详情",
+      "next": "c5c_n0053"
+    },
+    {
+      "id": "c5c_n0053",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "属性变动",
+      "next": "c5c_n0054"
+    },
+    {
+      "id": "c5c_n0054",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "soul_wear +5, trust['karen'] -5, affection['karen'] +5",
+      "next": "c5c_n0055"
+    },
+    {
+      "id": "c5c_n0055",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "状态摘要",
+      "next": "c5c_n0056"
+    },
+    {
+      "id": "c5c_n0056",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "卡莲暂退至北郊外围暗中盯防，未触发并肩前置",
+      "next": "c5c_n0057"
+    },
+    {
+      "id": "c5c_n0057",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "选项 1-B（松动一瞬 · 留下一线并肩余地）：「……如果半个月后我还活着、没把命丢在北坡，城外红枫坡见。别现在陪我一起陷死在这儿。」",
+      "next": "c5c_n0058"
+    },
+    {
+      "id": "c5c_n0058",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文看着卡莲护腕上那道翻卷的新刀口，喉结轻轻动了一下。他知道这姑娘的脾气——你越是拿冷话往外推，她越是会不管不顾地往火坑里撞。",
+      "next": "c5c_n0059"
+    },
+    {
+      "id": "c5c_n0059",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "他走上前一步，伸出冻得有些发僵的手，从那包麻布里撕下一截，沉默地替她把护腕渗血的裂口紧紧缠了两圈，打了个利落的死结。",
+      "next": "c5c_n0060"
+    },
+    {
+      "id": "c5c_n0060",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「你的手艺还是这么糙，连包扎都不会。」雷文低着头，声音比刚才柔和了半分，却依旧沉重，「听着，卡莲，不是觉得你打不动。是窑里还有米蕾，我得先确认王廷这轮合围到底冲着哪条线来。你现在跟我挤进废窑，等于把两个靶子绑在一块。」",
+      "next": "c5c_n0061"
+    },
+    {
+      "id": "c5c_n0061",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "卡莲原本满肚子的火气，被他这一下熟练又温和的包扎彻底浇熄了一半。她盯着雷文专注垂落的睫毛，耳根连带着那对赤红兽耳一起悄悄染上一层红晕，嘴上却依旧不饶人：「那、那你说怎么办？总不能让我眼睁睁看着你一个人去送死吧？」",
+      "next": "c5c_n0062"
+    },
+    {
+      "id": "c5c_n0062",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文直起身，望向北坡外围连绵的松林：「往西退五里，有个废弃的伐木场，视野开阔，官道骑兵摸不上去。你去那儿盯着北门动静——如果下个月初雪化之前，你看见废窑方向升起红烟，或者听到号角声，不用等我命令，直接从侧翼撕开他们的马阵。……行吗？」",
+      "next": "c5c_n0063"
+    },
+    {
+      "id": "c5c_n0063",
+      "section": "CHAPTER_05C",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "卡莲眼睛",
+      "speakerId": "karen",
+      "text": "「刷」地亮了起来，嘴角重新勾起那个张扬自信的野性弧度，重重一拍大剑剑脊：「早这么说不就完了！一言为定，雷文——你要是敢提前死在老娘赶到之前，我追到地狱里也把你揪回来！」",
+      "next": "c5c_n0064"
+    },
+    {
+      "id": "c5c_n0064",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "选项 1-B 结算条目",
+      "next": "c5c_n0065"
+    },
+    {
+      "id": "c5c_n0065",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "状态变更详情",
+      "next": "c5c_n0066"
+    },
+    {
+      "id": "c5c_n0066",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "属性变动",
+      "next": "c5c_n0067"
+    },
+    {
+      "id": "c5c_n0067",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "affection['karen'] +15, trust['karen'] +15",
+      "next": "c5c_n0068"
+    },
+    {
+      "id": "c5c_n0068",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "旗标解锁",
+      "next": "c5c_n0069"
+    },
+    {
+      "id": "c5c_n0069",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "解锁旗标 flag_karen_lone_wolf_vow = true",
+      "next": "c5c_n0070"
+    },
+    {
+      "id": "c5c_n0070",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "关键影响",
+      "next": "c5c_n0071"
+    },
+    {
+      "id": "c5c_n0071",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "开启第三节卡莲专属分支**【红莲下的并肩】**核心前置",
+      "next": "c5c_n0072"
+    },
+    {
+      "id": "c5c_n0072",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "[分支合流 · 窑洞微光与黑紫纸鸦]",
+      "next": "c5c_n0073"
+    },
+    {
+      "id": "c5c_n0073",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "送走卡莲后，雷文踏着没过脚踝的深雪折返废窑。",
+      "next": "c5c_n0074"
+    },
+    {
+      "id": "c5c_n0074",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "刚掀开遮挡窑口的破草帘，一股极淡的焦松木与热炭气扑面而来。",
+      "next": "c5c_n0075"
+    },
+    {
+      "id": "c5c_n0075",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "【二周目专属伏笔触发（metaState.ng_plus_active === true 且 affection['memoria'] ≥ 50 / trust['memoria'] ≥ 35）】",
+      "next": "c5c_n0076"
+    },
+    {
+      "id": "c5c_n0076",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "窑口石缝边，不知何时静静停着一只通体黑紫色的折纸小鸦。纸鸦的双翼被融雪打得半湿，却仍倔强地支棱着。雷文微微一怔，伸手将纸鸦捧进掌心，纸鸦立刻化作一缕极淡的紫罗兰余烟，只留下一张巴掌大的细羊皮纸条，上面是梅莫莉亚那手慵懒又锋利的斜体字：「蠢狗，烧了联络网就以为本小姐找不到你的味儿了？西翼禁书库的铅门没锁，大吉岭红茶刚换了新罐。若实在撑不住外头那场毫无胜算的雪，记得带着那丫头——或者你自己一个人，来时间尽头喝完这杯茶。——M.」",
+      "next": "c5c_n0077"
+    },
+    {
+      "id": "c5c_n0077",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文盯着那行字足足沉默了十秒，指尖轻轻摩挲过羊皮纸边缘，最终将它折成极小的一块，收入内衬贴身处（解锁旗标 flag_memoria_teatime_invite = true，开启第三节梅莫莉亚专属分支**【时间尽头的茶会】**核心前置）。",
+      "next": "c5c_n0078"
+    },
+    {
+      "id": "c5c_n0078",
+      "section": "CHAPTER_05C",
+      "type": "subtitle",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第二节 · 《城北废窑：针脚间的红披风与压境铁骑》",
+      "next": "c5c_n0079"
+    },
+    {
+      "id": "c5c_n0079",
+      "section": "CHAPTER_05C",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "场景环境",
+      "text": "第 6 年 · 2 月 9 日 · 深夜十点 ｜ 城北废弃旧砖窑内部 → 窑外雪坡（BG-31_north_kiln_snow.webp） ｜ 立春刚过，倒春寒却比腊月更刺骨。砖窑深处只有一盆暗红炭火，映出石壁上斑驳的黑烟。",
+      "next": "c5c_n0080"
+    },
+    {
+      "id": "c5c_n0080",
+      "section": "CHAPTER_05C",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "背景音乐",
+      "text": "BGM《褪色的红披风》（极轻柔、略带酸涩的钢琴单音）→ 后半段突转《铁蹄与孤刃》（急促沉重的战鼓与马嘶号角）。",
+      "next": "c5c_n0081"
+    },
+    {
+      "id": "c5c_n0081",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "窑洞里很安静，只有无烟炭偶尔炸出一星极小的火星。",
+      "next": "c5c_n0082"
+    },
+    {
+      "id": "c5c_n0082",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "米蕾抱膝坐在干草铺就的土炕上。比起去年春分离开安全屋时，她又抽高了些，可因为整整大半年的颠沛与饥寒，她的脸颊比同龄少女瘦削得多，苍白的皮肤在炭火映照下近乎透明。那头淡蓝紫色的长发被她自己用一根洗得发白的旧麻绳松松束在脑后，右鬓别着那枚早已磨出暗哑光泽的旧铁星发卡；左额发丝间，那枚淡蓝紫色的小角在暗红炭光下泛着微弱而孤寂的幽光。",
+      "next": "c5c_n0083"
+    },
+    {
+      "id": "c5c_n0083",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "她手里正拿着一根磨细的骨针，借着炭盆微弱的红光，一针一针极其认真地缝补着雷文那件破得不成样子的旧红披风。",
+      "next": "c5c_n0084"
+    },
+    {
+      "id": "c5c_n0084",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "披风下摆在去年渡口夜战时被长戟划开了一道半尺长的口子，如今正被少女用歪歪扭扭却密密实实的暗红粗线一点点合拢。",
+      "next": "c5c_n0085"
+    },
+    {
+      "id": "c5c_n0085",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "听见草帘掀动的声音，米蕾立刻抬起头，蓝紫色的眼睛在昏暗里瞬间亮了起来。",
+      "next": "c5c_n0086"
+    },
+    {
+      "id": "c5c_n0086",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "米蕾：",
+      "next": "c5c_n0087"
+    },
+    {
+      "id": "c5c_n0087",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「雷文！你回来了——快过来烤烤火，手一定冻僵了吧？」",
+      "next": "c5c_n0088"
+    },
+    {
+      "id": "c5c_n0088",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "她连忙放下针线，把炭盆边温着的一小罐雪水煮肉汤端起来，小心翼翼地递给雷文。罐子里飘着几块切得细碎的鹿肉干——正是卡莲上个月砸给他的那包，米蕾省着吃了整整大半个月，每次都把肉块悄悄沉在罐底留给他。",
+      "next": "c5c_n0089"
+    },
+    {
+      "id": "c5c_n0089",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文接过粗陶罐，热气熏在冻得发红的指关节上，带来一阵细密的刺痛。他低头看了一眼罐底沉着的肉块，又看了一眼少女膝头那件补丁叠着补丁的红披风，胸口像是被一块沉重的湿石头堵住了。",
+      "next": "c5c_n0090"
+    },
+    {
+      "id": "c5c_n0090",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文：",
+      "next": "c5c_n0091"
+    },
+    {
+      "id": "c5c_n0091",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「肉干怎么又留着不吃？明天早上我就得往西边转一趟，看看旧采石场能不能落脚。你多吃点，才有力气赶路。」",
+      "next": "c5c_n0092"
+    },
+    {
+      "id": "c5c_n0092",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "米蕾（没有接他的话，反而低下头，指尖轻轻按在那件旧红披风刚刚缝好的针脚上，声音很轻，却带着少女前所未有的清晰与倔强）：",
+      "next": "c5c_n0093"
+    },
+    {
+      "id": "c5c_n0093",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「雷文……这件红披风，其实已经快补不住了。」",
+      "next": "c5c_n0094"
+    },
+    {
+      "id": "c5c_n0094",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "她抬起眼，清澈的蓝紫色瞳仁直直望进雷文眼底，炭火的微光在她眼底轻轻颤动。",
+      "next": "c5c_n0095"
+    },
+    {
+      "id": "c5c_n0095",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "米蕾：",
+      "next": "c5c_n0096"
+    },
+    {
+      "id": "c5c_n0096",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「从去年春分离开贫民窟开始，我们就一直在躲、一直在逃。你以为我晚上睡着了没看见吗？你左肋那道伤化脓发烧了整整三天，你每天半夜疼得直咬牙，早上醒来还要装作没事人一样替我削木柴。……雷文，我早就不是十一岁那年躲在草堆里的小孩子了，我已经长大了，我也有魔力，我可以帮你的！」",
+      "next": "c5c_n0097"
+    },
+    {
+      "id": "c5c_n0097",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "她说着，掌心微微抬起，一缕澄澈而极具压迫感的蓝紫色纯净魔力微光在她指尖悄然流转——哪怕在如此匮乏的逃亡岁月里，她体内那股惊人的高魔力亲和体质依然在悄然苏醒。",
+      "next": "c5c_n0098"
+    },
+    {
+      "id": "c5c_n0098",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "米蕾（声音微颤，带着近乎恳求的执拗）：",
+      "next": "c5c_n0099"
+    },
+    {
+      "id": "c5c_n0099",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「别总把我一个人藏在窑洞最里面……别每次听见马蹄声，都自己提着剑走出去，把草帘死死拉上。如果哪一天你没回来，留我一个人待在黑漆漆的砖窑里……我该怎么办呀？」",
+      "next": "c5c_n0100"
+    },
+    {
+      "id": "c5c_n0100",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "[分支选择 2：面对米蕾的直视与恳求（本抉择直接影响核心好感与后续终局走向）]",
+      "next": "c5c_n0101"
+    },
+    {
+      "id": "c5c_n0101",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "选项 2-A（温柔托付 · 牵紧她的手）：「好。以后不瞒你伤势了……但答应我，如果真到了我挡不住的那一天，你一定要活下去，替我看看没有追兵的春天。」",
+      "next": "c5c_n0102"
+    },
+    {
+      "id": "c5c_n0102",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文沉默了很久，终于放下手里的陶罐，坐到她身侧的干草堆上。他伸出满是剑茧与冻疮的右手，轻轻握住她那双因为长期缝补与受寒而微微发凉的小手，连同那缕跳动的蓝紫色微光一起温柔地包进掌心。",
+      "next": "c5c_n0103"
+    },
+    {
+      "id": "c5c_n0103",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「对不起，米蕾。」雷文的声音低沉而诚恳，卸下了几个月来一直硬撑着的冷硬外壳，「不是觉得你没用，是每次一想到你可能会受伤，我脑子就只剩下‘把你藏严实’这一个念头。……以后受了伤，我让你帮我换药，好不好？」",
+      "next": "c5c_n0104"
+    },
+    {
+      "id": "c5c_n0104",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "米蕾的眼眶瞬间红了，却用力点了点头，整个人轻轻靠进他带着冰雪与炭火气息的肩窝里，把那件刚缝好的旧红披风往两人肩上一同拉过来：「嗯……说好了，不许骗我。还有，什么‘挡不住的那一天’，根本不会有那一天。只要我们两个在一起，谁也抓不住我们。」",
+      "next": "c5c_n0105"
+    },
+    {
+      "id": "c5c_n0105",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文轻轻拍了拍她的发顶，手指掠过她右鬓那枚旧铁星发卡，眼底藏着一抹极深、极温柔的决绝。",
+      "next": "c5c_n0106"
+    },
+    {
+      "id": "c5c_n0106",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "选项 2-A 结算条目",
+      "next": "c5c_n0107"
+    },
+    {
+      "id": "c5c_n0107",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "状态变更详情",
+      "next": "c5c_n0108"
+    },
+    {
+      "id": "c5c_n0108",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "属性变动",
+      "next": "c5c_n0109"
+    },
+    {
+      "id": "c5c_n0109",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "affection['milia'] +15, trust['milia'] +15",
+      "next": "c5c_n0110"
+    },
+    {
+      "id": "c5c_n0110",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "剧情倾向",
+      "next": "c5c_n0111"
+    },
+    {
+      "id": "c5c_n0111",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "锁定高好感情感羁绊，大幅倾向经典宿命闭环结局**【红披风的继承者】**",
+      "next": "c5c_n0112"
+    },
+    {
+      "id": "c5c_n0112",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "选项 2-B（强硬隔离 · 居高临下的保护）：「收起你的魔力！你一旦动用魔力就会引来圣殿的追踪法阵——听话，待在窑里别出来，外面的事不用你管。」",
+      "next": "c5c_n0113"
+    },
+    {
+      "id": "c5c_n0113",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文眉头猛地一皱，几乎是本能地抬手按住她的手腕，打断了她掌心那缕刚刚亮起的微光。力道比他自己意识到的重了几分。",
+      "next": "c5c_n0114"
+    },
+    {
+      "id": "c5c_n0114",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「我说过多少次了，不要在城郊随便释放魔力！」雷文的声音因为长久的神经紧绷与灵魂磨损而显得生硬甚至严厉，「外面满山都是圣殿的猎犬和影鸦斥候，你一动魔力，等于把火把插在窑顶上告诉他们我们在这儿！你只要乖乖听话藏好，剩下的事交给我去处理就行了。」",
+      "next": "c5c_n0115"
+    },
+    {
+      "id": "c5c_n0115",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "米蕾整个人猛地僵住。",
+      "next": "c5c_n0116"
+    },
+    {
+      "id": "c5c_n0116",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "她低头看着自己被雷文攥得发白的手腕，又抬头看了看眼前这个眉头深锁、眼神焦躁得近乎陌生的青年。过去一年里他每一次欲言又止的沉默、每一次将她独自锁在暗处的背影，在这一瞬间化作一股说不出的冰冷寒意，顺着脊背爬上心口。",
+      "next": "c5c_n0117"
+    },
+    {
+      "id": "c5c_n0117",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "她轻轻抽回自己的手，默默低下头，把那件旧红披风叠好推到一旁，声音冷了下来，也空了下来：「……知道了。我不添乱就是了。」",
+      "next": "c5c_n0118"
+    },
+    {
+      "id": "c5c_n0118",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "窑洞里的炭火一下子暗了半截。雷文张了张嘴，想说句缓和的话，却只觉得太阳穴一阵刺痛，终究什么也没能说出口。",
+      "next": "c5c_n0119"
+    },
+    {
+      "id": "c5c_n0119",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "选项 2-B 结算条目",
+      "next": "c5c_n0120"
+    },
+    {
+      "id": "c5c_n0120",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "状态变更详情",
+      "next": "c5c_n0121"
+    },
+    {
+      "id": "c5c_n0121",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "属性变动",
+      "next": "c5c_n0122"
+    },
+    {
+      "id": "c5c_n0122",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "affection['milia'] -15, trust['milia'] -20, soul_wear +10",
+      "next": "c5c_n0123"
+    },
+    {
+      "id": "c5c_n0123",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "剧情倾向",
+      "next": "c5c_n0124"
+    },
+    {
+      "id": "c5c_n0124",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "信任裂痕加深，大幅倾向悲剧结局**【错过的救赎】**",
+      "next": "c5c_n0125"
+    },
+    {
+      "id": "c5c_n0125",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "[分支合流 · 号角撕裂雪夜]",
+      "next": "c5c_n0126"
+    },
+    {
+      "id": "c5c_n0126",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "就在话音落地的第三息——",
+      "next": "c5c_n0127"
+    },
+    {
+      "id": "c5c_n0127",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「呜——————！！！」",
+      "next": "c5c_n0128"
+    },
+    {
+      "id": "c5c_n0128",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "一声凄厉、低沉、穿透整片北郊雪原的铜号角声，骤然撕碎了深夜的死寂！",
+      "next": "c5c_n0129"
+    },
+    {
+      "id": "c5c_n0129",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "不是三五人的巡逻轻骑。",
+      "next": "c5c_n0130"
+    },
+    {
+      "id": "c5c_n0130",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "紧接着响起的，是成百上千匹战马同时踏碎冻雪的沉闷雷鸣！地面在脚下微微发颤，砖窑顶部的干土簌簌落下。透过破草帘的缝隙望出去，整个北坡半山腰不知何时已经亮起了一条连绵数百步的火把长龙——猩红的王室狮旗与圣殿的纯白荆棘旗在风雪中猎猎翻卷，将废弃砖窑的三面退路围得水泄不通！",
+      "next": "c5c_n0131"
+    },
+    {
+      "id": "c5c_n0131",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "远处扩音法阵传来的冰冷喝令（铁血大元帅巴尔克麾下重骑先锋官的厉声通牒，震得雪松簌簌落雪）：",
+      "next": "c5c_n0132"
+    },
+    {
+      "id": "c5c_n0132",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「窑里的叛逆雷文听着！北坡三面已尽数合围！交出你身边那个妖女，缴械受缚，大元帅可留你一具全尸！十息之内若不出来——火箭焚窑，格杀勿论！」",
+      "next": "c5c_n0133"
+    },
+    {
+      "id": "c5c_n0133",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "炭火映在米蕾骤然失色的脸庞上。她下意识一把抓紧了雷文的衣袖。",
+      "next": "c5c_n0134"
+    },
+    {
+      "id": "c5c_n0134",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文霍然起身，一把抄起倚在石壁边的五阶旧长剑，眼神在瞬间褪去了一切疲惫与犹豫，只剩下孤狼被逼至绝崖时的森寒与清明。",
+      "next": "c5c_n0135"
+    },
+    {
+      "id": "c5c_n0135",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "他低头看了一眼窑洞最深处那条他半个月前就悄悄挖通、仅容一人匍匐钻出的狭小排水暗渠——那是通往后山枯河谷的唯一死角生路，窄得根本容不下两个人并肩撤离，更瞒不过追兵的视线，除非有人在窑口正面把整支铁骑的目光和箭雨死死钉在自己身上。",
+      "next": "c5c_n0136"
+    },
+    {
+      "id": "c5c_n0136",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文伸手抓起那件米蕾刚刚替他缝好针脚的旧红披风，看了一眼窑外逼近的熊熊火光，又看了一眼身前抽条长高的少女。",
+      "next": "c5c_n0137"
+    },
+    {
+      "id": "c5c_n0137",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雪风呼啸着灌入窑口，把炭盆里最后一缕火星吹得漫天飞舞。",
+      "next": "c5c_n0138"
+    },
+    {
+      "id": "c5c_n0138",
+      "section": "CHAPTER_05C",
+      "type": "subtitle",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第三节 · 《十息倒计时：窑口血战与四路终局分流》",
+      "next": "c5c_n0139"
+    },
+    {
+      "id": "c5c_n0139",
+      "section": "CHAPTER_05C",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "场景环境",
+      "text": "第 6 年 · 2 月 9 日 · 深夜十点零五分 ｜ 城北废弃旧砖窑口 → 北坡雪原（BG-31_north_kiln_snow.webp） ｜ 漫天火箭已搭上弓弦，松油火把把整片北坡映得亮如白昼。",
+      "next": "c5c_n0140"
+    },
+    {
+      "id": "c5c_n0140",
+      "section": "CHAPTER_05C",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "背景音乐",
+      "text": "BGM《铁蹄与孤刃》（急促战鼓与寒风尖啸交织，倒计时每一次落拍都重重敲在心口）。",
+      "next": "c5c_n0141"
+    },
+    {
+      "id": "c5c_n0141",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「十！九！八！」",
+      "next": "c5c_n0142"
+    },
+    {
+      "id": "c5c_n0142",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "先锋官冰冷的倒数声顺着扩音法阵碾过雪坡。弓弦拉满的「咯吱」声连成一片，数百支蘸满松脂的火箭在夜风里燃起噼啪作响的火星。",
+      "next": "c5c_n0143"
+    },
+    {
+      "id": "c5c_n0143",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "砖窑之内，时间被压缩成了最后的几秒呼吸。",
+      "next": "c5c_n0144"
+    },
+    {
+      "id": "c5c_n0144",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文反手掀开窑壁最深处那块伪装用的焦黑石板，露出了下面仅容一人匍匐钻出的狭小排水暗渠。寒风顺着渠口倒灌进来，带着枯河谷冰水的清冽气息。",
+      "next": "c5c_n0145"
+    },
+    {
+      "id": "c5c_n0145",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "[临阵衔接 · 十息之间的最后回望]",
+      "next": "c5c_n0146"
+    },
+    {
+      "id": "c5c_n0146",
+      "section": "CHAPTER_05C",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "[音效",
+      "text": "SE_HORN_DISTANT + SE_BOW_DRAW_MASS + SE_CHARCOAL_CRACKLE]",
+      "next": "c5c_n0147"
+    },
+    {
+      "id": "c5c_n0147",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「七——！六——！」",
+      "next": "c5c_n0148"
+    },
+    {
+      "id": "c5c_n0148",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "扩音法阵的倒数声重重砸在雪坡上，震得窑顶枯草簌簌往下掉。窑外火把已经逼近百步，数百张强弓拉满的绷响隔着风雪传进耳膜，焦松脂的呛味混着寒气直往肺里钻。",
+      "next": "c5c_n0149"
+    },
+    {
+      "id": "c5c_n0149",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文半跪在暗渠口边，左手按着冰冷粗糙的焦黑石板，右手依然死死攥着五阶星银旧剑的剑柄。",
+      "next": "c5c_n0150"
+    },
+    {
+      "id": "c5c_n0150",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "火光透过草帘缝隙斜切进来，映在身前少女颤抖的淡蓝紫色长发上。米蕾没有哭出声，那双淡蓝紫眸子死死盯着他的背影，手里还捏着半截刚才缝补红披风剩下的暗红粗线。",
+      "next": "c5c_n0151"
+    },
+    {
+      "id": "c5c_n0151",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "就在这最后几息的死寂里，雷文的视线迅速扫过整座残破砖窑——眼前摆着的，是他烧断联络网、独自硬扛这九个月后，仅剩的几条截然不同的绝路与生机。",
+      "next": "c5c_n0152"
+    },
+    {
+      "id": "c5c_n0152",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "【常驻抉择 · 窑口的旧红披风】",
+      "next": "c5c_n0153"
+    },
+    {
+      "id": "c5c_n0153",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "地上铺着那件刚刚缝好针脚、洗得发白却仍留着焦痕与剑口的旧红披风。只要他此刻把人送进暗渠、自己提剑踏出草帘迎向漫天火箭，就能把整支先锋重骑的矛头死死拽在自己身上——只是这一步踏出去，窑内留给米蕾的，究竟是替他活下去的炽热执念，还是被关在黑暗里彻底碾碎的信任，全看这九个月里他究竟有没有真正把她当成并肩的人。",
+      "next": "c5c_n0154"
+    },
+    {
+      "id": "c5c_n0154",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "【卡莲前置激活差分（flag_karen_lone_wolf_vow === true）】",
+      "next": "c5c_n0155"
+    },
+    {
+      "id": "c5c_n0155",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文的目光猛地偏向窑口左侧墙角——那里还码着两桶半个月前为了防潮与应急偷偷囤下的黑油。寒风卷过草帘，西侧五里外那片废弃伐木场的方向漆黑一片，可他耳边却清晰撞回大寒夜里那个火红高马尾姑娘拍着双手大剑放下的狠话：「看见红烟，不用等我命令，直接从侧翼撕开他们的马阵！你要是敢提前死在老娘赶到之前，我追到地狱里也把你揪回来！」",
+      "next": "c5c_n0156"
+    },
+    {
+      "id": "c5c_n0156",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "那一晚他亲手替她缠在护腕上的麻布死结，此刻在记忆里烫得发痛。如果此刻一脚踹翻黑油桶点燃红莲火柱，他就不必一个人死在这座雪坡上。",
+      "next": "c5c_n0157"
+    },
+    {
+      "id": "c5c_n0157",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "【梅莫莉亚二周目盲区差分（metaState.ng_plus_active === true 且 flag_memoria_teatime_invite === true）】",
+      "next": "c5c_n0158"
+    },
+    {
+      "id": "c5c_n0158",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文左手无意识地压过胸口内衬。隔着厚棉衣，不仅能摸到那包被砸碎的青铜子盘残片，还能触到一张折得方方正正的细羊皮纸——大寒夜那只黑紫折纸小鸦化烟后留下的字迹仍在心底发冷发烫：「西翼禁书库的铅门没锁，大吉岭红茶刚换了新罐。若实在撑不住外头那场毫无胜算的雪，记得带着那丫头——或者你自己一个人，来时间尽头喝完这杯茶。——M.」",
+      "next": "c5c_n0159"
+    },
+    {
+      "id": "c5c_n0159",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "腰间还挂着两颗早年留下的旧烟雾弹，北城排污暗渠的图纸也刻在他脑子里。只要趁乱送米蕾顺枯河暗渠南下对接旧石桥的安妮玛接应点，他自己便能逆流杀回王城西翼，推开那扇隔绝七年轮回与满城风雪的铅门。",
+      "next": "c5c_n0160"
+    },
+    {
+      "id": "c5c_n0160",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "[轻震]",
+      "next": "c5c_n0161"
+    },
+    {
+      "id": "c5c_n0161",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「五——！！四——！！」",
+      "next": "c5c_n0162"
+    },
+    {
+      "id": "c5c_n0162",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第一批火箭的引信已经在雪坡外嗤嗤冒起青烟。",
+      "next": "c5c_n0163"
+    },
+    {
+      "id": "c5c_n0163",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文深深吸进一口带着炭灰与血腥味的冰冷空气，指节收紧，做出了最后的决断——",
+      "next": "c5c_n0164"
+    },
+    {
+      "id": "c5c_n0164",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "[孤勇守护线终局分流菜单 · 跳转独立结局剧本]",
+      "next": "c5c_n0165"
+    },
+    {
+      "id": "c5c_n0165",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "以下四路终局已全部拆出并扩写对齐至「角色结局」独立文档，玩家依据前置旗标与好感／信赖数值触发对应分流后，直接无缝切入对应独立剧本：",
+      "next": "c5c_n0166"
+    },
+    {
+      "id": "c5c_n0166",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 分流 5-C-1（常驻 · 米蕾高好感 affection['milia'] ≥ 50 且 trust['milia'] ≥ 35）：把刚缝好的旧红披风披在米蕾肩上，送她钻入暗渠，自己提剑踏出窑口正面迎向铁骑 → 跳转 剧本：中期分岔终局 · 孤勇守护线【米蕾核心双结局：红披风的继承者／错过的救赎】（结局一【红披风的继承者】）",
+      "next": "c5c_n0167"
+    },
+    {
+      "id": "c5c_n0167",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 分流 5-C-2（常驻 · 米蕾低好感或信任破裂 affection['milia'] < 50 或 trust['milia'] < 35）：冷声命她躲死在窑内不许乱动，独自提剑强冲窑口欲撕开马阵 → 跳转 剧本：中期分岔终局 · 孤勇守护线【米蕾核心双结局：红披风的继承者／错过的救赎】（结局二【错过的救赎】）",
+      "next": "c5c_n0168"
+    },
+    {
+      "id": "c5c_n0168",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 分流 5-C-3（卡莲专属 · 需 flag_karen_lone_wolf_vow = true 且 affection['karen'] ≥ 50、trust['karen'] ≥ 35）：送米蕾入暗渠后一脚踢翻窑口备用黑油桶点燃赤红信号火柱，正面拖住先锋等待西坡火红大剑破阵 → 跳转 剧本：中期分岔终局 · 孤勇守护线【红莲下的并肩（卡莲专属结局）】",
+      "next": "c5c_n0169"
+    },
+    {
+      "id": "c5c_n0169",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 分流 5-C-4（梅莫莉亚专属 · 需二周目破妄且 flag_memoria_teatime_invite = true、affection['memoria'] ≥ 50、trust['memoria'] ≥ 35）：窑口引爆烟雾弹掩护米蕾顺枯河暗渠南下对接旧石桥接应点，自己反向借雪夜暗道强闯西翼禁书库未锁的铅门 → 跳转 剧本：中期分岔终局 · 孤勇守护线【时间尽头的茶会（梅莫莉亚专属结局）】",
+      "next": "c5c_n0170"
+    },
+    {
+      "id": "c5c_n0170",
+      "section": "CHAPTER_05C",
+      "type": "subtitle",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第五章 · 副路线【孤勇守护线（5-C）】完结与外链索引",
+      "next": "c5c_n0171"
+    },
+    {
+      "id": "c5c_n0171",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 主干完整度：序幕过渡 + 第一节《大寒前夜》+ 第二节《城北废窑》+ 第三节《十息倒计时：窑口决断与四路终局分流》100% 完稿。",
+      "next": "c5c_n0172"
+    },
+    {
+      "id": "c5c_n0172",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 独立终局对齐：原内嵌的四条缩略终局已全部拆出并扩写归档为三份独立文档（米蕾双结局 7,441 字、卡莲专属结局 13,648 字、梅莫莉亚专属结局 13,383 字），与避世线、愚忠线独立结局体量全面对齐。",
+      "next": "c5c_n0173"
+    },
+    {
+      "id": "c5c_n0173",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 规范校验：保留一周目铁幕零泄底与二周目孤狼差分，统一直角引号「」，跨周目记忆刻痕无缝反哺后续【Chaos 暗黑轨道（5-B）】与【真·反叛破局线（5-A）】。",
+      "next": "c5c_n0174"
+    },
+    {
+      "id": "c5c_n0174",
+      "section": "CHAPTER_05C",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "*",
+      "next": "c5c_n0174_end"
+    },
+    {
+      "id": "c5c_n0174_end",
+      "section": "CHAPTER_05C",
+      "type": "chapter_end",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第五章 C 完结",
+      "next": null
+    }
+  ]
+}

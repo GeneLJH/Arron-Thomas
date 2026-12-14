@@ -1,0 +1,4419 @@
+{
+  "schemaVersion": "2.0-aistudio-baroque-crimson",
+  "version": "2.0.0-latest",
+  "chapterId": "CHAPTER_04",
+  "title": "第四章：【灰雪清剿令与破碎子盘】",
+  "sourceFile": "ch4_main_verified.txt",
+  "entryNode": "c4_n0001",
+  "nodes": [
+    {
+      "id": "c4_n0001",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "《绯红刻痕 ～逆时勇者与幼年魔王的弑王谭～》第四章：【碎裂的滤镜与地牢之月】",
+      "next": "c4_n0002"
+    },
+    {
+      "id": "c4_n0002",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "章节元信息",
+      "next": "c4_n0003"
+    },
+    {
+      "id": "c4_n0003",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "属性维度",
+      "next": "c4_n0004"
+    },
+    {
+      "id": "c4_n0004",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "设定内容",
+      "next": "c4_n0005"
+    },
+    {
+      "id": "c4_n0005",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "时间跨度",
+      "next": "c4_n0006"
+    },
+    {
+      "id": "c4_n0006",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "第 5 年 · 2 月 20 日（灰雪未消的早春）— 第 5 年 · 3 月 22 日（春分）注：承接第 5 年 1 月 18 日《换季间章七》，间隔 1 个月 2 天，严格恪守单章跨度 ≤ 1 季度铁律。",
+      "next": "c4_n0007"
+    },
+    {
+      "id": "c4_n0007",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "核心舞台",
+      "next": "c4_n0008"
+    },
+    {
+      "id": "c4_n0008",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "艾尔登贫民窟旧街区、圣殿纯白大教堂、审判地牢、城郊阳光花房、王家禁书库、贫民窟安全屋",
+      "next": "c4_n0009"
+    },
+    {
+      "id": "c4_n0009",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "新登场核心女主",
+      "next": "c4_n0010"
+    },
+    {
+      "id": "c4_n0010",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "索莱尔·维尔（日耀圣女 · 炽冕 ｜ 18 岁 ｜ 圣殿台前大圣女，金发碧眼，对外端庄威严、圣洁高傲，私下纯情软糯极易害羞）露娜·维尔（暗月囚蝶 · 影巫 ｜ 18 岁 ｜ 双子妹妹，左金右紫异色瞳非盲眼，身负【高敏魔力共感 / 时流嗅觉】，无前轮回记忆，对外羸弱苍白，私下直球大胆小恶魔）",
+      "next": "c4_n0011"
+    },
+    {
+      "id": "c4_n0011",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "关键反派与配角",
+      "next": "c4_n0012"
+    },
+    {
+      "id": "c4_n0012",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "大主教多米尼克（不知轮回与母盘真相）、狂热审判长伊格纳兹（本章 BOSS）、铁血大元帅巴尔克（军方最高统帅，菲德莉娅亦师亦父之恩师）、底层百夫长汉斯（策反关键）、平民玛莎与 14 岁少年诺亚",
+      "next": "c4_n0013"
+    },
+    {
+      "id": "c4_n0013",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "核心里程碑",
+      "next": "c4_n0014"
+    },
+    {
+      "id": "c4_n0014",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "一周目铁幕分道扬镳 vs 二周目【逆频谐振楔子】物理硬拆子盘破妄＆10 秒原音闪回＋前周目记忆倒灌；菲德莉娅苦肉计潜伏军营；斩审判长伊格纳兹伪死遁救出露娜；梅莫莉亚彻底揭秘莫尔斯窃宝与初代魔王真相；正式引爆主线核心分岔点 2（真·反叛破局线 / Chaos 幕后黑手线 / 孤勇守护线）。",
+      "next": "c4_n0015"
+    },
+    {
+      "id": "c4_n0015",
+      "section": "CHAPTER_04",
+      "type": "subtitle",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "第一节：《灰雪中的清剿令：铁幕与硬拆的分岔》",
+      "next": "c4_n0016"
+    },
+    {
+      "id": "c4_n0016",
+      "section": "CHAPTER_04",
+      "type": "dialogue",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "speaker": "场景环境",
+      "text": "第 5 年 · 2 月 20 日 · 清晨七点 ｜ 贫民窟十字石街（BG-02_slums_gray_snow.webp）",
+      "next": "c4_n0017"
+    },
+    {
+      "id": "c4_n0017",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "寒雾弥漫，连日未融的脏污灰雪堆叠在残破檐角与冻硬的排水沟槽。王廷铁甲卫队与圣殿审判骑兵的重靴踏碎薄冰，四面街口被铁拒马死死钉死。",
+      "next": "c4_n0018"
+    },
+    {
+      "id": "c4_n0018",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "一面面暗红底色、刺绣着金狮与荆棘圣徽的清剿令，在刺骨朔风中猎猎抽打作响。",
+      "next": "c4_n0019"
+    },
+    {
+      "id": "c4_n0019",
+      "section": "CHAPTER_04",
+      "type": "dialogue",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "speaker": "背景音乐",
+      "text": "BGM《灰雪与断裂的钟摆》（沉重低沉的大提琴混杂着金属机括摩擦与风雪呼啸）。",
+      "next": "c4_n0020"
+    },
+    {
+      "id": "c4_n0020",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "清晨的雾气带着煤烟与冻土的腥气。圣殿午夜的警钟余音仍死死压在冷雾里，王廷与圣殿大主教多米尼克联名下达的「下城魔潮清查与清剿令」已经化为实打实的刀枪铁网。成排的城防军挺着长戟，面无表情地压向破败的旧街区。",
+      "next": "c4_n0021"
+    },
+    {
+      "id": "c4_n0021",
+      "section": "CHAPTER_04",
+      "type": "dialogue",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "speaker": "[分支判定",
+      "text": "slum_morale]",
+      "next": "c4_n0022"
+    },
+    {
+      "id": "c4_n0022",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "若 slum_morale < 30：沿街门窗紧闭，绝望而怨毒的窃窃私语在阴影里涌动，有对雷文积怨已深的街坊悄悄拉开门缝，向巡逻的铁甲骑兵指认安全屋后街的夹角，尖锐的告密哨音刺破寒风（触发 royal_alert +20%）。",
+      "next": "c4_n0023"
+    },
+    {
+      "id": "c4_n0023",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "若 slum_morale >= 60：街角柴堆后闪过裹着破烂羊皮袄的老街坊，借着晨雾掩护，悄无声息地将通往排污暗渠的沉重铁盖掀开半截，用几根焦木架起隐秘记号，为巷内众人留下一线生路。",
+      "next": "c4_n0024"
+    },
+    {
+      "id": "c4_n0024",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "十字街口的风口处，骚乱爆发得猝不及防。",
+      "next": "c4_n0025"
+    },
+    {
+      "id": "c4_n0025",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「退后！贱民！退回屋子里去！」",
+      "next": "c4_n0026"
+    },
+    {
+      "id": "c4_n0026",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "精钢戟尖狠狠顿在冻土上，碎冰飞溅。被逼到断墙死角的清瘦少年诺亚，双臂死死张开，苍白干裂的手指里攥着半截布满暗红锈迹的铁水管。他的棉衣肘部早已磨穿，露出冻得发紫的皮肤，可那双深陷在眼窝里的眸子却燃烧着近乎决绝的凶光。在他身后，母亲玛莎瘫坐在雪水泥泞里，怀里紧紧搂着邻家发高烧抽搐的幼童，哭喊声被呼啸的风雪扯得破碎不堪。",
+      "next": "c4_n0027"
+    },
+    {
+      "id": "c4_n0027",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「不准碰我母亲！不准进这条巷子！」诺亚的声音带着变声期特有的沙哑与撕裂感，胸膛剧烈起伏，「这里没有暴乱！也没有魔潮！你们上个月抢走了冬粮，现在还要把我们当成怪物杀掉吗？！」",
+      "next": "c4_n0028"
+    },
+    {
+      "id": "c4_n0028",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "领头的百夫长汉斯手按佩剑站在拒马前，铁面甲下的眉头拧成了死结，指节因用力而发白，却迟迟没有下达突刺的军令。然而后排督战队的圣殿修士已经冷酷地扬起了燃烧着审判白炎的短杖。",
+      "next": "c4_n0029"
+    },
+    {
+      "id": "c4_n0029",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "正是在这剑拔弩张的死寂关头，急促的脚步声踏碎残冰，雷文带着近卫小队的身影出现在长街另一端。",
+      "next": "c4_n0030"
+    },
+    {
+      "id": "c4_n0030",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "轨道一 · 一周目铁幕分支（metaState.ng_plus_active === false）",
+      "next": "c4_n0031"
+    },
+    {
+      "id": "c4_n0031",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "在雷文的视界里，翻滚的浓重黑雾正从那群拥挤的平民身上疯狂溢出。那些尖叫与哭泣传入耳膜，尽数化作尖锐刺耳、失真扭曲的狂暴嘶鸣。胸口那枚青铜怀表剧烈发烫，滚烫的金属外壳隔着内衬几乎要烙进皮肉，发出一阵高过一阵的刺耳齿轮咬合声，神经深处唯有一个冰冷至极的指令在疯狂回荡：清除魔潮源头，斩除暴乱苗头。",
+      "next": "c4_n0032"
+    },
+    {
+      "id": "c4_n0032",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "雷文的面容在一片混沌中紧绷如铁石，右手按住剑柄，靴底碾过灰雪。钢刃出鞘的清脆龙吟撕裂了死寂，可就在剑尖压低的刹那，失真嘶鸣的缝隙里忽地钻进半句少年护母的嘶哑哭喊。",
+      "next": "c4_n0033"
+    },
+    {
+      "id": "c4_n0033",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "雷文铁匠出身的本能猛地一扯，虎口竟自己滞了半拍——下一瞬，一记沉重至极的金铁交鸣骤然在半空炸响！",
+      "next": "c4_n0034"
+    },
+    {
+      "id": "c4_n0034",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「铛——！！」",
+      "next": "c4_n0035"
+    },
+    {
+      "id": "c4_n0035",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "火星在灰雪中迸溅，狂暴的冲击力震得周遭碎雪倒卷！",
+      "next": "c4_n0036"
+    },
+    {
+      "id": "c4_n0036",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "雷文的剑刃被一柄圣银长剑横空硬生生截停在半空。剑锋后方，菲德莉娅束成银白高马尾的秀发在凌冽寒风中狂乱翻飞。",
+      "next": "c4_n0037"
+    },
+    {
+      "id": "c4_n0037",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "这位向来严谨自持、视军纪为生命的王廷近卫骑士长，此刻双臂因承受雷文的巨力而剧烈震颤，冷白的面颊上毫无血色，唯有一双清澈的眼眸泛着骇人的猩红。",
+      "next": "c4_n0038"
+    },
+    {
+      "id": "c4_n0038",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「雷文！拔出你的剑，看看你剑锋正对着的到底是谁！」",
+      "next": "c4_n0039"
+    },
+    {
+      "id": "c4_n0039",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "菲德莉娅的声音带着从未有过的颤抖与嘶哑，字字如浸透冰雪的重锤砸向雷文的面孔。",
+      "next": "c4_n0040"
+    },
+    {
+      "id": "c4_n0040",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "她没有撤剑，反而踏前半步，以身躯将瑟瑟发抖的诺亚母子完全挡在身后，眼角有晶莹的水光在一瞬间被严寒冻结。",
+      "next": "c4_n0041"
+    },
+    {
+      "id": "c4_n0041",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「他们只是饥寒交迫的平民！只是一个为了保护母亲连命都不要的孩子！根本不是什么灾厄魔物！你告诉我……你到底怎么了？！你眼里的光究竟被什么吞噬了？！」",
+      "next": "c4_n0042"
+    },
+    {
+      "id": "c4_n0042",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "在菲德莉娅身后，安妮玛的双手法杖猛然顿地，翠绿的自然藤蔓化作一道阻隔生死的坚墙横亘在巷口；菲莉丝的短刃反手扣在腕间，额前橘发紧贴着微汗的眉梢，琥珀猫瞳收缩成针芒状，眼底尽是难以置信的惊骇与痛心。",
+      "next": "c4_n0043"
+    },
+    {
+      "id": "c4_n0043",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "[菲德莉娅高好感差分对白 · 触发条件：affection['fidelia'] >= 60]",
+      "next": "c4_n0044"
+    },
+    {
+      "id": "c4_n0044",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "菲德莉娅的眼眶彻底决堤，滚烫的泪水顺着精致冷峻的面庞滑落，砸在冰冷的白银胸甲上碎成水珠。她咬紧牙关，甚至将唇瓣咬出了殷红血丝，手中骑士长剑悲鸣着上扬，死死架住雷文的长剑，声音低沉到了极致的悲哀：",
+      "next": "c4_n0045"
+    },
+    {
+      "id": "c4_n0045",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「哪怕直到上一刻……哪怕直到现在，我心底的最深处依然相信着你曾经许下的誓言！可是雷文……我绝不能、也绝不会看着你将剑锋斩向手无寸铁的妇孺！如果你非要踏过去，就先从我的尸体上踏过去！」",
+      "next": "c4_n0046"
+    },
+    {
+      "id": "c4_n0046",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "雷文的眼眸深处掠过剧烈的空洞与混乱，胸口的灼痛与脑海深处的尖啸相互冲撞，几乎要将他的理智生生撕成两半。持剑的手指在冰冷与滚烫的交替折磨下剧烈颤抖，最终，伴随着喉头涌上的一股甜腥，雷文在一阵几乎令视网膜撕裂的剧痛中强行收剑后撤，踉跄着退入雪幕。",
+      "next": "c4_n0047"
+    },
+    {
+      "id": "c4_n0047",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "街风如刀。",
+      "next": "c4_n0048"
+    },
+    {
+      "id": "c4_n0048",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "菲德莉娅闭上双眼，深吸了一口带着血腥气的冰冷空气。当她再次睁眼时，眸中的温存与眷恋已被彻骨的决绝所取代。",
+      "next": "c4_n0049"
+    },
+    {
+      "id": "c4_n0049",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "她收剑入鞘，没有再看雷文一眼，只是对着身后的安妮玛与菲莉丝低沉下令：",
+      "next": "c4_n0050"
+    },
+    {
+      "id": "c4_n0050",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「封锁巷道，救护伤员。我们退回下城驻地……在搞清楚这一切之前，近卫小队中止协同。」",
+      "next": "c4_n0051"
+    },
+    {
+      "id": "c4_n0051",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "三道身影伴随着灰雪与平民撤退的嘈杂声渐渐隐入巷尾，留下雷文一人立在死寂的雪地中。",
+      "next": "c4_n0052"
+    },
+    {
+      "id": "c4_n0052",
+      "section": "CHAPTER_04",
+      "type": "dialogue",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "speaker": "[系统结算",
+      "text": "一周目铁幕分道扬镳]",
+      "next": "c4_n0053"
+    },
+    {
+      "id": "c4_n0053",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "trust['fidelia'] -20, trust['anima'] -20, trust['felis'] -15",
+      "next": "c4_n0054"
+    },
+    {
+      "id": "c4_n0054",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "slum_morale -20, soul_wear +15",
+      "next": "c4_n0055"
+    },
+    {
+      "id": "c4_n0055",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "(注：核心女主隐藏好感度未归零，但信任链彻底断裂，世界线滑向孤立、撕裂的残缺终局。)",
+      "next": "c4_n0056"
+    },
+    {
+      "id": "c4_n0056",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "轨道二 · 二周目硬核拆表破妄分支（metaState.ng_plus_active === true）",
+      "next": "c4_n0057"
+    },
+    {
+      "id": "c4_n0057",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "清剿令落下的刹那，肃杀之气笼罩全街。",
+      "next": "c4_n0058"
+    },
+    {
+      "id": "c4_n0058",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "雷文胸口那枚早已布满暗红龟裂纹路的青铜怀表，因违抗剧本的意志与母盘的无形下压，在此刻爆发出近乎癫狂的极高频蜂鸣！金属外壳灼热得发红，浓郁的失真假象疯狂拉扯着神经，强迫雷文的手臂抬起长剑，刃尖破空而落，直指吓瘫在地的诺亚眉心！",
+      "next": "c4_n0059"
+    },
+    {
+      "id": "c4_n0059",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "三寸、两寸、一寸——",
+      "next": "c4_n0060"
+    },
+    {
+      "id": "c4_n0060",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "少年惊恐绝望的眼瞳倒映着森寒的钢刃。",
+      "next": "c4_n0061"
+    },
+    {
+      "id": "c4_n0061",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "就在手腕彻底失控的万分之一秒，万道雷霆在雷文脑海深处轰然炸裂！前一次轮回里菲德莉娅横剑饮泣、众叛亲离倒在血泊中的破碎画面，以0.2秒的极致裂隙闪回，狠狠轰碎了意识的混沌！",
+      "next": "c4_n0062"
+    },
+    {
+      "id": "c4_n0062",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "不能重蹈覆辙！绝不！",
+      "next": "c4_n0063"
+    },
+    {
+      "id": "c4_n0063",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「呃啊啊啊啊——！！」",
+      "next": "c4_n0064"
+    },
+    {
+      "id": "c4_n0064",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "雷文口中爆发出野兽濒死般的狂吼，狠狠咬破舌尖，浓烈的血腥味在口腔中炸开，强行从神经麻痹中夺回半寸控制权！",
+      "next": "c4_n0065"
+    },
+    {
+      "id": "c4_n0065",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "电光石火间，他的右手硬生生将剑刃向外偏转半寸，左手则化作一道残影，自衣襟深处闪电般抽出一柄闪烁着幽蓝冷芒的尖锐器物——由蒂克塔的精密发条与梅莫莉亚星髓残片共同锻造的【逆频谐振楔子】！",
+      "next": "c4_n0066"
+    },
+    {
+      "id": "c4_n0066",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "没有半分犹豫，雷文反手握紧冰冷的楔子，对准胸口青铜怀表正中心那道最深、最狰狞的裂痕，倾注全身力道，狠狠贯入！",
+      "next": "c4_n0067"
+    },
+    {
+      "id": "c4_n0067",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「咔嚓——！！轰！！」",
+      "next": "c4_n0068"
+    },
+    {
+      "id": "c4_n0068",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "逆频的魔力共振与纯粹的物理破坏力瞬间在胸腔前引爆！刺耳欲聋的尖锐悲鸣声中，禁锢了他整整七年轮回的青铜子盘外壳在掌心轰然炸裂！飞溅的青铜齿轮与扭曲发条化作漫天炽热的碎屑，伴随着灰雪飞散激射！",
+      "next": "c4_n0069"
+    },
+    {
+      "id": "c4_n0069",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "那一柄原本斩向少年的钢刃，在距离诺亚眉心仅剩最后一寸的虚空中，生生停驻！狂暴的气流激荡而起，只斩断了少年额前一缕凌乱的发丝。",
+      "next": "c4_n0070"
+    },
+    {
+      "id": "c4_n0070",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "【演出与声效提示：全屏静音真空 10 秒，依次切入高频短路滋鸣 → 滤镜剥落与王廷原音还原 → 血雪残影闪回 → 风雪人声骤然回灌】",
+      "next": "c4_n0071"
+    },
+    {
+      "id": "c4_n0071",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "风声止息。雪落无声。整条长街在一瞬间被抽成死寂的真空。",
+      "next": "c4_n0072"
+    },
+    {
+      "id": "c4_n0072",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "先是胸口炸开一阵刺耳的金属短路滋鸣，紧接着，视野里那层浓墨般的黑雾从边缘寸寸剥落、焦卷、化作飞灰。",
+      "next": "c4_n0073"
+    },
+    {
+      "id": "c4_n0073",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "过往四年里，王廷大殿上主教与君王那些冠冕堂皇的「神圣裁决」，骤然剥去所有温润伪饰，化作冰冷、贪婪、带着血腥算计的原音重重砸进耳膜。",
+      "next": "c4_n0074"
+    },
+    {
+      "id": "c4_n0074",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "还没等呼吸接上，更尖锐的剧痛便顺着太阳穴炸开——上一轮被母盘抹去的零碎残影与窒息刻痕如碎玻璃般扎进识海：断折的银白剑尖、枯萎的古树枝杈、烧焦的贫民窟屋檐、还有满目血雪里再也拉不住的手……零散却滚烫的悔恨化作重锤，狠狠砸在灵魂深处。",
+      "next": "c4_n0075"
+    },
+    {
+      "id": "c4_n0075",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "轰的一声，真空骤碎。寒风、飞雪与街坊压抑的哭喊如潮水般重新灌满双耳，人间重临。",
+      "next": "c4_n0076"
+    },
+    {
+      "id": "c4_n0076",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「呼……哈……呼……」",
+      "next": "c4_n0077"
+    },
+    {
+      "id": "c4_n0077",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "雷文单膝重重砸在泥泞的冰雪中，单手撑剑，胸膛剧烈起伏，大口大口地喘息着，滚烫的汗水混着额角崩开的血丝滴落雪地。",
+      "next": "c4_n0078"
+    },
+    {
+      "id": "c4_n0078",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "黑雾散尽了。",
+      "next": "c4_n0079"
+    },
+    {
+      "id": "c4_n0079",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "眼前没有魔物，没有暴徒。只有冻得瑟瑟发抖、抱在一起流泪的街坊邻里；只有那个握着生锈铁管、双腿打颤却死死护住母亲的倔强少年；以及对面数十名面色苍白、眼中满是不忍与迷茫的城防兵卒。",
+      "next": "c4_n0080"
+    },
+    {
+      "id": "c4_n0080",
+      "section": "CHAPTER_04",
+      "type": "dialogue",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "speaker": "[系统解锁",
+      "text": "战斗 Break 机制永久进阶为【劝降 / 破妄策反】！]",
+      "next": "c4_n0081"
+    },
+    {
+      "id": "c4_n0081",
+      "section": "CHAPTER_04",
+      "type": "dialogue",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "speaker": "[系统状态永久变更",
+      "text": "soul_wear 停止增长并锁死，移除界面左下角青铜怀表 UI；正式点亮二周目专属【义军令旗】战略槽位，解锁「赤锤冲锋」（布鲁诺）与「倒戈盾阵」（汉斯，首役策反后激活）！]",
+      "next": "c4_n0082"
+    },
+    {
+      "id": "c4_n0082",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "雷文霍然站起身来。他扬手扯下腰间那卷盖着猩红印信的王室清剿令，在漫天风雪中将其撕成两半，狠狠摔在泥浆之中，抬脚碾得粉碎！",
+      "next": "c4_n0083"
+    },
+    {
+      "id": "c4_n0083",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "他踏前一步，稳稳挡在诺亚与玛莎身前，锐利的目光直刺对面的百夫长汉斯：",
+      "next": "c4_n0084"
+    },
+    {
+      "id": "c4_n0084",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「睁开你们的眼睛看清楚！汉斯百夫长！你身后这些军士，家里难道没有挨饿的父母弟妹？！这道清剿令上写的每一个字，不过是上面的人为了掩盖粮库亏空与魔核走私，要你们用同胞的血来填补账面！难道你们穿上这身铁甲，就为了把枪尖刺进你们曾经发誓守护的人心口上吗？！」",
+      "next": "c4_n0085"
+    },
+    {
+      "id": "c4_n0085",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "每一个字都化作破妄的晨钟，沉沉撞响在空旷的街道上。",
+      "next": "c4_n0086"
+    },
+    {
+      "id": "c4_n0086",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "汉斯浑身剧烈一震，握剑的手终于彻底松开。他转头看向身后那些同样低垂下长戟的年轻兵士，咬了咬牙，猛地抬手掀起面甲，嘶哑地下令：「第一队、第二队……收起武器！移开拒马，放街坊们去后巷避难！」",
+      "next": "c4_n0087"
+    },
+    {
+      "id": "c4_n0087",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "然而，变故突生。",
+      "next": "c4_n0088"
+    },
+    {
+      "id": "c4_n0088",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "远处的主街尽头，沉重的马蹄踏碎冻雪，圣殿审判骑兵那刺目的猩红斗篷正疾驰而来，督战队的号角声撕裂长空。",
+      "next": "c4_n0089"
+    },
+    {
+      "id": "c4_n0089",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「雷文！那是督战队，我带兵去挡住他们——」菲德莉娅长剑出鞘，银白的高马尾一甩，便要与雷文并肩迎敌，公开撕毁王廷旗帜。",
+      "next": "c4_n0090"
+    },
+    {
+      "id": "c4_n0090",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「不行！停下！」雷文一把扣住她的手腕，压低声音，以极快的语速在十秒内定下密谋：",
+      "next": "c4_n0091"
+    },
+    {
+      "id": "c4_n0091",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「他们现在还没有你叛变的确凿证据！如果现在跟我走，军方的暗线就全断了。巴尔克大元帅麾下极度缺人，维克多无能，汉斯今日倒戈，大元帅绝不会轻易废掉你……听着，菲德莉娅，对我出剑！」",
+      "next": "c4_n0092"
+    },
+    {
+      "id": "c4_n0092",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "菲德莉娅瞳孔微缩，瞬间领会了雷文眼底那份沉静而决绝的疯狂。",
+      "next": "c4_n0093"
+    },
+    {
+      "id": "c4_n0093",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "下一刻，在远处督战骑兵与所有卫兵惊骇的目光中，雷文与菲德莉娅骤然交手！双剑在灰雪中化作两道刺目的流光，金铁暴鸣之声响彻街口！",
+      "next": "c4_n0094"
+    },
+    {
+      "id": "c4_n0094",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "雷文手腕一沉，剑锋贴着菲德莉娅的剑脊闪电般滑过，带着极度精确的角度与劲力，重重劈砍在她左肩之上——",
+      "next": "c4_n0095"
+    },
+    {
+      "id": "c4_n0095",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「咔嚓！！」",
+      "next": "c4_n0096"
+    },
+    {
+      "id": "c4_n0096",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "伴随着一声清脆的金属碎裂声，菲德莉娅左肩上那块象征着「近卫荣耀与纯白忠贞」的白银肩甲被整齐劈裂，带着一抹浅浅的血线飞旋着跌落雪地！",
+      "next": "c4_n0097"
+    },
+    {
+      "id": "c4_n0097",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "巨大的冲击力让女骑士发出一声闷哼，顺势连退数步，单膝跪倒在雪泥之中。",
+      "next": "c4_n0098"
+    },
+    {
+      "id": "c4_n0098",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「叛将雷文……抗拒圣裁……」菲德莉娅死死捂住流血的肩头，眼眶泛红，却咬牙低喝，将戏份做到了极致。",
+      "next": "c4_n0099"
+    },
+    {
+      "id": "c4_n0099",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "远处赶来的督战骑兵见状急忙勒马护住菲德莉娅。借着这片刻的混乱与汉斯部的默契放水，雷文已然带着被破妄震撼的人群迅速后撤。",
+      "next": "c4_n0100"
+    },
+    {
+      "id": "c4_n0100",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "事后，菲德莉娅负伤返回中军大营，于帅帐之中向亦师亦父的铁血统帅巴尔克大元帅领罪。",
+      "next": "c4_n0101"
+    },
+    {
+      "id": "c4_n0101",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "正如雷文所料，面对汉斯所部的不稳与副将维克多的庸碌无能，巴尔克大元帅面色阴沉地审视着女骑士肩头的断甲与伤口，终究只是重重一拍桌案，下令罚其禁闭三日思过，而城防守备的换班调遣之权，依然牢牢交由菲德莉娅掌管。",
+      "next": "c4_n0102"
+    },
+    {
+      "id": "c4_n0102",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "一颗最锋利的暗子，已然深深楔入王廷军方的核心。",
+      "next": "c4_n0103"
+    },
+    {
+      "id": "c4_n0103",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "分支选择 1：破妄现场收尾抉择",
+      "next": "c4_n0104"
+    },
+    {
+      "id": "c4_n0104",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "选项 2-A：直截了当亮出破局筹码，提出「地面千人晚祷不在场证明 × 夜潜地牢伪死遁救人」的缜密合作方案",
+      "next": "c4_n0105"
+    },
+    {
+      "id": "c4_n0105",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "雷文没有贪恋眼前的战果。在菲德莉娅借伤退场的刹那，他果断回身，单手将脱力的少年诺亚从雪地中拉起，另一手扶起惊魂未定的玛莎。",
+      "next": "c4_n0106"
+    },
+    {
+      "id": "c4_n0106",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「别怕，跟着我走。」雷文的声音沉稳而温和，瞬间抚平了母子俩眼底的惶恐。",
+      "next": "c4_n0107"
+    },
+    {
+      "id": "c4_n0107",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "汉斯所部的数十名底层城防兵此刻已彻底卸下心防。他们深知抗命不遵已是死罪，留在地面唯有被督战队送上绞刑架。在汉斯的低声喝令下，士兵们脱下显眼的王廷罩袍，丢弃沉重的长戟，与数十名老弱妇孺混编在一起。",
+      "next": "c4_n0108"
+    },
+    {
+      "id": "c4_n0108",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "雷文领头在前面开路，踩着积雪熟练地拐进逼仄阴暗的夹道。正是清晨，风雪正急，掩盖了密集的足迹。行至街角深处，雷文停在一处堆满烂菜叶与焦木的死胡同前，抬手扣住暗记，猛地拉开了通往旧排污管网的厚重铁盖。",
+      "next": "c4_n0109"
+    },
+    {
+      "id": "c4_n0109",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "潮湿温热的腐殖气味伴随着微弱的风声从地底涌出。诺亚紧紧握着母亲冰凉的手，在踏入地道的前一刻，少年突然转过头，漆黑的眼眸亮得惊人，对着雷文深深鞠了一躬：「雷文大人……我记住您的样子了。只要我诺亚还活着，这条街的街坊就绝不会出卖救命恩人。」",
+      "next": "c4_n0110"
+    },
+    {
+      "id": "c4_n0110",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "汉斯百夫长按着腰间的佩剑，最后一个走到洞口前。这位饱经风霜的底层军官神色复杂地注视着雷文，低声道：「雷文阁下，王廷已经烂透了。我们这些大头兵不懂什么大道理，但谁把我们当人看，我们的命就是谁的。下城各营里，像我这样厌倦给贵族当鹰犬的弟兄还有很多……只要您一句话，下城防线随时能为平民撕开一道口子。」",
+      "next": "c4_n0111"
+    },
+    {
+      "id": "c4_n0111",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "随着沉重的铸铁暗门缓缓阖上，风雪被隔绝在外。",
+      "next": "c4_n0112"
+    },
+    {
+      "id": "c4_n0112",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "将数十名平民与反水军士妥善安置进下城错综复杂的避难所后，整个贫民窟旧街区的暗流已然汇聚成一股不可忽视的反抗浪潮，而这份仁义与决断，也让雷文的名字在下城底层彻底化作了希望的象征。",
+      "next": "c4_n0113"
+    },
+    {
+      "id": "c4_n0113",
+      "section": "CHAPTER_04",
+      "type": "dialogue",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "speaker": "[选择结算",
+      "text": "选项 1-A]",
+      "next": "c4_n0114"
+    },
+    {
+      "id": "c4_n0114",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "slum_morale +15, awakening +15, loyal_tendency -15",
+      "next": "c4_n0115"
+    },
+    {
+      "id": "c4_n0115",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "trust['fidelia'] +15, affection['fidelia'] +10, royal_alert +15%",
+      "next": "c4_n0116"
+    },
+    {
+      "id": "c4_n0116",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "选项 1-B：借混乱顺手缴获督战队加密军械与圣殿调令文书",
+      "next": "c4_n0117"
+    },
+    {
+      "id": "c4_n0117",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "菲德莉娅倒地负伤的刹那，整个街口的局势陷入了极度的混乱。督战骑兵惊慌失措地围上前救护近卫骑士长，而汉斯的部曲则假意戒备，故意将阵型向外拉扯，制造出大片防守真空。",
+      "next": "c4_n0118"
+    },
+    {
+      "id": "c4_n0118",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "雷文眼底冷芒一闪，并未选择立刻撤退。他深知情报与精良武备在接下来的反叛战役中意味着什么。他脚下步伐变幻，踩着风雪悄然贴近暗影，借着浓雾与马匹受惊的嘶鸣掩护，闪电般绕到了督战队后方的辎重马车侧翼。",
+      "next": "c4_n0119"
+    },
+    {
+      "id": "c4_n0119",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "看守辎重的两名圣殿武僧尚未反应过来，雷文手中的剑脊已然带着破空劲风狠狠抽在他们的后颈上！闷响声中，两人软软瘫倒在雪泊中。雷文手法极其利落地挑开马车后帘，入眼的是两只雕刻着圣殿封印的秘银重箱。",
+      "next": "c4_n0120"
+    },
+    {
+      "id": "c4_n0120",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "他没有丝毫迟疑，自腰间摸出梅莫莉亚先前交付的破阵铁丝。手腕微抖，借巧劲一拨，伴随着「咔哒」一声机括脆响，箱锁应声弹开。",
+      "next": "c4_n0121"
+    },
+    {
+      "id": "c4_n0121",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "里面整齐码放着两百枚刻有王家符印的高纯度魔核军资，以及三套专供圣殿裁决骑士使用的附魔穿甲重弩。",
+      "next": "c4_n0122"
+    },
+    {
+      "id": "c4_n0122",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "而在夹层暗格内，雷文更是摸到了一卷用金线封口的羊皮密卷——正是大主教多米尼克亲自签发给狂热审判长伊格纳兹的圣殿地下审判所调令与换防密匙！",
+      "next": "c4_n0123"
+    },
+    {
+      "id": "c4_n0123",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「有人动了物资！在后面！」远处的督战官终于察觉到异样，厉声呼喝。",
+      "next": "c4_n0124"
+    },
+    {
+      "id": "c4_n0124",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "雷文冷笑一声，单手将重达百斤的秘银军械箱甩上肩头，另一手将加密调令塞入怀中，脚尖在积雪残墙上轻点，整个人借力腾空而起，身形在破旧的屋脊瓦片间几个起落，便彻底隐入漫天灰雪之中。",
+      "next": "c4_n0125"
+    },
+    {
+      "id": "c4_n0125",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "然而，急于夺取物资的举动终究延误了平民的疏散。在督战队追击的流矢与骚乱践踏中，巷尾几间遮蔽风雪的窝棚被推倒碾碎。",
+      "next": "c4_n0126"
+    },
+    {
+      "id": "c4_n0126",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "诺亚虽然护着母亲逃脱，但几名年老体弱的街坊在撤离途中被碎木划伤，暗巷里留下了零星的血迹与哀鸣。",
+      "next": "c4_n0127"
+    },
+    {
+      "id": "c4_n0127",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "这批截获的军械与文书无疑为撕开圣殿黑幕提供了至关重要的铁证，但也让下城百姓在这场冲突中品尝到了现实的冰冷代价。",
+      "next": "c4_n0128"
+    },
+    {
+      "id": "c4_n0128",
+      "section": "CHAPTER_04",
+      "type": "dialogue",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "speaker": "[选择结算",
+      "text": "选项 1-B]",
+      "next": "c4_n0129"
+    },
+    {
+      "id": "c4_n0129",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "district_intel['cathedral'] +20%, funds +200, awakening +10",
+      "next": "c4_n0130"
+    },
+    {
+      "id": "c4_n0130",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "loyal_tendency -10, royal_alert +10%, slum_morale -5",
+      "next": "c4_n0131"
+    },
+    {
+      "id": "c4_n0131",
+      "section": "CHAPTER_04",
+      "type": "subtitle",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "【分支合流 · 灰雪余波】",
+      "next": "c4_n0132"
+    },
+    {
+      "id": "c4_n0132",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "傍晚风雪渐歇，铅灰色的云层低垂在贫民窟残破的檐角上。雷文带着一身寒气迅速撤回下城安全屋。",
+      "next": "c4_n0133"
+    },
+    {
+      "id": "c4_n0133",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "不多时，下城暗哨便带回了前线的绝密回执：菲德莉娅借着肩甲劈裂、见血负伤的苦肉计，在帅帐中成功顶住了督战队的非难，亦师亦父的大元帅巴尔克虽怒拍案几罚其禁闭三日思过，但城防各营的换班调遣之权依旧牢牢交由女骑士掌控。",
+      "next": "c4_n0134"
+    },
+    {
+      "id": "c4_n0134",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "与此同时，安妮玛也冒雪托信使送来了一卷泛黄的旧修道院残卷，附带的情报直指纯白大教堂地底每逢子夜便愈发凶暴的低频抽髓嗡鸣——圣殿的帷幕，已然到了非揭开不可的时刻。",
+      "next": "c4_n0135"
+    },
+    {
+      "id": "c4_n0135",
+      "section": "CHAPTER_04",
+      "type": "subtitle",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "第二节：《纯白大教堂与圣女的裂痕》",
+      "next": "c4_n0136"
+    },
+    {
+      "id": "c4_n0136",
+      "section": "CHAPTER_04",
+      "type": "dialogue",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "speaker": "场景环境",
+      "text": "第 5 年 · 2 月 28 日 · 午后两点 ｜ 纯白圣殿大教堂侧廊与祈祷静室（BG-25_cathedral_nave.webp）",
+      "next": "c4_n0137"
+    },
+    {
+      "id": "c4_n0137",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "高耸的哥特石柱如剑林耸立，垂挂着绣满金线日轮徽记的洁白旗幡。彩绘琉璃窗将早春冷冽微薄的日光滤成斑斓而清寒的碎芒。",
+      "next": "c4_n0138"
+    },
+    {
+      "id": "c4_n0138",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "空旷悠远的侧廊深处，缭绕着经年不散的乳香与没药气息，细辨之下，石缝与地砖阴影间却隐隐漂浮着极淡的金属灼烧与高压魔力撕裂空气的臭氧味。",
+      "next": "c4_n0139"
+    },
+    {
+      "id": "c4_n0139",
+      "section": "CHAPTER_04",
+      "type": "dialogue",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "speaker": "背景音乐",
+      "text": "BGM《日轮与阴影圣咏》（空灵庄严的管风琴长音托底，伴随着极低频的女声无词哼唱，中段渗入断断续续的沉闷钟鸣与微弱的地底震响）。",
+      "next": "c4_n0140"
+    },
+    {
+      "id": "c4_n0140",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "下城贫民窟清剿令被雷文当众硬拆击碎已过去整整八天。王廷与圣殿的高层震怒难掩，但因军方菲德莉娅负伤压阵、汉斯部曲推诿放水，搜捕网在下城错综复杂的暗巷间处处碰壁。全城看似归于死寂，暗涌却早已逼近临界。",
+      "next": "c4_n0141"
+    },
+    {
+      "id": "c4_n0141",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "雷文得以潜入这座戒备森严的纯白圣殿，源自安妮玛递交的一卷泛黄旧羊皮。当年这位自然学派的大地修女，正因在圣殿议事堂上公然站起，怒斥大主教多米尼克假借神谕对全城贫民加征沉重的「圣晶税」而遭到剥夺圣袍、驱逐出教。安妮玛在郊外旧修道院的残卷里，标记了这处由昔日排气水道改造的隐秘夹墙：",
+      "next": "c4_n0142"
+    },
+    {
+      "id": "c4_n0142",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「多米尼克在掩盖极可怕的动静。自开春以来，圣殿每逢子夜便会从地心传出令人心悸的低频震颤，连巡礼宣讲时那位高居圣坛的日耀大圣女索莱尔，都常常面色惨白、指尖止不住颤抖。去查查静室，雷文，神圣的法袍底下早已满是裂痕。」",
+      "next": "c4_n0143"
+    },
+    {
+      "id": "c4_n0143",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "雷文身形敏捷如鹰隼，沿着阴暗的廊柱飞檐无声掠行，完美避开两队全副武装的白银审判武僧，轻巧翻入主祭坛后方的一间偏僻祈祷静室。厚重的金丝绒幔隔绝了正殿信徒散去的嘈杂声，阳光斜切进室内，照亮了一张摆着纯金圣烛台与古籍的高背椅。",
+      "next": "c4_n0144"
+    },
+    {
+      "id": "c4_n0144",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "门轴轻响，刚刚结束长达三个时辰公开弥撒的索莱尔·维尔推门步入。",
+      "next": "c4_n0145"
+    },
+    {
+      "id": "c4_n0145",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "那是正值芳华却独扛重压的日耀大圣女。如瀑的璀璨金发被一枚精致的白金炽冕高高挽起，一袭纯白镶金的日轮拖地礼袍将她身段衬得修长出尘，碧蓝如洗的双眸带着台前惯有的清冷与威严。",
+      "next": "c4_n0146"
+    },
+    {
+      "id": "c4_n0146",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "然而，就在沉重的雕花木门合拢的刹那，这位在外人眼中宛若神祇化身的少女，身躯骤然一晃，整个人脱力般靠倒在冰冷的立柱上。",
+      "next": "c4_n0147"
+    },
+    {
+      "id": "c4_n0147",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "唇角泛白，胸膛剧烈起伏，原本端庄平稳的呼吸化作极度疲惫的隐忍微喘，连拢在宽大袖袍内的十指都在肉眼可见地轻轻痉挛。",
+      "next": "c4_n0148"
+    },
+    {
+      "id": "c4_n0148",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "尚未等她喘息片刻，静室外廊便传来了厚重皮靴踏在石板上的沉闷回响，伴随着金质权杖顿地的顿挫声。",
+      "next": "c4_n0149"
+    },
+    {
+      "id": "c4_n0149",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "雷文屏息凝神，无声遁入立柱后阴暗的挂毯阴影深处。只见雕花大门被粗暴地推开半扇，大主教多米尼克身披猩红滚边的华贵大祭袍迈步而入。",
+      "next": "c4_n0150"
+    },
+    {
+      "id": "c4_n0150",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "这位教廷实权执掌者面容阴鸷，眼中没有丝毫对神明的敬畏，唯有上位者冰冷的焦躁与独断——",
+      "next": "c4_n0151"
+    },
+    {
+      "id": "c4_n0151",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "多米尼克对万事万物背后的七年轮回和时间母盘一无所知，在他那狭隘而狂热的认知里，圣殿正下方所维系的，仅仅是一座自太古流传至今、能够调谐全城灵脉并镇压太古魔神异动的「至高分流圣器」。",
+      "next": "c4_n0152"
+    },
+    {
+      "id": "c4_n0152",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「索莱尔，今日弥撒你的声音在发虚。」多米尼克站定在静室中央，浑浊的目光带着居高临下的审视，语气不带半分温情，「贫民窟那帮贱民在暗中抗拒圣晶税，下城魔潮未平，圣核充能严重不足。你作为日耀圣女，必须维持住全城信徒的敬畏，而不是在圣坛上当一尊摇摇欲坠的白瓷娃娃！」",
+      "next": "c4_n0153"
+    },
+    {
+      "id": "c4_n0153",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "索莱尔在多米尼克进门的刹那便强行站直了身躯，高傲地扬起雪白的下颌，语调冷硬而克制：「大主教阁下，平民已无粮果腹，连日灰雪饥寒交迫，您却仍在强令巡卫严苛追讨圣晶，这绝非神明的仁慈。而且……地底的嗡鸣越来越凶暴，那根本不是平稳的镇压，那是近乎疯狂的榨取！」",
+      "next": "c4_n0154"
+    },
+    {
+      "id": "c4_n0154",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「放肆！教廷行事，何须你来质疑？」",
+      "next": "c4_n0155"
+    },
+    {
+      "id": "c4_n0155",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "多米尼克冷哼一声，手中权杖重重一敲地面，发出刺耳的钝响，言语间毫不遮掩地亮出利刃：",
+      "next": "c4_n0156"
+    },
+    {
+      "id": "c4_n0156",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「别忘了，你能在阳光下当受万人顶礼膜拜的圣女，全赖你在地底的那个好妹妹！露娜生来就是背负阴月秽质的囚徒，若下城民怨无法抚平、圣晶税收不足以填补圣器灵潮的亏空，老夫明日就只能加大地下祭坛的抽取负荷！若是那个暗月怪胎在地牢里经脉爆裂化为灰烬，也是你这个当姐姐的不够顺从所致！」",
+      "next": "c4_n0157"
+    },
+    {
+      "id": "c4_n0157",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「你——！」",
+      "next": "c4_n0158"
+    },
+    {
+      "id": "c4_n0158",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "索莱尔整个人猛地一僵，碧蓝的眸子里瞬间燃起滔天的怒焰与近乎撕心裂肺的痛苦，宽大袍袖下的拳头死死攥紧，指甲深深嵌入掌心。",
+      "next": "c4_n0159"
+    },
+    {
+      "id": "c4_n0159",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "然而在多米尼克那冰冷得意的视线逼视下，她只能硬生生将所有愤怒嚼碎咽下，咬破下唇颤声道：",
+      "next": "c4_n0160"
+    },
+    {
+      "id": "c4_n0160",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「……我知道了。请您……不要折磨露娜。我会做好后日的宣讲。」",
+      "next": "c4_n0161"
+    },
+    {
+      "id": "c4_n0161",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "多米尼克满意地拂袖而去，狂傲的脚步声逐渐远去在走廊尽头。",
+      "next": "c4_n0162"
+    },
+    {
+      "id": "c4_n0162",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "静室内再次重归死寂。索莱尔闭上眼眸，两行委屈屈辱的清泪终于忍不住从眼角滑落，可仅仅过了半息，少女便机警地捕捉到了侧后方空气流动的微弱异常！",
+      "next": "c4_n0163"
+    },
+    {
+      "id": "c4_n0163",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「谁在那里？！滚出来！」索莱尔蓦地转身，周身刹那间泛起璀璨耀眼的金色圣辉，一柄由炽烈日耀魔力凝聚而成的光质短剑霍然直指立柱后的挂毯，眉宇间重新覆上冰封万里的威严冷色，「擅闯圣殿私密静室，窥探教廷机密，审判所的火刑架在等着你！」",
+      "next": "c4_n0164"
+    },
+    {
+      "id": "c4_n0164",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "挂毯轻分，雷文面容平静地自阴影中迈步而出，既未拔剑，亦未设防，只是平静地直视着少女戒备的眼瞳：「安妮玛托我来的。她让我告诉你，城郊旧修道院的薄荷还在抽芽，而圣殿地底的抽髓嗡鸣，已经快瞒不住了。」",
+      "next": "c4_n0165"
+    },
+    {
+      "id": "c4_n0165",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「安妮玛修女……？」索莱尔娇躯猛震，手中炽热的光剑微微颤动，原本不可一世的圣女面具在这一瞬间被撕开了一角。她迅速扫视着雷文的面孔与衣着，立刻联想到了方才多米尼克怒斥的贫民窟变故：「你就是……那个在下城撕碎清剿令、硬抗王廷铁甲的雷文？你方才……到底听到了多少？！」",
+      "next": "c4_n0166"
+    },
+    {
+      "id": "c4_n0166",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「该听到的，全听到了。」雷文目光澄澈，沉声道，「包括那位被多米尼克囚禁在地底审判地牢、充当活体减压祭品的人质妹妹。」",
+      "next": "c4_n0167"
+    },
+    {
+      "id": "c4_n0167",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "这句话彻底击溃了索莱尔强撑的最后一道防线。少女身形微晃，手中的光剑化作漫天金芒悄然溃散。",
+      "next": "c4_n0168"
+    },
+    {
+      "id": "c4_n0168",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "那张向来端庄圣洁、不染尘埃的面庞上，冰冷迅速退潮，取而代之的是耳尖难以抑制的微红、窘迫，以及深藏在心底多年的绝望焦灼。她紧紧攥着胸前的日轮挂坠，清澈的眼眸泛着水光，语气不知不觉软化为近乎祈求的低语：",
+      "next": "c4_n0169"
+    },
+    {
+      "id": "c4_n0169",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「我们维尔一族……生来便血脉相悖。我是日耀之阳，天生排斥地底污浊冰冷的阵眼；而露娜……我的孪生妹妹，她是暗月之阴，身负极高敏的魔力共感。」",
+      "next": "c4_n0170"
+    },
+    {
+      "id": "c4_n0170",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「多米尼克为了镇压地底那座不知名的古怪圣器，以神圣结界为幌子，把露娜锁在地底最深处的审判牢房里整整四年！让她替整个圣殿承受魔力过载的冲蚀！」",
+      "next": "c4_n0171"
+    },
+    {
+      "id": "c4_n0171",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「我不懂什么深奥的阴谋，我只知道……最近地底的阵法抽取频率高得吓人，露娜的咳血越来越频繁，她已经快要被活活抽干了！求你……如果你真的能反抗他们……救救露娜……」",
+      "next": "c4_n0172"
+    },
+    {
+      "id": "c4_n0172",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "分支选择 2：面对外强内软、孤立无援却又极度戒备的日耀圣女索莱尔",
+      "next": "c4_n0173"
+    },
+    {
+      "id": "c4_n0173",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "选项 2-A：直截了当亮出破局筹码，提出“地面千人晚祷不在场证明 × 夜潜地牢伪死遁救人”的缜密合作方案",
+      "next": "c4_n0174"
+    },
+    {
+      "id": "c4_n0174",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "雷文没有沉湎于儿女情长，他的眼神清明如雪夜寒星，直接向前踏出半步，语调平稳笃定，带着久经沙场者特有的铁血与决断：",
+      "next": "c4_n0175"
+    },
+    {
+      "id": "c4_n0175",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「哭泣救不了露娜，盲目的冲动只会让你们双双沦为多米尼克的刀下亡魂。既然你想救妹妹，就把你的眼泪收起来，听我的方案。」",
+      "next": "c4_n0176"
+    },
+    {
+      "id": "c4_n0176",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "索莱尔被男人这股扑面而来的冷静气场震慑住了，她下意识地屏住呼吸，抬起手背抹去眼角的湿痕，怔怔地看着雷文。",
+      "next": "c4_n0177"
+    },
+    {
+      "id": "c4_n0177",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「多米尼克之所以敢如此有恃无恐，是因为他坚信你们姐妹互相牵制，绝不敢有异心。」雷文伸手在虚空中画出一道清晰的路径，「三月六日，春分前夕的圣殿将举行全城千人春祷大典。那一天，正殿信徒云集，城防军与审判长伊格纳兹的精锐骑兵必须在广场布防。你索莱尔，必须盛装出席，端坐在最高主祭坛的正中央，主持整整四个时辰的不间断圣光祷告。」",
+      "next": "c4_n0178"
+    },
+    {
+      "id": "c4_n0178",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「可露娜在地牢深处！我若在主祭坛，如何能去地底？！」索莱尔急促反问，秀眉紧紧拧起。",
+      "next": "c4_n0179"
+    },
+    {
+      "id": "c4_n0179",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「你留在圣坛，就是露娜最坚固的盾牌！」",
+      "next": "c4_n0180"
+    },
+    {
+      "id": "c4_n0180",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "雷文目光如炬，声音斩钉截铁：",
+      "next": "c4_n0181"
+    },
+    {
+      "id": "c4_n0181",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「千名信徒、数百名教士与王廷贵族都在台下亲眼注视着你，你拥有无可辩驳的绝对不在场证明！而我，会利用下城暗道与安妮玛当年留下的密图，直接从地底裂隙潜入审判地牢。」",
+      "next": "c4_n0182"
+    },
+    {
+      "id": "c4_n0182",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「我不止要救出露娜，我还要在牢房内布置一具被地底魔力反噬自燃的焦黑伪尸，制造出露娜因魔力过载爆体而亡、尸骨无存的伪死遁假象！」",
+      "next": "c4_n0183"
+    },
+    {
+      "id": "c4_n0183",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「当伊格纳兹和多米尼克察觉异样冲入地牢时，露娜早已被我转移至下城安全屋，而你依然是台前清白无辜的大圣女。待到他们失去掣肘你的核心人质，攻守之势，便彻底易位！」",
+      "next": "c4_n0184"
+    },
+    {
+      "id": "c4_n0184",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "整套计划丝丝入扣，环环相咬，既规避了正面强攻引爆王城全军警报的死局，又精准击中了教廷防守最为薄弱的空档。",
+      "next": "c4_n0185"
+    },
+    {
+      "id": "c4_n0185",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "索莱尔听得心跳如鼓，碧蓝的眼眸里从最初的难以置信，渐渐化作翻江倒海的震撼。她看着眼前这个沉稳自信的男人，只觉得经年累月压在心头那座令人窒息的大山，竟被硬生生凿出了一条生路。",
+      "next": "c4_n0186"
+    },
+    {
+      "id": "c4_n0186",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "少女贝齿咬破下唇，终于重重地点了点头，向雷文伸出纤细的手掌：「好……就按你说的办！三月六日的大晚祷，我会倾尽所有日耀圣力照亮正殿，为你引开所有的视线。雷文……露娜的命，就全交给你了！」",
+      "next": "c4_n0187"
+    },
+    {
+      "id": "c4_n0187",
+      "section": "CHAPTER_04",
+      "type": "dialogue",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "speaker": "[选择结算",
+      "text": "选项 2-A]",
+      "next": "c4_n0188"
+    },
+    {
+      "id": "c4_n0188",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "trust['soleil'] +15, affection['soleil'] +5, district_intel['cathedral'] +20%",
+      "next": "c4_n0189"
+    },
+    {
+      "id": "c4_n0189",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "awakening +5, loyal_tendency -5, royal_alert +5%",
+      "next": "c4_n0190"
+    },
+    {
+      "id": "c4_n0190",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "选项 2-B：先递过安妮玛托付的安神薄荷帕子替她缓和微颤的指尖，温和承诺「不只救出你妹妹，也不会把你独自丢在多米尼克手里」",
+      "next": "c4_n0191"
+    },
+    {
+      "id": "c4_n0191",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "面对这位外表强硬冷傲、实则内心早已被恐惧与重担逼至崩溃边缘的少女，雷文没有立刻陈列冷冰冰的作战推演。他自怀中贴身处取出一方叠得整整齐齐的淡青色粗布手帕，手帕里包裹着几片晒干的野薄荷与甘菊，散发着安宁清冽的草木芬芳。",
+      "next": "c4_n0192"
+    },
+    {
+      "id": "c4_n0192",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「安妮玛修女当年离开教廷时，说你每次在圣坛上受了惊吓委屈，就喜欢在修道院后山嚼一片干薄荷叶。」",
+      "next": "c4_n0193"
+    },
+    {
+      "id": "c4_n0193",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "雷文走上前两步，动作极其自然而温和地将手帕递到索莱尔那依旧微微抽搐痉挛的手掌前：",
+      "next": "c4_n0194"
+    },
+    {
+      "id": "c4_n0194",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「擦擦眼泪吧，圣女大人。这手帕干净得很，没有沾染泥浆。」",
+      "next": "c4_n0195"
+    },
+    {
+      "id": "c4_n0195",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "索莱尔整个人猛地一僵，低头看着那方散发着久违清香的手帕，又抬头看着雷文那双毫无杂质、唯有温和包容的黑色眸子。往昔在修道院里被长辈庇护的微小温存，与四年来独自承受多米尼克威胁侮辱的冰冷孤寂在这一刻剧烈撞击，一股酸涩的热流直冲鼻腔。她指尖颤抖着接过手帕，紧紧贴在冰冷的面颊上，薄荷的清凉瞬间抚平了神经深处的剧烈悸痛。",
+      "next": "c4_n0196"
+    },
+    {
+      "id": "c4_n0196",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「多米尼克是个善于把玩人性的恶徒，但你已经撑得足够久，也足够坚强了。」",
+      "next": "c4_n0197"
+    },
+    {
+      "id": "c4_n0197",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "雷文凝视着她那对泛着红晕的耳尖，放缓了声音，字字诚挚：",
+      "next": "c4_n0198"
+    },
+    {
+      "id": "c4_n0198",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「听好了，索莱尔。我潜入圣殿，绝非仅仅是为了利用你们姐妹对付多米尼克。我向你保证，我不只要将露娜全须全尾地从暗无天日的审判地牢里带出来，我也绝不会在事成之后把你一个人孤零零地抛在多米尼克与审判所的魔爪里任由他们迁怒凌辱。既然要破局，你们姐妹两人，一个都不能少。」",
+      "next": "c4_n0199"
+    },
+    {
+      "id": "c4_n0199",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "轰的一声，索莱尔向来习惯了自我防卫的心房被这记毫无虚饰的承诺瞬间击穿。",
+      "next": "c4_n0200"
+    },
+    {
+      "id": "c4_n0200",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "自她被冠上「日耀圣女」的炽冕以来，无论是教皇大主教还是王公贵族，每个人看向她的眼神都写满了贪婪、索取、利用或是盲目崇拜，从未有人真真正正把她当成一个会流血、会恐惧的普通姑娘，更从未有人对她说出「不会把你一个人丢下」这样近乎蛮横却温暖至极的话语。",
+      "next": "c4_n0201"
+    },
+    {
+      "id": "c4_n0201",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "这位台前不可一世的炽冕大圣女，白皙柔嫩的脸颊以肉眼可见的速度染上一抹诱人的绯红，慌乱地垂下眼帘，竟罕见地结巴了起来：「你……你这人怎、怎么能这般口无遮拦……谁、谁要你保护了！我可是圣殿的日耀大圣女……本就该承担一切……」",
+      "next": "c4_n0202"
+    },
+    {
+      "id": "c4_n0202",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "话虽如此，她那原本紧绷戒备的身子却彻底软化了下来。她深吸了一口气，强装镇定地将手帕珍而重之地收进袖中暗袋，随后迅速走到书桌后，从一本厚重的圣典夹层里抽出一卷绘制着精密魔纹的细羊皮，红着脸快步递塞进雷文手中，语调急促而带着前所未有的毫无保留的信赖：",
+      "next": "c4_n0203"
+    },
+    {
+      "id": "c4_n0203",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「拿着！这是审判地牢侧门的守备换防图，还有伊格纳兹审判长设下的三道暗雷禁制排布……露娜被关在地下第四层的寒铁黑牢。雷文……你说过的话，可绝对不许反悔！」",
+      "next": "c4_n0204"
+    },
+    {
+      "id": "c4_n0204",
+      "section": "CHAPTER_04",
+      "type": "dialogue",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "speaker": "[选择结算",
+      "text": "选项 2-B]",
+      "next": "c4_n0205"
+    },
+    {
+      "id": "c4_n0205",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "affection['soleil'] +15, trust['soleil'] +10, district_intel['cathedral'] +15%",
+      "next": "c4_n0206"
+    },
+    {
+      "id": "c4_n0206",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "corruption -5",
+      "next": "c4_n0207"
+    },
+    {
+      "id": "c4_n0207",
+      "section": "CHAPTER_04",
+      "type": "subtitle",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "【分支合流 · 静室定约】",
+      "next": "c4_n0208"
+    },
+    {
+      "id": "c4_n0208",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "无论是冷静切入利害还是温言抚平惊惶，静室内的两颗心在此刻彻底达成了坚不可摧的默契。",
+      "next": "c4_n0209"
+    },
+    {
+      "id": "c4_n0209",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "时间紧迫，两人借着窗外清冷的日光，迅速将营救露娜的细节推演至分毫不差：行动正式定于三月六日千人春祷大典当夜爆发。",
+      "next": "c4_n0210"
+    },
+    {
+      "id": "c4_n0210",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "彼时正殿信徒云集、城防骑兵外围列阵，索莱尔必须头戴炽冕、盛装端坐于主祭坛正中央，以整整四个时辰不间断的庄严宣讲铸就无可辩驳的绝对不在场证明；",
+      "next": "c4_n0211"
+    },
+    {
+      "id": "c4_n0211",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "雷文则凭安妮玛留下的旧修道院水道密图与刚刚到手的守备换防图，携身手矫健的影卫少女努尔从地底裂隙潜入地下第四层寒铁黑牢，以替身人偶引燃与定向承重柱坍塌制造露娜因法阵过载自燃而亡的伪死遁假象，将人神不知鬼觉地秘密转移至城郊阳光花房。",
+      "next": "c4_n0212"
+    },
+    {
+      "id": "c4_n0212",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「露娜就拜托你了……雷文。」临别之际，索莱尔白皙的耳尖泛着薄红，伸手从领口解下一枚贴身温热的纯银日轮暖玉徽记，轻轻塞入雷文粗茧微硬的掌心，低声嘱咐道，「这是维尔家的贴身护身符，救出露娜后……请务必替我交到她手里，让她安心。」",
+      "next": "c4_n0213"
+    },
+    {
+      "id": "c4_n0213",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "静室外廊适时传来换岗武僧沉重的皮靴踢踏声与铠甲碰撞锐鸣。雷文郑重颔首收好银徽与羊皮图，足尖轻点，身形如烟雾般悄无声息地重新隐入挂毯后的通风夹墙，自暗道飘然撤离了这片波诡云谲的纯白圣殿。",
+      "next": "c4_n0214"
+    },
+    {
+      "id": "c4_n0214",
+      "section": "CHAPTER_04",
+      "type": "subtitle",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "第三节：《地牢之月与祭坛伪死遁》",
+      "next": "c4_n0215"
+    },
+    {
+      "id": "c4_n0215",
+      "section": "CHAPTER_04",
+      "type": "dialogue",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "speaker": "场景环境",
+      "text": "第 5 年 · 3 月 6 日 · 深夜九点半 ｜ 圣殿地底审判地牢与阴冷月轮祭坛（BG-26_inquisition_dungeon.webp）",
+      "next": "c4_n0216"
+    },
+    {
+      "id": "c4_n0216",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "潮湿漆黑的玄武石穹顶渗出刺骨水珠，顺着布满暗绿青苔的凹槽无声滴落。地底极深处持续回荡着沉闷尖锐的低频蜂鸣，震得人胸骨隐隐发麻。",
+      "next": "c4_n0217"
+    },
+    {
+      "id": "c4_n0217",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "四根布满侵蚀刻痕的暗银重锁链斜斜垂落，死死扣在中央那座刻满繁复禁制符文的圆形石坛之上。",
+      "next": "c4_n0218"
+    },
+    {
+      "id": "c4_n0218",
+      "section": "CHAPTER_04",
+      "type": "dialogue",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "speaker": "背景音乐",
+      "text": "BGM《冷月下的审判庭》（极度压抑的空旷回音与寒水滴答声，低沉的大提琴滑音带着如履薄冰的窒息感）→ BOSS 战切换《炽铁与断链》（急促狂暴的管风琴重音混杂铁链撞击与重甲踏步的战鼓）。",
+      "next": "c4_n0219"
+    },
+    {
+      "id": "c4_n0219",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "同一片夜空之下，圣殿内外却是两重人间。",
+      "next": "c4_n0220"
+    },
+    {
+      "id": "c4_n0220",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "在大主教多米尼克与数百名教廷神官森冷的审视下，这位年轻的日耀大圣女神色清冷庄严，以无瑕的威仪与醇厚神圣的祷词，引领着全城贵族与信徒展开漫长的不间断春祷，在无数双眼睛的见证下，铸就了滴水不漏、无可撼动的绝对不在场证明。",
+      "next": "c4_n0221"
+    },
+    {
+      "id": "c4_n0221",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "而在数百尺深的湿冷地底暗道内，两道矫健的身影正借着滴水的回声疾速前行。",
+      "next": "c4_n0222"
+    },
+    {
+      "id": "c4_n0222",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "这是努尔首次以并肩同袍的身份与雷文共同潜行。体内纠缠经年的苦铁草残毒在去年岁末已被彻底拔除，这位昔日被影鸦枷锁束缚的银白短发影卫少女身形轻灵迅捷，步履间毫无半分拖泥带水。尽管左眼依旧覆着那只深黑的皮质眼罩，但她仅存的右眼在昏暗里锐利沉静，每次手起掌落都精准切中暗哨后颈软骨，与雷文的突进默契无间，无声扫清了通往地牢深处的一切阻碍。",
+      "next": "c4_n0223"
+    },
+    {
+      "id": "c4_n0223",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "两人刚贴近月轮祭坛外侧的重铁闸门，变故骤起！",
+      "next": "c4_n0224"
+    },
+    {
+      "id": "c4_n0224",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "【SE】SE_HEAVY_DOOR + SE_EXPLOSION_SMALL（玄铁闸门轰然砸落，两侧壁龛爆出暗红火光）",
+      "next": "c4_n0225"
+    },
+    {
+      "id": "c4_n0225",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "【特效】红闪 + 重震（SHAKE_HEAVY, 0.5s）",
+      "next": "c4_n0226"
+    },
+    {
+      "id": "c4_n0226",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c4_n0227"
+    },
+    {
+      "id": "c4_n0227",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "炽热的铁锈与火药味瞬间灌满窄廊，玄铁闸门死死封断退路。",
+      "next": "c4_n0228"
+    },
+    {
+      "id": "c4_n0228",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c4_n0229"
+    },
+    {
+      "id": "c4_n0229",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "火光里，两排重铠审判卫兵立盾挺戟封住前路；正中走出一名枯瘦老者，暗红锁链法袍下满脸烫伤疤痕，手握烧红的审判铁杖——狂热审判长伊格纳兹！",
+      "next": "c4_n0230"
+    },
+    {
+      "id": "c4_n0230",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "伊格纳兹（铁杖重重顿地，猩红符文沿石砖蔓延，狂笑）：",
+      "next": "c4_n0231"
+    },
+    {
+      "id": "c4_n0231",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「下水道的老鼠！今夜就把你们抽筋拔骨，点天灯祭圣器！」",
+      "next": "c4_n0232"
+    },
+    {
+      "id": "c4_n0232",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "[章节 BOSS 战触发：狂热审判长 · 伊格纳兹 ｜ 机制：审判枷锁封技光环 ＋ 高额圣辉魔防]",
+      "next": "c4_n0233"
+    },
+    {
+      "id": "c4_n0233",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "【SE】SE_FIRE_BLAST + SE_METAL_CLASH（炽热炎浪裹着重戟同时压来）",
+      "next": "c4_n0234"
+    },
+    {
+      "id": "c4_n0234",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "【特效】红闪 + 重震（SHAKE_MEDIUM）",
+      "next": "c4_n0235"
+    },
+    {
+      "id": "c4_n0235",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c4_n0236"
+    },
+    {
+      "id": "c4_n0236",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "左侧两名重戟卫兵抢步突刺，右侧重盾齐推封死退路，后方伊格纳兹抡起烧红铁杖当头砸落！",
+      "next": "c4_n0237"
+    },
+    {
+      "id": "c4_n0237",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c4_n0238"
+    },
+    {
+      "id": "c4_n0238",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "换作两年前的新兵雷文，此刻早就硬架重戟吃大亏了——但这一回，他脚步一沉，半点没跟重兵器硬碰！",
+      "next": "c4_n0239"
+    },
+    {
+      "id": "c4_n0239",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "雷文（塌腰侧滑贴近玄武石柱，嘴角冷扯）：",
+      "next": "c4_n0240"
+    },
+    {
+      "id": "c4_n0240",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「重戟收势慢，硬接才傻。」",
+      "next": "c4_n0241"
+    },
+    {
+      "id": "c4_n0241",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "【SE】SE_METAL_CLASH（重戟狠狠磕进石柱，碎石与火星炸了雷文一脸）",
+      "next": "c4_n0242"
+    },
+    {
+      "id": "c4_n0242",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c4_n0243"
+    },
+    {
+      "id": "c4_n0243",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "雷文顺势把左侧扑空的卫兵往右一踹，沉重铁甲轰地撞上右侧推进的重盾——两排精锐瞬间挤成一团，生生堵死了伊格纳兹挥杖的半边窄道！",
+      "next": "c4_n0244"
+    },
+    {
+      "id": "c4_n0244",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "伊格纳兹（暴怒甩杖，猩红符文亮起，炽白火浪横扫石廊）：",
+      "next": "c4_n0245"
+    },
+    {
+      "id": "c4_n0245",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「滚开！都烧成灰吧！」",
+      "next": "c4_n0246"
+    },
+    {
+      "id": "c4_n0246",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c4_n0247"
+    },
+    {
+      "id": "c4_n0247",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "雷文耳边瞬间回响起当年雪夜里默数重弩绞弦的拍子——他死盯老者顿杖起手的动作，心里一数：两息蓄力！",
+      "next": "c4_n0248"
+    },
+    {
+      "id": "c4_n0248",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "雷文（翻身滚进石柱背面死角，热浪贴着披风掠过，焦味扑鼻）：",
+      "next": "c4_n0249"
+    },
+    {
+      "id": "c4_n0249",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「两息一发！努尔，压住他左翼盲区！」",
+      "next": "c4_n0250"
+    },
+    {
+      "id": "c4_n0250",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c4_n0251"
+    },
+    {
+      "id": "c4_n0251",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "努尔没回半个字，黑影一闪掠过穹顶石梁，两枚无声飞针逼得正想绕柱包抄的卫兵急忙举盾护眼。",
+      "next": "c4_n0252"
+    },
+    {
+      "id": "c4_n0252",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c4_n0253"
+    },
+    {
+      "id": "c4_n0253",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "雷文趁机贴柱抢出，长剑直劈伊格纳兹胸前——刃口撞上一层刺目圣辉护壁，虎口被震得发麻，却听出一声发闷的空响。",
+      "next": "c4_n0254"
+    },
+    {
+      "id": "c4_n0254",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "雷文（稳住下盘，余光扫过前排举盾手微微发抖的年轻卫兵）：",
+      "next": "c4_n0255"
+    },
+    {
+      "id": "c4_n0255",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「护壁靠后排神官和法阵撑着……但前排这些兵，手在抖！」",
+      "next": "c4_n0256"
+    },
+    {
+      "id": "c4_n0256",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "[执行 Break 进阶技：破妄劝降！]",
+      "next": "c4_n0257"
+    },
+    {
+      "id": "c4_n0257",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "雷文（借力跃上断石，长剑斜指地底发出低频蜂鸣的祭坛，声震地牢）：",
+      "next": "c4_n0258"
+    },
+    {
+      "id": "c4_n0258",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「汉斯所部已在下城重见天日！看看你们脚下踩着什么——这疯子拿活人当柴薪烧！收兵退入偏道者，免死！」",
+      "next": "c4_n0259"
+    },
+    {
+      "id": "c4_n0259",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "【一周目未破妄差分（metaState.ng_plus_active === false）：此分支下雷文尚未解锁破妄劝降，安妮玛亦已于第一节暂离；此处改为雷文与努尔凭借窄道卡位与硬核破盾强杀重创伊格纳兹，以定向爆破与焦黑斗篷制造坍塌伪死遁，随后借伊芙蕾丝的暗线将露娜暂密藏于城郊无人旧农舍静养。】",
+      "next": "c4_n0260"
+    },
+    {
+      "id": "c4_n0260",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c4_n0261"
+    },
+    {
+      "id": "c4_n0261",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "年轻卫兵们本就对血腥人祭心存抵触，喝声一落，前排重盾齐齐一松！",
+      "next": "c4_n0262"
+    },
+    {
+      "id": "c4_n0262",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c4_n0263"
+    },
+    {
+      "id": "c4_n0263",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "数名卫兵脸色发白，颤抖着垂下长戟朝偏道溃退——伊格纳兹右侧防线瞬间撕开一道大口子！",
+      "next": "c4_n0264"
+    },
+    {
+      "id": "c4_n0264",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "伊格纳兹（气急败坏，转身抡起烧红铁杖劈向逃兵）：",
+      "next": "c4_n0265"
+    },
+    {
+      "id": "c4_n0265",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「叛徒！统统烧死！」",
+      "next": "c4_n0266"
+    },
+    {
+      "id": "c4_n0266",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "雷文（瞳孔骤缩，左手朝阴影方向极轻地一扬）：",
+      "next": "c4_n0267"
+    },
+    {
+      "id": "c4_n0267",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「破绽——努尔！」",
+      "next": "c4_n0268"
+    },
+    {
+      "id": "c4_n0268",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "【SE】SE_BLADE_FLASH（漆黑短刃无声切破空气）",
+      "next": "c4_n0269"
+    },
+    {
+      "id": "c4_n0269",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "【特效】全屏闪白 + 微定格 0.2s + 碎盾爆鸣（SE_SHIELD_BREAK）+ 红白大字 BREAK!!",
+      "next": "c4_n0270"
+    },
+    {
+      "id": "c4_n0270",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c4_n0271"
+    },
+    {
+      "id": "c4_n0271",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "当年在钟楼回廊差点要了雷文性命的极速暗杀技，此刻化作最锋利的并肩尖刀！",
+      "next": "c4_n0272"
+    },
+    {
+      "id": "c4_n0272",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c4_n0273"
+    },
+    {
+      "id": "c4_n0273",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "努尔自石柱阴影暴起，淬炼破魔短刃精准扎进伊格纳兹后颈法力枢纽——周身圣辉护壁应声炸成漫天碎光！",
+      "next": "c4_n0274"
+    },
+    {
+      "id": "c4_n0274",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "雷文（踏步拧腰，借满身冲势横剑重轰）：",
+      "next": "c4_n0275"
+    },
+    {
+      "id": "c4_n0275",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「到此为止了！」",
+      "next": "c4_n0276"
+    },
+    {
+      "id": "c4_n0276",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "【SE】SE_HEAVY_IMPACT + SE_BODY_THUD（骨裂闷响与重物砸墙巨响）",
+      "next": "c4_n0277"
+    },
+    {
+      "id": "c4_n0277",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "【特效】重震（SHAKE_HEAVY, 0.5s）",
+      "next": "c4_n0278"
+    },
+    {
+      "id": "c4_n0278",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c4_n0279"
+    },
+    {
+      "id": "c4_n0279",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "长剑剑脊重重砸在伊格纳兹胸口，老者喷出一口鲜血，整个人倒飞出去狠狠撞上玄武岩壁，顺着石缝滑落彻底昏死过去。",
+      "next": "c4_n0280"
+    },
+    {
+      "id": "c4_n0280",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "余波平息。雷文收剑疾步冲上圆形石坛，掌中聚力，利落两剑斩断了禁锢在中央的粗重暗银锁链。",
+      "next": "c4_n0281"
+    },
+    {
+      "id": "c4_n0281",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "暗银断裂的脆响中，被束缚在石坛正中的清瘦少女脱力倾颓，直直跌入雷文结实宽阔的臂弯之中。",
+      "next": "c4_n0282"
+    },
+    {
+      "id": "c4_n0282",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "那是露娜·维尔。与台前光芒耀眼的孪生姐姐索莱尔不同，眼前的少女身形单薄清瘦，苍白脆弱得叫人心惊。",
+      "next": "c4_n0283"
+    },
+    {
+      "id": "c4_n0283",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "一头如雪般纯净的银白长发凌乱地散落在苍白无血色的单薄香肩上，身上那件残破的灰袍早被冷汗浸透。",
+      "next": "c4_n0284"
+    },
+    {
+      "id": "c4_n0284",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "然而，当她费力地抬起面庞时，那张精致小巧的容颜上却毫无濒死者的灰败——一双格外剔透灵动的眼瞳定定注视着雷文，左瞳如晨曦初升的纯金，右瞳如深邃夜幕的幽紫，眸光流转清亮至极，清晰无比地倒映出雷文的面容，根本没有半分盲态！",
+      "next": "c4_n0285"
+    },
+    {
+      "id": "c4_n0285",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "这位被囚禁地底四年、对前十三次惨烈轮回毫无记忆的暗月少女，却天生拥有惊世骇俗的【高敏魔力共感 / 时流嗅觉】。",
+      "next": "c4_n0286"
+    },
+    {
+      "id": "c4_n0286",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "她并没有半分寻常人获救后的惊恐哭闹，反而微微仰起小脸，像只机警的小白狐般耸了耸秀气的鼻尖，深深嗅了一口雷文胸膛的气息，苍白的唇角忽地弯起一抹极度清甜又促狭的浅笑：",
+      "next": "c4_n0287"
+    },
+    {
+      "id": "c4_n0287",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「哎呀……你身上有一种好特别的味道呢。像是被大风吹散开的旧沙漏，干燥又沧桑；可贴紧了闻，又暖烘烘的，像是刚在春日阳光底下晒透了的红披风。」",
+      "next": "c4_n0288"
+    },
+    {
+      "id": "c4_n0288",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "少女身子虚弱得连骨头都在打颤，只能软绵绵地倚靠在雷文怀里，可那双纤细微凉的指尖却极其大胆地顺着铠甲边缘向上游移，轻轻勾住了雷文内衬的衣领。那对左金右紫的异色瞳狡黠地眨动着，眼底闪烁着毫无掩饰的小恶魔光芒：",
+      "next": "c4_n0289"
+    },
+    {
+      "id": "c4_n0289",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「你就是姐姐偷偷找来的那个共犯吧？嘻嘻，姐姐平时对外总爱端着那副神圣威严的大架子，其实私底下胆小得很，别人稍微多看她两眼、说句重话，她都要一个人躲在静室里把耳根红透呢……大英雄，你既然把我也从这个大冰窖里偷出来了，以后可要好好欺负、不对，是要好好照顾我们姐妹俩哦？」",
+      "next": "c4_n0290"
+    },
+    {
+      "id": "c4_n0290",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "雷文失笑，迅速收束心神。时间分秒必争，他与努尔立刻执行既定绝密预案：将安妮玛用郊外枯木与干草药秘制的替身人偶固定在破碎祭坛的核心阵眼上，撒上特制的磷粉引燃；随后雷文安放好蒂克塔研发的微型定向震爆弹，伴随着沉闷的连环轰鸣，祭坛西侧早已风化的三根巨石承重柱应声崩塌，滚落的万斤巨石伴随着地脉反噬的烈焰瞬间吞没了整个牢房，将中央化作一片焦黑的废墟。",
+      "next": "c4_n0291"
+    },
+    {
+      "id": "c4_n0291",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "在滚滚浓烟与赶来的卫兵惊叫声中，雷文脱下厚重的防风斗篷将露娜裹得严严实实，与努尔从排水暗渠神不知鬼不觉地突围，借着茫茫夜色一路护送少女抵达位于城郊的秘密据点——安妮玛精心照料的阳光花房。",
+      "next": "c4_n0292"
+    },
+    {
+      "id": "c4_n0292",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "次日清晨，圣殿内部掀起惊天狂澜。当大主教多米尼克闻讯赶到崩塌的地牢时，见到的只有伊格纳兹的残躯与被魔力撕得粉碎焦黑的人偶残灰。",
+      "next": "c4_n0293"
+    },
+    {
+      "id": "c4_n0293",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "多米尼克惊怒交加，却为了维系圣殿颜面与圣晶税的合法征收，不得不将这起滔天大祸死死捂住，对外宣称地底仅是微小灵潮震荡。",
+      "next": "c4_n0294"
+    },
+    {
+      "id": "c4_n0294",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "更致命的是，多米尼克绝不敢在此时废除手握民心的日耀圣女索莱尔，在法阵失去暗月之阴的平衡后，他唯有饮鸩止渴，一面勒令索莱尔白天继续盛装出席主持各方宣讲，一面在深夜将这名太阳属性的姐姐秘密押入内殿偏厅的备用祭坛，强行逼她顶替妹妹抽取魔力维稳。",
+      "next": "c4_n0295"
+    },
+    {
+      "id": "c4_n0295",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "然而相生相克之下，索莱尔的调谐效率不足露娜三分之一，且每逢子夜便要遭受刺骨极寒的法阵反噬，暗中种下了「白天阳光花房内直球调戏的妹妹 × 深夜秘密回廊下委屈软糯的姐姐」这奇妙而动人的双线伏笔。",
+      "next": "c4_n0296"
+    },
+    {
+      "id": "c4_n0296",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "分支选择 3：在城郊阳光花房安顿好露娜后，面对她直球大胆的试探与对姐姐的牵挂",
+      "next": "c4_n0297"
+    },
+    {
+      "id": "c4_n0297",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "选项 3-A：替她盖好晒暖的羊毛毯，沉稳立约：「不仅会护住花房，也会尽快把索莱尔从深夜祭坛的寒毒反噬里彻底解放出来」",
+      "next": "c4_n0298"
+    },
+    {
+      "id": "c4_n0298",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "城郊阳光花房内，温润的泥土与新翻的金盏花香气弥漫四周，早春微薄的晨光透过琉璃棚顶斜切而下，照亮了角落里铺满软草的躺椅。雷文动作平稳而细致，取来安妮玛昨日在烘炉旁晒得暖意融融的厚羊毛毯，轻轻盖在露娜清瘦单薄的肩头，甚至妥帖地将漏风的被角严密塞好。",
+      "next": "c4_n0299"
+    },
+    {
+      "id": "c4_n0299",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "露娜仰面陷在柔软的毛毯里，银白长发散落如霜雪，那对左金右紫的异色瞳扑闪扑闪地眨动着，睫毛上还沾着晨雾的清露。她看着雷文那张严肃端正的面孔，忍不住噗嗤轻笑出声，苍白如纸的脸颊因这股实打实的暖意泛起了一抹极其健康的淡红，嘴里含混地嘟囔着打趣：「哎呀呀，雷文阁下，你平时面对女孩子都是这么一板一眼、像个严厉的老教官吗？明明长着一张挺好看的脸，眉毛却总爱拧成这样……难道不怕把好不容易救出来的弱女子吓哭吗？」",
+      "next": "c4_n0300"
+    },
+    {
+      "id": "c4_n0300",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "面对少女娇憨又顽劣的试探，雷文没有闪避，反而单膝缓缓蹲在躺椅旁，视线与她平齐，深邃的黑眸里唯有毫无虚饰的坦荡与郑重。",
+      "next": "c4_n0301"
+    },
+    {
+      "id": "c4_n0301",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "他伸出手，轻轻按在毛毯边缘，声音不高，却字字千钧、沉稳有力：",
+      "next": "c4_n0302"
+    },
+    {
+      "id": "c4_n0302",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「如果做个老教官能让你安安稳稳喝完药睡上一觉，那我多严肃几分也无妨。听好了，露娜，既然我把你从那座暗无天日的地牢里带出来，这间花房就是谁也闯不进来的绝对净土。」",
+      "next": "c4_n0303"
+    },
+    {
+      "id": "c4_n0303",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「而且我向你起誓——绝不会让你姐姐独自一人在深夜祭坛里被冰冷的法阵折磨太久。多米尼克施加在你们维尔姐妹身上的一切锁链，我都会亲手一根一根彻底斩断。」",
+      "next": "c4_n0304"
+    },
+    {
+      "id": "c4_n0304",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "这番斩钉截铁的誓言直直劈开了连日阴霾，直直照进了少女孤寂漂泊的心湖最深处。露娜怔怔地看着雷文，原本挂在唇角那抹近乎防御性的戏谑笑意一点点融化开来。",
+      "next": "c4_n0305"
+    },
+    {
+      "id": "c4_n0305",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "那双异色双瞳在一瞬间亮得惊人，星光在眸底剧烈摇曳。她不再装模作样地打趣，眼底流露出全然不设防的温软与依恋，轻轻掀开毛毯的一角，将微凉细腻的小手探了出来，主动拉过雷文布满粗茧的大手，径直贴在了自己微凉的脸颊边，像只贪恋炉火温度的幼猫般轻轻蹭了蹭。",
+      "next": "c4_n0306"
+    },
+    {
+      "id": "c4_n0306",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「真是个笨蛋……哪有一上来就把这种誓言挂在嘴边的啊，你这样可是会被坏女人吃得死死的哦。」",
+      "next": "c4_n0307"
+    },
+    {
+      "id": "c4_n0307",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "露娜的嗓音放得很轻，带着难以言喻的柔顺，随后她合上双眼，调动起天生的高敏魔力嗅觉，伏在雷文耳畔轻语：",
+      "next": "c4_n0308"
+    },
+    {
+      "id": "c4_n0308",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「不过……既然你答应得这么认真，那本小姐也不能吃白饭呢。刚才在暗道突围的时候，我的鼻子嗅到了一股极其古怪的魔力流动——圣殿正下方的法阵余波，并没有完全散在虚空中，而是沿着地下灵脉，像一根根贪婪的脐带，直接连接向王城正中心那座被白雾笼罩的观星高塔……」",
+      "next": "c4_n0309"
+    },
+    {
+      "id": "c4_n0309",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「高塔顶端藏着某个胃口极大的东西。雷文，小心王城的高塔，那里绝不干净。」",
+      "next": "c4_n0310"
+    },
+    {
+      "id": "c4_n0310",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "这份来自暗月直觉的绝密线索，无疑为雷文接下来的反叛布局指明了至关重要的风向标。",
+      "next": "c4_n0311"
+    },
+    {
+      "id": "c4_n0311",
+      "section": "CHAPTER_04",
+      "type": "dialogue",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "speaker": "[选择结算",
+      "text": "选项 3-A]",
+      "next": "c4_n0312"
+    },
+    {
+      "id": "c4_n0312",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "affection['luna'] +15, trust['luna'] +15, trust['soleil'] +10",
+      "next": "c4_n0313"
+    },
+    {
+      "id": "c4_n0313",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "awakening +10, loyal_tendency -10, royal_alert +15%",
+      "next": "c4_n0314"
+    },
+    {
+      "id": "c4_n0314",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "选项 3-B：先严肃叮嘱她藏好行踪、严防圣殿追查，顺手把索莱尔托人转交的暖手日轮银徽放进她掌心，并和努尔一起布设花房外围警戒暗哨",
+      "next": "c4_n0315"
+    },
+    {
+      "id": "c4_n0315",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "即便顺利撤出地底，雷文骨子里的警惕与铁律也未曾松动半分。他环顾着花房周遭的林木地势，立刻向努尔递出一个战术手势。",
+      "next": "c4_n0316"
+    },
+    {
+      "id": "c4_n0316",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "努尔心领神会，黑色的身影悄无声息地闪入花房外的树冠密林，开始在各处要道布置隐蔽的绊绳、风铃陷阱与视觉盲区警戒点。",
+      "next": "c4_n0317"
+    },
+    {
+      "id": "c4_n0317",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "雷文则转过身，神色严峻地看着倚在长椅上的露娜，语气里带着久经沙场者对潜伏规矩的严苛审慎：",
+      "next": "c4_n0318"
+    },
+    {
+      "id": "c4_n0318",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「地牢坍塌只能瞒住多米尼克一时。圣殿的搜捕猎犬对异种魔力极度敏感，在你的气血完全平复之前，严禁踏出这间花房半步，更不准私自施展任何暗月法术。安妮玛会定期送药过来，无论听到外头有什么风吹草动，都必须先退入花房地窖的花架夹层。隐蔽是活下去的第一要务，明白吗？」",
+      "next": "c4_n0319"
+    },
+    {
+      "id": "c4_n0319",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "露娜眨巴着异色双瞳，原以为这个男人会像话本里那些英雄一样对自己百般呵护抚慰，却没想到劈头盖脸迎来的是一通冷硬如铁的军规戒律。",
+      "next": "c4_n0320"
+    },
+    {
+      "id": "c4_n0320",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "她小巧的嘴唇微微嘟起，正准备开口俏皮反击几句，雷文却已然从怀中贴身处取出一枚用软布细心包裹的物件，动作轻缓地递到了她的面前。",
+      "next": "c4_n0321"
+    },
+    {
+      "id": "c4_n0321",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "露娜眨巴着异色双瞳，原以为这个男人会像话本里那些英雄一样对自己百般呵护抚慰，却没想到劈头盖脸迎来的是一通冷硬如铁的军规戒律。她小巧的嘴唇微微嘟起，正准备开口俏皮反击几句，雷文却已然从怀中贴身处取出一枚用软布细心包裹的物件，动作轻缓地递到了她的面前。",
+      "next": "c4_n0322"
+    },
+    {
+      "id": "c4_n0322",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "软布揭开，里面赫然是一枚雕琢成日轮模样的纯银徽记。徽记边缘被盘摩得极为光亮，中央镶嵌着一颗温润的储热暖玉，握在手中散发着持久而柔和的恒温热意。那上面残留着极其纯净的日耀微光，更带着独属于索莱尔身上的淡雅没药香气，正是索莱尔在祈祷静室分别时，红着脸托雷文务必交到妹妹手中的贴身护身符。",
+      "next": "c4_n0323"
+    },
+    {
+      "id": "c4_n0323",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "露娜娇躯剧烈一颤，原本到嘴边的所有玩笑打趣都在这一瞬悄然咽回了腹中。她颤抖着伸出双手，死死捧住那枚温热的日轮银徽，将它紧紧贴在自己的心口上。",
+      "next": "c4_n0324"
+    },
+    {
+      "id": "c4_n0324",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "冰凉的指尖感受着来自孪生姐姐毫无保留的挂念与温度，眼眶不知不觉泛起一层淡淡的湿意。四年地牢暗无天日的煎熬，在触碰到这枚徽记的刹那，终于化作了安心踏实的归宿感。",
+      "next": "c4_n0325"
+    },
+    {
+      "id": "c4_n0325",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "这位天性跳脱早熟的暗月少女深吸了一口气，收敛起所有顽皮小恶魔的神采，神色变得极度认真与乖巧：",
+      "next": "c4_n0326"
+    },
+    {
+      "id": "c4_n0326",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「……姐姐的徽记，她一直随身带着呢。我知道了，雷文长官，我会乖乖听话养好身体的，绝不给你们惹麻烦。」",
+      "next": "c4_n0327"
+    },
+    {
+      "id": "c4_n0327",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "说罢，露娜抬起眼帘，金紫两色的清亮瞳仁望向花房西侧的连绵苍翠，神色凝重地主动开口分忧：",
+      "next": "c4_n0328"
+    },
+    {
+      "id": "c4_n0328",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「雷文，既然多米尼克在满城搜寻我的下落，那有处地方或许能成为你们极好的藏身与反查支点。在我的时流嗅觉里，圣殿西翼那座紧邻王家禁书库的旧塔楼，最近魔力共振极其反常——那里并没有圣殿修士把守，却漂浮着一股极其古老、庞大且与王廷风格格格不入的神秘灵光，就好像……有另一双超越时间的眼睛，正在书库深处悄悄注视着全城。」",
+      "next": "c4_n0329"
+    },
+    {
+      "id": "c4_n0329",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "听闻此言，雷文心中大震，暗暗握紧了拳头。这道指向分明正是梅莫莉亚所在的禁忌领域，也为下一步深入王家禁书库彻底揭开莫尔斯窃宝真相奠定了无可替代的情报基石。",
+      "next": "c4_n0330"
+    },
+    {
+      "id": "c4_n0330",
+      "section": "CHAPTER_04",
+      "type": "dialogue",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "speaker": "[选择结算",
+      "text": "选项 3-B]",
+      "next": "c4_n0331"
+    },
+    {
+      "id": "c4_n0331",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "trust['luna'] +15, affection['luna'] +10, trust['null'] +10",
+      "next": "c4_n0332"
+    },
+    {
+      "id": "c4_n0332",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "district_intel['cathedral'] +20%, royal_alert -5%",
+      "next": "c4_n0333"
+    },
+    {
+      "id": "c4_n0333",
+      "section": "CHAPTER_04",
+      "type": "subtitle",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "【分支合流 · 花房暮色】",
+      "next": "c4_n0334"
+    },
+    {
+      "id": "c4_n0334",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "花房内暮色渐沉，安妮玛轻手轻脚地端来一碗温热甘甜的宁神草药茶。喝下药汤的露娜双手死死捧着姐姐托人转交的日轮银徽，整个人陷在厚实蓬松的羊毛毯中安然沉睡，长长睫毛低垂，终于卸下了四年冰冷地牢中积压的所有惊惧与防备。",
+      "next": "c4_n0335"
+    },
+    {
+      "id": "c4_n0335",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "窗外树影婆娑，努尔轻巧如猫般跃上花房外围的粗壮松木横梁，悄无声息地接管了首轮暗哨警戒。",
+      "next": "c4_n0336"
+    },
+    {
+      "id": "c4_n0336",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "雷文立在琉璃窗前，就着渐起的月色展开露娜方才指出的魔力流向图——一切反常的蛛丝马迹皆精准汇聚向王家禁书库最深处那座折叠古塔。收敛心神，雷文按住怀中那份瓦尔海特家起出的前朝密档，踏着夜色走向了梅莫莉亚所在的禁忌盲区。",
+      "next": "c4_n0337"
+    },
+    {
+      "id": "c4_n0337",
+      "section": "CHAPTER_04",
+      "type": "subtitle",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "第四节：《盲区尽头的真相：莫尔斯窃宝与初代魔王》",
+      "next": "c4_n0338"
+    },
+    {
+      "id": "c4_n0338",
+      "section": "CHAPTER_04",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "speaker": "场景环境",
+      "text": "第 5 年 · 3 月 15 日 · 午后四点 ｜ 王家禁书库时间盲区（BG-22_forbidden_library.webp）",
+      "next": "c4_n0339"
+    },
+    {
+      "id": "c4_n0339",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "穹顶高悬的古老铜质天仪缓慢自转，昏黄柔和的魔法壁灯将尘封的书架拉出狭长阴影。空气中浮动着干燥的羊皮纸与陈年墨香，一座盛着淡紫色细砂的逆流沙漏在半空中悄然悬停，细微的时流光晕将整座深塔隔绝于外界的流速之外。",
+      "next": "c4_n0340"
+    },
+    {
+      "id": "c4_n0340",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "古旧沉香木圆桌正中央，正整齐摊开着雷文早前从瓦尔海特旧庄园起出的十年前【前朝密档】。",
+      "next": "c4_n0341"
+    },
+    {
+      "id": "c4_n0341",
+      "section": "CHAPTER_04",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "speaker": "背景音乐",
+      "text": "BGM《百年孤塔的真实回响》（低沉悠扬的竖琴独奏穿插微弱的齿轮啮合空响，空灵神秘，中段转入厚重肃穆的长笛呜咽）。",
+      "next": "c4_n0342"
+    },
+    {
+      "id": "c4_n0342",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "圣殿地牢轰塌与救出露娜已过去整整九天。外城搜捕风声鹤唳，而这座隐藏在王家禁书库最深处的折叠夹层，却偏偏成了暴风眼中央最寂静的死角。顺着露娜那天生敏锐的【时流嗅觉】指引，雷文避开王廷密探的耳目，再次叩开了那扇隐秘的重铅暗门。",
+      "next": "c4_n0343"
+    },
+    {
+      "id": "c4_n0343",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "轨道一 · 一周目未破妄分支（metaState.ng_plus_active === false）",
+      "next": "c4_n0344"
+    },
+    {
+      "id": "c4_n0344",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "昏暗的光晕下，梅莫莉亚慵懒地斜倚在高背软椅中，手中捧着一只描金骨瓷杯，袅袅热气带着大吉岭红茶的清香缓缓升腾。当雷文带着瓦尔海特密档踏入书房时，那位自称隐居百年的神秘女巫只是漫不经心地抬起眼帘，紫罗兰色的猫瞳轻扫而过，目光瞬间停留在雷文胸口那枚严丝合缝、金属光泽完好如初的青铜怀表上。",
+      "next": "c4_n0345"
+    },
+    {
+      "id": "c4_n0345",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "梅莫莉亚眼底闪过一丝几不可察的叹息，原本悬在半空的指尖微微一顿。她放下瓷杯，单手撑着下颌，用近乎试探的轻柔语调开口：「小勇者，既然你费尽心思查到了这份旧档案，那姐姐不妨问你一句——你可知十年前绯红之夜……」",
+      "next": "c4_n0346"
+    },
+    {
+      "id": "c4_n0346",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "然而，仅仅是这半句核心试探吐出的刹那，雷文的视界骤然被猩红的狂暴噪点撕裂！太阳穴处传来如遭铁钎凿击般的剧烈刺痛，胸口的青铜怀表疯狂发烫震颤，耳道深处更是在万分之一秒内炸响了尖锐失真、足以刺破耳膜的极高频蜂鸣！在雷文的感官中，梅莫莉亚吐出的每一个字音都在空气中诡异地拉长、畸变，化作毫无逻辑可言的狂暴杂音与齿轮尖啸，整个人如坠冰窟，捂住额头踉跄着倒退半步，面色苍白得毫无血色。",
+      "next": "c4_n0347"
+    },
+    {
+      "id": "c4_n0347",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "见此情形，梅莫莉亚眸光微凛，立刻抬手打住话头。",
+      "next": "c4_n0348"
+    },
+    {
+      "id": "c4_n0348",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "那层失真的尖啸与撕裂神经的剧痛这才随之缓缓退去。梅莫莉亚凝视着喘息未定的雷文，紫罗兰色的眸子里流露出一抹难以言喻的无奈与自嘲，轻轻摇了摇头，唇角泛起一丝苦涩的轻叹：「看来你胸口那道锁扣还没松开呢。外人硬点破只会把你的神智烧坏——拿好这份城防旧图回去吧，等你哪天真正摆脱了那块破铜烂铁，再来听姐姐讲完剩下的故事。」",
+      "next": "c4_n0349"
+    },
+    {
+      "id": "c4_n0349",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "她修长的玉指在桌面上轻轻一推，将一份泛黄的下城地下管网防御图推至雷文手边。雷文深吸一口气，尽管心头疑云密布，但在那股源自本能的剧烈警告下，终究只得收好图纸，默默告退隐入暗影。",
+      "next": "c4_n0350"
+    },
+    {
+      "id": "c4_n0350",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "轨道二 · 二周目破妄交底分支（metaState.ng_plus_active === true）",
+      "next": "c4_n0351"
+    },
+    {
+      "id": "c4_n0351",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "清脆的破空碎响打破了书库的死寂。",
+      "next": "c4_n0352"
+    },
+    {
+      "id": "c4_n0352",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "雷文神色沉凝，踏步走至圆桌前，抬手将一捧沉重而焦黑的金属残片「啪」地拍在了厚重的橡木桌面上——那是数日前在贫民窟灰雪长街上，被他用【逆频谐振楔子】当众物理贯穿、彻底炸裂的青铜子盘残骸！扭曲的发条、崩断的齿轮与暗哑的外壳摊落在一处，同旁边那份十年前瓦尔海特家起出的前朝密档并列排开，透着刺骨的真实。",
+      "next": "c4_n0353"
+    },
+    {
+      "id": "c4_n0353",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "梅莫莉亚正端着茶杯的手指罕见地剧烈一颤！殷红的茶水在精致的骨瓷杯里激荡出一圈圈凌乱的涟漪，险些泼洒在裙裾上。这位冷眼旁观了整整十三次悲剧轮回的隐世魔女，头一回彻底收敛起了平日里所有的慵懒、戏谑与毒舌。她缓缓站起身，双眸死死盯着桌上碎成齑粉的子盘残渣，紫罗兰色的异彩剧烈流转，整个人因极致的震撼而微微颤抖，良久，胸腔中才吐出一口长达百年的释然长叹：",
+      "next": "c4_n0354"
+    },
+    {
+      "id": "c4_n0354",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "「整整十三任前车之鉴……你这只第十四任榆木脑袋的小狗，终于把这块吸食勇者灵魂的破铜烂铁给砸得稀烂了。」",
+      "next": "c4_n0355"
+    },
+    {
+      "id": "c4_n0355",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "梅莫莉亚抬手拂灭了半空中的紫色沙漏，深邃的目光迎向雷文清澈而决绝的眼眸。这一刻，盲区尽头的帷幕被轰然拉开，她神色肃穆，将尘封的底层血腥真相和盘托出：",
+      "next": "c4_n0356"
+    },
+    {
+      "id": "c4_n0356",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "其一，莫尔斯窃宝与血脉软禁。十年前震惊王城的【绯红政变】前夕，宫廷首席魔导师莫尔斯背叛了先王与学术正统，暗中盗掘了萨布里埃家族世代守护的神代秘宝——【时间母盘】。",
+      "next": "c4_n0357"
+    },
+    {
+      "id": "c4_n0357",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "他将这件禁忌神器献给了时年三十六岁的野心家雷克斯，借由逆转时空的权能发动血腥政变篡夺王位。然而神物反噬极重，母盘自窃取之日起便布满裂痕，莫尔斯必须源源不断抽取高纯度魔力加以修补。",
+      "next": "c4_n0358"
+    },
+    {
+      "id": "c4_n0358",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "而梅莫莉亚作为萨布里埃家族的最后正统血裔，其肉身与灵魂正是母盘在现实维度的唯一时间坐标锚点——若直接将她抹杀，失锚的母盘必当场彻底崩解毁灭。莫尔斯投鼠忌器，才在禁书库深处布下残酷的血脉结界，将她永久软禁在这座时间盲区古塔之内，令其身躯与容貌永远定格在二十六岁的凝滞时光中。",
+      "next": "c4_n0359"
+    },
+    {
+      "id": "c4_n0359",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "至于圣殿地底那座所谓的「至高分流圣器」，不过是母盘运转时用来排放高危废魔力的附属泄压桩，可怜大主教多米尼克还自以为手握镇压魔神的圣物，沦为替王室擦拭罪恶的提线木偶却毫不知情。",
+      "next": "c4_n0360"
+    },
+    {
+      "id": "c4_n0360",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "其二，初代魔王与历代十三代魔王的残酷伪饰。世间流传百年的史诗巨著皆是上位者的血腥谎言！历史上根本从未存在过什么来自幽暗深渊的异族「始祖魔王」！",
+      "next": "c4_n0361"
+    },
+    {
+      "id": "c4_n0361",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "百年前那位掀起燎原烈火的「初代魔王」，不过是领地饥荒绝境中被王廷苛捐杂税与贵族铁骑逼上绝路的赤脚饥民领袖！",
+      "next": "c4_n0362"
+    },
+    {
+      "id": "c4_n0362",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "在过往那十三次惨烈的七年轮回里，每一次率领大军兵临城下的所谓「魔王」，亦或是这一世被逼至死角险些补位的少年诺亚，本质上全都是活不下去的人间反抗军！",
+      "next": "c4_n0363"
+    },
+    {
+      "id": "c4_n0363",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "王室与母盘为了掩盖政权腐朽与阶级压迫的恶臭，动用神器篡改集体认知，将反抗军的最强统帅扣上荒谬丑陋的「魔王」污名，驱使着一代代被洗脑的「救世勇者」去屠戮那些与自己同源同脉的苦难同胞！",
+      "next": "c4_n0364"
+    },
+    {
+      "id": "c4_n0364",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "其三，米蕾的身世与额间独角之谜。在未曾被改写的原生悲剧世界线里，当年年仅十一岁的幼童米蕾因家破人亡孤身逃入饥寒交迫的蛮荒丛林，濒死边缘靠着生吞魔物残骸与剧毒草根苟延残喘。",
+      "next": "c4_n0365"
+    },
+    {
+      "id": "c4_n0365",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "在脏腑尽碎、生命彻底熄灭的最后一刻，赶来的反抗军动用了全军仅存的一件一次性神代救命圣物将她强行挽回，却也导致她彻底吸收同化了体内的暴虐魔血，最终沦为摧毁旧王城的灭世狂澜；",
+      "next": "c4_n0366"
+    },
+    {
+      "id": "c4_n0366",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "而如今，在雷文五年如一日的悉心照料与呵护下平安长大的米蕾，其身躯与灵魂是百分之百纯净无暇的高魔力亲和人类少女！",
+      "next": "c4_n0367"
+    },
+    {
+      "id": "c4_n0367",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "至于女孩额间至今仍未散去的淡蓝紫色微光，梅莫莉亚只是深深叹息了一句「那是与王宫核心深处时间母盘本体隔空纠缠的未解枷锁」。即便胸口这枚青铜子盘已被当街震碎，真正的源头仍在高塔之上——唯有等到终局之日亲手斩碎母盘本体，这道困扰了十三轮轮回的最终谜底与残痕，才会真正迎来落幕。",
+      "next": "c4_n0368"
+    },
+    {
+      "id": "c4_n0368",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "分支选择 4：面对卸下百年防备的禁书库女巫梅莫莉亚",
+      "next": "c4_n0369"
+    },
+    {
+      "id": "c4_n0369",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "选项 4-A：压下翻涌的震撼，冷静与她核对莫尔斯血脉结界的薄弱节点与【母盘逆向频率干扰器】的核心公式",
+      "next": "c4_n0370"
+    },
+    {
+      "id": "c4_n0370",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "惊涛骇浪般的真相在脑海中疯狂冲撞，雷文胸膛微微起伏，但他那双漆黑的眼眸却以极快的速度恢复了万载玄冰般的深邃与冷峻。他没有沉湎于迟来的悔恨与愤怒，而是迅速将视线投向眼前现实的死生棋局，展现出一名顶尖统帅无与伦比的铁血克制。",
+      "next": "c4_n0371"
+    },
+    {
+      "id": "c4_n0371",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "「莫尔斯与雷克斯借母盘窃国十年，欠下的血债迟早要还。但当务之急，绝不能盲动。」雷文伸出两指，稳稳按在桌面上那张写满魔纹的古老羊皮纸边缘，声音沉静而斩钉截铁，「梅莫莉亚，你被这道血脉结界困在孤塔整整十年，对它的构造比任何人都清楚。既然你是母盘的活体锚点，那只要莫尔斯一动用母盘权能，结界内外就必然存在极微小的魔力谐振差。告诉我它的薄弱节点，以及如何从底层彻底截断甚至瘫痪母盘逆向频率的核心公式。」",
+      "next": "c4_n0372"
+    },
+    {
+      "id": "c4_n0372",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "看着眼前这个迅速收敛情绪、将全部意志化作凌厉锋刃的男人，梅莫莉亚那双紫罗兰色的美眸中浮现出前所未有的激赏与动容。这位见惯了历代宿命挣扎者癫狂崩溃的古塔魔女，终于在此刻确认——眼前的雷文，不仅斩碎了子盘的幻象，更拥有着击碎百年王权铁幕的坚韧脊梁。",
+      "next": "c4_n0373"
+    },
+    {
+      "id": "c4_n0373",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "「真是个冷静得让人心疼的小狗呢……但姐姐喜欢你这副不拖泥带水的气魄。」梅莫莉亚低低轻笑一声，眸光变得极其专注而凝重。她直起纤细的腰肢，自领口取下一柄散发着星芒的秘银羽毛笔，扯过一张崭新的空白龙皮纸，指尖带起耀目的紫色电弧，笔走龙蛇地在纸面上飞速推演撰写。",
+      "next": "c4_n0374"
+    },
+    {
+      "id": "c4_n0374",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "「别小看你的前辈们，雷文。前十三任里不乏智勇兼备之辈——有人带她逃过，有人刺杀过，甚至有人拉起义军一路杀进了王宫。可只要拿不到我萨布里埃家的逆向公式，莫尔斯一拍母盘就能把一切重洗归零。」",
+      "next": "c4_n0375"
+    },
+    {
+      "id": "c4_n0375",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "梅莫莉亚抬眸直视着他，唇角浮起一抹极淡却真实的笑意：",
+      "next": "c4_n0376"
+    },
+    {
+      "id": "c4_n0376",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "「前十三次我都守着家族只观测不插手的死规矩冷眼旁观；这一回，算你这满身铁匠铺烟火气的笨蛋，接住了西格弗里德留下的火种，也顺手把我从冷塔里拽下了场。」",
+      "next": "c4_n0377"
+    },
+    {
+      "id": "c4_n0377",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "「莫尔斯窃走的母盘，其底层回溯指令是建立在三阶萨布里埃时流环之上的。」梅莫莉亚一边疾书，一边以极快而精准的语速解构拆解，「这是我们萨布里埃家失传已久的核心逆向频率公式。」",
+      "next": "c4_n0378"
+    },
+    {
+      "id": "c4_n0378",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "「拿好它，雷文。城外工坊的伏特拥有最顶尖的神代金属锻造手艺，而蒂克塔脑子里的发条构造更是全大陆唯一的奇迹。把这套公式交予他们二人联合攻关，这是接下来打造出那台足以正面瘫痪王宫本体母盘的『逆向频率干扰器』的唯一根基！」",
+      "next": "c4_n0379"
+    },
+    {
+      "id": "c4_n0379",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "「至于困住我的这座血脉牢笼……待到明年开春，当干扰器彻底落成、在王都上空轰鸣的那一刻，就是莫尔斯神坛崩塌之时！」",
+      "next": "c4_n0380"
+    },
+    {
+      "id": "c4_n0380",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "雷文郑重接过墨迹未干的龙皮秘卷，收入内衬贴身处，两人的目光在昏黄的壁灯下紧紧交汇，一道横跨十年仇恨与破局希望的钢铁同盟，已然坚不可摧。",
+      "next": "c4_n0381"
+    },
+    {
+      "id": "c4_n0381",
+      "section": "CHAPTER_04",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "speaker": "[选择结算",
+      "text": "选项 4-A]",
+      "next": "c4_n0382"
+    },
+    {
+      "id": "c4_n0382",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "trust['memoria'] +15, affection['memoria'] +10, awakening +15",
+      "next": "c4_n0383"
+    },
+    {
+      "id": "c4_n0383",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "loyal_tendency -15, district_intel['royal_castle'] +20%",
+      "next": "c4_n0384"
+    },
+    {
+      "id": "c4_n0384",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "选项 4-B：伸手越过摊满密档的圆桌轻轻覆住她微凉的手背，郑重承诺「不仅要斩碎母盘，明年开春我一定亲手斩开这道结界，带你走出这座关了你太久的古塔」",
+      "next": "c4_n0385"
+    },
+    {
+      "id": "c4_n0385",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "昏暗摇曳的灯影下，整间书库陷入了长久的死寂。梅莫莉亚说完这一切，原本挺直的单薄肩头微微有些脱力，紫罗兰色的眸子里不可避免地流露出一丝掩藏了整整十年的疲惫与落寞。在这座连时间都被割裂的深塔盲区里，外界沧海桑田、十世沉浮，而她却只能像个幽灵般独自守着前朝的残骸与腐朽的古籍，甚至连衰老与死去的权利都被剥夺殆尽。",
+      "next": "c4_n0386"
+    },
+    {
+      "id": "c4_n0386",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "雷文没有立刻去翻动那些沉甸甸的图纸。他静静注视着眼前这位容貌永远定格在二十六岁、平日里总是用毒舌与自恋伪装脆弱的魔女，黑眸深处翻涌着罕见的温柔与炽热。",
+      "next": "c4_n0387"
+    },
+    {
+      "id": "c4_n0387",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "他向前踏出一步，缓缓伸出自己布满战阵厚茧的右手，越过散落着青铜碎片与旧档案的橡木圆桌，极轻、却无比坚定地覆在了梅莫莉亚那只正无力垂在桌沿、微微冰凉的手背之上。",
+      "next": "c4_n0388"
+    },
+    {
+      "id": "c4_n0388",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "厚实掌心传来的滚烫温度带着破开万年冻土的力道，瞬间席卷了女巫全身的神经！梅莫莉亚浑身猛地一僵，下意识地想要将手抽回，慌乱之中宽大的蕾丝袖口不慎碰到了旁边的描金骨瓷杯，杯勺相撞发出一声清脆慌乱的「叮铃」脆响。",
+      "next": "c4_n0389"
+    },
+    {
+      "id": "c4_n0389",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "然而雷文的大手沉稳如山，并未用力禁锢，只是用掌心的暖意妥帖地包裹住她纤细泛凉的指尖，不容她再度遁入阴影。",
+      "next": "c4_n0390"
+    },
+    {
+      "id": "c4_n0390",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "「梅莫莉亚，看着我。」",
+      "next": "c4_n0391"
+    },
+    {
+      "id": "c4_n0391",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "雷文凝视着她那双因极度错愕而微微睁大的紫眸，语调低沉笃定，字字千钧：",
+      "next": "c4_n0392"
+    },
+    {
+      "id": "c4_n0392",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "「你在这里守了十年，看够了荒诞的剧目，也背负了够多的苦楚。我向你发誓——我不止要斩碎王宫里那座罪恶的母盘本体，待到明年开春破局决战之日，我也定会以手中之剑，亲手劈开莫尔斯留在这座塔里的每一道血脉锁链。」",
+      "next": "c4_n0393"
+    },
+    {
+      "id": "c4_n0393",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "「我会带你走出这间昏暗的死角，去看看春天里真正的荒野与晨曦。从今往后，你不再是谁的坐标与人质，你只是你自己的梅莫莉亚。」",
+      "next": "c4_n0394"
+    },
+    {
+      "id": "c4_n0394",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "轰的一声，这位向来口无遮拦、自诩看透人间百态的隐世大魔女，那张白皙出尘的面颊以肉眼可见的速度被烈火般的绯红彻底淹没，甚至连精致小巧的耳根都红得几欲滴血！",
+      "next": "c4_n0395"
+    },
+    {
+      "id": "c4_n0395",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "她仓皇地侧过脸去，躲避着男人炽热坦荡的目光，嘴唇颤抖了几下，强撑起最后的骄傲啐道：",
+      "next": "c4_n0396"
+    },
+    {
+      "id": "c4_n0396",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "「你……你这个不知天高地厚、狂妄自大的笨蛋小狗！谁……谁准你随随便便碰姐姐的手了！真以为砸烂了一块破表，就能在守了百年孤塔的大魔女面前充英雄了吗？！」",
+      "next": "c4_n0397"
+    },
+    {
+      "id": "c4_n0397",
+      "section": "CHAPTER_04",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "speaker": "[选择结算",
+      "text": "选项 4-B]",
+      "next": "c4_n0398"
+    },
+    {
+      "id": "c4_n0398",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "affection['memoria'] +15, trust['memoria'] +15, awakening +10",
+      "next": "c4_n0399"
+    },
+    {
+      "id": "c4_n0399",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "loyal_tendency -10, corruption -5",
+      "next": "c4_n0400"
+    },
+    {
+      "id": "c4_n0400",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "然而，她那只原本微颤的手却没有再次抽回，反而轻轻反扣住雷文的指节。随后，她咬着下唇，另一手慌乱地从心口贴身处扯下一枚系着红绳的银质镂空书签塞进雷文掌心——那是萨布里埃家族先祖流传的时砂信物，书签内封印着一粒微缩跳动的逆向时砂，同时正面更用密文镂刻着【母盘逆向频率干扰器】的核心几何图谱：",
+      "next": "c4_n0401"
+    },
+    {
+      "id": "c4_n0401",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "「拿着这个！这是本小姐贴身带了百年的时砂印记……要是你敢死在决战前、没能回来劈开这座烂塔，我就是化成恶灵也不会放过你！」",
+      "next": "c4_n0402"
+    },
+    {
+      "id": "c4_n0402",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "带着少女娇嗔与至死不渝的信赖，破局之火已在盲区尽头彻底燎原。",
+      "next": "c4_n0403"
+    },
+    {
+      "id": "c4_n0403",
+      "section": "CHAPTER_04",
+      "type": "subtitle",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "【分支合流 · 盲区暂别】",
+      "next": "c4_n0404"
+    },
+    {
+      "id": "c4_n0404",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "雷文神色沉稳，将梅莫莉亚托付的逆向频率核心公式秘卷与那枚微缩时砂信物妥帖收进胸口贴身暗袋，随后又将圆桌上那捧彻底碎裂的青铜子盘残片一一拢起，用油布包好贴身收回——这些承载着旧日枷锁的奇异古铜残骸，或许在日后锻造破局之刃时仍有大用。",
+      "next": "c4_n0405"
+    },
+    {
+      "id": "c4_n0405",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "塔外隐约回荡起王家巡夜军士换班的悠长钟声，梅莫莉亚重新拂袖点亮了半空中漂浮的淡紫色逆流沙漏，紫眸含笑，目送雷文推开沉重的铅质暗门隐入阴影。",
+      "next": "c4_n0406"
+    },
+    {
+      "id": "c4_n0406",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "走出禁书库的时间盲区后，雷文趁着夜色疾行，径直赶往伊芙蕾丝黑夜酒馆地下的前朝防魔铅墙地窖，将无价的逆向频率公式郑重交到伏特大师与蒂克塔手中，正式启动【母盘逆向频率干扰器】的攻坚组装，静待春分之日引爆全城风暴的总动员决断。",
+      "next": "c4_n0407"
+    },
+    {
+      "id": "c4_n0407",
+      "section": "CHAPTER_04",
+      "type": "subtitle",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "第五节：《裂隙尽头的三大岔路》",
+      "next": "c4_n0408"
+    },
+    {
+      "id": "c4_n0408",
+      "section": "CHAPTER_04",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "speaker": "场景环境",
+      "text": "第 5 年 · 3 月 22 日 · 黄昏六点 ｜ 贫民窟安全屋二楼阁楼与小院（BG-05_safehouse_dusk.webp）",
+      "next": "c4_n0409"
+    },
+    {
+      "id": "c4_n0409",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "春分方过的斜阳如熔金般自天际泼洒而下，穿透阁楼微敞的木格气窗，将王城远方拔地而起的纯白观星高塔染成一片触目惊心的暗红。",
+      "next": "c4_n0410"
+    },
+    {
+      "id": "c4_n0410",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "楼下狭窄的石板小院深处，隐约传来底层匠人淬火敲打铁器的清脆锐鸣，以及战马偶尔喷吐鼻息、重靴踏在碎石上的低沉回响。干燥的春风卷起窗台枯黄的松针，空气中浮动着松脂与火药的冷冽气息。",
+      "next": "c4_n0411"
+    },
+    {
+      "id": "c4_n0411",
+      "section": "CHAPTER_04",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "speaker": "背景音乐",
+      "text": "BGM《破晓前的风声》（沉稳厚重的大提琴泛音低沉压境，中段低音单簧管与微弱的战鼓节拍交叠，积蓄着磅礴的张力）。",
+      "next": "c4_n0412"
+    },
+    {
+      "id": "c4_n0412",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "雷文立于阁楼斑驳的松木圆桌前，修长的阴影被落日余晖拉得极长。",
+      "next": "c4_n0413"
+    },
+    {
+      "id": "c4_n0413",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "已抽条成长的少女米蕾身着利落的深青色短衫，双手极其轻柔、珍而重之地捧起那柄重新淬火磨砺过的钢刃，缓步走到雷文身侧，将泛着冷芒的剑柄稳妥地递入他的掌心。",
+      "next": "c4_n0414"
+    },
+    {
+      "id": "c4_n0414",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "少女原本略带稚气的面庞在五年颠沛洗礼下已然褪去浮华，清澈见底的淡蓝紫眸里没有半分恐惧与退缩，唯有一同跨越刀山血海的笃定。",
+      "next": "c4_n0415"
+    },
+    {
+      "id": "c4_n0415",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "递完剑，少女没往后退，反而自然地踮起半寸脚尖，指尖顺着他微歪的暗红披风领口轻轻理平，顺手替他把牛角扣重新扣紧。「领子又歪了。」她抬眼看他，指腹在他喉结旁极轻地擦过。",
+      "next": "c4_n0416"
+    },
+    {
+      "id": "c4_n0416",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "雷文呼吸滞了半拍，咳了一声移开视线，手掌落回她肩头轻轻拍了两下——怎么这丫头越长大，手底下越没轻没重了。",
+      "next": "c4_n0417"
+    },
+    {
+      "id": "c4_n0417",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "在彻底砸碎子盘、破妄归真的雷文眼中，少女左侧额角依然浮动着那枚淡蓝紫色的微光独角。雷文如今心中澄澈明亮，深知女孩的灵魂纯净无瑕，这道至今未散的奇异残痕，终究系于深锁在王宫核心的时间母盘本体。",
+      "next": "c4_n0418"
+    },
+    {
+      "id": "c4_n0418",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "唯有有朝一日真正攻破王廷高塔、手刃莫尔斯并斩碎母盘，这道缠绕了王都整整十三轮、如今又压在两人头上的沉重枷锁与谜团，才会彻底迎刃而解。",
+      "next": "c4_n0419"
+    },
+    {
+      "id": "c4_n0419",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "【一周目未破妄差分（metaState.ng_plus_active === false）：若处于一周目铁幕分支，菲德莉娅断甲密信、安妮玛花房平安信与梅莫莉亚逆向频率公式均不会出现；本节仅开放选项 5-B（Chaos 幕后黑手线）与选项 5-C（孤勇守护线），选项 5-A（真·反叛破局线）保持锁定。】",
+      "next": "c4_n0420"
+    },
+    {
+      "id": "c4_n0420",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "靠窗的厚重暗影中，一道修长的黑衣身影无声伫立。努尔换上了一身利落齐整的下城劲装，昔日遮掩流亡身份的破烂斗篷已然褪去。少女左眼虽依旧覆盖着深黑的皮革眼罩，封印着残存的科尔沃咒印，但她那仅存的浅灰色右眼却淬着寒铁般的冷冽，清明而坚定。她向雷文微微欠身，语调平静而郑重：「科尔沃施加给我的罪契与影鸦的枷锁，都在过去的岁月里斩断了。从今日起，我不再是影鸦暗部的丧家犬，雷文阁下，我的短刃会一直钉在您剑锋所指的最前方。」",
+      "next": "c4_n0421"
+    },
+    {
+      "id": "c4_n0421",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "此时此刻，桌案中央整整齐齐码放着来自王城各处隐秘前哨的加密信函，四方暗涌尽数汇流于此：",
+      "next": "c4_n0422"
+    },
+    {
+      "id": "c4_n0422",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "第一封来自城郊阳光花房。安妮玛用草药清香的浅绿信笺报来平安，信中附带着露娜精神日渐饱满的手绘小恶魔笑脸，以及两名圣女以极高敏锐度测算出的圣殿换防盲区。而在纯白大教堂的重重阴霾下，姐姐索莱尔正咬紧牙关，忍受着白天神圣布道、深夜冷硬偏厅抽取阵法反噬的双重熬煎，默默在圣殿暗道各处刻下微光坐标，静静等待着全面破局的清算时刻。",
+      "next": "c4_n0423"
+    },
+    {
+      "id": "c4_n0423",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "第一封来自城郊阳光花房。安妮玛用草药清香的浅绿信笺报来平安，信中附带着露娜精神日渐饱满的手绘小恶魔笑脸，以及露娜与暗中传讯的索莱尔合力测算出的圣殿换防盲区。",
+      "next": "c4_n0424"
+    },
+    {
+      "id": "c4_n0424",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "而在纯白大教堂的重重阴霾下，姐姐索莱尔正咬紧牙关，忍受着白天神圣布道、深夜冷硬偏厅抽取阵法反噬的双重熬煎，默默在圣殿暗道各处刻下微光坐标，静静等待着全面破局的清算时刻。",
+      "next": "c4_n0425"
+    },
+    {
+      "id": "c4_n0425",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "第二封来自王廷禁卫军中营。菲德莉娅以白银断甲换取的信任在此刻结出硕果，女骑士利用轮值调配之便，借暗哨送来了王城西门防务守备与巡逻时序的完整羊皮密档，为后续突破王城内廓钉下了一根至关重要的楔子。",
+      "next": "c4_n0426"
+    },
+    {
+      "id": "c4_n0426",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "第三封来自东翼蔷薇温室。布兰琪用幽香扑鼻的暗红火漆封口，笔触优雅而带着几分戏谑的从容：「秘密情报大臣犹大前日加派到我寝宫附近的几双暗探眼睛，昨夜已被我亲手喂下了特制的乖巧甜露。如今他们神智清醒，但舌头与耳朵只属于我一人，随时能向王廷与教廷汇报他们『想听』的虚妄幻相。」",
+      "next": "c4_n0427"
+    },
+    {
+      "id": "c4_n0427",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "而在伊芙蕾丝黑夜酒馆地下的前朝防魔铅墙地窖里，古老女巫梅莫莉亚交出的逆向频率核心公式已被彻底激活。神代机巧天才蒂克塔与锻造大师伏特正日夜不息地拼合齿轮零件，借由奥蕾莉亚统领的多尔商会秘密保全的海外秘银航线，第一台足以颠覆神权母盘的【母盘逆向频率干扰器】主机已然完成三成组装，只待最终点火！",
+      "next": "c4_n0428"
+    },
+    {
+      "id": "c4_n0428",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "万事俱备，山雨欲来。雷文按住剑柄，眸光扫过窗外如血的晚霞，决定未来走向的终局抉择在胸中沉沉轰鸣。",
+      "next": "c4_n0429"
+    },
+    {
+      "id": "c4_n0429",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "主线核心分岔点 2：终局命运三大轨道抉择",
+      "next": "c4_n0430"
+    },
+    {
+      "id": "c4_n0430",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "选项 5-A（真·反叛破局线 · 需二周目硬拆子盘破妄＋高觉醒）：一个人斩不断七年的死局——把下城赤锤会、旧贵族、商会、圣殿双子与高塔里的所有盟友全部连成一张网，一起掀翻那座王座！",
+      "next": "c4_n0431"
+    },
+    {
+      "id": "c4_n0431",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "雷文缓缓抬起双眸，眼底跳动着朝阳破晓般的耀眼锋芒。",
+      "next": "c4_n0432"
+    },
+    {
+      "id": "c4_n0432",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "背负着前十三任勇者以命留下的血泪教训，又亲手震碎那枚吸食灵魂的青铜子盘后，他比这世间的任何人都更加清醒地认识到一个铁律：个人的勇武纵使能够横扫千军，也终究不过是落入权谋剧本中的一颗顽石；若想将这片连绵百年的黑暗彻底掀翻，唯有将所有被谎言压榨、被高塔践踏的生灵尽数唤醒，聚沙成塔，化作能够焚尽一切腐朽的燎原狂澜！",
+      "next": "c4_n0433"
+    },
+    {
+      "id": "c4_n0433",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "「单打独斗的时代已经结束了。」雷文转过身，语调沉稳有力，回荡在昏黄温暖的阁楼之内，「莫尔斯与篡位者用虚妄的魔王谎言统治了这片大陆整整一个世纪，他们靠的是将下城与贵族割裂、将平民与军士对立、将我们彼此孤立在绝望的信息孤岛中。但现在，锁链已经被我们从内部崩开了缺口。这一世，我要让高高在上的统治者看清楚，从泥泞里站起来的千万人究竟拥有怎样翻天覆地的力量。」",
+      "next": "c4_n0434"
+    },
+    {
+      "id": "c4_n0434",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "他伸手将桌案上所有的羊皮纸、火漆信笺与城防图尽数拢在身前，动作果决地分拣归纳。他当即提笔，蘸着浓黑的墨汁迅速签署了三道盖有赤色火印的统合密令：",
+      "next": "c4_n0435"
+    },
+    {
+      "id": "c4_n0435",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "第一道送往下城黑铁工坊，由赤锤会领袖布鲁诺与退役老兵加雷斯全权统帅，召集下城数万备受苛捐杂税逼迫的工匠与矿工，打造破甲铁矛与攻城机簧；",
+      "next": "c4_n0436"
+    },
+    {
+      "id": "c4_n0436",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "第二道送交地下密刊出版人阿贝尔，命其印刷万份揭露十年前【绯红政变】真相与多米尼克血祭罪证的告全城同胞书，借汉斯城防营暗桩分发街巷；",
+      "next": "c4_n0437"
+    },
+    {
+      "id": "c4_n0437",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "第三道则径直送入王家禁书库与地下地窖，令伏特大宗师、蒂克塔与奥蕾莉亚的海外商队不惜一切代价提速，确保逆向频率干扰器在决战前夜彻底落成。",
+      "next": "c4_n0438"
+    },
+    {
+      "id": "c4_n0438",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "米蕾紧紧依偎在雷文身侧，小手稳稳握住短剑的鞘口，眸中满是崇敬与决然；努尔单膝跪地接过密令，身形随即如轻烟般消散在茫茫暮色里，向全城潜伏的斥候网铺开通牒。",
+      "next": "c4_n0439"
+    },
+    {
+      "id": "c4_n0439",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "雷文将那柄擦亮的长剑佩在腰间，目光越过昏暗的贫民窟屋脊，径直投向遥远天际线处巍峨森冷的纯白高塔。",
+      "next": "c4_n0440"
+    },
+    {
+      "id": "c4_n0440",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "一张交织着平民、禁卫、圣女、古老魔女与跨海巨商的滔天巨网已然在暗夜中悄然合拢，正式拉开了属于千万人共同反叛的黎明序幕！",
+      "next": "c4_n0441"
+    },
+    {
+      "id": "c4_n0441",
+      "section": "CHAPTER_04",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "speaker": "[选择结算",
+      "text": "选项 5-A]",
+      "next": "c4_n0442"
+    },
+    {
+      "id": "c4_n0442",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "awakening +15, loyal_tendency -20, slum_morale +15, royal_alert +15%",
+      "next": "c4_n0443"
+    },
+    {
+      "id": "c4_n0443",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "(系统判定：成功锁定主线终局【真·反叛破局线】！全域盟友网络搭建完成，全面推进第五章轨道 A：【群星汇聚】！)",
+      "next": "c4_n0444"
+    },
+    {
+      "id": "c4_n0444",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "选项 5-B（Chaos 幕后黑手线 · 高黑化值 corruption >= 70 或一周目绝望失控触发）：靠温情和仁慈救不了任何人……既然王座只认最冷酷的怪物，那就由我亲手锻造出足以碾碎高塔的阴影王冠！",
+      "next": "c4_n0445"
+    },
+    {
+      "id": "c4_n0445",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "昏暗沉滞的气流在阁楼内骤然凝固。雷文凝视着窗外那抹如残血般干涸的晚霞，黑眸深处最后一丝属于救世勇者的温和与克制，在这一瞬间无声地彻底崩解、泯灭，取而代之的是彻骨的森寒与暴戾。",
+      "next": "c4_n0446"
+    },
+    {
+      "id": "c4_n0446",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "前十三任前仆后继却被一键清零的荒诞死局、上一轮同伴倒在血泊里的凄厉残影，以及王权肆意践踏生灵的虚伪恶臭，化作无数条漆黑的毒蛇，疯狂噬咬着他早已千疮百孔的灵魂理智。",
+      "next": "c4_n0447"
+    },
+    {
+      "id": "c4_n0447",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "「唤醒平民？结盟求变？」雷文口中发出一声极度嘶哑低沉的冷笑，那笑声在寂静的房间里回荡，带着令人毛骨悚然的彻骨寒意，「太慢了，也太天真了。羊群聚集得再多，在猛兽与神器的轰击下也终究只是一地碎肉。这片土地的骨髓里早已流脓腐烂，用温吞的药石根本救不了任何人……既然莫尔斯与篡位者认定力量便是世间唯一的至理，既然这座王座向来只屈服于最冷酷残暴的恶魔，那我就遂了他们的愿，亲自化身成这世间最无可匹敌的噩梦！」",
+      "next": "c4_n0448"
+    },
+    {
+      "id": "c4_n0448",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "狂暴而幽暗的黑红魔力自雷文周身如实质般溢散开来，震得桌案上的茶杯骨碌碌滚落砸碎。他猛地抬手，无情地将桌上那些平民求生、军械换防的温和密信尽数扫入熊熊燃烧的壁炉，任由火舌将其吞噬殆尽。他转过头，猩红的血丝密布瞳孔，冷酷地注视着震惊退后的米蕾与按住短刃的努尔，语调不带丝毫温度地下达了冰冷的禁令：",
+      "next": "c4_n0449"
+    },
+    {
+      "id": "c4_n0449",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "「不必再拉下城平民去当填火海的炮灰——立刻截断王城上城的粮道与魔导命脉；通知布兰琪，用无色无味的痹毒全面瘫痪王廷枢密与旧贵族内库；让蒂克塔停掉那些温吞的调谐部件，把干扰器直接改成过载定向震瘫王宫高塔防线的杀器！」",
+      "next": "c4_n0450"
+    },
+    {
+      "id": "c4_n0450",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "「自今春起，我要用最狠、最短的手段完成阴影收网。既然王座只认最冷酷的怪物，那就由我亲自踩着多米尼克与莫尔斯的脊梁登上去，把旧王族连根拔起，把母盘与这座城彻底攥进我一个人的掌心——只有这样，才没人能再从我手里夺走哪怕半个人！」",
+      "next": "c4_n0451"
+    },
+    {
+      "id": "c4_n0451",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "雷文低头看着掌心那道怎么洗都淡不下去的旧剑茧，忽然极轻地笑了一声，笑意却半点没进眼底。「讲规矩的时候，没人给过我们活路。」他把长剑缓缓按回腰间，声音哑得像磨砂，「既然这世道只认最狠的拳头——那行，这把刀，我来当。」",
+      "next": "c4_n0452"
+    },
+    {
+      "id": "c4_n0452",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "这一刻的雷文已然彻底斩断了与旧世界的一切羁绊，自愿披上比暴君更加狰狞的阴影披风。哪怕灵魂被魔能彻底撕裂，哪怕前路唯有尸山血海与无尽孤独，他也誓要以最决绝残暴的雷霆政变强行篡夺王权，正式切入以血洗血的黑暗暴政终局——第五章轨道 B：【阴影加冕】！",
+      "next": "c4_n0453"
+    },
+    {
+      "id": "c4_n0453",
+      "section": "CHAPTER_04",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "speaker": "[选择结算",
+      "text": "选项 5-B]",
+      "next": "c4_n0454"
+    },
+    {
+      "id": "c4_n0454",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "corruption +20, soul_wear +15, slum_morale -20, royal_alert +20%",
+      "next": "c4_n0455"
+    },
+    {
+      "id": "c4_n0455",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "(系统判定：成功锁定主线终局【Chaos 幕后黑手线】！仁慈尽弃，铁血加冕，全面推进第五章轨道 B：【阴影加冕】！)",
+      "next": "c4_n0456"
+    },
+    {
+      "id": "c4_n0456",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "选项 5-C（孤勇守护线 · 觉醒不足或一周目坚持孤狼独战触发）：你们已经替我背负得够多了……接下来的血路，由我这件红披风一个人去撞碎高塔的铁门。",
+      "next": "c4_n0457"
+    },
+    {
+      "id": "c4_n0457",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "春分暮色下的凉风穿堂而过，轻轻吹动雷文肩头那件早已洗得褪色、边缘满是剑痕与焦黑破损的绯红披风。看着案头堆积如山的各方密报，看着眼前神色关切的少女米蕾，以及窗边身负残咒的银白短发影卫少女努尔，雷文那张饱经风霜的刚毅面庞上浮现出一抹近乎悲悯的释然微笑。他微微合上双眸，深吸了一口带着初春泥土气息的干燥空气，心中那些横跨数十载的纷扰算计悄然烟消云散。",
+      "next": "c4_n0458"
+    },
+    {
+      "id": "c4_n0458",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "「够了，真的已经足够了。」",
+      "next": "c4_n0459"
+    },
+    {
+      "id": "c4_n0459",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "雷文缓缓伸出手，极其轻柔地揉了揉米蕾毛茸茸的头顶，阻止了少女想要拔剑护卫的动作，语调温和平缓，带着即将远行告别前的克制与温柔：",
+      "next": "c4_n0460"
+    },
+    {
+      "id": "c4_n0460",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "「米蕾，努尔，还有在花房与圣殿里苦苦支撑的索莱尔、露娜、安妮玛……你们本该拥有属于自己的平静人生，在阳光灿烂的春日里看花开，在热闹的集市里欢笑，而不是被卷入这场永无宁日的无休止轮回泥潭中替我流血。」",
+      "next": "c4_n0461"
+    },
+    {
+      "id": "c4_n0461",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "「够了，真的已经足够了。」雷文缓缓伸出手，极其轻柔地揉了揉米蕾毛茸茸的头顶，阻止了少女想要拔剑护卫的动作，语调温和平缓，带着即将远行告别前的克制与温柔，「米蕾，努尔，还有在花房与圣殿里苦苦支撑的索莱尔、露娜、安妮玛……你们本该拥有属于自己的平静人生，在阳光灿烂的春日里看花开，在热闹的集市里欢笑，而不是被卷入这场永无宁日的无休止轮回泥潭中替我流血。」",
+      "next": "c4_n0462"
+    },
+    {
+      "id": "c4_n0462",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "他后退半步，将桌上所有关乎同伴身份与据点的联络文书整齐折叠，用火折子引燃，看着火星一点点将那些可能牵连大家的痕迹化为灰烬。",
+      "next": "c4_n0463"
+    },
+    {
+      "id": "c4_n0463",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "雷文抬起头，直视着窗边身负残咒的银白短发影卫少女努尔急切想要开口的眼睛，沉稳而庄重地摇了摇头：",
+      "next": "c4_n0464"
+    },
+    {
+      "id": "c4_n0464",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "「这场始于百年前的血色闹剧，自始至终被选为祭品的『救世勇者』只有我一人。高塔顶端的莫尔斯想看见的猎物是我，母盘下达的绝杀指令指向的也是我。既然如此，所有的因果与血路，就该由我这件染满污血的红披风亲自去画上句号。」",
+      "next": "c4_n0465"
+    },
+    {
+      "id": "c4_n0465",
+      "section": "CHAPTER_04",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "speaker": "[选择结算",
+      "text": "选项 5-C]",
+      "next": "c4_n0466"
+    },
+    {
+      "id": "c4_n0466",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "soul_wear +15, awakening +5",
+      "next": "c4_n0467"
+    },
+    {
+      "id": "c4_n0467",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "(系统判定：成功锁定主线终局【孤勇守护线】！孤狼独行，背负宿命，导向专属历史绝唱终局！)",
+      "next": "c4_n0468"
+    },
+    {
+      "id": "c4_n0468",
+      "section": "CHAPTER_04",
+      "type": "subtitle",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "第四章完结结算与系统状态更新",
+      "next": "c4_n0469"
+    },
+    {
+      "id": "c4_n0469",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "1. 章节时间与周期核算",
+      "next": "c4_n0470"
+    },
+    {
+      "id": "c4_n0470",
+      "section": "CHAPTER_04",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "speaker": "当前历程",
+      "text": "第 5 年 · 2 月 20 日（灰雪清剿令）— 第 5 年 · 3 月 22 日（春分暮色决断）",
+      "next": "c4_n0471"
+    },
+    {
+      "id": "c4_n0471",
+      "section": "CHAPTER_04",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "speaker": "周期跨度",
+      "text": "累计经历 31 天（严格恪守单章历时 ≤ 1 季度铁律，时序推进严丝合缝）。",
+      "next": "c4_n0472"
+    },
+    {
+      "id": "c4_n0472",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "2. 核心人物关系与阵营状态变更",
+      "next": "c4_n0473"
+    },
+    {
+      "id": "c4_n0473",
+      "section": "CHAPTER_04",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "speaker": "索莱尔·维尔",
+      "text": "正式结识，建立教廷内应盟约。好感度与信赖度轨道正式开启。当前正以坚韧意志维系白天台前威仪、抗衡深夜备用祭坛的极寒反噬，静待全面破局信号，正式解锁后排支援卡【日轮圣壁】（CD 3：全体护盾 + 破魔导盾）。",
+      "speakerId": "soleil",
+      "next": "c4_n0474"
+    },
+    {
+      "id": "c4_n0474",
+      "section": "CHAPTER_04",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "speaker": "露娜·维尔",
+      "text": "正式营救出狱，妥善安置于城郊阳光花房修养。好感度与信赖度轨道正式开启。天生【高敏魔力共感 / 时流嗅觉】成为破解王城高塔与禁书库的核心雷达，正式解锁后排支援卡【时流嗅觉】（CD 4：预知敌方红灯大招 + 显露全弱点）。",
+      "speakerId": "luna",
+      "next": "c4_n0475"
+    },
+    {
+      "id": "c4_n0475",
+      "section": "CHAPTER_04",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "speaker": "努尔·夏滕",
+      "text": "观察期圆满结束，拔除苦铁草残毒后心结释怀，正式以战友同袍身份加入雷文核心作战编队，忠诚锁定。",
+      "speakerId": "null",
+      "next": "c4_n0476"
+    },
+    {
+      "id": "c4_n0476",
+      "section": "CHAPTER_04",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "speaker": "菲德莉娅",
+      "text": "二周目苦肉计断甲策应成功，凭借大元帅巴尔克的庇护坐稳城防统领之职，化身军方核心暗子（一周目好感未归零，信任链断裂暂离）。",
+      "speakerId": "fidelia",
+      "next": "c4_n0477"
+    },
+    {
+      "id": "c4_n0477",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "3. 关键里程碑与全局核心旗标更新",
+      "next": "c4_n0478"
+    },
+    {
+      "id": "c4_n0478",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "flag_subdisk_shattered = true ｜ 达成二周目核心壮举：当街物理硬拆胸口青铜子盘，打破失真黑雾，战斗 Break 机制永久进阶为【劝降 / 破妄策反】！",
+      "next": "c4_n0479"
+    },
+    {
+      "id": "c4_n0479",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "flag_luna_rescued = true ｜ 地牢审判长伊格纳兹重创昏死，绝密假死伪装成功，暗月圣女顺利突围转移。",
+      "next": "c4_n0480"
+    },
+    {
+      "id": "c4_n0480",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "flag_memoria_truth_revealed = true ｜ 盲区古塔交底：彻底获悉莫尔斯盗宝篡位、初代魔王乃底层抗税饥民、以及米蕾纯净身世与母盘羁绊之核心真相（独角终极谜底留待斩碎母盘时揭晓）。",
+      "next": "c4_n0481"
+    },
+    {
+      "id": "c4_n0481",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "main_divergence_point_2_triggered = true ｜ 正式引爆并结算【主线核心分岔点 2】，终局轨迹全面锚定。",
+      "next": "c4_n0482"
+    },
+    {
+      "id": "c4_n0482",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "4. 下一章主线剧幕预告衔接",
+      "next": "c4_n0483"
+    },
+    {
+      "id": "c4_n0483",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "下一阶段：",
+      "next": "c4_n0484"
+    },
+    {
+      "id": "c4_n0484",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "- 真·反叛破局线（选项 5-A）：接续第 5 年双终极战备副本（副本七【灰铁兵工厂】、副本八【沉星旧垒】）与换季废萌间章八～十，完成全员五阶星银武装与干扰器实测后，无缝接入第 6 年 第五章轨道 A：【群星汇聚】。",
+      "next": "c4_n0485"
+    },
+    {
+      "id": "c4_n0485",
+      "section": "CHAPTER_04",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "- Chaos 幕后黑手线（选项 5-B） / 孤勇守护线（选项 5-C）：跳过第 5 年温馨换季日常间章，仅保留高压强攻战备推进，直接切入各自专属的第 6 年 第五章轨道 B：【阴影加冕】 或 孤勇决战链。",
+      "next": "c4_n0485_end"
+    },
+    {
+      "id": "c4_n0485_end",
+      "section": "CHAPTER_04",
+      "type": "chapter_end",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "第四章完结",
+      "next": null
+    }
+  ]
+}

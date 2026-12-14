@@ -6,9 +6,9 @@ import {
   History,
   Save,
   BookMarked,
-  Volume2,
-  VolumeX,
   Home,
+  SlidersHorizontal,
+  Sparkles,
   X,
 } from 'lucide-react';
 import {
@@ -17,6 +17,7 @@ import {
   resolveBgAsset,
   resolveCgAsset,
   resolveCharacterBySpeaker,
+  resolveNgPlusRealityCg,
 } from '../config/assetRegistry';
 import { formatHudTimestamp, isDirectorInstructionLine, paginateDialogueText } from '../engine/storyEngine';
 import {
@@ -31,7 +32,13 @@ import { ParticleCanvas } from './ParticleCanvas';
 import { BaroqueFrame } from './BaroqueFrame';
 import { MiliaSdSprite } from './MiliaSdSprite';
 import { PocketWatchBadge } from './PocketWatchBadge';
+import { TopAudioControl } from './TopAudioControl';
 import { SilverCoinIcon } from './SvgIcons';
+import {
+  resolveCharacterExpressionSprite,
+  type ResolvedExpressionResult,
+} from '../config/expressionRegistry';
+import { isTemporalGlitchExempt } from '../utils/temporalGlitch';
 import { isImageDecoded, preloadAndDecodeImage } from '../utils/imagePreloader';
 import { ANDROID_BACK_MODAL_EVENT } from '../utils/androidBackHandler';
 import type { MetaState, RunState, StoryChoiceOption, StoryNode } from '../types/game';
@@ -53,6 +60,8 @@ interface VisualNovelStageProps {
   onSelectChoice: (choice: StoryChoiceOption) => void;
   onOpenDossier: () => void;
   onOpenSaveLoad: () => void;
+  onOpenMiliaWardrobe?: () => void;
+  onOpenDebugPanel?: () => void;
   onToggleMute: () => void;
   onReturnTitle: () => void;
   onSkipSeenIntermission?: () => void;
@@ -69,6 +78,8 @@ export const VisualNovelStage: React.FC<VisualNovelStageProps> = ({
   onSelectChoice,
   onOpenDossier,
   onOpenSaveLoad,
+  onOpenMiliaWardrobe,
+  onOpenDebugPanel,
   onToggleMute,
   onReturnTitle,
   onSkipSeenIntermission,
@@ -122,6 +133,11 @@ export const VisualNovelStage: React.FC<VisualNovelStageProps> = ({
     [node.cgId, node.cgCaption]
   );
   const hasRealActiveCg = Boolean(activeCgEntry && isRealAssetAvailable(activeCgEntry.src));
+  const ngRealityCg = useMemo(
+    () => resolveNgPlusRealityCg(activeCgEntry, metaState),
+    [activeCgEntry, metaState]
+  );
+  const [ngRealityFlashing, setNgRealityFlashing] = useState(false);
   const shouldHideForegroundSprites = Boolean(node.cgId || node.hideSprites);
 
   // Double-buffered 180ms crossfade state for real CGs (seamless differential transitions P01a->P01b, P02a->P02b)
@@ -168,57 +184,180 @@ export const VisualNovelStage: React.FC<VisualNovelStageProps> = ({
     };
   }, [hasRealActiveCg, activeCgEntry]);
 
-  const adultAwakened = Boolean(runState.flags.milia_adult_awakened);
-  const exitKeysStr = (node.exitCharKeys || []).join(',');
-  const rosterBeatKey = `${node.id}|${node.bg ?? ''}|${node.sceneId ?? ''}|${node.resetStageRoster ? 'r' : ''}|${exitKeysStr}|${shouldHideForegroundSprites ? 'cg' : 'sp'}|${adultAwakened ? '1' : '0'}`;
-  const [rosterTrack, setRosterTrack] = useState<{
-    lastKey: string;
-    roster: StageRosterState;
-  }>(() => {
-    const isDialogueBeat = (node.type === 'dialogue' || node.type === 'narration') && !shouldHideForegroundSprites;
-    return {
-      lastKey: rosterBeatKey,
-      roster: updateStageRoster(createEmptyStageRoster(), {
-        bg: node.bg,
-        sceneKey: node.sceneId,
-        resetStageRoster: node.resetStageRoster,
-        exitCharKeys: node.exitCharKeys,
-        sprites: node.sprites,
-        speaker: node.speaker,
-        adultAwakened,
-        preserveOnly: !isDialogueBeat,
-      }),
+  // NG+ (loop >= 2 or ng_plus_active): briefly flash the true reality CG behind cognitive-filter illusion CGs
+  useEffect(() => {
+    if (!hasRealActiveCg || !ngRealityCg) {
+      setNgRealityFlashing(false);
+      return;
+    }
+
+    let cancelled = false;
+    const timers: number[] = [];
+    let repeatInterval: number | undefined;
+
+    const scheduleFlashWindow = (delayMs: number, durationMs: number) => {
+      const startTimer = window.setTimeout(() => {
+        if (cancelled) return;
+        setNgRealityFlashing(true);
+        const endTimer = window.setTimeout(() => {
+          if (!cancelled) setNgRealityFlashing(false);
+        }, durationMs);
+        timers.push(endTimer);
+      }, delayMs);
+      timers.push(startTimer);
     };
-  });
 
-  if (rosterTrack.lastKey !== rosterBeatKey) {
-    const isDialogueBeat = (node.type === 'dialogue' || node.type === 'narration') && !shouldHideForegroundSprites;
-    setRosterTrack({
-      lastKey: rosterBeatKey,
-      roster: updateStageRoster(rosterTrack.roster, {
-        bg: node.bg,
-        sceneKey: node.sceneId,
-        resetStageRoster: node.resetStageRoster,
-        exitCharKeys: node.exitCharKeys,
-        sprites: node.sprites,
-        speaker: node.speaker,
-        adultAwakened,
-        preserveOnly: !isDialogueBeat,
-      }),
-    });
-  }
-  const stageRoster = rosterTrack.roster;
-  const historyListRef = useRef<HTMLDivElement | null>(null);
+    const startSequence = () => {
+      if (cancelled) return;
+      scheduleFlashWindow(320, 280);
+      scheduleFlashWindow(740, 340);
+      repeatInterval = window.setInterval(() => {
+        if (cancelled) return;
+        setNgRealityFlashing(true);
+        const endTimer = window.setTimeout(() => {
+          if (!cancelled) setNgRealityFlashing(false);
+        }, 300);
+        timers.push(endTimer);
+      }, 4600);
+    };
 
+    if (isImageDecoded(ngRealityCg.src)) {
+      startSequence();
+    } else {
+      void preloadAndDecodeImage(ngRealityCg.src).then(() => startSequence());
+    }
+
+    return () => {
+      cancelled = true;
+      setNgRealityFlashing(false);
+      for (const id of timers) window.clearTimeout(id);
+      if (repeatInterval !== undefined) window.clearInterval(repeatInterval);
+    };
+  }, [hasRealActiveCg, ngRealityCg, node.id]);
+
+  const adultAwakened = Boolean(runState.flags.milia_adult_awakened);
   const bgAsset = useMemo(() => resolveBgAsset(node.bg), [node.bg]);
   const activeChar = useMemo(
-    () => resolveCharacterBySpeaker(node.speaker, adultAwakened),
-    [node.speaker, adultAwakened]
+    () => resolveCharacterBySpeaker(node.speaker, adultAwakened, node.speakerId),
+    [node.speaker, adultAwakened, node.speakerId]
   );
   const activeSpeakerKey = useMemo(
     () => (activeChar ? extractCanonicalCharKey(activeChar, adultAwakened) : null),
     [activeChar, adultAwakened]
   );
+
+  const computeExpressionMap = (
+    prevMap: Record<string, ResolvedExpressionResult>,
+    roster: StageRosterState,
+    sceneReset: boolean
+  ): Record<string, ResolvedExpressionResult> => {
+    const baseMap: Record<string, ResolvedExpressionResult> = sceneReset ? {} : { ...prevMap };
+    const nextMap: Record<string, ResolvedExpressionResult> = {};
+    const text = node.text || '';
+
+    for (const entry of roster.entries) {
+      const charKey = entry.charKey;
+      const isSpeaking = Boolean(activeSpeakerKey && charKey === activeSpeakerKey);
+      const isNarratorTargetingChar =
+        !activeSpeakerKey &&
+        (roster.entries.length === 1 || (entry.char.name && text.includes(entry.char.name)));
+
+      if (isSpeaking) {
+        nextMap[charKey] = resolveCharacterExpressionSprite({
+          charKey,
+          baseSrc: entry.char.src,
+          adultAwakened,
+          chapterId: runState.chapterId,
+          node,
+        });
+      } else if (isNarratorTargetingChar) {
+        const candidate = resolveCharacterExpressionSprite({
+          charKey,
+          baseSrc: entry.char.src,
+          adultAwakened,
+          chapterId: runState.chapterId,
+          node,
+        });
+        const prev = baseMap[charKey];
+        const hasExplicitOrNonNeutral =
+          Boolean(node.expression || node.emotion || node.mood) ||
+          (candidate.expressionKey !== null &&
+            candidate.expressionKey !== 'neutral' &&
+            candidate.expressionKey !== 'calm');
+        nextMap[charKey] = hasExplicitOrNonNeutral || !prev ? candidate : prev;
+      } else if (baseMap[charKey]) {
+        nextMap[charKey] = baseMap[charKey];
+      } else {
+        // Silent listener entering/present: initialize outfit/default expression without leaking speaker's dialogue text
+        nextMap[charKey] = resolveCharacterExpressionSprite({
+          charKey,
+          baseSrc: entry.char.src,
+          adultAwakened,
+          chapterId: runState.chapterId,
+          node: { bg: node.bg, section: node.section, costume: node.costume },
+        });
+      }
+    }
+    return nextMap;
+  };
+
+  const exitKeysStr = (node.exitCharKeys || []).join(',');
+  const rosterBeatKey = `${runState.chapterId}|${node.id}|${node.bg ?? ''}|${node.sceneId ?? ''}|${node.speakerId ?? ''}|${node.expression ?? ''}|${node.emotion ?? ''}|${node.mood ?? ''}|${node.costume ?? ''}|${node.resetStageRoster ? 'r' : ''}|${exitKeysStr}|${shouldHideForegroundSprites ? 'cg' : 'sp'}|${adultAwakened ? '1' : '0'}`;
+
+  const [rosterTrack, setRosterTrack] = useState<{
+    lastKey: string;
+    lastBg: string | undefined;
+    roster: StageRosterState;
+    expressions: Record<string, ResolvedExpressionResult>;
+  }>(() => {
+    const isDialogueBeat = (node.type === 'dialogue' || node.type === 'narration') && !shouldHideForegroundSprites;
+    const initialRoster = updateStageRoster(createEmptyStageRoster(), {
+      bg: node.bg,
+      sceneKey: node.sceneId,
+      resetStageRoster: node.resetStageRoster,
+      exitCharKeys: node.exitCharKeys,
+      sprites: node.sprites,
+      speaker: node.speaker,
+      speakerId: node.speakerId,
+      adultAwakened,
+      preserveOnly: !isDialogueBeat,
+    });
+    return {
+      lastKey: rosterBeatKey,
+      lastBg: node.bg,
+      roster: initialRoster,
+      expressions: computeExpressionMap({}, initialRoster, true),
+    };
+  });
+
+  if (rosterTrack.lastKey !== rosterBeatKey) {
+    const isDialogueBeat = (node.type === 'dialogue' || node.type === 'narration') && !shouldHideForegroundSprites;
+    const nextRoster = updateStageRoster(rosterTrack.roster, {
+      bg: node.bg,
+      sceneKey: node.sceneId,
+      resetStageRoster: node.resetStageRoster,
+      exitCharKeys: node.exitCharKeys,
+      sprites: node.sprites,
+      speaker: node.speaker,
+      speakerId: node.speakerId,
+      adultAwakened,
+      preserveOnly: !isDialogueBeat,
+    });
+    const sceneReset =
+      Boolean(node.resetStageRoster) ||
+      nextRoster.entries.length === 0 ||
+      node.bg !== rosterTrack.lastBg;
+    setRosterTrack({
+      lastKey: rosterBeatKey,
+      lastBg: node.bg,
+      roster: nextRoster,
+      expressions: computeExpressionMap(rosterTrack.expressions, nextRoster, sceneReset),
+    });
+  }
+  const stageRoster = rosterTrack.roster;
+  const stageExpressionMap = rosterTrack.expressions;
+  const historyListRef = useRef<HTMLDivElement | null>(null);
+  const isGlitchExempt = isTemporalGlitchExempt(runState.chapterId, node);
 
   // Reset pagination & typewriter when node changes
   useEffect(() => {
@@ -347,6 +486,8 @@ export const VisualNovelStage: React.FC<VisualNovelStageProps> = ({
           onClick={handleStageAdvance}
           data-testid="event-cg-stage"
           data-cg-id={activeCgEntry?.id}
+          data-ng-reality-cg={ngRealityCg?.id}
+          data-ng-reality-flashing={ngRealityCg ? (ngRealityFlashing ? 'true' : 'false') : undefined}
           className="absolute inset-0 z-[8] cursor-pointer overflow-hidden bg-[#090305]"
         >
           {cgCrossfade.prevSrc && cgCrossfade.prevSrc !== cgCrossfade.activeSrc && (
@@ -363,6 +504,24 @@ export const VisualNovelStage: React.FC<VisualNovelStageProps> = ({
             alt={activeCgEntry?.title || '关键剧情 CG'}
             className="cg-crossfade-in pointer-events-none absolute inset-0 h-full w-full object-cover select-none"
           />
+          {ngRealityCg && (
+            <>
+              <img
+                src={ngRealityCg.src}
+                alt={ngRealityCg.title}
+                data-testid="event-cg-ng-reality"
+                className={`pointer-events-none absolute inset-0 h-full w-full object-cover select-none transition-opacity duration-75 ${
+                  ngRealityFlashing ? 'opacity-100' : 'opacity-0'
+                }`}
+              />
+              {ngRealityFlashing && (
+                <div
+                  aria-hidden="true"
+                  className="fx-snow-overlay pointer-events-none absolute inset-0 opacity-30 mix-blend-screen"
+                />
+              )}
+            </>
+          )}
           <div className="pointer-events-none absolute inset-x-0 bottom-0 h-44 bg-gradient-to-t from-[#090305]/85 via-[#090305]/25 to-transparent" />
         </div>
       )}
@@ -396,7 +555,7 @@ export const VisualNovelStage: React.FC<VisualNovelStageProps> = ({
       {node.effect === 'crimson_watch_pulse' && (
         <div className="fx-crimson-pulse pointer-events-none absolute inset-0 z-10 bg-[radial-gradient(circle_at_center,rgba(200,35,51,0.34),transparent_70%)]" />
       )}
-      {node.effect === 'snow_glitch' && (
+      {node.effect === 'snow_glitch' && !isGlitchExempt && (
         <div className="fx-snow-overlay pointer-events-none absolute inset-0 z-30 opacity-45" />
       )}
 
@@ -473,14 +632,20 @@ export const VisualNovelStage: React.FC<VisualNovelStageProps> = ({
               <Save className="h-3.5 w-3.5" />
               <span>存档</span>
             </button>
-            <button
-              type="button"
-              onClick={onToggleMute}
-              aria-label={muted ? '开启音效' : '静音'}
-              className="flex h-8 w-8 items-center justify-center rounded-sm border border-[#A8842E]/65 bg-[#1B090E]/92 text-[#F3D98B] hover:border-[#F3D98B] cursor-pointer"
-            >
-              {muted ? <VolumeX className="h-3.5 w-3.5" /> : <Volume2 className="h-3.5 w-3.5" />}
-            </button>
+            {onOpenDebugPanel && (
+              <button
+                type="button"
+                data-testid="vn-debug-panel-btn"
+                onClick={onOpenDebugPanel}
+                aria-label="调试与章节直达面板"
+                title="调试与章节直达面板"
+                className="baroque-interactive flex items-center gap-1 rounded-sm border border-[#A8842E]/75 bg-[#1B090E]/92 px-2.5 py-1.5 text-xs font-medium text-[#F5DE98] cursor-pointer"
+              >
+                <SlidersHorizontal className="h-3.5 w-3.5" />
+                <span className="hidden sm:inline">调试</span>
+              </button>
+            )}
+            <TopAudioControl compact />
             <button
               type="button"
               onClick={onReturnTitle}
@@ -515,6 +680,8 @@ export const VisualNovelStage: React.FC<VisualNovelStageProps> = ({
                 const totalCount = stageRoster.entries.length;
                 const leftPct = getSlotLeftPercent(idx, totalCount);
                 const isReal = Boolean(entry.char.hasRealPortrait);
+                const isOpaqueBoss = Boolean(isReal && entry.char.isOpaquePortrait);
+                const isCutoutPortrait = isReal && !isOpaqueBoss;
                 const isSpeaking = Boolean(activeSpeakerKey && entry.charKey === activeSpeakerKey);
                 const motionClass =
                   isSpeaking && node.portraitMotion === 'hop'
@@ -542,36 +709,72 @@ export const VisualNovelStage: React.FC<VisualNovelStageProps> = ({
                     ? 'h-[118%] -bottom-[27%]'
                     : 'h-[115%] -bottom-[26%]';
 
-                // Baroque placeholder cards (NPCs/Bosses without full-body cutout) remain cleanly above dialogue box
-                const cardPositionClass = 'bottom-[252px] md:bottom-[264px]';
-                const cardSizeClass =
-                  totalCount >= 4
-                    ? 'h-52 w-36 md:h-60 md:w-44'
-                    : 'h-56 w-44 md:h-64 md:w-48';
+                // Framed Baroque cards (opaque boss portraits & unproduced NPC placeholders) remain cleanly above dialogue box
+                const cardPositionClass = 'bottom-[242px] md:bottom-[254px]';
+                const cardSizeClass = isOpaqueBoss
+                  ? 'h-60 w-44 md:h-72 md:w-52'
+                  : totalCount >= 4
+                  ? 'h-52 w-36 md:h-60 md:w-44'
+                  : 'h-56 w-44 md:h-64 md:w-48';
 
+                const resolvedExpr =
+                  stageExpressionMap[entry.charKey] ||
+                  resolveCharacterExpressionSprite({
+                    charKey: entry.charKey,
+                    baseSrc: entry.char.src,
+                    adultAwakened,
+                    chapterId: runState.chapterId,
+                    node,
+                  });
                 return (
                   <div
                     key={entry.charKey}
                     data-portrait-id={entry.charKey}
                     data-portrait-speaking={isSpeaking ? 'true' : 'false'}
+                    data-portrait-expression={resolvedExpr?.expressionKey || 'base'}
                     data-slot-index={idx}
                     data-slot-left={leftPct}
                     style={{ left: `${leftPct}%` }}
                     className={[
                       'portrait-fade-in absolute -translate-x-1/2 origin-bottom transition-[left,transform,filter,opacity] duration-300 ease-out',
                       focusClass,
-                      isReal ? `${realFrameClass} flex w-auto items-end justify-center` : cardPositionClass,
+                      isCutoutPortrait ? `${realFrameClass} flex w-auto items-end justify-center` : cardPositionClass,
                     ].join(' ')}
                   >
-                    <div className={`${motionClass} ${isReal ? 'h-full w-auto' : cardSizeClass}`}>
-                      <SmartAsset
-                        kind="sprite"
-                        characterOverride={entry.char}
-                        fullHeightPortrait={isReal}
-                        className={isReal ? 'h-full w-auto' : 'h-full w-full'}
-                        objectTopCenter
-                      />
-                    </div>
+                    {isOpaqueBoss ? (
+                      <div
+                        className={`${motionClass} ${cardSizeClass} relative overflow-hidden rounded-sm border-2 border-[#D4AF37]/85 bg-[#120508] shadow-[0_14px_36px_rgba(0,0,0,0.85)]`}
+                      >
+                        <SmartAsset
+                          kind="sprite"
+                          characterOverride={entry.char}
+                          compactCard
+                          objectTopCenter
+                          className="h-full w-full"
+                        />
+                        <div className="pointer-events-none absolute inset-[3px] border border-[#F3D98B]/35" />
+                        <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#0D0406]/95 via-[#0D0406]/70 to-transparent px-2.5 pt-6 pb-2 text-center">
+                          <div className="truncate font-display text-xs font-bold tracking-[0.12em] text-[#FFF4DC]">
+                            {entry.char.name}
+                          </div>
+                          <div className="truncate text-[10px] tracking-wider text-[#F3D98B]/90">
+                            {entry.char.moniker}
+                          </div>
+                        </div>
+                      </div>
+                    ) : (
+                      <div className={`${motionClass} ${isCutoutPortrait ? 'h-full w-auto' : cardSizeClass}`}>
+                        <SmartAsset
+                          kind="sprite"
+                          characterOverride={entry.char}
+                          srcOverride={resolvedExpr?.isDifferential ? resolvedExpr.src : undefined}
+                          fallbackSrc={resolvedExpr?.fallbackSrc || entry.char.src}
+                          fullHeightPortrait={isCutoutPortrait}
+                          className={isCutoutPortrait ? 'h-full w-auto' : 'h-full w-full'}
+                          objectTopCenter
+                        />
+                      </div>
+                    )}
                   </div>
                 );
               })}
@@ -820,6 +1023,21 @@ export const VisualNovelStage: React.FC<VisualNovelStageProps> = ({
                 <History className="h-3 w-3" />
                 <span>回看</span>
               </button>
+              {onOpenMiliaWardrobe && (
+                <button
+                  type="button"
+                  data-testid="vn-milia-wardrobe-btn"
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    onOpenMiliaWardrobe();
+                  }}
+                  aria-label="打开米蕾衣橱"
+                  className="flex items-center gap-1 rounded-sm border border-[#D4AF37]/80 bg-[#220910]/95 px-2.5 py-1 text-[11px] text-[#FFF3D1] shadow-[0_3px_10px_rgba(0,0,0,0.65)] hover:border-[#F3D98B] hover:text-white cursor-pointer"
+                >
+                  <Sparkles className="h-3 w-3 text-[#F3D98B]" />
+                  <span>衣橱</span>
+                </button>
+              )}
               <button
                 type="button"
                 onClick={(e) => {
@@ -834,9 +1052,14 @@ export const VisualNovelStage: React.FC<VisualNovelStageProps> = ({
               </button>
             </div>
 
-            {/* Real 4-Frame Aligned GPU Milia SD Anchored on Lower-Right Edge */}
+            {/* Pseudo-Live2D Milia Mascot Anchored on Lower-Right Edge */}
             <div className="pointer-events-auto absolute -right-1 bottom-2 z-30 md:right-1">
-              <MiliaSdSprite adultAwakened={adultAwakened} size="md" />
+              <MiliaSdSprite
+                adultAwakened={adultAwakened}
+                metaState={metaState}
+                runState={runState}
+                size="md"
+              />
             </div>
           </div>
         </div>

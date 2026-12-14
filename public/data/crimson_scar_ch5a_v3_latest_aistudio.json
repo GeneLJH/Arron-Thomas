@@ -1,0 +1,5302 @@
+{
+  "schemaVersion": "2.0-aistudio-baroque-crimson",
+  "version": "2.0.0-latest",
+  "chapterId": "CHAPTER_05A",
+  "title": "第五章 A（真·反叛线）：【五路合围与破晓前夜】",
+  "sourceFile": "ch5a_main.txt",
+  "entryNode": "c5a_n0001",
+  "nodes": [
+    {
+      "id": "c5a_n0001",
+      "section": "CHAPTER_05A",
+      "type": "subtitle",
+      "bg": "BG-10_riverbank_dock.webp",
+      "bgm": "BGM-04",
+      "text": "第五章 · 轨道 A【真·反叛破局线（5-A）：群星汇聚】（完整版）",
+      "next": "c5a_n0002"
+    },
+    {
+      "id": "c5a_n0002",
+      "section": "CHAPTER_05A",
+      "type": "dialogue",
+      "bg": "BG-10_riverbank_dock.webp",
+      "bgm": "BGM-04",
+      "speaker": "章节定位",
+      "text": "主线第五章 · 真·反叛破局线核心卷（全四节完整版）入轨条件：awakening ≥ 70、corruption < 70、flag_blanche_flatt_removed = True、已完成第 5 年双终极战备副本（灰铁兵工厂 / 沉星旧垒）与换季间章十《旧红披风的新补丁与岁末热炖菜宴》。时间跨度：第 6 年 · 2 月 18 日 — 4 月 2 日（紧接第 5 年 12 月 24 日岁末初雪夜，单段跨度严格 ≤ 1 季度）本卷核心节点：",
+      "next": "c5a_n0003"
+    },
+    {
+      "id": "c5a_n0003",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-10_riverbank_dock.webp",
+      "bgm": "BGM-04",
+      "text": "1. 铅墙熔炉铸成专属破局武器**【子盘残剑 · 逆时破妄刃】与【母盘逆向频率干扰器 · 完全体】**，六区星火合流誓师。",
+      "next": "c5a_n0004"
+    },
+    {
+      "id": "c5a_n0004",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-10_riverbank_dock.webp",
+      "bgm": "BGM-04",
+      "text": "2. 连环拔除王室三枚核心爪牙——贪腐税务官戈尔德、秘密情报大臣犹大（王女布兰琪反控毒网收网）、影鸦首领科尔沃（雷文与努尔联手斩杀，努尔首次在雷文面前亲手解下黑眼罩）。",
+      "next": "c5a_n0005"
+    },
+    {
+      "id": "c5a_n0005",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-10_riverbank_dock.webp",
+      "bgm": "BGM-04",
+      "text": "3. 圣殿双子清算大主教多米尼克，雷文破壁斩杀首席法师莫尔斯，梅莫莉亚近百年来首次走出高塔。",
+      "next": "c5a_n0006"
+    },
+    {
+      "id": "c5a_n0006",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-10_riverbank_dock.webp",
+      "bgm": "BGM-04",
+      "text": "4. 零副作用【魔导共鸣核心】助米蕾光明觉醒，全员十五人齐聚黑夜酒馆立下破晓之誓。",
+      "next": "c5a_n0007"
+    },
+    {
+      "id": "c5a_n0007",
+      "section": "CHAPTER_05A",
+      "type": "subtitle",
+      "bg": "BG-10_riverbank_dock.webp",
+      "bgm": "BGM-04",
+      "text": "第一节 · 《铅墙熔炉：子盘残剑铸成与六区星火合流》",
+      "next": "c5a_n0008"
+    },
+    {
+      "id": "c5a_n0008",
+      "section": "CHAPTER_05A",
+      "type": "subtitle",
+      "bg": "BG-10_riverbank_dock.webp",
+      "bgm": "BGM-04",
+      "text": "【时间】 第 6 年 · 2 月 18 日 · 深夜",
+      "next": "c5a_n0009"
+    },
+    {
+      "id": "c5a_n0009",
+      "section": "CHAPTER_05A",
+      "type": "subtitle",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "【地点】 黑夜酒馆 · 地下三层全铅金库（临时锻炉与测频车间）",
+      "next": "c5a_n0010"
+    },
+    {
+      "id": "c5a_n0010",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "【背景氛围】 窗外仍是二月的倒春寒，地窖深处却烤得人额角冒汗。两尺厚的铅墙隔绝了王宫方向扫过的每一道探针，只有鼓风机的闷响、炭火的噼啪声，以及星银在高温下特有的清越蜂鸣。",
+      "next": "c5a_n0011"
+    },
+    {
+      "id": "c5a_n0011",
+      "section": "CHAPTER_05A",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "speaker": "场景一",
+      "text": "以子矛攻母盾——【子盘残剑 · 逆时破妄刃】铸成",
+      "next": "c5a_n0012"
+    },
+    {
+      "id": "c5a_n0012",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "炭炉里的蓝白火舌舔着坩埚底，把伏特大宗师花白的胡子照得发亮。他光着两只布满烫疤的粗壮胳膊，一手压住风箱拉杆，一手朝铁砧抬了抬下巴：",
+      "next": "c5a_n0013"
+    },
+    {
+      "id": "c5a_n0013",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "「小子，把你怀里捂了一年多那几块破铜片拿出来吧。再捂下去，星银脊槽都要凉透了。」",
+      "next": "c5a_n0014"
+    },
+    {
+      "id": "c5a_n0014",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "雷文站在铁砧旁，脱下肩头那件旧红披风，仔细叠好搭在远离火星的木凳上。披风下摆处，米蕾在岁末初雪夜用深红羊毛线密密实实缝上的新补丁还带着暖意，里侧新换的软鹿皮衬里被地窖的炉火烘得微微发软。",
+      "next": "c5a_n0015"
+    },
+    {
+      "id": "c5a_n0015",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "他伸手解开贴身鹿皮暗袋，将三片边缘参差、刻满微缩同心环纹的青铜残片平放在铁砧上。",
+      "next": "c5a_n0016"
+    },
+    {
+      "id": "c5a_n0016",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "那是去年早春灰雪长街上，他硬生生从胸口硬拆下来的子盘残骸。旁边并排躺着的，是陪他熬过第 2 年到第 5 年六座远征险地、几十场硬仗，刚刚在灰铁兵工厂升阶完毕的【五阶星银锻钢】阔剑。剑身上还留着沉星旧垒魔像砸出的细微崩口，握柄缠布已被汗水与血渍浸成了深褐色。",
+      "next": "c5a_n0017"
+    },
+    {
+      "id": "c5a_n0017",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "「确定要现在融？」蒂克塔蹲在铁砧另一侧，棕色卷发扎成的丸子头上插着两根铜测针，工装背带裤的膝盖处蹭了一大片灰白星银粉，「青铜子盘的材质比星银脆，融点差着近两百度。要是压锤的时机差了半拍，这三片东西就会在剑脊里炸成渣——你这把好不容易打上五阶的剑也会跟着报废。」",
+      "next": "c5a_n0018"
+    },
+    {
+      "id": "c5a_n0018",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "「不会差半拍。」雷文活动了一下手腕，指节发出清脆的爆响，掌心一层层厚茧在火光里泛着哑光。那不是什么天降神力，是铁匠铺里抡了几年大锤的底子，再加上四年远征里一刀一剑硬拼出来的手感。「大宗师控火，你盯频纹，锤子交给我。」",
+      "next": "c5a_n0019"
+    },
+    {
+      "id": "c5a_n0019",
+      "section": "CHAPTER_05A",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "speaker": "伏特咧嘴一笑，猛地拉满风箱",
+      "text": "「好！老头子活了大半辈子，还没见过拿王宫的锁链回炉打自家刀刃的！蒂克塔，上高频微振钳！」",
+      "next": "c5a_n0020"
+    },
+    {
+      "id": "c5a_n0020",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "「明白，师父！」",
+      "next": "c5a_n0021"
+    },
+    {
+      "id": "c5a_n0021",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "蒂克塔立刻从额头拉下黄铜防风护目镜，双手握紧自制的【高频星银微振钳】，稳稳夹住三片烧至暗金发亮的青铜子盘残片。高温逼得青铜表面析出一层极细的银灰逆向频纹，像活物一样在金属表面游走。",
+      "next": "c5a_n0022"
+    },
+    {
+      "id": "c5a_n0022",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "「就是现在——导槽开了！雷文，落锤！」",
+      "next": "c5a_n0023"
+    },
+    {
+      "id": "c5a_n0023",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "没有多余的废话。雷文双足扎稳马步，腰背发力，手中十二磅重的锻钢大锤划出一道沉稳如山的弧线，轰然砸下！",
+      "next": "c5a_n0024"
+    },
+    {
+      "id": "c5a_n0024",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "铛——！！",
+      "next": "c5a_n0025"
+    },
+    {
+      "id": "c5a_n0025",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "第一锤落下，火星没有四溅，反而像是被某种看不见的漩涡吸住，在铁砧上方凝成一圈短短的银白光环。青铜残片在巨力下软化延展，顺着阔剑正中预先开好的星银导槽一寸寸渗进去。",
+      "next": "c5a_n0026"
+    },
+    {
+      "id": "c5a_n0026",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "铛！铛！铛！",
+      "next": "c5a_n0027"
+    },
+    {
+      "id": "c5a_n0027",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "雷文呼吸沉长，每一锤的力道、角度、间隔都像用尺子量过一样分毫不差。铁砧在脚下震颤，他虎口被反震得发麻，却一步未退。去年早春硬拆子盘时那阵撕裂耳膜的回响似乎又在骨缝里隐约翻涌，但这一次，握着锤柄的人没有被它牵着走，而是把那股扭曲的频率一锤一锤砸进了自己的剑脊。",
+      "next": "c5a_n0028"
+    },
+    {
+      "id": "c5a_n0028",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "「温度够了！进淬火槽！」伏特一声低喝。",
+      "next": "c5a_n0029"
+    },
+    {
+      "id": "c5a_n0029",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "雷文反手抄起火钳，将通体炽白、正中流淌着一道暗金细线的阔剑直插进特制的星银冷油槽！",
+      "next": "c5a_n0030"
+    },
+    {
+      "id": "c5a_n0030",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "滋啦——！！",
+      "next": "c5a_n0031"
+    },
+    {
+      "id": "c5a_n0031",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "预想中浓呛的黑烟并没有冒出来。油面剧烈翻涌了一瞬，紧接着，一道肉眼可见的无色波纹自剑身向四周荡开——地窖木架上摆着的一排铜砝码竟然齐刷刷悬空颤了半秒，随后才叮叮当当地落回木板。",
+      "next": "c5a_n0032"
+    },
+    {
+      "id": "c5a_n0032",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "守在铅门旁的伊芙蕾丝端着一壶热麦芽姜茶，眼眸微微睁大，指尖稳住了微微晃动的瓷杯：「……刚才那一瞬间，连门外漏进来的钟摆声都停了一拍。」",
+      "next": "c5a_n0033"
+    },
+    {
+      "id": "c5a_n0033",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "雷文将长剑缓缓抽出油槽，甩去剑身残油。",
+      "next": "c5a_n0034"
+    },
+    {
+      "id": "c5a_n0034",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "剑身通体呈冷冽的暗星银色，唯有正中那道笔直贯通剑尖的血槽里，嵌着一道若隐若现的青铜星纹。雷文手指拂过剑脊，耳边立刻响起一声极低、极沉的金属共鸣，正与王宫深处那座庞然大物的每一次脉动遥相呼应。【系统提示】 专属破局武器锻造完成！获得 【子盘残剑 · 逆时破妄刃】（已装备）。特性【以子矛攻母盾】：贴近高阶时空/频率结界时自动撑开微域逆频场，大幅削弱压制效果并可对母盘本体造成实质斩击伤害。",
+      "next": "c5a_n0035"
+    },
+    {
+      "id": "c5a_n0035",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "「呼……成了。」蒂克塔摘下护目镜，随手拿袖子擦了把额头的汗，结果在鼻尖抹出一条黑灰，她却顾不上擦，兴冲冲地转身抱起工作台上的另一件大家伙，「雷文，你看这个也收尾了！」",
+      "next": "c5a_n0036"
+    },
+    {
+      "id": "c5a_n0036",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "那是一具手提箱大小的暗铜与星银复合机箱，外壳布满精密的散热栅与十二枚微调晶柱——正是历经沉星旧垒实战测试、如今终于集齐最后一块拼图的**【母盘逆向频率干扰器 · 完全体】**。",
+      "next": "c5a_n0037"
+    },
+    {
+      "id": "c5a_n0037",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "「梅莫莉亚小姐前天夜里让黑紫纸鸦送来的【第三期极化拓扑图】帮了大忙。」蒂克塔把最后一枚淡紫色稳定晶体拧进中央卡槽，指尖在刻度盘上轻轻一弹，十二根指针齐刷刷停在零位红线，「之前在沉星旧垒咱们只能瘫痪外围中继，现在这套完全体，只要在王座大厅五十步以内按下激发杆，就能直接锁死母盘的重启回路。」",
+      "next": "c5a_n0038"
+    },
+    {
+      "id": "c5a_n0038",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "她顿了顿，脸上的兴奋慢慢收紧，变得格外认真，抬眼看着雷文：「但是雷文，有件事我必须提前跟你说死，绝不能含糊。」",
+      "next": "c5a_n0039"
+    },
+    {
+      "id": "c5a_n0039",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "「说吧。」",
+      "next": "c5a_n0040"
+    },
+    {
+      "id": "c5a_n0040",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "「从按下激发杆到彻底锁死母盘，满载充能需要整整三秒。」蒂克塔竖起三根沾满机油的手指，声音压得很低，「这三秒里，干扰器不能移位、不能断能。而且母盘一旦察觉自己要被锁死，极有可能触发最极端的防卫反扑——我没法保证这三秒里王座大厅会发生什么，我们必须有人把正面死死按住。」",
+      "next": "c5a_n0041"
+    },
+    {
+      "id": "c5a_n0041",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "地窖里安静了一瞬。伏特哼了一声，抓起姜茶猛灌一口：「三秒而已。这小子连灰铁兵工厂的炮火都硬闯过来了，手里现在还握着破妄刃，怕个锤子。」",
+      "next": "c5a_n0042"
+    },
+    {
+      "id": "c5a_n0042",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "雷文垂眼看着掌中微微震颤的子盘残剑，轻轻点头：「三秒，记住了。正面交给我。」",
+      "next": "c5a_n0043"
+    },
+    {
+      "id": "c5a_n0043",
+      "section": "CHAPTER_05A",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "speaker": "场景二",
+      "text": "六区星火合流——黑夜酒馆暗桌推演",
+      "next": "c5a_n0044"
+    },
+    {
+      "id": "c5a_n0044",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "半个时辰后，地下二层的长橡木桌前挤满了人。",
+      "next": "c5a_n0045"
+    },
+    {
+      "id": "c5a_n0045",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "伊芙蕾丝亲手落下了双层铅门的插销，把几盏防风煤油灯调到最亮。桌面上铺着一张几乎占满整张桌子的王都六区全景羊皮布防图，上面用红、黑、蓝三色木棋标得密密麻麻。",
+      "next": "c5a_n0046"
+    },
+    {
+      "id": "c5a_n0046",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "桌边站着与坐着的人，搁在两年前绝不可能出现在同一间屋子里：",
+      "next": "c5a_n0047"
+    },
+    {
+      "id": "c5a_n0047",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "* 下城工匠与【赤锤会】的领头人布鲁诺与老搭档加雷斯站在地图南端，布鲁诺粗糙的手指直接按在下城三条旧排水暗渠上：「三条渠全通了，木闸也换成了活栓。只要信号一响，赤锤会两百号兄弟和下城青壮能在一刻钟内把南区粮仓和税卡全堵死。」",
+      "next": "c5a_n0048"
+    },
+    {
+      "id": "c5a_n0048",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "* 戴着圆框眼镜、满手油墨味的阿贝尔从帆布袋里摸出一叠还散发着松烟味的油印小册子，轻轻推到桌心：「三千份《十年税银实录》和当年绯红政变的铁证都印好了。我手底下的报童和印刷工都认熟了六区所有的门缝与告示栏，总攻前夜一撒出去，胖国王那套圣旨连半个时辰都压不住。」",
+      "next": "c5a_n0049"
+    },
+    {
+      "id": "c5a_n0049",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "* 城防军的老军士汉斯摘下铁盔夹在腋下，递出一张写满口令与换班时间的窄纸条：「西门和南门的老弟兄里，有三十多个家里都吃过圣晶税的亏。到时候不用你们硬攻，我带人从里头起吊桥。」",
+      "next": "c5a_n0050"
+    },
+    {
+      "id": "c5a_n0050",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "* 靠墙坐着的奥蕾莉亚一身利落的深蓝旅行斗篷，身后站着面无表情却随时按着短杖的管家塞巴斯蒂安。她把一串黄铜库房钥匙丢在桌上：「海外秘银商路刚压进城的六车军械和绷带，全拆散藏在南区三个干货栈里了。塞巴斯蒂安亲自看着，谁动手就拧断谁的脖子。」",
+      "next": "c5a_n0051"
+    },
+    {
+      "id": "c5a_n0051",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "* 埃琳娜端正地坐在桌角，手里压着一叠盖着暗蜡印的信函，旁边的克莱尔抱着手臂，金棕卷发别在耳后，虽然嘴上还忍不住轻哼一声，眼神却亮得惊人：「那些一直骑墙的旧贵族老狐狸，看到我们起出的花房密档和沉星旧垒的动静，总算肯签中立保证书了——至少在王宫打起来时，他们绝不敢派私兵帮雷克斯。」",
+      "next": "c5a_n0052"
+    },
+    {
+      "id": "c5a_n0052",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "* 桌尾的阴影里，菲莉丝正百无聊赖地转着一把薄柳叶刀，颈间银铃被她用布条缠住没发出半点声响：「屋脊传讯和全城暗哨摸底归我，灰石院那帮半大孩子我也提前挪去城郊安妮玛的花房了。」",
+      "next": "c5a_n0053"
+    },
+    {
+      "id": "c5a_n0053",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "* 靠在门柱旁的卡莲火红高马尾高高束起，发间一对赤红兽耳警觉地微微一抖，抱着双手笑道：「城外猎犬哨卡昨晚刚被我带人端了两个，鼻子灵得很，他们连风声都没来得及放回去。」",
+      "next": "c5a_n0054"
+    },
+    {
+      "id": "c5a_n0054",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "最后，雷文伸手拿起桌面正中那枚带着铁血冷意的军方加密铜牌。那是菲德莉娅冒着暴露风险，通过军需马车夹层送出来的密报。",
+      "next": "c5a_n0055"
+    },
+    {
+      "id": "c5a_n0055",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "「菲德莉娅传回来的消息很明确。」雷文声音沉稳，目光扫过在场每一个人，「多米尼克和巴尔克元帅前天在枢密院大吵了一架。圣殿骑士团怀疑军方私扣防务名额，巴尔克反唇相讥说教廷借圣晶税搜刮军饷。两拨人现在互相防着，王宫外墙与内城的夜间换防衔接，硬生生裂出了十八分钟的空窗。」",
+      "next": "c5a_n0056"
+    },
+    {
+      "id": "c5a_n0056",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "他抬手指向地图上最刺眼的五枚黑棋——戈尔德、犹大、科尔沃、多米尼克、莫尔斯。",
+      "next": "c5a_n0057"
+    },
+    {
+      "id": "c5a_n0057",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "「距离春分还剩一个多月。想在王座大厅稳稳按住那三秒，我们不能顶着全城密探、毒网、暗杀者和圣殿骑士团的夹击去硬撞王宫大门。」雷文顿了顿，环视众人，「在进王宫之前，得先把雷克斯伸在外头的这五只爪子，一只一只全部砍断。」",
+      "next": "c5a_n0058"
+    },
+    {
+      "id": "c5a_n0058",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "桌边微微一静，紧接着所有人的目光都汇聚到了雷文身上。坐在最靠近雷文位置的米蕾（今年抽条长高了不少，淡蓝紫色长发柔顺地垂在深红羊毛披肩外，脸上早已没了十一岁时的病弱枯瘦）悄悄攥紧了膝上的裙摆，清亮的眸子一眨不眨地望着他。",
+      "next": "c5a_n0059"
+    },
+    {
+      "id": "c5a_n0059",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "【互动分支：铅墙誓师 · 定调破局】",
+      "next": "c5a_n0060"
+    },
+    {
+      "id": "c5a_n0060",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "请选择雷文此刻的表态方式：",
+      "next": "c5a_n0061"
+    },
+    {
+      "id": "c5a_n0061",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "* 【选项 A】 将【子盘残剑】横压在地图五枚黑棋旁，定下「先剪五爪、再斩王座」的精密推进表（稳健战备：slum_morale +5、全队信赖 +3）",
+      "next": "c5a_n0062"
+    },
+    {
+      "id": "c5a_n0062",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "* 【选项 B】 当众坦承干扰器「最后三秒」的未知凶险，把王座正面的硬仗独自扛在最前面（守护担当：awakening +5、米蕾 / 菲德莉娅 / 蒂克塔好感 +3）",
+      "next": "c5a_n0063"
+    },
+    {
+      "id": "c5a_n0063",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "▶ 分支 A 剧场：《五枚黑棋的死穴》（选【选项 A】触发）",
+      "next": "c5a_n0064"
+    },
+    {
+      "id": "c5a_n0064",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "雷文没有提高声调，只是把刚出炉、还带着余温的【子盘残剑】稳稳横放在羊皮地图边缘。暗银剑脊映着煤油灯的光，正好把地图上的王宫与外城隔成两半。",
+      "next": "c5a_n0065"
+    },
+    {
+      "id": "c5a_n0065",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "「硬碰硬拼人命，我们拼不过王室十年的家底。」雷文伸出食指，第一下点在商业区码头旁的黑棋上，「所以按顺序拆。第一刀，砍戈尔德。他手里攥着圣晶附加税的私账和走私金银，奥蕾莉亚、埃琳娜、克莱尔最清楚他的把柄。砍了他，既断雷克斯的私库财源，又能拿现银填满下城医馆和赤锤会的补给。」",
+      "next": "c5a_n0066"
+    },
+    {
+      "id": "c5a_n0066",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "奥蕾莉亚挑了挑眉，嘴角勾起一抹冷厉的商界笑意：「正合我意。那只老狐狸三月初就要把黑银装箱外运，我早就替他备好棺材了。」",
+      "next": "c5a_n0067"
+    },
+    {
+      "id": "c5a_n0067",
+      "section": "CHAPTER_05A",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "speaker": "克莱尔紧跟着扬起下巴",
+      "text": "「哼，别忘了还有我们家当年的封条旧案，这次我要亲眼看着他把吞下去的东西连本带利吐出来。」",
+      "speakerId": "claire",
+      "next": "c5a_n0068"
+    },
+    {
+      "id": "c5a_n0068",
+      "section": "CHAPTER_05A",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "speaker": "雷文的手指顺势滑向东翼皇宫外廓",
+      "text": "「第二刀，砍犹大。王女殿下用了三年才把东翼的眼线反控干净，只要借个由头把犹大引出王宫核心区，拔掉他的密探总牌，王都的眼睛就瞎了一半。」",
+      "speakerId": "reven",
+      "next": "c5a_n0069"
+    },
+    {
+      "id": "c5a_n0069",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "伊芙蕾丝轻笑一声，端起酒杯抿了一口：「东翼温室那边的接应暗道我前朝旧部修过，我去守外门，保证连只苍蝇都飞不回去报信。」",
+      "next": "c5a_n0070"
+    },
+    {
+      "id": "c5a_n0070",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "「第三刀，科尔沃。」雷文指节微微收紧，转头看向一直安静站在角落阴影里的银白短发少女。努尔戴着黑色眼罩，闻言轻轻点了下头，手已按在了腰间短刃上。「犹大一死，科尔沃必然发疯，极可能提前动用影鸦的服从咒印。我跟努尔亲自带队夜袭断鸦崖，趁他来不及放狗咬下城，直接把巢穴连根拔起。」",
+      "next": "c5a_n0071"
+    },
+    {
+      "id": "c5a_n0071",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "「第四刀和第五刀，多米尼克与莫尔斯。」雷文最后点在圣殿与西翼禁书库，「这两块骨头最硬，离王宫也最近。前面三刀落定、全城风声大乱时，索莱尔和露娜从圣殿内部接应，我们再联手破开西翼血脉结界，把困在塔里近百年的梅莫莉亚接出来。」",
+      "next": "c5a_n0072"
+    },
+    {
+      "id": "c5a_n0072",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "布鲁诺重重一拍橡木桌，震得茶碗齐跳：「痛快！不搞那些虚头巴脑的口号，每一刀都扎在要害上！雷文小子，赤锤会听你调遣！」",
+      "next": "c5a_n0073"
+    },
+    {
+      "id": "c5a_n0073",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "加雷斯与汉斯也跟着抱拳沉声应下。满屋子来自贵族、商会、盗贼、工匠、城防军和医馆的人，第一次在没有王室旗帜的地方，拧成了一股真正能掀翻王座的绳。",
+      "next": "c5a_n0074"
+    },
+    {
+      "id": "c5a_n0074",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "(数值结算：slum_morale +5、全员信赖 +3)",
+      "next": "c5a_n0075"
+    },
+    {
+      "id": "c5a_n0075",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "▶ 分支 B 剧场：《三秒的重量》（选【选项 B】触发）",
+      "next": "c5a_n0076"
+    },
+    {
+      "id": "c5a_n0076",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "雷文没有急着去点地图上的黑棋，而是转过身，把蒂克塔刚调试好的【母盘逆向频率干扰器】轻轻推到灯火正中。",
+      "next": "c5a_n0077"
+    },
+    {
+      "id": "c5a_n0077",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "「在定行动顺序之前，有件事我不想瞒着在座任何一个人。」雷文的声音在密闭的铅墙地窖里格外清晰，「蒂克塔刚才把干扰器的底数告诉我了——就算我们顺利拔光外围爪牙、杀进王座大厅，启动干扰器锁死母盘，依然有三秒的满载充能空档。」",
+      "next": "c5a_n0078"
+    },
+    {
+      "id": "c5a_n0078",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "桌边原本蠢蠢欲动的议论声瞬间压了下去。",
+      "next": "c5a_n0079"
+    },
+    {
+      "id": "c5a_n0079",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "「那三秒里，谁也不知道雷克斯手里那块母盘会放出什么东西。可能是无差别魔导轰击，也可能是更诡异的手段。」雷文抬起眼，目光平静地扫过布鲁诺、奥蕾莉亚、阿贝尔和安妮玛，「你们每个人都有要护着的家人、商行、孤儿院和兄弟。所以我提前把话说在前头：外围清场、舆论、断粮、接应，大家各司其职；但最后进王座大厅硬扛那三秒的正面活儿，我来兜底。谁觉得风险太大，现在退出去帮安妮玛和阿贝尔守后方，我绝无二话。」",
+      "next": "c5a_n0080"
+    },
+    {
+      "id": "c5a_n0080",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "「喂！雷文你少在这儿一个人装大头鬼！」蒂克塔第一个急得拍桌站起来，丸子头上的铜针直晃，「干扰器是我跟师父一起拼命做出来的，要调试、要读数、要顶着干扰按激发杆，我肯定得跟着进大厅啊！你想把我锁在门外？门儿都没有！」",
+      "next": "c5a_n0081"
+    },
+    {
+      "id": "c5a_n0081",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "「就是，」卡莲抱着胳膊哼了一声，兽耳气呼呼地往后一压，「少看不起人了，大个子。咱们一起闯了六座险地、挨了那么多顿毒打，到最后关头你想吃独食？」",
+      "next": "c5a_n0082"
+    },
+    {
+      "id": "c5a_n0082",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "布鲁诺哈哈大笑，蒲扇般的大手重重拍在雷文肩上：「小子，能把最险的底牌亮在明面上，才配让我们把命交给你。老子打了一辈子铁，知道越是硬茬子越得大伙一起抡锤——后方守得住，正面你也别想一个人扛完！」",
+      "next": "c5a_n0083"
+    },
+    {
+      "id": "c5a_n0083",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "人群的喧闹声里，一只微凉却格外稳的手，轻轻按在了雷文垂在桌沿的手背上。",
+      "next": "c5a_n0084"
+    },
+    {
+      "id": "c5a_n0084",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "雷文低头，对上了米蕾的眼睛。",
+      "next": "c5a_n0085"
+    },
+    {
+      "id": "c5a_n0085",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "抽条长高的少女早已不是当年那个缩在贫民窟破草堆里、连说话都发抖的小姑娘。她抬起下巴，指尖轻轻勾住雷文的袖口，声音不大，却字字清楚，传进桌边每个人的耳朵里：",
+      "next": "c5a_n0086"
+    },
+    {
+      "id": "c5a_n0086",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "「雷文，以前都是你挡在我前面，把脏活累活全吞下去。」米蕾看着他，眼底没有丝毫退缩，反而亮得像冬夜里最稳的灯火，「但这一次，我想站在你旁边。哪怕只有三秒，我也不会再只躲在你披风后面等消息了。」",
+      "next": "c5a_n0087"
+    },
+    {
+      "id": "c5a_n0087",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "地窖里安静了一息，伊芙蕾丝看着这一幕，忍不住低头轻笑出声；蒂克塔也用力点了点头。雷文反手握了握米蕾的指尖，胸口那股压抑了太久的沉重感，头一次被真正分摊开了。",
+      "next": "c5a_n0088"
+    },
+    {
+      "id": "c5a_n0088",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "(数值结算：awakening +5、米蕾好感 +3、蒂克塔好感 +3、菲德莉娅好感 +3)",
+      "next": "c5a_n0089"
+    },
+    {
+      "id": "c5a_n0089",
+      "section": "CHAPTER_05A",
+      "type": "subtitle",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "第二节 · 《断腕与破笼：清算戈尔德、犹大与斩杀科尔沃》",
+      "next": "c5a_n0090"
+    },
+    {
+      "id": "c5a_n0090",
+      "section": "CHAPTER_05A",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "speaker": "行动纪要",
+      "text": "第 6 年 · 3 月 6 日至 3 月 15 日，反叛阵线在十天之内发动三场精密夜袭，连斩王室财源、暗网与影卫三大爪牙。",
+      "next": "c5a_n0091"
+    },
+    {
+      "id": "c5a_n0091",
+      "section": "CHAPTER_05A",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "speaker": "第一战",
+      "text": "3 月 6 日 · 霜降码头账房 · 拔除贪腐税务官【戈尔德】",
+      "next": "c5a_n0092"
+    },
+    {
+      "id": "c5a_n0092",
+      "section": "CHAPTER_05A",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "speaker": "[精英战触发",
+      "text": "贪腐税务官 · 戈尔德与私兵护卫（Lv 24，HP 2,600，护盾 5 格，DEF 110，弱点：【突刺/破甲】【心理/威压】；固定经验池：EXP +4,200）]",
+      "next": "c5a_n0093"
+    },
+    {
+      "id": "c5a_n0093",
+      "section": "CHAPTER_05A",
+      "type": "subtitle",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "【时间】 第 6 年 · 3 月 6 日 · 子夜",
+      "next": "c5a_n0094"
+    },
+    {
+      "id": "c5a_n0094",
+      "section": "CHAPTER_05A",
+      "type": "subtitle",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "【地点】 商业区 · 霜降码头七号私运货栈",
+      "next": "c5a_n0095"
+    },
+    {
+      "id": "c5a_n0095",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "【参战核心】 雷文、奥蕾莉亚、埃琳娜、克莱尔、菲莉丝（外围封锁）",
+      "next": "c5a_n0096"
+    },
+    {
+      "id": "c5a_n0096",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "三月的运河刚解冻，码头上飘着一层湿冷的白雾。七号货栈紧闭着包铁木门，窗缝里却透出刺眼的油灯光。",
+      "next": "c5a_n0097"
+    },
+    {
+      "id": "c5a_n0097",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "账房内，肥头大耳的税务总官戈尔德正满头大汗地指挥六名雇佣打手，把最后六口贴着「军需铅锭」封条的硬木箱往小驳船上抬。箱缝里漏出的不是铅，而是码得整整齐齐的王室制式金条——全是从商业区与下城刮来的「圣晶附加税」私吞款。",
+      "next": "c5a_n0098"
+    },
+    {
+      "id": "c5a_n0098",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "「动作快点！那帮贱民最近邪门得很，连沉星旧垒那边都断了消息！」戈尔德一把抓起桌上一摞泛黄的羊皮契约，往旁边的炭火盆里凑，「把旧伯爵家的查封原件和奥蕾莉亚那丫头的伪造债契全烧干净，今晚上了船，老子就去南境享清福——」",
+      "next": "c5a_n0099"
+    },
+    {
+      "id": "c5a_n0099",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "叮。",
+      "next": "c5a_n0100"
+    },
+    {
+      "id": "c5a_n0100",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "一声极轻的金属脆响自房梁落下。",
+      "next": "c5a_n0101"
+    },
+    {
+      "id": "c5a_n0101",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "挂在门口的铜铃警报绳悄无声息地断成两截，紧接着，货栈外那扇厚重的铁栅门「哐当」一声被人从外头反手落了死锁。屋梁阴影里，菲莉丝轻轻吹了吹指尖的短剪，居高临下地冲戈尔德晃了晃手里的铁门钥匙，嘴角弯起一抹猫儿捉鼠般的笑：",
+      "next": "c5a_n0102"
+    },
+    {
+      "id": "c5a_n0102",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "「税务官大人，这么急着搬家，连过路费都不留呀？」",
+      "next": "c5a_n0103"
+    },
+    {
+      "id": "c5a_n0103",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "「什么人？！快拉警报——」戈尔德骇然大叫，可手下猛拽拉绳，只扯下来半截空麻线。",
+      "next": "c5a_n0104"
+    },
+    {
+      "id": "c5a_n0104",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "几乎在同一瞬间，账房正门被一脚踹开。",
+      "next": "c5a_n0105"
+    },
+    {
+      "id": "c5a_n0105",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "冷雾卷着夜风灌进屋里，奥蕾莉亚提着一盏亮堂堂的黄铜煤油灯，踏着碎步稳稳走了进来。她身后，塞巴斯蒂安横杖守住门框，而紧跟其后的埃琳娜与克莱尔，手里高举着盖有王都高等商事公证红印的原始卷宗。",
+      "next": "c5a_n0106"
+    },
+    {
+      "id": "c5a_n0106",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "「不用烧了，戈尔德大人。」奥蕾莉亚把一叠早已盖好真伪鉴定的伪造税印原件，啪的一声拍在账桌上，震得算盘珠子乱滚，「你当年联合马库斯做局吞我商会货船、伪造我父亲欠税签字的底稿，塞巴斯蒂安上个月就从你的南境地下钱庄原封不动请回来了。」",
+      "next": "c5a_n0107"
+    },
+    {
+      "id": "c5a_n0107",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "「还有十年前，你签字把我们伯爵府满门定为叛逆、一夜抄空三座庄园的私吞清单！」克莱尔气得胸口起伏，金棕卷发随着她向前迈步的动作微微颤动，却没有半步退缩，「埃琳娜姐姐把花房密档藏了整整十年，就是为了今天当着所有人的面撕开你的皮！」",
+      "next": "c5a_n0108"
+    },
+    {
+      "id": "c5a_n0108",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "埃琳娜立在妹妹身侧，神色平静而冷冽：「戈尔德，你贪墨的不止是金条，还有商业区三十七家破产商号的命。今晚，你走不出这个码头。」",
+      "next": "c5a_n0109"
+    },
+    {
+      "id": "c5a_n0109",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "戈尔德脸上的肥肉剧烈抽搐，眼看退路被堵死，凶相毕露，一把将手里的原始契约甩向火盆，嘶声尖叫：「一群疯婆娘！给我杀了她们！杀一个赏五十枚金币！」",
+      "next": "c5a_n0110"
+    },
+    {
+      "id": "c5a_n0110",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "【SE】SE_ARMOR_CLANK + SE_CROSSBOW_SNAP（重盾顿地与弓弦拉满声同时炸响）",
+      "next": "c5a_n0111"
+    },
+    {
+      "id": "c5a_n0111",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "【特效】红闪 + 轻震（SHAKE_LIGHT）",
+      "next": "c5a_n0112"
+    },
+    {
+      "id": "c5a_n0112",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0113"
+    },
+    {
+      "id": "c5a_n0113",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "六名退伍雇佣兵瞬间变阵——前三面铁包橡木盾死死顶住窄过道，后三杆白蜡杆铁矛从盾缝齐齐捅出！",
+      "next": "c5a_n0114"
+    },
+    {
+      "id": "c5a_n0114",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0115"
+    },
+    {
+      "id": "c5a_n0115",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "二层货架阴影里同时亮起两点火光，两名火油弩手分别锁死奥蕾莉亚手里的煤油灯与桌上的原始契约！",
+      "next": "c5a_n0116"
+    },
+    {
+      "id": "c5a_n0116",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "克莱尔（尖声示警）：",
+      "next": "c5a_n0117"
+    },
+    {
+      "id": "c5a_n0117",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "「小心上头！」",
+      "next": "c5a_n0118"
+    },
+    {
+      "id": "c5a_n0118",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "【SE】SE_BLADE_FLASH + SE_HEAVY_IMPACT（麻绳崩断，半吨重盐袋轰然砸塌二层货架！）",
+      "next": "c5a_n0119"
+    },
+    {
+      "id": "c5a_n0119",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "【特效】重震（SHAKE_MEDIUM）",
+      "next": "c5a_n0120"
+    },
+    {
+      "id": "c5a_n0120",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0121"
+    },
+    {
+      "id": "c5a_n0121",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "箭离弦前零点半息，房梁上的菲莉丝脚勾滑轮倒坠，短刀削断主绳——重盐袋正砸在两名弩手头顶！",
+      "next": "c5a_n0122"
+    },
+    {
+      "id": "c5a_n0122",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0123"
+    },
+    {
+      "id": "c5a_n0123",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "两支火箭双双射偏扎进空木桶，菲莉丝顺绳荡落二层，双刃背敲膝弯，转眼放倒捆死。",
+      "next": "c5a_n0124"
+    },
+    {
+      "id": "c5a_n0124",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0125"
+    },
+    {
+      "id": "c5a_n0125",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "底层重盾已压到埃琳娜身前三步！塞巴斯蒂安横杖挑开最左侧铁矛，一杖点碎对方护腕，可正面两杆长矛已封死退路！",
+      "next": "c5a_n0126"
+    },
+    {
+      "id": "c5a_n0126",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "奥蕾莉亚（眼神一凛，反手把滚烫煤油灯猛地贴近盾缝一晃）：",
+      "next": "c5a_n0127"
+    },
+    {
+      "id": "c5a_n0127",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "「睁大眼看火光！」",
+      "next": "c5a_n0128"
+    },
+    {
+      "id": "c5a_n0128",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "【SE】SE_SWORD_SLASH（青铜星纹长鸣，暗银剑锋撕开冷雾）",
+      "next": "c5a_n0129"
+    },
+    {
+      "id": "c5a_n0129",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "【特效】闪白 + 重震（SHAKE_MEDIUM）",
+      "next": "c5a_n0130"
+    },
+    {
+      "id": "c5a_n0130",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0131"
+    },
+    {
+      "id": "c5a_n0131",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "盾手下意识偏头闭眼的半息，深红披风自门口斜切而入！",
+      "next": "c5a_n0132"
+    },
+    {
+      "id": "c5a_n0132",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0133"
+    },
+    {
+      "id": "c5a_n0133",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "雷文根本没傻站着跟重盾硬碰——左脚踩上齐腰高的金条木箱，借半丈落差纵身越过盾墙顶沿，【子盘残剑】顺势重劈！",
+      "next": "c5a_n0134"
+    },
+    {
+      "id": "c5a_n0134",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "【SE】SE_METAL_CLASH（铁矛连铁带木应声削断！）",
+      "next": "c5a_n0135"
+    },
+    {
+      "id": "c5a_n0135",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0136"
+    },
+    {
+      "id": "c5a_n0136",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "两杆上架铁矛齐齐崩断！雷文落地屈膝卸力，左肩狠撞领头盾手胸口，连人带盾砸倒身后持矛同伴！",
+      "next": "c5a_n0137"
+    },
+    {
+      "id": "c5a_n0137",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0138"
+    },
+    {
+      "id": "c5a_n0138",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "右侧私兵趁他落地重心未稳，反手短刀直捅左肋——雷文早把侧翼防备刻进了骨头，脚跟半旋，剑柄尾端精准磕进对方肘弯麻筋！",
+      "next": "c5a_n0139"
+    },
+    {
+      "id": "c5a_n0139",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "【SE】SE_BODY_THUD（短刀当啷落地，人被反手背摔砸进账本堆）",
+      "next": "c5a_n0140"
+    },
+    {
+      "id": "c5a_n0140",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0141"
+    },
+    {
+      "id": "c5a_n0141",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "火星四溅里，戈尔德发疯扑向炭盆，吹亮火折子就往抄家原件上按！",
+      "next": "c5a_n0142"
+    },
+    {
+      "id": "c5a_n0142",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "克莱尔（不顾火星溅袖，抄起铜算盘狠砸戈尔德肥手）：",
+      "next": "c5a_n0143"
+    },
+    {
+      "id": "c5a_n0143",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "「休想烧掉我父亲的清白！」",
+      "next": "c5a_n0144"
+    },
+    {
+      "id": "c5a_n0144",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "【SE】SE_SWORD_DRAW（暗银剑尖平撩，精准挑飞半空火折子钉进木柱）",
+      "next": "c5a_n0145"
+    },
+    {
+      "id": "c5a_n0145",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0146"
+    },
+    {
+      "id": "c5a_n0146",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "雷文一步跨上，冰冷剑脊重重压在戈尔德抖个不停的肥脖子上，甩去虎口震出的几点血珠。",
+      "next": "c5a_n0147"
+    },
+    {
+      "id": "c5a_n0147",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "雷文（呼吸沉稳）：",
+      "next": "c5a_n0148"
+    },
+    {
+      "id": "c5a_n0148",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "「别碰火盆。这些纸，阿贝尔明早要印三千份贴满税卡。」",
+      "next": "c5a_n0149"
+    },
+    {
+      "id": "c5a_n0149",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0150"
+    },
+    {
+      "id": "c5a_n0150",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "不过半刻钟，六名雇佣兵与两名弩手全数缴械捆牢，戈尔德瘫在金条箱旁面如死灰。",
+      "next": "c5a_n0151"
+    },
+    {
+      "id": "c5a_n0151",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "次日清晨，商业区所有税卡的告示栏上贴满了油墨未干的《戈尔德私吞税银铁证与十年前抄家赃款明细》，六箱私吞金银全数化作地下医馆的药资与赤锤会的军费。王室在商业区的税吏体系一夜之间人心惶惶，彻底停摆。【战果结算】 戈尔德势力瓦解。获得军费与物资补给，slum_morale +8，商业区全面倒向反叛阵线。",
+      "next": "c5a_n0152"
+    },
+    {
+      "id": "c5a_n0152",
+      "section": "CHAPTER_05A",
+      "type": "dialogue",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "speaker": "第二战",
+      "text": "3 月 10 日 · 东翼蔷薇温室暗廊 · 反控毒网收网【犹大】",
+      "next": "c5a_n0153"
+    },
+    {
+      "id": "c5a_n0153",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "[精英 BOSS 战触发：王室秘密情报大臣 · 犹大·冯·施莱希（Lv 25，HP 2,950，护盾 6 格上限 +2，DEF 118，SPD 29；弱点：【斩击】【心理/威压】【剧毒反制】；固定经验池：EXP +4,800）]",
+      "next": "c5a_n0154"
+    },
+    {
+      "id": "c5a_n0154",
+      "section": "CHAPTER_05A",
+      "type": "subtitle",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-04",
+      "text": "【时间】 第 6 年 · 3 月 10 日 · 深夜",
+      "next": "c5a_n0155"
+    },
+    {
+      "id": "c5a_n0155",
+      "section": "CHAPTER_05A",
+      "type": "subtitle",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "【地点】 王宫外廓 · 东翼蔷薇温室深处",
+      "next": "c5a_n0156"
+    },
+    {
+      "id": "c5a_n0156",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "【参战核心】 王女布兰琪（绝对主场）、雷文、伊芙蕾丝（暗道断后）",
+      "next": "c5a_n0157"
+    },
+    {
+      "id": "c5a_n0157",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "四天后，一封由东翼「忠诚眼线」密递的情报，送进了秘密情报大臣犹大的书房——信上宣称，那个在王都搅风搅雨的红披风叛党，今晚会潜入东翼蔷薇温室与王女布兰琪密会。",
+      "next": "c5a_n0158"
+    },
+    {
+      "id": "c5a_n0158",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "犹大阴鸷地笑了。他一直觉得这位整日养花弄草的王女殿下太安静了，安静得像一只随时会啄伤主人的金丝雀。今晚，他要连叛党带王女一起拿下，把功劳稳稳捧到雷克斯面前。",
+      "next": "c5a_n0159"
+    },
+    {
+      "id": "c5a_n0159",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "子夜时分，犹大亲自带着八名全身裹在黑衣里、袖藏淬毒短匕的精锐密探，悄无声息地推开了东翼蔷薇温室的玻璃铜门。",
+      "next": "c5a_n0160"
+    },
+    {
+      "id": "c5a_n0160",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "温室内没有点大灯，只有几盏幽暗的绿琉璃风灯挂在花架间。浓郁得有些发冷的暗红蔷薇香气扑面而来。",
+      "next": "c5a_n0161"
+    },
+    {
+      "id": "c5a_n0161",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "在温室尽头的石桌旁，王女布兰琪独自坐着，身着一袭素雅的暗绯色长裙，正慢条斯理地用银剪修剪着一枝带刺的红蔷薇。她甚至没有抬头。",
+      "next": "c5a_n0162"
+    },
+    {
+      "id": "c5a_n0162",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "「深夜造访，真是失礼了，王女殿下。」犹大缓缓踱步上前，干瘦的手指摩挲着腰间那枚象征全城密探总管权柄的青铜蛇牌，语气里满是猫戏老鼠的傲慢，「听说殿下今晚有贵客，老臣特地带人来替陛下看看——顺便也提醒殿下，当年您母亲就是因为太爱在温室里听些不该听的话，才年纪轻轻就『染了风寒』的。」",
+      "next": "c5a_n0163"
+    },
+    {
+      "id": "c5a_n0163",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "银剪「咔嚓」一声，剪断了蔷薇枝。",
+      "next": "c5a_n0164"
+    },
+    {
+      "id": "c5a_n0164",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "王女布兰琪这才缓缓抬起眼。绿琉璃的微光照在她精致却毫无温度的脸上，她看着犹大，唇角极轻地勾起一个冷淡的弧度：",
+      "next": "c5a_n0165"
+    },
+    {
+      "id": "c5a_n0165",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "「犹大大臣记性真好。难为你还记得我母亲当年喝下的那碗『风寒药』，正是你亲手从宫外配进来的。」",
+      "next": "c5a_n0166"
+    },
+    {
+      "id": "c5a_n0166",
+      "section": "CHAPTER_05A",
+      "type": "dialogue",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "speaker": "犹大脸色微微一僵",
+      "text": "「殿下慎言，无凭无据——」",
+      "speakerId": "boss_07_judas",
+      "next": "c5a_n0167"
+    },
+    {
+      "id": "c5a_n0167",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "「有没有凭据，你不该问我，该问问你身后那八个『自己人』。」",
+      "next": "c5a_n0168"
+    },
+    {
+      "id": "c5a_n0168",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "王女布兰琪话音刚落，温室穹顶的黄铜透气窗发出一阵沉闷的机括声，轰然合拢！",
+      "next": "c5a_n0169"
+    },
+    {
+      "id": "c5a_n0169",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "几乎同时，犹大身后的三名密探突然闷哼一声，膝盖一软重重栽倒在地，手中的毒匕首当啷滚远。剩下的五人骇然变色，刚想捂住口鼻，却发觉手脚早已像灌了铅一样发麻！",
+      "next": "c5a_n0170"
+    },
+    {
+      "id": "c5a_n0170",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "「你……你在花香里下了毒？！」犹大猛地捂住喉咙，惊恐地瞪大双眼，「不可能！东翼的进出药材全在我眼线监控之下，弗拉特之后我又补派了三批人——」",
+      "next": "c5a_n0171"
+    },
+    {
+      "id": "c5a_n0171",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "「那三批人，从去年秋天起，收的就都是我写的单子。」王女布兰琪站起身，缓步走过瘫软在地的密探身旁，脚步轻盈得像踩在落叶上，「为了让你今天放心进来，我甚至没用任何剧毒。只是在我自己地下实验室里，用这副早已百毒不侵的身子一点点试出来的【静默麻痹雾】——闻够半刻钟，连拔刀的力气都会没了。」",
+      "next": "c5a_n0172"
+    },
+    {
+      "id": "c5a_n0172",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "【SE】SE_EXPLOSION_SMALL（两枚黑椒催泪陶弹轰然炸开，浓黑毒烟吞没半座温室）",
+      "next": "c5a_n0173"
+    },
+    {
+      "id": "c5a_n0173",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "【特效】红闪 + 轻震（SHAKE_LIGHT）",
+      "next": "c5a_n0174"
+    },
+    {
+      "id": "c5a_n0174",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "犹大（常年服毒养出微弱抗性，目眦欲裂嘶吼）：",
+      "next": "c5a_n0175"
+    },
+    {
+      "id": "c5a_n0175",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "「砸碎玻璃放风！杀光里面的人！」",
+      "next": "c5a_n0176"
+    },
+    {
+      "id": "c5a_n0176",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0177"
+    },
+    {
+      "id": "c5a_n0177",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "两名抗毒死士强撑发麻四肢拔刀扑向玻璃墙；犹大猫腰借花架冲向后门，袖口机括「咔哒」连响，六枚淬毒黑针呈扇面直射布兰琪双眼！",
+      "next": "c5a_n0178"
+    },
+    {
+      "id": "c5a_n0178",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0179"
+    },
+    {
+      "id": "c5a_n0179",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "浓烟呛人，站在毒雾正中的王女布兰琪却连眉都没皱——百毒不侵的身躯对寻常毒烟视若无物。",
+      "next": "c5a_n0180"
+    },
+    {
+      "id": "c5a_n0180",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "【SE】SE_METAL_CLASH（密集清脆的叮叮弹响！）",
+      "next": "c5a_n0181"
+    },
+    {
+      "id": "c5a_n0181",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "【特效】闪白 + 轻震（SHAKE_LIGHT）",
+      "next": "c5a_n0182"
+    },
+    {
+      "id": "c5a_n0182",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0183"
+    },
+    {
+      "id": "c5a_n0183",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "她听风辨位，十指在蔷薇丛间极轻一扯——早借铁艺花架牵好的数十道暗红毒丝骤然绷紧！",
+      "next": "c5a_n0184"
+    },
+    {
+      "id": "c5a_n0184",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0185"
+    },
+    {
+      "id": "c5a_n0185",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "四枚毒针撞上红丝网弹飞，剩下两枚擦鬓掠过！布兰琪反手一抖丝线，两根毒丝顺烟缠死左侧死士手腕，借他自己蛮力一绕，干脆把人倒吊勒上铁艺花架！",
+      "next": "c5a_n0186"
+    },
+    {
+      "id": "c5a_n0186",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "【SE】SE_GLASS_SHATTER（右侧玻璃轰然炸碎，冷夜风卷着碎碴灌入）",
+      "next": "c5a_n0187"
+    },
+    {
+      "id": "c5a_n0187",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "【特效】重震（SHAKE_MEDIUM）",
+      "next": "c5a_n0188"
+    },
+    {
+      "id": "c5a_n0188",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0189"
+    },
+    {
+      "id": "c5a_n0189",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "另一名死士刚劈开半块玻璃，雷文手持【子盘残剑】直接破窗切入！",
+      "next": "c5a_n0190"
+    },
+    {
+      "id": "c5a_n0190",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0191"
+    },
+    {
+      "id": "c5a_n0191",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "他落地顺着满地碎玻璃贴地低滑，避开迎面双匕，长剑斜撩死士小腿外侧——趁对方吃痛踉跄，单手撑地旋身起踢，战靴狠踹胸口将其轰进倒塌花盆堆！",
+      "next": "c5a_n0192"
+    },
+    {
+      "id": "c5a_n0192",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "【SE】SE_FAN_SNAP（铁骨折扇悄无声息抵住喉结）",
+      "next": "c5a_n0193"
+    },
+    {
+      "id": "c5a_n0193",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0194"
+    },
+    {
+      "id": "c5a_n0194",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "后门暗廊，犹大刚摸上门闩，伊芙蕾丝倚在阴影里红唇微勾。",
+      "next": "c5a_n0195"
+    },
+    {
+      "id": "c5a_n0195",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "伊芙蕾丝（轻笑）：",
+      "next": "c5a_n0196"
+    },
+    {
+      "id": "c5a_n0196",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "「犹大大臣，前朝老暗道，走得惯吗？」",
+      "next": "c5a_n0197"
+    },
+    {
+      "id": "c5a_n0197",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0198"
+    },
+    {
+      "id": "c5a_n0198",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "退路尽绝！犹大狠心猛咬后槽牙里的剧毒蜡丸，想当场服毒自尽！",
+      "next": "c5a_n0199"
+    },
+    {
+      "id": "c5a_n0199",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "【SE】SE_BODY_THUD（暗红毒丝卷领倒拽，两指扣腮一推一卸——咔哒！）",
+      "next": "c5a_n0200"
+    },
+    {
+      "id": "c5a_n0200",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0201"
+    },
+    {
+      "id": "c5a_n0201",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "下颌合拢前半息，毒丝倒拽后领，雷文跨步上前两指精准扣进腮帮关节卸掉下巴！",
+      "next": "c5a_n0202"
+    },
+    {
+      "id": "c5a_n0202",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0203"
+    },
+    {
+      "id": "c5a_n0203",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "剧毒蜡丸「咕噜」滚落地面，被王女布兰琪一脚碾得粉碎。",
+      "next": "c5a_n0204"
+    },
+    {
+      "id": "c5a_n0204",
+      "section": "CHAPTER_05A",
+      "type": "dialogue",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "speaker": "第三战",
+      "text": "3 月 15 日 · 断鸦崖死士营地 · 联手斩杀【科尔沃】与努尔首解眼罩",
+      "next": "c5a_n0205"
+    },
+    {
+      "id": "c5a_n0205",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "[章节 BOSS 战触发：影鸦总管 · 科尔沃（Lv 26，HP 3,400，护盾 6 格上限 +2，DEF 122，SPD 33；弱点：【突刺/破甲】【流血】【奥术】；每 2 回合发动【咒印压制】红灯蓄力，需打断；固定经验池：EXP +5,500）]",
+      "next": "c5a_n0206"
+    },
+    {
+      "id": "c5a_n0206",
+      "section": "CHAPTER_05A",
+      "type": "subtitle",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "【时间】 第 6 年 · 3 月 15 日 · 深夜（冷雨初歇）",
+      "next": "c5a_n0207"
+    },
+    {
+      "id": "c5a_n0207",
+      "section": "CHAPTER_05A",
+      "type": "subtitle",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "【地点】 城北废采石场深处 · 【断鸦崖】影鸦训练营",
+      "next": "c5a_n0208"
+    },
+    {
+      "id": "c5a_n0208",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "【参战核心】 雷文、努尔（核心高光）",
+      "next": "c5a_n0209"
+    },
+    {
+      "id": "c5a_n0209",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "犹大失联的第五天，城北的冷雨终于停了，断崖上的风像湿冷的刀子。",
+      "next": "c5a_n0210"
+    },
+    {
+      "id": "c5a_n0210",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "废采石场深处，三座嵌在岩壁里的黑石营房灯火通明。影鸦首领科尔沃早已察觉不对——税务局乱了，东翼密探网断了，连王宫传出来的密令都透着诡异的滞后。他不再等雷克斯的指令，决定今夜提前激活影鸦全员左眼的【服从与定位咒印】，把营地里仅剩的二十名影卫死士彻底烧干神智，放进下城无差别屠杀，逼出藏在暗处的红披风！",
+      "next": "c5a_n0211"
+    },
+    {
+      "id": "c5a_n0211",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "「来不及等大部队了。」断崖顶部的湿滑岩石上，雷文俯身望着下方冒着黑烟的石台，低声道，「科尔沃手里那块黑曜石母符一旦彻底引爆，营地里那些还没逃出来的影卫孩子全都会变成疯狗。」",
+      "next": "c5a_n0212"
+    },
+    {
+      "id": "c5a_n0212",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "他身旁，银白短发少女努尔单膝蹲在阴影里。她穿着利落的深灰潜行装，左眼覆着那块戴了整整十年的黑色眼罩，右眼冷冽地锁定着下方高台上的瘦削男人。",
+      "next": "c5a_n0213"
+    },
+    {
+      "id": "c5a_n0213",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "「我熟悉营地每一处暗哨与铁索。」努尔反手抽出两柄无光短刃，声音一如既往地平直，却比从前多了一丝压不住的锋锐，「雷文，你从正面破他的铁索阵，我去切他手里的母符。」",
+      "next": "c5a_n0214"
+    },
+    {
+      "id": "c5a_n0214",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "「小心咒印反噬。」雷文看了她一眼，按住腰间微微低鸣的【子盘残剑】，「一旦那东西亮起来，别硬扛，退到我剑脊三步以内。」",
+      "next": "c5a_n0215"
+    },
+    {
+      "id": "c5a_n0215",
+      "section": "CHAPTER_05A",
+      "type": "dialogue",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "speaker": "努尔微微一顿，轻轻点了下头",
+      "text": "「……好。」",
+      "speakerId": "null",
+      "next": "c5a_n0216"
+    },
+    {
+      "id": "c5a_n0216",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "下一刻，两道身影同时自断崖纵身跃下！",
+      "next": "c5a_n0217"
+    },
+    {
+      "id": "c5a_n0217",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "【SE】SE_HEAVY_IMPACT + SE_METAL_CLASH（重落绞盘与铁索崩断爆响）",
+      "next": "c5a_n0218"
+    },
+    {
+      "id": "c5a_n0218",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "【特效】闪白 + 重震（SHAKE_MEDIUM）",
+      "next": "c5a_n0219"
+    },
+    {
+      "id": "c5a_n0219",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0220"
+    },
+    {
+      "id": "c5a_n0220",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "雷文砸落石台铁索绞盘，【子盘残剑】横扫斩断三道带刺铁索！",
+      "next": "c5a_n0221"
+    },
+    {
+      "id": "c5a_n0221",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0222"
+    },
+    {
+      "id": "c5a_n0222",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "努尔紧随掠过外围，短刃刀背精准敲击后颈，瞬间放倒四名巡哨——她刻意没下死手。",
+      "next": "c5a_n0223"
+    },
+    {
+      "id": "c5a_n0223",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "科尔沃（黑鸦羽披风猛转，狭长双眼死锁努尔，咧嘴狞笑）：",
+      "next": "c5a_n0224"
+    },
+    {
+      "id": "c5a_n0224",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "「……00 号？地牢跑丢的狗，跟铁匠小子混了两年，连自己是谁的兵器都忘了？」",
+      "next": "c5a_n0225"
+    },
+    {
+      "id": "c5a_n0225",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0226"
+    },
+    {
+      "id": "c5a_n0226",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "努尔没回半个字，靴尖蹬裂湿石，银白残影直扑高台！",
+      "next": "c5a_n0227"
+    },
+    {
+      "id": "c5a_n0227",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "【SE】SE_METAL_CLASH + SE_WIND_CUT（三根带刺粗铁索骤然狂甩横扫木栈道！）",
+      "next": "c5a_n0228"
+    },
+    {
+      "id": "c5a_n0228",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "【特效】红闪 + 轻震（SHAKE_LIGHT）",
+      "next": "c5a_n0229"
+    },
+    {
+      "id": "c5a_n0229",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "科尔沃（冷笑，黑钢弯刀斩断高台绞盘铁绳）：",
+      "next": "c5a_n0230"
+    },
+    {
+      "id": "c5a_n0230",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "「找死！」",
+      "next": "c5a_n0231"
+    },
+    {
+      "id": "c5a_n0231",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0232"
+    },
+    {
+      "id": "c5a_n0232",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "两侧黑石营房铁门同时撞开！八名双眼泛红、被初级咒波锁死神智的年轻影卫持刃扑出，死死堵断雷文与努尔之间的通道！",
+      "next": "c5a_n0233"
+    },
+    {
+      "id": "c5a_n0233",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "努尔（在狂甩铁索间翻滚，翻腕改用刀背连磕三人手腕与后颈，急喝）：",
+      "next": "c5a_n0234"
+    },
+    {
+      "id": "c5a_n0234",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "「别杀他们！他们被咒印锁死了！」",
+      "next": "c5a_n0235"
+    },
+    {
+      "id": "c5a_n0235",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "【SE】SE_FLESH_IMPACT（弯刀阴毒弧度划开左臂皮肉，鲜血迸溅）",
+      "next": "c5a_n0236"
+    },
+    {
+      "id": "c5a_n0236",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "【特效】红闪 + 轻震（SHAKE_LIGHT）",
+      "next": "c5a_n0237"
+    },
+    {
+      "id": "c5a_n0237",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0238"
+    },
+    {
+      "id": "c5a_n0238",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "留手便露破绽——就在努尔敲晕第三名同门的刹那，科尔沃顺着晃动铁索无声滑落，双弯刀交叉直切左肋！",
+      "next": "c5a_n0239"
+    },
+    {
+      "id": "c5a_n0239",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0240"
+    },
+    {
+      "id": "c5a_n0240",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "努尔仓促拧腰回刃，仍被弯刀顺刃滑开半寸，左臂划出深口，整个人被震退撞上木护栏！",
+      "next": "c5a_n0241"
+    },
+    {
+      "id": "c5a_n0241",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "科尔沃（踩着铁索落回岩台，五指狠扣黑曜石母符）：",
+      "next": "c5a_n0242"
+    },
+    {
+      "id": "c5a_n0242",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "「还是这么心软，00 号！留不住你的心，就把你脑子烧干净！」",
+      "next": "c5a_n0243"
+    },
+    {
+      "id": "c5a_n0243",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "【SE】SE_WATCH_PULSE（阴冷暗红咒波骤然炸开！）",
+      "next": "c5a_n0244"
+    },
+    {
+      "id": "c5a_n0244",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "【特效】暗红闪屏 + 轻震（SHAKE_LIGHT）",
+      "next": "c5a_n0245"
+    },
+    {
+      "id": "c5a_n0245",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0246"
+    },
+    {
+      "id": "c5a_n0246",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "暗红咒波跨越十步直刺努尔左眼！她浑身骤僵，单膝砸进泥石，黑眼罩下渗出触目血丝，右手短刃在咒印逼迫下剧烈颤抖着调转方向！",
+      "next": "c5a_n0247"
+    },
+    {
+      "id": "c5a_n0247",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "科尔沃（提着双弯刀踩水逼近，满眼病态狂喜）：",
+      "next": "c5a_n0248"
+    },
+    {
+      "id": "c5a_n0248",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "「母符在我手里，你永远是听哨声咬人的 00 号！捅穿身后那男人的喉咙！」",
+      "next": "c5a_n0249"
+    },
+    {
+      "id": "c5a_n0249",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0250"
+    },
+    {
+      "id": "c5a_n0250",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "努尔牙关咬破下唇，血腥味在齿间炸开——她拼尽意志把短刃狠狠调转向下，死死扎进身前泥地钉住！",
+      "next": "c5a_n0251"
+    },
+    {
+      "id": "c5a_n0251",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "努尔（右眼死锁科尔沃，字字带血）：",
+      "next": "c5a_n0252"
+    },
+    {
+      "id": "c5a_n0252",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "「……别停。雷文……按原计划，杀了他。」",
+      "next": "c5a_n0253"
+    },
+    {
+      "id": "c5a_n0253",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "【SE】SE_METAL_CLASH（沉重剑鸣炸开，青铜星纹亮起冷冽银光！）",
+      "next": "c5a_n0254"
+    },
+    {
+      "id": "c5a_n0254",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "【特效】全屏闪白 + 重震（SHAKE_MEDIUM）",
+      "next": "c5a_n0255"
+    },
+    {
+      "id": "c5a_n0255",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0256"
+    },
+    {
+      "id": "c5a_n0256",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "雷文拍晕最后两名失控影卫，大步跨过湿石挡在努尔身前！【子盘残剑】横架迎击，震得科尔沃双臂发麻连滑三步！",
+      "next": "c5a_n0257"
+    },
+    {
+      "id": "c5a_n0257",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0258"
+    },
+    {
+      "id": "c5a_n0258",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "剑脊撑开的逆频波纹同时撞碎了大半暗红咒波，努尔眼眶剧痛骤然一松！",
+      "next": "c5a_n0259"
+    },
+    {
+      "id": "c5a_n0259",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "科尔沃（瞳孔剧缩，纵身回跃去抓半空铁索）：",
+      "next": "c5a_n0260"
+    },
+    {
+      "id": "c5a_n0260",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "「能截断王室秘法的鬼剑？！」",
+      "next": "c5a_n0261"
+    },
+    {
+      "id": "c5a_n0261",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "雷文（左脚死死踩住垂落铁索，眼神冷厉如铁）：",
+      "next": "c5a_n0262"
+    },
+    {
+      "id": "c5a_n0262",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "「想上绳子游斗？晚了！」",
+      "next": "c5a_n0263"
+    },
+    {
+      "id": "c5a_n0263",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0264"
+    },
+    {
+      "id": "c5a_n0264",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "他脑中闪过当年在钟楼回廊被努尔速度压制的惨痛一课——对付顶级刺客，绝不能给半寸拉扯空间！",
+      "next": "c5a_n0265"
+    },
+    {
+      "id": "c5a_n0265",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "【SE】SE_SWORD_SLASH + SE_METAL_CLASH（连环重斩密不透风，火星在雨夜连炸！）",
+      "next": "c5a_n0266"
+    },
+    {
+      "id": "c5a_n0266",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0267"
+    },
+    {
+      "id": "c5a_n0267",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "雷文一剑劈断科尔沃头顶最后一根借力铁索，硬顶着弯刀割破衣袖的血口步步紧逼，硬生生把影鸦首领逼进岩壁死角！",
+      "next": "c5a_n0268"
+    },
+    {
+      "id": "c5a_n0268",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "科尔沃（双弯刀头顶交叉死架重劈，右膝阴狠顶向雷文小腹）：",
+      "next": "c5a_n0269"
+    },
+    {
+      "id": "c5a_n0269",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "「找死的是你！」",
+      "next": "c5a_n0270"
+    },
+    {
+      "id": "c5a_n0270",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0271"
+    },
+    {
+      "id": "c5a_n0271",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "但他忘了——雷文挡在他身前，从来不是为了单挑！",
+      "next": "c5a_n0272"
+    },
+    {
+      "id": "c5a_n0272",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "【SE】SE_BLADE_FLASH + SE_SHIELD_BREAK（无声银芒自雷文肩背死角贴地切入！）",
+      "next": "c5a_n0273"
+    },
+    {
+      "id": "c5a_n0273",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "【特效】全屏闪白 + 微定格 0.2s + 重震（SHAKE_HEAVY）+ 红白大字 BREAK!!",
+      "next": "c5a_n0274"
+    },
+    {
+      "id": "c5a_n0274",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0275"
+    },
+    {
+      "id": "c5a_n0275",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "就在科尔沃双臂被雷文死锁在岩壁上的半息，努尔拔刃蹬裂石阶，顺着雷文遮出的视野死角贴地暴起！",
+      "next": "c5a_n0276"
+    },
+    {
+      "id": "c5a_n0276",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "科尔沃（余光瞥见森冷寒光，双臂却动弹不得一寸）：",
+      "next": "c5a_n0277"
+    },
+    {
+      "id": "c5a_n0277",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "「00 号，你敢——！」",
+      "next": "c5a_n0278"
+    },
+    {
+      "id": "c5a_n0278",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "努尔（冰冷三字落地）：",
+      "next": "c5a_n0279"
+    },
+    {
+      "id": "c5a_n0279",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "「我叫努尔。」",
+      "next": "c5a_n0280"
+    },
+    {
+      "id": "c5a_n0280",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "【SE】SE_FLESH_IMPACT + SE_GLASS_SHATTER（咽喉洞穿，黑曜石母符同时炸碎成粉！）",
+      "next": "c5a_n0281"
+    },
+    {
+      "id": "c5a_n0281",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0282"
+    },
+    {
+      "id": "c5a_n0282",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "一刃贯喉，一刃碎符！科尔沃双弯刀当啷落地，顺着湿冷岩壁滑进积水，再无声息。",
+      "next": "c5a_n0283"
+    },
+    {
+      "id": "c5a_n0283",
+      "section": "CHAPTER_05A",
+      "type": "dialogue",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "speaker": "高光演出",
+      "text": "【眼罩落地 · 自由的浅银灰眸】",
+      "next": "c5a_n0284"
+    },
+    {
+      "id": "c5a_n0284",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "随着母符化作灰烬，一股温热的微光自努尔左眼眼眶下悄然散开。",
+      "next": "c5a_n0285"
+    },
+    {
+      "id": "c5a_n0285",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "那道灼烧了她整整十年、无论睡梦还是清醒都如影随形的青黑【影鸦服从与定位咒印】，在夜风里化作一缕极淡的青烟，彻底消散无踪。",
+      "next": "c5a_n0286"
+    },
+    {
+      "id": "c5a_n0286",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "采石场陷入了彻底的死寂。冷雨过后的云层恰好裂开一道缝隙，惨白而清透的月光照进断崖，洒在积水、碎石、以及刚刚结束死斗的两人身上。远处营房里，那些原本抱着头哀嚎的年轻影卫们也陆续止住了痛呼，茫然地推开门，望着高台上倒下的科尔沃。",
+      "next": "c5a_n0287"
+    },
+    {
+      "id": "c5a_n0287",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "雷文长长呼出一口白气，甩去剑锋血珠，将【子盘残剑】归鞘，转身快步走到努尔面前，眉头微皱地检查她的状态：「怎么样？左眼还疼吗？」",
+      "next": "c5a_n0288"
+    },
+    {
+      "id": "c5a_n0288",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "努尔站在月光里，没有立刻回答。",
+      "next": "c5a_n0289"
+    },
+    {
+      "id": "c5a_n0289",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "她缓缓抬起右手，沾着雨水与泥污的细长手指，轻轻按在左眼的黑色眼罩边缘。那里不再发烫，不再刺痛，也没有了那根时刻拽着她神经的隐形锁链。",
+      "next": "c5a_n0290"
+    },
+    {
+      "id": "c5a_n0290",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "十年来，这是她第一次不再属于任何编号、任何主人、任何必须服从的命令。",
+      "next": "c5a_n0291"
+    },
+    {
+      "id": "c5a_n0291",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "她的手指顺着鬓角滑到脑后，在系带结扣处停顿了足足三秒。",
+      "next": "c5a_n0292"
+    },
+    {
+      "id": "c5a_n0292",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "随后，她抬起头，直直望着面前这个浑身沾满泥水与血渍、披风破旧却总是第一时间挡在她身前的男人，轻轻一拉——",
+      "next": "c5a_n0293"
+    },
+    {
+      "id": "c5a_n0293",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "系带松开了。",
+      "next": "c5a_n0294"
+    },
+    {
+      "id": "c5a_n0294",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "那块戴了十年的黑色眼罩顺着她清瘦的脸颊缓缓滑落，被她捏在指尖。",
+      "next": "c5a_n0295"
+    },
+    {
+      "id": "c5a_n0295",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "银白短发被夜风轻轻吹拂，努尔第一次在雷文面前露出了完整的双眼——那是一双澄澈得近乎透明的浅银灰眸子，像冬夜里刚化开的山涧清泉。左眼眼尾处，只留下一道极淡、正在迅速褪色的浅红细痕。月光落进那双不再被遮蔽的眸子里，也无比清晰地、完整地映出了雷文的脸。",
+      "next": "c5a_n0296"
+    },
+    {
+      "id": "c5a_n0296",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "「……不疼了。」努尔轻声说，声音里少了几分机械般的冷硬，多了一丝连她自己都还有些陌生的轻颤，「原来用两只眼睛看你……是这个样子的。」",
+      "next": "c5a_n0297"
+    },
+    {
+      "id": "c5a_n0297",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "【互动分支：月下破笼 · 努尔的自由】",
+      "next": "c5a_n0298"
+    },
+    {
+      "id": "c5a_n0298",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "请选择雷文此刻的回应：",
+      "next": "c5a_n0299"
+    },
+    {
+      "id": "c5a_n0299",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "* 【选项 A】 伸手用披风内侧干净的软鹿皮衬里，轻轻帮她擦掉左眼角的血迹（努尔好感 +8、努尔信赖 +6、flag_null_unmasked = True）",
+      "next": "c5a_n0300"
+    },
+    {
+      "id": "c5a_n0300",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "* 【选项 B】 从她指尖接过那块黑眼罩，当着她的面丢进旁边还在冒烟的炭盆里烧掉（努尔好感 +6、努尔信赖 +8、flag_null_unmasked = True）",
+      "next": "c5a_n0301"
+    },
+    {
+      "id": "c5a_n0301",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "▶ 分支 A 剧场：《掌心的温度》（选【选项 A】触发）",
+      "next": "c5a_n0302"
+    },
+    {
+      "id": "c5a_n0302",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "雷文没有说话，只是往前迈了半步，伸手掀开自己红披风内侧还干爽温热的软鹿皮衬里，抬手轻轻凑近她的脸颊。",
+      "next": "c5a_n0303"
+    },
+    {
+      "id": "c5a_n0303",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "「别动，眼角还有血。」",
+      "next": "c5a_n0304"
+    },
+    {
+      "id": "c5a_n0304",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "动作很轻，轻得不像刚才那个一剑劈断铁索、硬撼双弯刀的战士。",
+      "next": "c5a_n0305"
+    },
+    {
+      "id": "c5a_n0305",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "换作从前的努尔，只要任何人的手靠近她的眼睛三寸以内，都会触发刻在骨子里的格斗本能。可这一次，她连睫毛都没有颤一下，只是安静地站着，任由雷文温热的指腹隔着柔软的鹿皮，一点一点拭去她左眼尾那道暗红血痕。",
+      "next": "c5a_n0306"
+    },
+    {
+      "id": "c5a_n0306",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "鹿皮上还带着黑夜酒馆地窖里的炉火味，和淡淡的羊毛皂香。",
+      "next": "c5a_n0307"
+    },
+    {
+      "id": "c5a_n0307",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "擦干净后，雷文正准备收回手，努尔却微微偏过头，把那半边刚刚重见光明的脸颊，极轻地、试探着贴进了雷文还没来得及收回去的掌心里。",
+      "next": "c5a_n0308"
+    },
+    {
+      "id": "c5a_n0308",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "她的皮肤有些凉，被他掌心的老茧与温度一暖，浅银灰的眸子微微眯了起来。",
+      "next": "c5a_n0309"
+    },
+    {
+      "id": "c5a_n0309",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "「雷文。」她贴着他的掌心，声音低得几乎要融进风里，却每一个字都说得无比笃定，「从今晚起，没有七号了。我也不再是谁手里用来杀人的刀。」",
+      "next": "c5a_n0310"
+    },
+    {
+      "id": "c5a_n0310",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "「嗯，我知道。」雷文没有抽手，只是顺势轻轻托住她的脸颊，拇指摩挲过她微凉的耳廓，「以后你想去哪儿、想怎么活，全凭你自己。」",
+      "next": "c5a_n0311"
+    },
+    {
+      "id": "c5a_n0311",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "努尔抬起那双完整的浅银灰眼睛望着他，沉默了两秒，极认真地开口：",
+      "next": "c5a_n0312"
+    },
+    {
+      "id": "c5a_n0312",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "「那我想自己选一次——以后，我只站在你身边。不是因为命令，是我自己想留在这儿。」",
+      "next": "c5a_n0313"
+    },
+    {
+      "id": "c5a_n0313",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "夜风吹过断崖，吹动她耳畔的银白碎发。雷文看着她眼底那点前所未有的亮光，唇角忍不住扬了起来：「好。那咱们回酒馆，伊芙蕾丝还温着热汤。」",
+      "next": "c5a_n0314"
+    },
+    {
+      "id": "c5a_n0314",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "(数值结算：努尔好感 +8、努尔信赖 +6、flag_null_unmasked = True)",
+      "next": "c5a_n0315"
+    },
+    {
+      "id": "c5a_n0315",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "▶ 分支 B 剧场：《化灰的枷锁》（选【选项 B】触发）",
+      "next": "c5a_n0316"
+    },
+    {
+      "id": "c5a_n0316",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "雷文的目光从她澄澈的浅银灰眸子上移开，落在她指尖还攥得发白的那块黑布上。他伸出手，掌心向上，摊在她面前。",
+      "next": "c5a_n0317"
+    },
+    {
+      "id": "c5a_n0317",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "「给我吧。」",
+      "next": "c5a_n0318"
+    },
+    {
+      "id": "c5a_n0318",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "努尔愣了一下，低头看看手里那块陪伴了她整整十年的黑色眼罩，又抬头看看雷文，没有问为什么，只是听话地将它放进了雷文掌心。",
+      "next": "c5a_n0319"
+    },
+    {
+      "id": "c5a_n0319",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "雷文攥住那块浸透了冷汗与旧日噩梦的黑布，转身走到石台边缘，毫不犹豫地把它丢进了那座还在滋滋冒烟的炭火盆里。",
+      "next": "c5a_n0320"
+    },
+    {
+      "id": "c5a_n0320",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "火星「呼」地蹿起半尺高，黑布在炽热的炭火中迅速卷曲、焦黑，眨眼间便化作几片轻飘飘的灰烬，被夜风卷向漆黑的断崖之外，再也找不回半点痕迹。",
+      "next": "c5a_n0321"
+    },
+    {
+      "id": "c5a_n0321",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "火光跃动着，照亮了努尔那双不再被遮蔽的浅银灰眼睛。她静静看着那块黑布彻底烧尽，真正像个重获自由的普通少女一样吐出了一口浊气。",
+      "next": "c5a_n0322"
+    },
+    {
+      "id": "c5a_n0322",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "随后，她转过头看向雷文，唇角极轻微地扬起一个几乎看不见、却真真切切属于她的温柔弧度。",
+      "next": "c5a_n0323"
+    },
+    {
+      "id": "c5a_n0323",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "「……烧得很干净。」努尔走上前，自然地伸出两根手指，轻轻勾住了雷文垂在身侧的披风衣角，「那些营房里剩下的影卫，我已经告诉他们天亮前散去城郊安妮玛的医馆。这里没什么好留恋的了。」",
+      "next": "c5a_n0324"
+    },
+    {
+      "id": "c5a_n0324",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "「那我们走？」雷文问。",
+      "next": "c5a_n0325"
+    },
+    {
+      "id": "c5a_n0325",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "「嗯。」努尔轻轻点头，浅银灰的眸子里映着月色与余烬的光，「回酒馆吧。这一次，我想用两只眼睛，好好看看回去的路。」",
+      "next": "c5a_n0326"
+    },
+    {
+      "id": "c5a_n0326",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "(数值结算：努尔好感 +6、努尔信赖 +8、flag_null_unmasked = True)",
+      "next": "c5a_n0327"
+    },
+    {
+      "id": "c5a_n0327",
+      "section": "CHAPTER_05A",
+      "type": "dialogue",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "speaker": "上卷收束",
+      "text": "五爪已断其三",
+      "next": "c5a_n0328"
+    },
+    {
+      "id": "c5a_n0328",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "3 月 15 日黎明前，雷文与努尔回到黑夜酒馆。",
+      "next": "c5a_n0329"
+    },
+    {
+      "id": "c5a_n0329",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "短短十天，戈尔德的私库被抄、犹大的毒网覆灭、科尔沃的影鸦营地连根拔起。王宫之外的财源、耳目与暗刃，已尽数折断。",
+      "next": "c5a_n0330"
+    },
+    {
+      "id": "c5a_n0330",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "伊芙蕾丝早已点亮了铅墙地窖的灯。橡木桌正中，并排摆着两封刚刚送达的密信——",
+      "next": "c5a_n0331"
+    },
+    {
+      "id": "c5a_n0331",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "一封封口压着教廷圣洁的白蜡，是索莱尔托安妮玛连夜转交的圣殿内部布防图；另一封，则是一只安静停在墨水瓶旁、折痕利落的黑紫纸鸦，翅膀内侧用梅莫莉亚清隽的字迹写着一行短句：「外围既清，禁书库血脉结界已现裂隙。三日后午夜，我等你们来砸开这扇关了近百年的门。」",
+      "next": "c5a_n0332"
+    },
+    {
+      "id": "c5a_n0332",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "桌面另一角，米蕾正守着蒂克塔刚刚重铸完毕、泛着温润白金微光的【魔导共鸣核心】。",
+      "next": "c5a_n0333"
+    },
+    {
+      "id": "c5a_n0333",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "王室最后的双壁——贪腐大主教多米尼克与首席宫廷法师莫尔斯，以及米蕾摆脱宿命烙印的光明改命之夜，已近在眼前。",
+      "next": "c5a_n0334"
+    },
+    {
+      "id": "c5a_n0334",
+      "section": "CHAPTER_05A",
+      "type": "subtitle",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "第三节 · 《圣殿裂隙与禁书破壁：清算多米尼克、莫尔斯与梅莫莉亚百年首出高塔》",
+      "next": "c5a_n0335"
+    },
+    {
+      "id": "c5a_n0335",
+      "section": "CHAPTER_05A",
+      "type": "dialogue",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "speaker": "行动纪要",
+      "text": "第 6 年 · 3 月 18 日至 3 月 24 日，趁王室财源与暗网大乱、教廷与军方彻底割裂之际，反叛阵线连破圣辉大教堂与西翼禁书库，斩断胖国王最后两道神权与魔导屏障。",
+      "next": "c5a_n0336"
+    },
+    {
+      "id": "c5a_n0336",
+      "section": "CHAPTER_05A",
+      "type": "dialogue",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "speaker": "第四战",
+      "text": "3 月 18 日 · 圣辉大教堂祭坛与地库 · 圣殿双子清算【多米尼克】",
+      "next": "c5a_n0337"
+    },
+    {
+      "id": "c5a_n0337",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "[章节 BOSS 战触发：大主教 · 多米尼克（Lv 27，HP 3,850，护盾 7 格上限 +2，DEF 135，魔防极高；弱点：【奥术】【魔导破盾】【心理/威压】；固定经验池：EXP +6,200）]",
+      "next": "c5a_n0338"
+    },
+    {
+      "id": "c5a_n0338",
+      "section": "CHAPTER_05A",
+      "type": "subtitle",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "【时间】 第 6 年 · 3 月 18 日 · 深夜",
+      "next": "c5a_n0339"
+    },
+    {
+      "id": "c5a_n0339",
+      "section": "CHAPTER_05A",
+      "type": "subtitle",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "【地点】 教廷区 · 圣辉大教堂主祭坛与地下圣水池密室",
+      "next": "c5a_n0340"
+    },
+    {
+      "id": "c5a_n0340",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "【参战核心】 索莱尔、露娜（圣殿双子主场）、安妮玛、雷文、卡莲",
+      "next": "c5a_n0341"
+    },
+    {
+      "id": "c5a_n0341",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "三月的夜风掠过圣辉大教堂高耸的彩绘玻璃窗，将大殿里的长明烛火吹得明灭不定。",
+      "next": "c5a_n0342"
+    },
+    {
+      "id": "c5a_n0342",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "大主教多米尼克脸色阴沉地站在主祭坛后方的白玉回廊里。戈尔德被抄、犹大失踪、连断鸦崖那边都燃起了半夜大火，更要命的是巴尔克元帅那头倔驴竟然借口城防吃紧，把派驻教廷区的两队步兵全调走了。",
+      "next": "c5a_n0343"
+    },
+    {
+      "id": "c5a_n0343",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「不等了。」多米尼克压低声音，对身旁四名身披重白金铠甲的狂热亲卫冷冷吩咐，「今晚就把地下圣水池里那十二箱『圣晶奉献金』装车运进王宫内库。至于索莱尔——她最近眼神太不对劲了，待会儿等她排练完春分祈福，直接灌下安神圣水，锁进后殿听候陛下发落。」",
+      "next": "c5a_n0344"
+    },
+    {
+      "id": "c5a_n0344",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "话音刚落，通往主祭坛的厚重橡木门“吱呀”一声被人从内推开。",
+      "next": "c5a_n0345"
+    },
+    {
+      "id": "c5a_n0345",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "一袭圣洁白金长袍的索莱尔独自立在门框的烛光里。在所有信徒与神官眼中，她是永远端庄慈悲、连说话都不会高过三分的太阳圣女；可今夜，她纤细的指尖稳稳扣着那枚象征圣女权柄的太阳徽记，清澈的金眸里没有半点往日的怯懦与顺从。",
+      "next": "c5a_n0346"
+    },
+    {
+      "id": "c5a_n0346",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「大主教大人，这么晚了，还要把信徒们省吃俭用交上来的『圣晶税』搬去哪里呀？」",
+      "next": "c5a_n0347"
+    },
+    {
+      "id": "c5a_n0347",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "多米尼克眼神一厉，随即迅速挤出惯常的慈祥假笑：「索莱尔，不过是按陛下旨意转移圣物以防叛党劫掠。你身子弱，先回寝殿歇息吧，免得——」",
+      "next": "c5a_n0348"
+    },
+    {
+      "id": "c5a_n0348",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「免得再像关我一样，把姐姐也锁进黑漆漆的地牢里当减压阀吗？」",
+      "next": "c5a_n0349"
+    },
+    {
+      "id": "c5a_n0349",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "一道清脆、带着几分懒洋洋讽意的少女嗓音，突然从多米尼克身后的地库暗门里响起！",
+      "next": "c5a_n0350"
+    },
+    {
+      "id": "c5a_n0350",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "多米尼克猛地回头，瞳孔骤然缩成针尖！",
+      "next": "c5a_n0351"
+    },
+    {
+      "id": "c5a_n0351",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "地库暗门不知何时已经大开。露娜一身利落的深紫便装，左金右紫的异色瞳在烛光里流转着近乎狡黠的冷芒，正慢悠悠地晃着手里一串黄铜地库钥匙——那是她靠着天生的【时流嗅觉】摸清地库暗锁后，提前替雷文打开的门。",
+      "next": "c5a_n0352"
+    },
+    {
+      "id": "c5a_n0352",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "在她身侧，雷文手按【子盘残剑】稳步走出阴影；卡莲火红高马尾一甩，发间赤红兽耳轻轻一抖，笑眯眯地堵住了回廊另一侧的出口。",
+      "next": "c5a_n0353"
+    },
+    {
+      "id": "c5a_n0353",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "而在主祭坛高台上，随着数十支火把骤然同时点亮，被惊动赶来的三十余名中下层年轻神官与修女齐刷刷涌进大殿——领头站上台阶的，正是曾因质疑“圣晶税”被多米尼克亲手逐出教廷的安妮玛。",
+      "next": "c5a_n0354"
+    },
+    {
+      "id": "c5a_n0354",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「各位同僚，请睁大眼睛看看你们侍奉了十年的大主教吧。」安妮玛一身素净的灰白医袍，声音柔和却带着不容置疑的穿透力，她高高举起两本用油布包得严严实实的原始账册与地牢铁链拓印，「他口中用来『供奉神明、平息灾厄』的圣晶税，没有一枚铜板流进贫民救济院，全都变成了地库里这十二箱发亮的纯金！甚至为了替王宫维系禁术，他把双子圣女中的妹妹露娜活生生锁在不见天日的地牢里充当人质与活体减压阀，逼迫索莱尔替他念了十年的假祷词！」",
+      "next": "c5a_n0355"
+    },
+    {
+      "id": "c5a_n0355",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "大殿瞬间炸开了锅！几名一直敬重安妮玛与索莱尔的年轻神官冲上前掀开地库边缘的一口木箱，刺眼的金条滚落一地，人群中顿时响起一片愤怒与不敢置信的惊呼。",
+      "next": "c5a_n0356"
+    },
+    {
+      "id": "c5a_n0356",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「住口！你们这些被异端蛊惑的疯子！」多米尼克彻底撕下了温文尔雅的伪装，胖脸扭曲得通红，猛地举起那根镶满白金晶石的教廷禁器【审判权杖】，「亲卫队，把这些叛逆连同那两个不知死活的丫头全部净化掉！」",
+      "next": "c5a_n0357"
+    },
+    {
+      "id": "c5a_n0357",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "【SE】SE_ARMOR_CLANK + SE_WATCH_PULSE（重甲齐踏，白金压制光幕骤然铺满主祭坛！）",
+      "next": "c5a_n0358"
+    },
+    {
+      "id": "c5a_n0358",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "【特效】强光闪屏 + 重震（SHAKE_MEDIUM）",
+      "next": "c5a_n0359"
+    },
+    {
+      "id": "c5a_n0359",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0360"
+    },
+    {
+      "id": "c5a_n0360",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "四名重甲白金亲卫排成扇形举剑压上台阶！多米尼克将【审判权杖】重重顿进白玉阵眼，刺目压制光幕瞬间让空气沉重一倍！",
+      "next": "c5a_n0361"
+    },
+    {
+      "id": "c5a_n0361",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0362"
+    },
+    {
+      "id": "c5a_n0362",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "卡莲脚踝猛地一沉，险些被左侧重剑削中肩头，急忙翻滚避让，赤红大剑在白玉地板刮出一串火星。",
+      "next": "c5a_n0363"
+    },
+    {
+      "id": "c5a_n0363",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "卡莲（赤红狐耳紧贴发丝警觉微伏，啧了一声）：",
+      "next": "c5a_n0364"
+    },
+    {
+      "id": "c5a_n0364",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「老神棍借圣水池开了压制光幕！」",
+      "next": "c5a_n0365"
+    },
+    {
+      "id": "c5a_n0365",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "雷文（一眼锁死盾卫后方蓄力的权杖，沉步前冲）：",
+      "next": "c5a_n0366"
+    },
+    {
+      "id": "c5a_n0366",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「外围交给我们！别硬扛正面重甲！」",
+      "next": "c5a_n0367"
+    },
+    {
+      "id": "c5a_n0367",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "【SE】SE_FIRE_BLAST + SE_METAL_CLASH（白金光柱呼啸轰来，青铜星纹硬劈分流！）",
+      "next": "c5a_n0368"
+    },
+    {
+      "id": "c5a_n0368",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "【特效】闪白 + 重震（SHAKE_MEDIUM）",
+      "next": "c5a_n0369"
+    },
+    {
+      "id": "c5a_n0369",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0370"
+    },
+    {
+      "id": "c5a_n0370",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "第一道灼热光柱直轰面门！雷文错步沉腰，【子盘残剑】斜架分流，光束擦肩炸碎身后两根白玉石柱！",
+      "next": "c5a_n0371"
+    },
+    {
+      "id": "c5a_n0371",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0372"
+    },
+    {
+      "id": "c5a_n0372",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "烟尘遮眼的刹那，卡莲踩着翻倒长椅腾空折返，避开厚重胸甲，赤红大剑贴地斜挑——精准切进两名亲卫毫无防护的膝弯甲缝！",
+      "next": "c5a_n0373"
+    },
+    {
+      "id": "c5a_n0373",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "【SE】SE_METAL_SHATTER + SE_BODY_THUD（两声惨叫，重甲亲卫齐齐跪倒，被剑背砸晕）",
+      "next": "c5a_n0374"
+    },
+    {
+      "id": "c5a_n0374",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "多米尼克（护卫折半，惊怒连点权杖轰出三道交错光刃直逼安妮玛与双子）：",
+      "next": "c5a_n0375"
+    },
+    {
+      "id": "c5a_n0375",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「全给我净化！」",
+      "next": "c5a_n0376"
+    },
+    {
+      "id": "c5a_n0376",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "雷文（踩碎白玉阶砖斜切插进阵眼正中）：",
+      "next": "c5a_n0377"
+    },
+    {
+      "id": "c5a_n0377",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「别想动她们一根手指！」",
+      "next": "c5a_n0378"
+    },
+    {
+      "id": "c5a_n0378",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "【SE】SE_FLESH_IMPACT（光刃擦过左臂护甲，皮甲焦黑冒烟）",
+      "next": "c5a_n0379"
+    },
+    {
+      "id": "c5a_n0379",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "【特效】红闪 + 轻震（SHAKE_LIGHT）",
+      "next": "c5a_n0380"
+    },
+    {
+      "id": "c5a_n0380",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0381"
+    },
+    {
+      "id": "c5a_n0381",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "他没躲——硬吃左臂灼痛换出半息抢步，双手合握【子盘残剑】悍然贯入祭坛白玉阵眼！",
+      "next": "c5a_n0382"
+    },
+    {
+      "id": "c5a_n0382",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "【SE】SE_SHIELD_BREAK（白金压制光幕剧烈闪烁两下，轰然炸碎！）",
+      "next": "c5a_n0383"
+    },
+    {
+      "id": "c5a_n0383",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "【特效】全屏闪白 + 微定格 0.2s + 重震（SHAKE_HEAVY）+ 红白大字 BREAK!!",
+      "next": "c5a_n0384"
+    },
+    {
+      "id": "c5a_n0384",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "露娜（异色瞳骤亮，反手扣住姐姐手腕）：",
+      "next": "c5a_n0385"
+    },
+    {
+      "id": "c5a_n0385",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「姐姐，压制碎了！把这老东西的破棍子砸成渣！」",
+      "next": "c5a_n0386"
+    },
+    {
+      "id": "c5a_n0386",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "索莱尔（再无半分怯懦，与露娜背靠背十指紧扣）：",
+      "next": "c5a_n0387"
+    },
+    {
+      "id": "c5a_n0387",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「嗯——好！」",
+      "next": "c5a_n0388"
+    },
+    {
+      "id": "c5a_n0388",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "【SE】SE_EXPLOSION_SMALL（金辉与月华轰然交织，冲碎审判权杖！）",
+      "next": "c5a_n0389"
+    },
+    {
+      "id": "c5a_n0389",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "【特效】金银双色强光横扫全屏 + 重震（SHAKE_HEAVY, 0.6s）",
+      "next": "c5a_n0390"
+    },
+    {
+      "id": "c5a_n0390",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0391"
+    },
+    {
+      "id": "c5a_n0391",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "十年割裂的双子圣血头一次彻底相融——炽烈太阳金辉与清冽月华银流交织成【日月双辉裁决】，迎着多米尼克惊恐的脸轰然压下！",
+      "next": "c5a_n0392"
+    },
+    {
+      "id": "c5a_n0392",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "咔嚓——轰隆！！",
+      "next": "c5a_n0393"
+    },
+    {
+      "id": "c5a_n0393",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "数十名中下层神官再无半点迟疑，立刻冲上前夺下大主教徽记，将多米尼克反绑押往圣殿戒律室。教廷内持续十年的『圣晶税』当夜宣告废止，圣殿骑士团中立派随后宣布封锁教廷大门，绝不再为王宫充当打手。",
+      "next": "c5a_n0394"
+    },
+    {
+      "id": "c5a_n0394",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "人群渐渐散去善后，大殿偏廊重归安静。",
+      "next": "c5a_n0395"
+    },
+    {
+      "id": "c5a_n0395",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "方才在祭坛上威严端庄得不可侵犯的索莱尔，一躲到石柱阴影后，双腿便微微一软，白皙的脸颊瞬间透出一片熟透的绯红。她小手揪着雷文的袖口，声音软糯得带着一丝害羞的结巴：「雷、雷文先生……我刚才当着那么多神官的面那样说话，是不是、是不是太凶了一点呀……声音好像都有点发抖……」",
+      "next": "c5a_n0396"
+    },
+    {
+      "id": "c5a_n0396",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「不凶，非常稳。」雷文忍俊不禁，抬手轻轻拍了拍她的发顶。",
+      "next": "c5a_n0397"
+    },
+    {
+      "id": "c5a_n0397",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "旁边的露娜抱着胳膊，左金右紫的眼睛弯成两道坏笑的月牙，毫不客气地伸手把姐姐往雷文怀里推了半步：「姐姐，你在外面装了十年大圣女，好不容易硬气一回，结果一私下见着雷文就又结巴啦？要我说呀，今晚你就该大大方方让雷文抱一会儿才对嘛。」",
+      "next": "c5a_n0398"
+    },
+    {
+      "id": "c5a_n0398",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "「露、露娜！别乱说话啦！」索莱尔羞得差点把整张脸埋进雷文披风里，惹得一旁的安妮玛和卡莲也忍不住低笑出声。",
+      "next": "c5a_n0399"
+    },
+    {
+      "id": "c5a_n0399",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "【战果结算】 贪腐大主教多米尼克倒台，教廷体系彻底脱离王室控制，slum_morale +10，圣殿双子线心结彻底斩断。",
+      "next": "c5a_n0400"
+    },
+    {
+      "id": "c5a_n0400",
+      "section": "CHAPTER_05A",
+      "type": "dialogue",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "speaker": "第五战",
+      "text": "3 月 24 日 · 西翼禁书库高塔 · 破壁斩杀【莫尔斯】与梅莫莉亚百年首出高塔",
+      "next": "c5a_n0401"
+    },
+    {
+      "id": "c5a_n0401",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "[终极前哨 BOSS 战触发：宫廷首席魔导师 · 莫尔斯（Lv 28，HP 4,400，护盾 8 格上限 +2，DEF 140，SPD 30；弱点：【子盘残剑逆频斩】【奥术】【魔导】；战后梅莫莉亚正式破界出塔，解锁前/后排双态自由切换；固定经验池：EXP +7,200）]",
+      "next": "c5a_n0402"
+    },
+    {
+      "id": "c5a_n0402",
+      "section": "CHAPTER_05A",
+      "type": "subtitle",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "【时间】 第 6 年 · 3 月 24 日 · 午夜",
+      "next": "c5a_n0403"
+    },
+    {
+      "id": "c5a_n0403",
+      "section": "CHAPTER_05A",
+      "type": "subtitle",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "【地点】 王宫西翼 · 禁书库高塔外廊",
+      "next": "c5a_n0404"
+    },
+    {
+      "id": "c5a_n0404",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "【参战核心】 雷文、梅莫莉亚（绝对高光）、蒂克塔、努尔（双眸摘罩首次正面并肩参战）",
+      "next": "c5a_n0405"
+    },
+    {
+      "id": "c5a_n0405",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "六天后的午夜，薄云如纱般遮住了半轮冷月。",
+      "next": "c5a_n0406"
+    },
+    {
+      "id": "c5a_n0406",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "王宫西翼那座终年无人靠近的漆黑高塔之下，此刻却翻涌着令人窒息的紫黑魔压。首席宫廷法师莫尔斯站在塔底石阶上，枯瘦的手指死死攥着黑晶法杖，浑身因为极度的暴怒与恐慌而微微发抖。",
+      "next": "c5a_n0407"
+    },
+    {
+      "id": "c5a_n0407",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "戈尔德、犹大、科尔沃、多米尼克——短短半个月，雷克斯苦心经营十年的四根支柱竟然接连崩塌！莫尔斯很清楚，下一个就轮到自己，更轮到塔里那个知晓一切过往的『时间盲区』活口。",
+      "next": "c5a_n0408"
+    },
+    {
+      "id": "c5a_n0408",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "「既然守不住，那就连塔带人一起烧成灰！」莫尔斯尖厉地嘶吼，对身旁八名王室高阶法师下令，「全员注魔！加固【王室血脉禁锢结界】，同时逆转塔基的抽魔阵——我要在叛党闯进来之前，把梅莫莉亚连同整座禁书库一起碾成齑粉！」",
+      "next": "c5a_n0409"
+    },
+    {
+      "id": "c5a_n0409",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "八道暗紫色的魔导光束瞬间贯入塔底，高塔铜门外那层封锁了梅莫莉亚近百年的暗金血脉结界骤然暴涨，发出一阵刺耳的嗡鸣，空气里的尘埃都被强行压向地面。",
+      "next": "c5a_n0410"
+    },
+    {
+      "id": "c5a_n0410",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0411"
+    },
+    {
+      "id": "c5a_n0411",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "西翼高塔外只有一条十步宽、紧贴悬崖的弧形石廊，退路极窄。",
+      "next": "c5a_n0412"
+    },
+    {
+      "id": "c5a_n0412",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "【SE】SE_FIRE_BLAST + SE_EXPLOSION_SMALL（紫黑地缝撕裂，密集追踪紫雷封死正面石廊！）",
+      "next": "c5a_n0413"
+    },
+    {
+      "id": "c5a_n0413",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "【特效】紫白闪屏 + 重震（SHAKE_MEDIUM）",
+      "next": "c5a_n0414"
+    },
+    {
+      "id": "c5a_n0414",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0415"
+    },
+    {
+      "id": "c5a_n0415",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "八名王室高阶法师结阵咏唱，塔基逆转抽魔阵发出刺耳过载轰鸣，前排四道法杖齐齐倾泻追踪紫雷！",
+      "next": "c5a_n0416"
+    },
+    {
+      "id": "c5a_n0416",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "蒂克塔（缩在断栏后飞快旋开稳压锚支架，背箱被雷花劈得滋滋响）：",
+      "next": "c5a_n0417"
+    },
+    {
+      "id": "c5a_n0417",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "「硬冲会被打成筛子！先打断前排四人的连发节奏！」",
+      "next": "c5a_n0418"
+    },
+    {
+      "id": "c5a_n0418",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "努尔（摘罩后的浅银灰双眸扫过落雷间隙，压低重心）：",
+      "next": "c5a_n0419"
+    },
+    {
+      "id": "c5a_n0419",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "「交给我。」",
+      "next": "c5a_n0420"
+    },
+    {
+      "id": "c5a_n0420",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "【SE】SE_BLADE_FLASH + SE_GLASS_SHATTER（四柄星银短刃穿透雷幕，精准钉爆两枚施法晶核！）",
+      "next": "c5a_n0421"
+    },
+    {
+      "id": "c5a_n0421",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "【特效】闪白 + 轻震（SHAKE_LIGHT）",
+      "next": "c5a_n0422"
+    },
+    {
+      "id": "c5a_n0422",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0423"
+    },
+    {
+      "id": "c5a_n0423",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "努尔贴着悬崖石栏疾奔，脚尖在两根廊柱间连折借力，分毫不差地避开每一处落雷炸点，甩手钉爆前排两根法杖晶核！",
+      "next": "c5a_n0424"
+    },
+    {
+      "id": "c5a_n0424",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0425"
+    },
+    {
+      "id": "c5a_n0425",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "雷幕撕开三步缺口！努尔落地贴地滑铲，短刃利落挑断抽魔阵外环两根导魔银线，过载轰鸣猛地一滞！",
+      "next": "c5a_n0426"
+    },
+    {
+      "id": "c5a_n0426",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "【SE】SE_METAL_CLASH（三脚稳压锚狠狠砸进石缝，护目镜跳出共振坐标）",
+      "next": "c5a_n0427"
+    },
+    {
+      "id": "c5a_n0427",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "蒂克塔（急喝）：",
+      "next": "c5a_n0428"
+    },
+    {
+      "id": "c5a_n0428",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "「十一点方向，第三根暗金血纹交汇点！锚钉最多咬死五秒——雷文，快砸开！」",
+      "next": "c5a_n0429"
+    },
+    {
+      "id": "c5a_n0429",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "莫尔斯（目眦欲裂，黑晶法杖连撑三层魔盾，轰出三道品字形紫黑魔导炮）：",
+      "next": "c5a_n0430"
+    },
+    {
+      "id": "c5a_n0430",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "「休想靠近高塔一步！！」",
+      "next": "c5a_n0431"
+    },
+    {
+      "id": "c5a_n0431",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "【SE】SE_FIRE_BLAST（三道毁灭炮火撕裂夜风轰来！）",
+      "next": "c5a_n0432"
+    },
+    {
+      "id": "c5a_n0432",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "【特效】红闪 + 重震（SHAKE_HEAVY）",
+      "next": "c5a_n0433"
+    },
+    {
+      "id": "c5a_n0433",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0434"
+    },
+    {
+      "id": "c5a_n0434",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "雷文深吸冷风骤然提速——当年雪夜躲重弩练出的切线走位与算拍子本能，此刻炉火纯青！",
+      "next": "c5a_n0435"
+    },
+    {
+      "id": "c5a_n0435",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0436"
+    },
+    {
+      "id": "c5a_n0436",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "第一道炮火炸碎左侧半堵石墙，碎石砸得后背生疼；他借右侧廊柱踩出半步侧闪，第二道主炮贴着胸口险掠而过！",
+      "next": "c5a_n0437"
+    },
+    {
+      "id": "c5a_n0437",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0438"
+    },
+    {
+      "id": "c5a_n0438",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "第三道炮火封死铜门前最后三步——雷文没闪，沉肩硬扛冲击波边缘向前翻滚卸力！护肩铁片当场焦黑龟裂，后背火辣辣剧痛，却在烟尘散尽前稳稳弹起落在结界之前！",
+      "next": "c5a_n0439"
+    },
+    {
+      "id": "c5a_n0439",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "【SE】SE_WATCH_PULSE（稳压锚过载警报尖鸣，支架开始崩裂——只剩最后半秒！）",
+      "next": "c5a_n0440"
+    },
+    {
+      "id": "c5a_n0440",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0441"
+    },
+    {
+      "id": "c5a_n0441",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "【子盘残剑】发出清越长鸣！雷文双足钉死青石板，腰背拧转榨出全部沉劲，暗银剑锋拖出青铜星弧狠斩血纹死点！",
+      "next": "c5a_n0442"
+    },
+    {
+      "id": "c5a_n0442",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "【SE】SE_SHIELD_BREAK + SE_GLASS_SHATTER（暗金血脉结界寸寸裂出银白蛛网，轰然炸碎成漫天金屑！）",
+      "next": "c5a_n0443"
+    },
+    {
+      "id": "c5a_n0443",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "【特效】全屏闪白 + 微定格 0.2s + 重震（SHAKE_HEAVY, 0.7s）+ 红白大字 BREAK!!",
+      "next": "c5a_n0444"
+    },
+    {
+      "id": "c5a_n0444",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0445"
+    },
+    {
+      "id": "c5a_n0445",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "结界崩碎的恐怖反噬当场震碎莫尔斯三层黑晶魔盾！老法师狂喷黑血倒飞撞柱，颤抖着摸出保命空间卷轴就想咬指捏碎——",
+      "next": "c5a_n0446"
+    },
+    {
+      "id": "c5a_n0446",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "【SE】SE_CHAIN_LOCK（清冷黑紫星辉锁链自敞开的铜门内无声探出，死死缠住莫尔斯手腕！）",
+      "next": "c5a_n0447"
+    },
+    {
+      "id": "c5a_n0447",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0448"
+    },
+    {
+      "id": "c5a_n0448",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "厚重黑铁铜门向两侧敞开。暗金碎屑与三月夜风拂过门内少女微卷的深紫长发。",
+      "next": "c5a_n0449"
+    },
+    {
+      "id": "c5a_n0449",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0450"
+    },
+    {
+      "id": "c5a_n0450",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "梅莫莉亚身着黑金典籍长袍，岁月未曾在她清丽眉目间留下半分痕迹，眼底只有看透十三次轮回后的彻底平静。",
+      "next": "c5a_n0451"
+    },
+    {
+      "id": "c5a_n0451",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "梅莫莉亚（声音很轻，字字敲在莫尔斯心口）：",
+      "next": "c5a_n0452"
+    },
+    {
+      "id": "c5a_n0452",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "「莫尔斯，你替雷克斯守了这扇门十年，也编织了无数谎言。现在，你的书页该合上了。」",
+      "next": "c5a_n0453"
+    },
+    {
+      "id": "c5a_n0453",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "【SE】SE_SWORD_THRUST（黑紫星辉绞碎卷轴与魔脉，暗银剑锋同时干脆贯胸！）",
+      "next": "c5a_n0454"
+    },
+    {
+      "id": "c5a_n0454",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "旁白：",
+      "next": "c5a_n0455"
+    },
+    {
+      "id": "c5a_n0455",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "逃生卷轴化为齑粉，雷文最后一记【破妄突刺】干脆终结了首席宫廷法师的性命。余下法师见首领伏诛，丢杖抱头鼠窜。",
+      "next": "c5a_n0456"
+    },
+    {
+      "id": "c5a_n0456",
+      "section": "CHAPTER_05A",
+      "type": "dialogue",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "speaker": "高光演出",
+      "text": "【近百年来的第一步】",
+      "next": "c5a_n0457"
+    },
+    {
+      "id": "c5a_n0457",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "西翼高塔重归寂静。",
+      "next": "c5a_n0458"
+    },
+    {
+      "id": "c5a_n0458",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "没有了厚重结界的隔绝，三月深夜里带着泥土、松针与微凉露水气息的真实夜风，头一次毫无阻拦地涌进了禁书库门廊，吹动了高塔里堆叠如山的古旧羊皮卷页。",
+      "next": "c5a_n0459"
+    },
+    {
+      "id": "c5a_n0459",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "梅莫莉亚停在了高塔门槛的内侧。",
+      "next": "c5a_n0460"
+    },
+    {
+      "id": "c5a_n0460",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "她微微垂下眼，看着脚尖前方那道仅仅两寸宽的石阶分界线。",
+      "next": "c5a_n0461"
+    },
+    {
+      "id": "c5a_n0461",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "整整近百年。十三次无人知晓的七年轮回。",
+      "next": "c5a_n0462"
+    },
+    {
+      "id": "c5a_n0462",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "在过去每一次时间被强行倒回的漫长岁月里，她都只能站在这道线以内，看着外面的世界一次次重复相同的背叛与血火，放飞一只又一只黑紫纸鸦，把那些被所有人遗忘的遗物、笔记与眼泪，默默锁进高塔的『时间盲区』。",
+      "next": "c5a_n0463"
+    },
+    {
+      "id": "c5a_n0463",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "此刻，她的指尖在宽大的黑金袖口里极轻地颤了一下。",
+      "next": "c5a_n0464"
+    },
+    {
+      "id": "c5a_n0464",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "站在门槛外的雷文收起长剑，转身望着她，朝那道困了她近百年的石阶伸出了一只带着铁匠老茧、沾着一点硝烟与夜露的手。",
+      "next": "c5a_n0465"
+    },
+    {
+      "id": "c5a_n0465",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "「门砸开了，梅莫莉亚。」雷文看着她的眼睛，声音温和而笃定，「出来吧。」",
+      "next": "c5a_n0466"
+    },
+    {
+      "id": "c5a_n0466",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "她抬起头，看着眼前这个真正打破了十三次轮回僵局、一路从泥泞与生死险地里实打实杀到她面前的青年，眼底那层沉淀了近百年的寂寞雾气，终于彻底化开了。",
+      "next": "c5a_n0467"
+    },
+    {
+      "id": "c5a_n0467",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "她轻轻吸了一口高塔之外自由的夜风，把微凉纤细的指尖放进雷文宽厚温热的掌心，稳稳抬脚——",
+      "next": "c5a_n0468"
+    },
+    {
+      "id": "c5a_n0468",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "跨过了那道困锁了她近百年的石阶。",
+      "next": "c5a_n0469"
+    },
+    {
+      "id": "c5a_n0469",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "【互动分支：高塔之外的夜空 · 百年破笼】",
+      "next": "c5a_n0470"
+    },
+    {
+      "id": "c5a_n0470",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "请选择雷文此刻的举动：",
+      "next": "c5a_n0471"
+    },
+    {
+      "id": "c5a_n0471",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "* 【选项 A】 解下肩头还带着暖意的旧红披风，轻轻披在穿得单薄的梅莫莉亚肩上，陪她仰头看没有窗棂遮挡的真实夜空（梅莫莉亚好感 +8、梅莫莉亚信赖 +6、flag_memoria_freed = True）",
+      "next": "c5a_n0472"
+    },
+    {
+      "id": "c5a_n0472",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "* 【选项 B】 稳稳握紧她的手，笑着告诉她「这一次不需要再留遗物写笔记了，你可以亲眼看到明天太阳升起来」（梅莫莉亚好感 +6、梅莫莉亚信赖 +8、flag_memoria_freed = True）",
+      "next": "c5a_n0473"
+    },
+    {
+      "id": "c5a_n0473",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "▶ 分支 A 剧场：《没有窗棂的星夜》（选【选项 A】触发）",
+      "next": "c5a_n0474"
+    },
+    {
+      "id": "c5a_n0474",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "三月的午夜风比禁书库里冷得多。梅莫莉亚刚迈出石阶，常年不见阳光的纤细肩膀便下意识地微微缩了一下。",
+      "next": "c5a_n0475"
+    },
+    {
+      "id": "c5a_n0475",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "雷文察觉到她指尖的微凉，毫不犹豫地反手解开领口铜扣，把肩上那件还带着自己体温的旧红披风抖开，轻轻披在了她的肩头。",
+      "next": "c5a_n0476"
+    },
+    {
+      "id": "c5a_n0476",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "披风很宽大，一下子把她整个人连同那件黑金长袍都裹了进去，深红羊毛补丁与软鹿皮衬里的暖意瞬间驱散了夜寒。",
+      "next": "c5a_n0477"
+    },
+    {
+      "id": "c5a_n0477",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "梅莫莉亚微微睁大眼，低头看了一眼肩上熟悉的旧红色，指尖轻轻拂过胸前带着一丝炉火与硝烟味的面料，唇角缓缓弯起一抹极温柔、却又带着几分百感交集的笑意：",
+      "next": "c5a_n0478"
+    },
+    {
+      "id": "c5a_n0478",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "「……在前几次的记录里，我只在塔顶的窄窗里远远看过这件披风。没想到真正披在身上，比书页上写得还要暖和。」",
+      "next": "c5a_n0479"
+    },
+    {
+      "id": "c5a_n0479",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "「以后不用隔着窗子看了。」雷文站在她身侧，抬手指了指云层正缓缓散开的头顶，「抬头看看。」",
+      "next": "c5a_n0480"
+    },
+    {
+      "id": "c5a_n0480",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "梅莫莉亚顺着他的指引仰起脸。没有铁栅栏，没有彩绘玻璃，也没有扭曲光线的血脉结界——墨蓝色的天幕上，几颗格外明亮的春夜星辰正清澈地闪烁着。",
+      "next": "c5a_n0481"
+    },
+    {
+      "id": "c5a_n0481",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "她静静看了很久，久到远处的蒂克塔和努尔都识趣地退到了石阶下方整理器材。随后，梅莫莉亚轻轻往雷文肩头靠了半寸，声音轻得像落在花瓣上的露水：",
+      "next": "c5a_n0482"
+    },
+    {
+      "id": "c5a_n0482",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "「雷文，谢谢你。近百年来，这是我第一次觉得……时间重新开始往前走了。」",
+      "next": "c5a_n0483"
+    },
+    {
+      "id": "c5a_n0483",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "(数值结算：梅莫莉亚好感 +8、梅莫莉亚信赖 +6、flag_memoria_freed = True)",
+      "next": "c5a_n0484"
+    },
+    {
+      "id": "c5a_n0484",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "▶ 分支 B 剧场：《不再留给未来的遗物》（选【选项 B】触发）",
+      "next": "c5a_n0485"
+    },
+    {
+      "id": "c5a_n0485",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "梅莫莉亚跨出石阶的瞬间，脚步微微虚浮了一下——太久没有踩在真正属于外界的石板路上，她甚至下意识地回头看了一眼身后漆黑空旷的高塔。",
+      "next": "c5a_n0486"
+    },
+    {
+      "id": "c5a_n0486",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "「塔里还有我前几次整理好的笔记和遗物箱……」她轻声开口，习惯性地想盘点退路，「万一这次——」",
+      "next": "c5a_n0487"
+    },
+    {
+      "id": "c5a_n0487",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "「不用回去拿了。」雷文反手把她微凉的手稳稳包进掌心，力道不重，却带着一种令人无比安心的笃定。他看着她，唇角扬起一抹爽朗而坚定的笑，「那些东西是留给『下一次』的。但这一次，咱们不打算再有下一次了。」",
+      "next": "c5a_n0488"
+    },
+    {
+      "id": "c5a_n0488",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "梅莫莉亚微微一愣，怔怔望着他清亮的眼睛。",
+      "next": "c5a_n0489"
+    },
+    {
+      "id": "c5a_n0489",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "「外头五个爪牙全拔干净了，干扰器已经调试到完全体，六区的人全都站到了咱们这边。」雷文轻轻晃了晃两人交握的手，语气里没有丝毫虚浮的狂妄，全是一步一个脚印拼出来的底气，「梅莫莉亚，这一次你不用再躲在时间盲区里替大家记名字、收遗物了。跟着我们走吧，你可以亲眼看到明天的太阳升起来。」",
+      "next": "c5a_n0490"
+    },
+    {
+      "id": "c5a_n0490",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "寂静的夜风里，这位活了近百年、早已习惯把所有情绪压进书页与纸鸦里的守护者，眼眶竟微微泛起一层极浅的薄红。",
+      "next": "c5a_n0491"
+    },
+    {
+      "id": "c5a_n0491",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "她轻轻反握住雷文的手指，郑重地点了点头，眼底燃起了一簇比高塔星辉更明亮的光：",
+      "next": "c5a_n0492"
+    },
+    {
+      "id": "c5a_n0492",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "「……好。这一次，我不再当旁观者了。我会亲手把那块偷走大家时间的母盘，送进它该去的终点。」",
+      "next": "c5a_n0493"
+    },
+    {
+      "id": "c5a_n0493",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "(数值结算：梅莫莉亚好感 +6、梅莫莉亚信赖 +8、flag_memoria_freed = True)",
+      "next": "c5a_n0494"
+    },
+    {
+      "id": "c5a_n0494",
+      "section": "CHAPTER_05A",
+      "type": "subtitle",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "text": "第四节 · 《光明改命与破晓之誓：米蕾魔导觉醒与黑夜酒馆总动员》",
+      "next": "c5a_n0495"
+    },
+    {
+      "id": "c5a_n0495",
+      "section": "CHAPTER_05A",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "speaker": "行动纪要",
+      "text": "第 6 年 · 3 月 29 日至 4 月 2 日，随着五爪尽断、梅莫莉亚出塔入列，反叛阵线迎来终章决战前最后两件大事——助米蕾安全觉醒纯粹高魔力亲和，以及全员十五人在黑夜酒馆立下【破晓之誓】。",
+      "next": "c5a_n0496"
+    },
+    {
+      "id": "c5a_n0496",
+      "section": "CHAPTER_05A",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-04",
+      "speaker": "场景一",
+      "text": "3 月 29 日 · 铅墙地窖静室 · 光明改命【魔导共鸣核心】觉醒",
+      "next": "c5a_n0497"
+    },
+    {
+      "id": "c5a_n0497",
+      "section": "CHAPTER_05A",
+      "type": "subtitle",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "【时间】 第 6 年 · 3 月 29 日 · 午后",
+      "next": "c5a_n0498"
+    },
+    {
+      "id": "c5a_n0498",
+      "section": "CHAPTER_05A",
+      "type": "subtitle",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "【地点】 黑夜酒馆 · 地下三层铅墙静室",
+      "next": "c5a_n0499"
+    },
+    {
+      "id": "c5a_n0499",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "【在场核心】 米蕾、雷文、梅莫莉亚、蒂克塔、伏特、安妮玛",
+      "next": "c5a_n0500"
+    },
+    {
+      "id": "c5a_n0500",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "铅墙静室里熄掉了锻炉，四壁点着温和的白蜡，地面用纯度极高的星银粉画出一座直径两丈的环形谐振法阵。",
+      "next": "c5a_n0501"
+    },
+    {
+      "id": "c5a_n0501",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "法阵正中，米蕾盘膝而坐。",
+      "next": "c5a_n0502"
+    },
+    {
+      "id": "c5a_n0502",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "因为这一世从未受过饥寒虐待、更从未吃过半口魔物血肉，如今的米蕾早已褪去了十一岁时的瘦小病弱。少女飞快抽条长高，一头淡蓝紫色长发柔顺光亮，脸颊带着健康红润的血色，只是额角那缕淡淡的蓝紫色微光仍未散去——每当王宫深处传来母盘的异常脉动，她天生高亲和的魔力便会随之泛起一阵隐约的胸口轻悸。",
+      "next": "c5a_n0503"
+    },
+    {
+      "id": "c5a_n0503",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "法阵边缘，蒂克塔将一枚拳头大小、通体流转着温润白金微光的八面星银晶体稳稳嵌入主阵眼。",
+      "next": "c5a_n0504"
+    },
+    {
+      "id": "c5a_n0504",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "「好了！」蒂克塔长长吐出一口气，回头向雷文与伏特竖起大拇指，「赤锤会矿工从废弃古矿最深处掘出来的这块【初阳髓核】，本是古魔导时代用来锚定濒死脏腑、调和狂暴魔力的生命稳态结晶。布鲁诺老哥把它当压箱底牌藏在矿哨里一直没舍得动，生用捏碎确实能硬吊住命，但冲击太霸道、会伤经脉。这几天梅莫莉亚小姐重新改写了里面的古代导流符文，师父把外框重锻成了星银缓冲壳，现在它已经是彻底零副作用的【魔导共鸣核心】！」",
+      "next": "c5a_n0505"
+    },
+    {
+      "id": "c5a_n0505",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "梅莫莉亚站在阵侧，温和地看着阵中的米蕾，声音轻柔却清晰：「米蕾，记住我昨天教你的话。你从头到尾都是百分之百的纯人类，你的魔力亲和之所以远超常人，不是什么诅咒，而是你与生俱来的天赋。今天我们不是把外来的力量硬塞进你身体里，而是帮你把原本散乱的魔力理顺，隔绝王宫母盘隔空扫过时带来的魔力躁动。」",
+      "next": "c5a_n0506"
+    },
+    {
+      "id": "c5a_n0506",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "安妮玛半跪在阵外随时待命，轻声叮嘱：「呼吸放慢，跟着雷文的声音走就好，有任何一点不舒服立刻告诉我。」",
+      "next": "c5a_n0507"
+    },
+    {
+      "id": "c5a_n0507",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "雷文蹲在法阵最前端的边缘，没有多余的紧张，只是隔着半步伸出手，稳稳握住了米蕾微微有些出汗的小手：「别怕，我就在这儿抓着你。」",
+      "next": "c5a_n0508"
+    },
+    {
+      "id": "c5a_n0508",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "米蕾用力点了点头，清亮澄澈的淡蓝紫眸子倒映着雷文的脸，随后缓缓闭上双眼：「嗯……来吧！」",
+      "next": "c5a_n0509"
+    },
+    {
+      "id": "c5a_n0509",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "「启阵！」",
+      "next": "c5a_n0510"
+    },
+    {
+      "id": "c5a_n0510",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "梅莫莉亚指尖星辉轻点，蒂克塔同步拨下晶柱开关！",
+      "next": "c5a_n0511"
+    },
+    {
+      "id": "c5a_n0511",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "嗡——",
+      "next": "c5a_n0512"
+    },
+    {
+      "id": "c5a_n0512",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "一道柔和温煦的白金流光自【魔导共鸣核心】缓缓荡开，顺着星银阵纹温顺地流进米蕾周身经脉。没有半分撕裂般的剧痛，也没有任何阴冷狂暴的黑红异象，静室里甚至飘起了一股晒过太阳的麦草般的清新气息。",
+      "next": "c5a_n0513"
+    },
+    {
+      "id": "c5a_n0513",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "法阵中央，米蕾微微蹙起的眉头渐渐舒展。她周身原本散逸在空气中、连自己都控制不住的高浓度魔力，此刻应声汇流，化作一圈圈清透璀璨的绯红与白金双色光带，在她身侧轻盈盘旋，最终如百川归海般稳稳收束进她的丹田。",
+      "next": "c5a_n0514"
+    },
+    {
+      "id": "c5a_n0514",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "随着温润的白金光晕缓缓铺开，女孩胸口那股每逢王宫异动便隐约翻涌的魔力躁动彻底平息，连雷文视野中那缕淡蓝紫微光也随之柔和安定了下来。",
+      "next": "c5a_n0515"
+    },
+    {
+      "id": "c5a_n0515",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "半刻钟后，光华尽数内敛。",
+      "next": "c5a_n0516"
+    },
+    {
+      "id": "c5a_n0516",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "米蕾缓缓睁开双眼。那一刻，她的眸子亮得盛满晨曦，眉宇间多了一份前所未有的笃定与从容。她试探着抬起右手，掌心向上轻轻一握——",
+      "next": "c5a_n0517"
+    },
+    {
+      "id": "c5a_n0517",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "一簇既温暖又凝实的绯红光焰瞬间在她指尖盛放，既化作一道护持周身的清澈光幕，又与雷文腰间佩着的【子盘残剑】同时发出一声清越愉悦的共鸣！",
+      "next": "c5a_n0518"
+    },
+    {
+      "id": "c5a_n0518",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "「成功了！！」蒂克塔激动得一把抱住旁边的伏特大宗师，安妮玛也松了口气，露出温柔的笑意。",
+      "next": "c5a_n0519"
+    },
+    {
+      "id": "c5a_n0519",
+      "section": "CHAPTER_05A",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "speaker": "[系统解锁",
+      "text": "米蕾完成【光明魔导觉醒】，解锁前排全能核心（arcane / slash）与后排支援双态自由切换；全员十五人完全体阵容齐备！]",
+      "next": "c5a_n0520"
+    },
+    {
+      "id": "c5a_n0520",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "米蕾立刻从法阵里跳起来，一把扑进雷文怀里，把脸颊贴在他胸口，声音里带着藏不住的雀跃与骄傲：",
+      "next": "c5a_n0521"
+    },
+    {
+      "id": "c5a_n0521",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "「雷文，你看！一点都不疼，而且脑子前所未有地清醒……我不用变成怪物，也不用靠什么可怕的东西，我真的可以站在你身边，跟你一起打赢这场仗了！」",
+      "next": "c5a_n0522"
+    },
+    {
+      "id": "c5a_n0522",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "雷文稳稳接住她，手臂环住这个已经快长到自己肩头的少女，胸口涌起一股滚烫的暖意：「嗯。我们一起打赢它。」",
+      "next": "c5a_n0523"
+    },
+    {
+      "id": "c5a_n0523",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "【系统提示】 米蕾完成【光明改命】觉醒！解锁真线专属高阶战技【绯红晨曦护盾】与【双星破妄共鸣】（与雷文【子盘残剑】同场时全队魔抗与破防大幅提升）。",
+      "next": "c5a_n0524"
+    },
+    {
+      "id": "c5a_n0524",
+      "section": "CHAPTER_05A",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "speaker": "场景二",
+      "text": "4 月 2 日 · 黎明前夜 · 黑夜酒馆全员十五人齐聚与【破晓之誓】",
+      "next": "c5a_n0525"
+    },
+    {
+      "id": "c5a_n0525",
+      "section": "CHAPTER_05A",
+      "type": "subtitle",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "【时间】 第 6 年 · 4 月 2 日 · 凌晨三点（距离总攻启动仅余一个时辰）",
+      "next": "c5a_n0526"
+    },
+    {
+      "id": "c5a_n0526",
+      "section": "CHAPTER_05A",
+      "type": "subtitle",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "【地点】 黑夜酒馆 · 一楼大厅与铅墙暗室",
+      "next": "c5a_n0527"
+    },
+    {
+      "id": "c5a_n0527",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "【在场阵容】 雷文、全员十五位女主角、伏特大宗师、布鲁诺、加雷斯、阿贝尔、汉斯、塞巴斯蒂安",
+      "next": "c5a_n0528"
+    },
+    {
+      "id": "c5a_n0528",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "这是王都六区最为寂静、也最为滚烫的一夜。",
+      "next": "c5a_n0529"
+    },
+    {
+      "id": "c5a_n0529",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "黑夜酒馆厚重的橡木门窗紧闭，黑绒窗帘挡住了所有外泄的灯火。大厅里却亮如白昼，空气里交织着麦芽酒的醇香、磨剑的铁锈味、新印小册子的松烟墨味，以及安妮玛刚调配好的止血草药清香。",
+      "next": "c5a_n0530"
+    },
+    {
+      "id": "c5a_n0530",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "一声极轻的暗号叩门声响起。伊芙蕾丝拉开侧门暗闩，一道身着银白轻甲、高马尾利落束在脑后的挺拔身影闪身而入，随手把一份还带着蜡封余温的王宫中门最新换防图按在了橡木桌上。",
+      "next": "c5a_n0531"
+    },
+    {
+      "id": "c5a_n0531",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "「久等了。」菲德莉娅卸下肩头的伪装斗篷，清冷坚毅的眸子扫过满屋子熟悉的面孔，最后稳稳落在雷文身上，嘴角难得扬起一抹如释重负的弧度，「巴尔克元帅已经被我用西门假警讯调去巡视外城墙，中门近卫营的换防空窗已确认延长至二十五分钟。这两年的苦肉计……总算演到头了。」",
+      "next": "c5a_n0532"
+    },
+    {
+      "id": "c5a_n0532",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "随着菲德莉娅正式归队，十五位女主角在黑夜酒馆第一次真正意义上全员满编齐聚：",
+      "next": "c5a_n0533"
+    },
+    {
+      "id": "c5a_n0533",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "* 王女布兰琪站在长桌一端，素雅绯裙外罩着利落的短斗篷，将一枚沉甸甸的王宫正殿侧廊青铜钥匙推到地图旁：「进宫之后的密道我来带路，雷克斯逃不掉。」",
+      "next": "c5a_n0534"
+    },
+    {
+      "id": "c5a_n0534",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "* 梅莫莉亚坐在灯火最暖的桌角，手里捧着伊芙蕾丝刚泡好的萨布里埃红茶，微笑着与蒂克塔、伏特大宗师做着最后一遍干扰器读数核对。",
+      "next": "c5a_n0535"
+    },
+    {
+      "id": "c5a_n0535",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "* 摘下眼罩后的努尔安静坐在雷文身侧半步，浅银灰双眸清澈沉静，正细致地替雷文将两柄备用短匕擦得雪亮。",
+      "next": "c5a_n0536"
+    },
+    {
+      "id": "c5a_n0536",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "* 圣殿双子并肩坐在一起，索莱尔还在小声念着保佑全员平安的短祷，一紧张差点咬到舌头；露娜则笑嘻嘻地往雷文和米蕾口袋里各塞了两块安神薄荷糖，嘱咐进殿后别被老国王的臭脸熏着。",
+      "next": "c5a_n0537"
+    },
+    {
+      "id": "c5a_n0537",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "* 安妮玛与埃琳娜、克莱尔已把最后一批急救药箱与中立贵族联署信清点完毕；奥蕾莉亚带着塞巴斯蒂安守在补给车旁；菲莉丝把颈间银铃彻底解下系在手腕上，随时准备上屋脊放响第一枚信号烟花；卡莲拍了拍腰间弯刀，发间赤红兽耳精神抖擞地竖着，笑着说城外早已一只王室猎犬都不剩。",
+      "next": "c5a_n0538"
+    },
+    {
+      "id": "c5a_n0538",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "* 门厅另一侧，布鲁诺与加雷斯带着赤锤会的工匠代表、阿贝尔抱着最后几捆准备撒满全城的《十年税银实录》、汉斯扶着城防军铁盔，齐刷刷向雷文抱拳颔首——只要信号升空，整个王都六区就会在同一刻彻底醒来。",
+      "next": "c5a_n0539"
+    },
+    {
+      "id": "c5a_n0539",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "* 吧台后，伊芙蕾丝动作优雅地启开一桶珍藏十年的麦芽陈酿，为大厅里每一个人都斟满了一只温热的木酒杯（米蕾的杯子里贴心地换成了热腾腾的蜂蜜苹果汁）。「今夜的酒钱，统统记在王座上那位胖国王头上。」她笑着举了举手里的醒酒器。",
+      "next": "c5a_n0540"
+    },
+    {
+      "id": "c5a_n0540",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "炉火旁，梅莫莉亚放下手里最后半杯冷掉的红茶，迎着大厅里十五道焦灼而明亮的目光，第一次把埋藏在王宫深处的惊天秘密摊开在众人面前——先王政变前夜莫尔斯盗走【时间母盘】、借禁忌神器将整座王国锁死在反复重置的七年死循环里，只要母盘不碎，今晚就算攻破王宫，天亮前一切仍会被强行倒回原点。",
+      "next": "c5a_n0541"
+    },
+    {
+      "id": "c5a_n0541",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "满座骤然寂静。菲德莉娅攥紧银盾、布兰琪垂眸抿唇、蒂克塔拍着怀里嗡鸣的【母盘逆向频率干扰器】沉声作证。雷文静静听着梅莫莉亚把真相说完，目光扫过身旁握紧旧剑柄的米蕾，却把「自己正是从七年后火海里掉回来的穿越者」那半截私密底细死死咽回了喉底——现在不是给这群已经背负太多的姑娘再添心病的时候，等亲手把母盘砸碎了，再说不迟。",
+      "next": "c5a_n0542"
+    },
+    {
+      "id": "c5a_n0542",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "距离黎明前的总攻，只剩最后半刻钟。",
+      "next": "c5a_n0543"
+    },
+    {
+      "id": "c5a_n0543",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "喧闹的整备声渐渐停了下来。大厅里所有人的目光，不约而同地汇聚到了站在火炉旁的雷文与米蕾身上。",
+      "next": "c5a_n0544"
+    },
+    {
+      "id": "c5a_n0544",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "雷文低头看了一眼身旁已抽条长高的少女。",
+      "next": "c5a_n0545"
+    },
+    {
+      "id": "c5a_n0545",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "从五年前贫民窟雪夜里那个缩在草堆里发抖、连一块黑面包都不敢伸手拿的小女孩，到今天眼里有光、指尖燃着温暖绯红晨曦的少女——这条路，他们一起走了整整五年。",
+      "next": "c5a_n0546"
+    },
+    {
+      "id": "c5a_n0546",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "雷文伸手解开领口铜扣，把肩上那件早已洗得微微发白、却在去年岁末被米蕾一针一线补上深红羊毛补丁与软鹿皮衬里的旧红披风取了下来，轻轻披在了米蕾的肩上。",
+      "next": "c5a_n0547"
+    },
+    {
+      "id": "c5a_n0547",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "这件曾经大得能把十一岁的她整个人裹进去拖在雪地上的旧披风，如今披在抽条长高的少女肩头，已经恰到好处地护住了她的双肩，下摆垂在膝弯，在灯火下泛着沉稳而滚烫的绯红。",
+      "next": "c5a_n0548"
+    },
+    {
+      "id": "c5a_n0548",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "米蕾微微一怔，随即双手稳稳拢住披风领口，抬起头。",
+      "next": "c5a_n0549"
+    },
+    {
+      "id": "c5a_n0549",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "她先看了一眼身旁的雷文，又缓缓环视黑夜酒馆里这十五张、以及门外无数张再也不肯低头屈服的鲜活面孔。少女深吸一口气，声音清亮而坚定，在大厅的每一寸空气里清晰回荡：",
+      "next": "c5a_n0550"
+    },
+    {
+      "id": "c5a_n0550",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "「过去这十年，王座上那个人偷走了大家的粮食、家人、自由，甚至想把所有人的明天都锁死在永远不会天亮的轮回里。」",
+      "next": "c5a_n0551"
+    },
+    {
+      "id": "c5a_n0551",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "米蕾指尖微抬，一缕清澈温暖的绯红晨曦之火在她掌心静静燃起，映亮了她披着旧红披风的挺拔身影，也映亮了在场每一个人的眼睛。",
+      "next": "c5a_n0552"
+    },
+    {
+      "id": "c5a_n0552",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "「但今晚，我们不再逃，也不再等谁来救我们了。无论王宫的大门有多厚、母盘的锁链有多重——在太阳升起之前，我们要亲手把属于这片土地的清晨，夺回来！」",
+      "next": "c5a_n0553"
+    },
+    {
+      "id": "c5a_n0553",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "【互动分支：黑夜酒馆 · 破晓之誓】",
+      "next": "c5a_n0554"
+    },
+    {
+      "id": "c5a_n0554",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "总攻时刻已至，请选择雷文的誓师动作：",
+      "next": "c5a_n0555"
+    },
+    {
+      "id": "c5a_n0555",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "* 【选项 A】 举起伊芙蕾丝倒满的麦芽酒杯，与全员十五人及六区战友碰杯共饮，敬「明天不再重来的清晨」（全员好感 +3、全员信赖 +5、slum_morale +5）",
+      "next": "c5a_n0556"
+    },
+    {
+      "id": "c5a_n0556",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "* 【选项 B】 牵起披着旧红披风的米蕾的手，亲手推开黑夜酒馆沉重的橡木门，迎着黎明前最冷的风迈出总攻第一步（awakening +5、米蕾好感 +6、全队进入终章决战亢奋状态）",
+      "next": "c5a_n0557"
+    },
+    {
+      "id": "c5a_n0557",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "▶ 分支 A 剧场：《敬不再重来的清晨》（选【选项 A】触发）",
+      "next": "c5a_n0558"
+    },
+    {
+      "id": "c5a_n0558",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "雷文笑了，转身从吧台端起那只装满麦芽陈酿的厚木杯，高高举过头顶。",
+      "next": "c5a_n0559"
+    },
+    {
+      "id": "c5a_n0559",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "「米蕾把最要紧的话都说完了，我也就不多废话。」雷文的目光缓缓扫过菲德莉娅、王女布兰琪、梅莫莉亚、努尔、圣殿双子、蒂克塔、伊芙蕾丝、安妮玛、奥蕾莉亚、埃琳娜、克莱尔、菲莉丝、卡莲，最后落在仰头望着自己的米蕾脸上，声音沉稳得像一块砸不碎的铁砧，「这一杯，不敬王室，不敬神明——敬咱们自己，也敬明天再也不会重来的清晨！」",
+      "next": "c5a_n0560"
+    },
+    {
+      "id": "c5a_n0560",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "酒杯还没举起来，雷文盯着炉火里那几张映得发暖的脸，握着杯壁的指节微微泛了白。他低头抿了一口酒，嗓音比平时低了半度：「老实说，明早要推那扇门，我心里也打鼓——怕这屋里好不容易烧热的炉子，回头又凉透了。」",
+      "next": "c5a_n0561"
+    },
+    {
+      "id": "c5a_n0561",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "桌底下忽然多了一截温热的手指，轻轻勾住他的小指晃了晃。雷文偏头撞进米蕾含笑的眼里，哼笑一声，把酒杯高高扬了起来：「行了，这回又不是我一个人抡锤。」",
+      "next": "c5a_n0562"
+    },
+    {
+      "id": "c5a_n0562",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "「敬清晨！！」",
+      "next": "c5a_n0563"
+    },
+    {
+      "id": "c5a_n0563",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "第一声碰杯是米蕾举着蜂蜜苹果汁清脆地撞上雷文的杯沿；紧接着，菲德莉娅爽朗地举杯相碰，蒂克塔差点把酒泼到自己工装裤上，卡莲和布鲁诺直接仰头豪饮，连一向端庄克制的王女布兰琪与梅莫莉亚，也各自含笑轻碰杯沿，将温热的麦芽酒一饮而尽。",
+      "next": "c5a_n0564"
+    },
+    {
+      "id": "c5a_n0564",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "努尔喝完酒，微微皱了下鼻尖，随即把空杯放回吧台，浅银灰的眸子静静看着雷文，轻声道：「味道有点苦，但很暖。」",
+      "next": "c5a_n0565"
+    },
+    {
+      "id": "c5a_n0565",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "「等打完这一仗，」伊芙蕾丝笑着把空酒桶一拍，「黑夜酒馆连摆三天免费流水席，全城想喝多少喝多少！」",
+      "next": "c5a_n0566"
+    },
+    {
+      "id": "c5a_n0566",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "满屋子的笑声与碰杯声驱散了决战前最后一丝阴霾。所有人都知道，今夜走出这扇门，便再无回头路——但看着身边并肩站着的这些人，没有一个人眼里有丝毫畏惧。",
+      "next": "c5a_n0567"
+    },
+    {
+      "id": "c5a_n0567",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "(数值结算：全员好感 +3、全员信赖 +5、slum_morale +5)",
+      "next": "c5a_n0568"
+    },
+    {
+      "id": "c5a_n0568",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "▶ 分支 B 剧场：《推开黎明之门》（选【选项 B】触发）",
+      "next": "c5a_n0569"
+    },
+    {
+      "id": "c5a_n0569",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "雷文没有再去拿酒杯。他静静看着披着自己旧红披风的米蕾，伸出右手，稳稳握住了她微暖的掌心。",
+      "next": "c5a_n0570"
+    },
+    {
+      "id": "c5a_n0570",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "「走吧，米蕾。」雷文低声道，「外面的人都等着呢。」",
+      "next": "c5a_n0571"
+    },
+    {
+      "id": "c5a_n0571",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "「嗯！」米蕾用力回握住他的手，另一只手稳稳扶住肩头的红披风领口。",
+      "next": "c5a_n0572"
+    },
+    {
+      "id": "c5a_n0572",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "雷文左手按上腰间微微震鸣的【子盘残剑 · 逆时破妄刃】，拉着米蕾一步步穿过自动向两侧让开的人群，走到黑夜酒馆那扇紧闭了整整五年的厚重橡木大门前。",
+      "next": "c5a_n0573"
+    },
+    {
+      "id": "c5a_n0573",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "背后，十五道坚定而沉稳的脚步声接连响起——菲德莉娅的铁甲轻响、蒂克塔背上干扰器的低微蜂鸣、努尔无声却如影随形的步伐、王女布兰琪与梅莫莉亚并肩而立的衣袂轻拂……",
+      "next": "c5a_n0574"
+    },
+    {
+      "id": "c5a_n0574",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "雷文深吸一口气，抬手拉开门闩，猛地推开了橡木大门！",
+      "next": "c5a_n0575"
+    },
+    {
+      "id": "c5a_n0575",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "黎明前四月最清冽的冷风轰然灌入，吹得酒馆里的灯火剧烈摇曳，却吹不灭门外那片早已悄然亮起的星火——下城巷口处，赤锤会的火把正沿着旧排水暗渠无声汇流；远处的屋脊上，菲莉丝放出的第一道绯红烟花骤然划破漆黑的夜空，紧接着，三千份《十年税银实录》如一场迟到了十年的大雪，纷纷扬扬洒向沉睡的王都六区！",
+      "next": "c5a_n0576"
+    },
+    {
+      "id": "c5a_n0576",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "「全员出击——目标，王宫正殿！」",
+      "next": "c5a_n0577"
+    },
+    {
+      "id": "c5a_n0577",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "雷文与米蕾并肩迈出大门，身后群星汇聚，迎着即将破晓的天际线，正式踏上了弑王破局的最后征途。",
+      "next": "c5a_n0578"
+    },
+    {
+      "id": "c5a_n0578",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "(数值结算：awakening +5、米蕾好感 +6、全队进入终章决战亢奋状态)",
+      "next": "c5a_n0579"
+    },
+    {
+      "id": "c5a_n0579",
+      "section": "CHAPTER_05A",
+      "type": "subtitle",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "第五章 · 轨道 A【真·反叛破局线（5-A）：群星汇聚】—— 完结结算",
+      "next": "c5a_n0580"
+    },
+    {
+      "id": "c5a_n0580",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "终章入轨状态确认（无缝衔接终章 · 轨道 A【绯红破晓】）：",
+      "next": "c5a_n0581"
+    },
+    {
+      "id": "c5a_n0581",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "* 王室五爪全数拔除：戈尔德（抄没）、犹大（毒网覆灭）、科尔沃（伏诛/努尔首解眼罩）、多米尼克（教廷倒戈）、莫尔斯（破壁伏诛/梅莫莉亚百年首出高塔）。",
+      "next": "c5a_n0582"
+    },
+    {
+      "id": "c5a_n0582",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "* 破局双器就绪：【子盘残剑 · 逆时破妄刃】（已装备）、【母盘逆向频率干扰器 · 完全体】（需 3 秒满载充能锁死母盘）。",
+      "next": "c5a_n0583"
+    },
+    {
+      "id": "c5a_n0583",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "* 全员战力满编：全员 15 位女主角（含菲德莉娅卧底归队、梅莫莉亚出塔参战、努尔破咒摘罩、米蕾光明觉醒）与六区民众/城防军内应/绯红民兵团全数集结完毕，王宫外围结界防御永久 -15%。",
+      "next": "c5a_n0584"
+    },
+    {
+      "id": "c5a_n0584",
+      "section": "CHAPTER_05A",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "* 下一章入口：终章 · 轨道 A【绯红破晓】（王宫总攻、王座大厅决战、雷文单人高光【冻结的三秒 · 黑白时停独行与三影斩断】、真线多结局与【绯红破晓 · 15 人光明后宫 End】）。",
+      "next": "c5a_n0584_end"
+    },
+    {
+      "id": "c5a_n0584_end",
+      "section": "CHAPTER_05A",
+      "type": "chapter_end",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-05",
+      "text": "第五章 A 完结",
+      "next": null
+    }
+  ]
+}

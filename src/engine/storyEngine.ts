@@ -4,6 +4,7 @@ import ch2Raw from '../data/crimson_scar_ch2_v1.json';
 import { ASSIGNMENT_TASKS, SUPPORT_CARD_CATALOG, expRequiredForNextLevel } from '../data/gameCatalog';
 import { compileChapter2Script } from './chapter2Compiler';
 import { compileExpeditionChapter, mergePermanentPartyGrowth } from './expeditionCompiler';
+import { getCachedStoryScript, getStoryRegistryEntry } from '../config/storyRegistry';
 import type {
   ActiveAssignment,
   ChapterId,
@@ -33,8 +34,10 @@ export function isDirectorInstructionLine(text?: string): boolean {
   const trimmed = text.trim();
   if (!trimmed) return false;
   if (/^\*\s+/.test(trimmed)) return true;
+  if (/^旁白[：:]\s*$/.test(trimmed)) return true;
+  if (/^《绯红刻痕[^》]*》/.test(trimmed) && trimmed.length <= 72) return true;
   if (
-    /^【(?:界面切换|场景\s*\/?\s*BG|场景|BG|BGM|SE|立绘|特效|战斗切换|战斗关键转折演出|CG切入|开发备注|剧本元信息|战斗结算与收网|第二章\s*[·・]?\s*第.+节完)/.test(
+    /^【(?:界面切换|场景\s*\/?\s*BG|场景环境|场景|光影与色调|镜头|演出|BG|BGM|SE|立绘|特效|战斗切换|战斗关键转折演出|CG切入|开发备注|剧本元信息|战斗结算与收网|第二章\s*[·・]?\s*第.+节完)/.test(
       trimmed
     )
   ) {
@@ -217,8 +220,14 @@ function normalizeStructuredNodes(rawNodes: any[], chapterId: ChapterId): Record
       bgm: raw.bgm,
       se: raw.se,
       effect: raw.effect || raw.fx,
+      vfx: typeof raw.vfx === 'string' ? raw.vfx : undefined,
+      vfxGlitch:
+        raw.vfxGlitch === 'light' || raw.vfxGlitch === 'medium' || raw.vfxGlitch === 'heavy'
+          ? raw.vfxGlitch
+          : undefined,
       theme: raw.theme || raw.uiTheme,
       speaker: raw.speaker,
+      speakerId: typeof raw.speakerId === 'string' ? raw.speakerId : undefined,
       sprites: Array.isArray(raw.sprites) ? raw.sprites : undefined,
       text,
       title: resolvedTitle,
@@ -257,7 +266,20 @@ export const CHAPTER1_GRAPH = normalizeStructuredNodes(ch1Raw.nodes as any[], 'C
 export const CHAPTER2_GRAPH = compileChapter2Script(ch2Raw.nodes as any[]);
 export const EXPEDITION_Y2_Y3_GRAPH = compileExpeditionChapter();
 
+export function getBundledChapterFallback(
+  fallbackId: 'PROLOGUE' | 'CHAPTER_01' | 'CHAPTER_02' | 'EXPEDITION_Y2_Y3'
+): { nodes: Record<string, StoryNode>; entryNode: string } {
+  if (fallbackId === 'PROLOGUE') return { nodes: PROLOGUE_GRAPH, entryNode: 'p1_001' };
+  if (fallbackId === 'CHAPTER_01') return { nodes: CHAPTER1_GRAPH, entryNode: 'c1_s1_001' };
+  if (fallbackId === 'CHAPTER_02') return { nodes: CHAPTER2_GRAPH, entryNode: 'c2_n0001' };
+  return { nodes: EXPEDITION_Y2_Y3_GRAPH, entryNode: 'exp01_intro' };
+}
+
 export function getChapterGraph(chapterId: ChapterId): Record<string, StoryNode> {
+  const cached = getCachedStoryScript(chapterId);
+  if (cached && Object.keys(cached.nodes).length > 0) {
+    return cached.nodes;
+  }
   if (chapterId === 'PROLOGUE') return PROLOGUE_GRAPH;
   if (chapterId === 'CHAPTER_01') return CHAPTER1_GRAPH;
   if (chapterId === 'CHAPTER_02') return CHAPTER2_GRAPH;
@@ -539,74 +561,180 @@ export function createInitialRunState(chapterId: ChapterId, meta: MetaState): Ru
     };
   }
 
-  // CHAPTER_02
+  if (chapterId === 'CHAPTER_02') {
+    return {
+      chapterId: 'CHAPTER_02',
+      currentNodeId: 'c2_n0001',
+      uiTheme: 'royal_illusion',
+      flags: { ng_plus_active: meta.ng_plus_active },
+      storyFlags: ['ch1_completed'],
+      timeline: {
+        year: 2,
+        month: 1,
+        day: 12,
+        seasonLabel: '严冬',
+        turn: 1,
+        time_of_day: '清晨',
+        ap: 2,
+        max_ap: 2,
+      },
+      macro: {
+        funds: 140,
+        royal_alert: 25,
+        slum_morale: 55,
+        merits: 0,
+        district_intel: {
+          slums: 70,
+          black_market: 65,
+          merchant: 15,
+          old_nobles: 10,
+          cathedral: 0,
+          royal_palace: 0,
+        },
+        unlocked_districts: ['slums', 'black_market', 'merchant', 'old_nobles'],
+      },
+      protagonist: {
+        soul_wear: 0,
+        corruption: 0,
+        awakening: Math.max(20, meta.awakening_floor),
+        loyal_tendency: 35,
+      },
+      progression: {
+        level: 7,
+        exp: 0,
+        nextLevelExp: expRequiredForNextLevel(7),
+      },
+      party: {
+        frontline: ['reven', 'fidelia', 'karen'],
+        support: ['milia', 'felis', 'anima'],
+        bench: [],
+      },
+      heroines: baseHeroines,
+      skillModules: { reven: 'A', fidelia: 'A', karen: 'A' },
+      equipment: {
+        reven: { weaponId: 'wpn_reven_blade', weaponLevel: 2, accessoryId: 'acc_ember_whetstone' },
+        fidelia: { weaponId: 'wpn_fidelia_lance', weaponLevel: 2, accessoryId: 'acc_silver_oath_seal' },
+        karen: { weaponId: 'wpn_karen_greatsword', weaponLevel: 2, accessoryId: 'acc_blackmarket_compass' },
+      },
+      ownedAccessories: ['acc_red_cloak_clasp', 'acc_silver_oath_seal', 'acc_blackmarket_compass', 'acc_ember_whetstone'],
+      clues: [...new Set([...meta.inherited_clues, '马库斯商会真品蜡印运单', '黑牙帮疑似持有王室红蜡印'])],
+      inventory: {
+        item_herb_pack: 3,
+        item_hot_pie: 2,
+        item_smoke_bomb: 2,
+        item_crimson_tonic: 1,
+        item_absinthe_elixir: 1,
+      },
+      visitedSpots: [],
+      assignmentsUnlocked: true,
+      activeAssignments: [],
+      patrolCompletedTurns: [],
+    };
+  }
+
+  // Generic dynamic v2.0 chapter / expedition / affection theater / mid-branch initial state
+  const cached = getCachedStoryScript(chapterId);
+  const regEntry = getStoryRegistryEntry(chapterId);
+  const isLateAct =
+    chapterId.startsWith('CHAPTER_05') ||
+    chapterId.startsWith('CHAPTER_06') ||
+    chapterId.startsWith('CHAOS_') ||
+    chapterId === 'EXPEDITION_Y5';
+  const isChaos = chapterId === 'CHAPTER_05B' || chapterId === 'CHAPTER_06B' || chapterId.startsWith('CHAOS_');
+  const year =
+    chapterId === 'CHAPTER_03' || chapterId === 'EXPEDITION_Y4'
+      ? 4
+      : chapterId === 'CHAPTER_04'
+      ? 4
+      : isLateAct
+      ? 5
+      : 3;
+
   return {
-    chapterId: 'CHAPTER_02',
-    currentNodeId: 'c2_n0001',
-    uiTheme: 'royal_illusion',
-    flags: { ng_plus_active: meta.ng_plus_active },
-    storyFlags: ['ch1_completed'],
+    chapterId,
+    currentNodeId: cached?.entryNode || '',
+    uiTheme: isChaos ? 'chaos_tyrant' : 'royal_illusion',
+    flags: {
+      ng_plus_active: meta.ng_plus_active,
+      milia_adult_awakened: isLateAct,
+    },
+    storyFlags: ['ch1_completed', 'ch2_completed'],
     timeline: {
-      year: 2,
-      month: 1,
-      day: 12,
-      seasonLabel: '严冬',
+      year,
+      month: chapterId === 'CHAPTER_04' ? 12 : 4,
+      day: 10,
+      seasonLabel: chapterId === 'CHAPTER_04' ? '深冬' : '流年',
       turn: 1,
-      time_of_day: '清晨',
+      time_of_day: '黄昏',
       ap: 2,
       max_ap: 2,
+      customHeader: regEntry?.eraLabel || undefined,
     },
     macro: {
-      funds: 140,
-      royal_alert: 25,
-      slum_morale: 55,
+      funds: 520,
+      royal_alert: isLateAct ? 65 : 38,
+      slum_morale: 78,
       merits: 0,
       district_intel: {
-        slums: 70,
-        black_market: 65,
-        merchant: 15,
-        old_nobles: 10,
-        cathedral: 0,
-        royal_palace: 0,
+        slums: 90,
+        black_market: 85,
+        merchant: 80,
+        old_nobles: 75,
+        cathedral: isLateAct ? 70 : 35,
+        royal_palace: isLateAct ? 60 : 20,
       },
-      unlocked_districts: ['slums', 'black_market', 'merchant', 'old_nobles'],
+      unlocked_districts: ['slums', 'black_market', 'merchant', 'old_nobles', 'cathedral', 'royal_palace'],
     },
     protagonist: {
-      soul_wear: 0,
-      corruption: 0,
-      awakening: Math.max(20, meta.awakening_floor),
-      loyal_tendency: 35,
+      soul_wear: isLateAct ? 24 : 8,
+      corruption: isChaos ? 60 : 0,
+      awakening: Math.max(isLateAct ? 65 : 40, meta.awakening_floor),
+      loyal_tendency: 20,
     },
     progression: {
-      level: 7,
+      level: isLateAct ? 18 : 12,
       exp: 0,
-      nextLevelExp: expRequiredForNextLevel(7),
+      nextLevelExp: expRequiredForNextLevel(isLateAct ? 18 : 12),
     },
     party: {
       frontline: ['reven', 'fidelia', 'karen'],
-      support: ['milia', 'felis', 'anima'],
-      bench: [],
+      support: ['milia', 'felis', 'aurelia'],
+      bench: ['anima', 'ticta'],
     },
-    heroines: baseHeroines,
+    heroines: Object.fromEntries(
+      Object.entries(baseHeroines).map(([k, v]) => [
+        k,
+        { ...v, affection: Math.max(v.affection, 60), trust: Math.max(v.trust, 60), recruited: true },
+      ])
+    ),
     skillModules: { reven: 'A', fidelia: 'A', karen: 'A' },
     equipment: {
-      reven: { weaponId: 'wpn_reven_blade', weaponLevel: 2, accessoryId: 'acc_ember_whetstone' },
-      fidelia: { weaponId: 'wpn_fidelia_lance', weaponLevel: 2, accessoryId: 'acc_silver_oath_seal' },
-      karen: { weaponId: 'wpn_karen_greatsword', weaponLevel: 2, accessoryId: 'acc_blackmarket_compass' },
+      reven: { weaponId: 'wpn_reven_blade', weaponLevel: 4, accessoryId: 'acc_ember_whetstone' },
+      fidelia: { weaponId: 'wpn_fidelia_lance', weaponLevel: 4, accessoryId: 'acc_silver_oath_seal' },
+      karen: { weaponId: 'wpn_karen_greatsword', weaponLevel: 4, accessoryId: 'acc_blackmarket_compass' },
     },
-    ownedAccessories: ['acc_red_cloak_clasp', 'acc_silver_oath_seal', 'acc_blackmarket_compass', 'acc_ember_whetstone'],
-    clues: [...new Set([...meta.inherited_clues, '马库斯商会真品蜡印运单', '黑牙帮疑似持有王室红蜡印'])],
+    ownedAccessories: [
+      'acc_red_cloak_clasp',
+      'acc_silver_oath_seal',
+      'acc_blackmarket_compass',
+      'acc_ember_whetstone',
+    ],
+    clues: [...new Set([...meta.inherited_clues])],
     inventory: {
-      item_herb_pack: 3,
-      item_hot_pie: 2,
-      item_smoke_bomb: 2,
-      item_crimson_tonic: 1,
-      item_absinthe_elixir: 1,
+      item_herb_pack: 5,
+      item_hot_pie: 3,
+      item_smoke_bomb: 3,
+      item_crimson_tonic: 3,
+      item_absinthe_elixir: 3,
+      item_shock_grenade: 3,
     },
     visitedSpots: [],
     assignmentsUnlocked: true,
     activeAssignments: [],
     patrolCompletedTurns: [],
+    permanentPartyGrowth: {},
+    skillUpgrades: [],
+    viewedTheaters: [],
   };
 }
 

@@ -1,0 +1,152 @@
+{
+  "version": "1.0.0",
+  "character": "milia",
+  "displayName": "米蕾",
+  "canvasSize": [
+    512,
+    512
+  ],
+  "defaultOutfitId": "milia_01_bread",
+  "pseudoLive2DDefaults": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.96
+    },
+    "breath": {
+      "scaleYMin": 0.985,
+      "scaleYMax": 1.018,
+      "scaleXMin": 0.992,
+      "scaleXMax": 1.01,
+      "translateYMaxPx": -3.5,
+      "periodMs": 2800
+    },
+    "sway": {
+      "rotateDegMax": 1.8,
+      "periodMs": 4200
+    },
+    "blink": {
+      "minIntervalMs": 2800,
+      "maxIntervalMs": 5600,
+      "durationMs": 130,
+      "doubleBlinkChance": 0.22
+    },
+    "clickReaction": {
+      "expression": "happy",
+      "durationMs": 1400,
+      "jumpPx": -14,
+      "squashScaleX": 1.06,
+      "squashScaleY": 0.93
+    }
+  },
+  "outfits": [
+    {
+      "id": "milia_01_bread",
+      "name": "雨巷抱面包小米蕾",
+      "ageStage": "幼年波波头期（第1～2年）",
+      "unlockCondition": "初始默认解锁",
+      "unlockKey": "default",
+      "spoilerGuard": false,
+      "sprites": {
+        "base": "/assets/mascots/milia/sd_milia_01_bread_base.webp",
+        "blink": "/assets/mascots/milia/sd_milia_01_bread_blink.webp",
+        "happy": "/assets/mascots/milia/sd_milia_01_bread_happy.webp"
+      },
+      "bubbles": [
+        "大哥哥！面包还是热乎的！",
+        "咬一小口……就一小口哦！",
+        "有米蕾在，今天也要加油！"
+      ]
+    },
+    {
+      "id": "milia_02_helper",
+      "name": "安全屋围裙小帮手米蕾",
+      "ageStage": "幼年波波头期（第1～2年）",
+      "unlockCondition": "完成序章/早期安全屋日常事件",
+      "unlockKey": "milestone_safehouse_daily",
+      "spoilerGuard": false,
+      "sprites": {
+        "base": "/assets/mascots/milia/sd_milia_02_helper_base.webp",
+        "blink": "/assets/mascots/milia/sd_milia_02_helper_blink.webp",
+        "happy": "/assets/mascots/milia/sd_milia_02_helper_happy.webp"
+      },
+      "bubbles": [
+        "晚饭马上就好，不许偷吃！",
+        "围裙是不是有点大……但我能干活的！",
+        "欢迎回家，先喝口热汤吧～"
+      ]
+    },
+    {
+      "id": "milia_03_winter",
+      "name": "雪夜暖绒米蕾",
+      "ageStage": "幼年微成长期（第2章 / 远征一）",
+      "unlockCondition": "通关第二章或远征一副本",
+      "unlockKey": "clear_ch2_or_exp1",
+      "spoilerGuard": false,
+      "sprites": {
+        "base": "/assets/mascots/milia/sd_milia_03_winter_base.webp",
+        "blink": "/assets/mascots/milia/sd_milia_03_winter_blink.webp",
+        "happy": "/assets/mascots/milia/sd_milia_03_winter_happy.webp"
+      },
+      "bubbles": [
+        "呼——哈……手给你捂暖和！",
+        "热可可分你一半，甜滋滋的～",
+        "下雪啦，毛领暖烘烘的！"
+      ]
+    },
+    {
+      "id": "milia_04_expedition",
+      "name": "小小远征队米蕾",
+      "ageStage": "齐肩中长发期（第3～4年 / 远征二～三）",
+      "unlockCondition": "通关远征二或远征三副本",
+      "unlockKey": "clear_exp2_or_exp3",
+      "spoilerGuard": false,
+      "sprites": {
+        "base": "/assets/mascots/milia/sd_milia_04_expedition_base.webp",
+        "blink": "/assets/mascots/milia/sd_milia_04_expedition_blink.webp",
+        "happy": "/assets/mascots/milia/sd_milia_04_expedition_happy.webp"
+      },
+      "bubbles": [
+        "行李打包好啦，出发去远征！",
+        "看我的木剑！坏蛋全打跑！",
+        "这一次，换米蕾走在前面探路！"
+      ]
+    },
+    {
+      "id": "milia_05_teaparty",
+      "name": "茶会礼服米蕾",
+      "ageStage": "及背长发少女期（第5年 / 远征四）",
+      "unlockCondition": "通关远征四或解锁王城茶会剧情",
+      "unlockKey": "clear_exp4_or_teaparty",
+      "spoilerGuard": false,
+      "sprites": {
+        "base": "/assets/mascots/milia/sd_milia_05_teaparty_base.webp",
+        "blink": "/assets/mascots/milia/sd_milia_05_teaparty_blink.webp",
+        "happy": "/assets/mascots/milia/sd_milia_05_teaparty_happy.webp"
+      },
+      "bubbles": [
+        "裙摆转起来……好看吗？",
+        "红茶温度刚刚好，请慢用～",
+        "布兰琪姐姐选的礼服，好精致呀！"
+      ]
+    },
+    {
+      "id": "milia_06_awakened",
+      "name": "成年红披风觉醒米蕾",
+      "ageStage": "终章成年期（第6～7年）",
+      "unlockCondition": "通关真结局后解锁（未解锁前显示剪影与「？？？」）",
+      "unlockKey": "clear_true_ending",
+      "spoilerGuard": true,
+      "lockedDisplayName": "？？？",
+      "sprites": {
+        "base": "/assets/mascots/milia/sd_milia_06_awakened_base.webp",
+        "blink": "/assets/mascots/milia/sd_milia_06_awakened_blink.webp",
+        "happy": "/assets/mascots/milia/sd_milia_06_awakened_happy.webp"
+      },
+      "bubbles": [
+        "这一次，换我来守护你的背后。",
+        "你看，我终于长成能与你并肩的样子了。",
+        "无论时间倒流多少次，我都会找到你。"
+      ]
+    }
+  ]
+}

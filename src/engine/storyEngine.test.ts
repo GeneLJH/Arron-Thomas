@@ -30,6 +30,7 @@ import {
   resolveCgAsset,
   resolveCharacterBySpeaker,
   resolveCharacterBySpriteId,
+  resolveNgPlusRealityCg,
 } from '../config/assetRegistry';
 import { parseCh2StateDelta } from './chapter2Compiler';
 import { collectChapterAssetUrls, collectLookaheadAssetUrls } from '../utils/imagePreloader';
@@ -290,12 +291,14 @@ test('All 64 manifest v2 WebP assets (17 sprites incl. Reven, 27 BGs, 6 mobs, 5 
   assert.equal(isRealAssetAvailable('/assets/ui/title_bg_crimson_throne.webp'), true);
   assert.equal(isRealAssetAvailable('./assets/ui/title_bg_crimson_throne.webp'), true);
 
-  // Verify Prologue Section 1 does NOT trigger mismatched giant-clock CG-P01a/b, while alley/safehouse CGs stay intact
+  // Verify Prologue Section 1 shows clockless burning throne first (p1_002..p1_c1_b), then CG-P01a -> CG-P01b at pocket-watch reveal
   assert.equal(PROLOGUE_GRAPH.p1_003?.cgId, undefined);
   assert.equal(PROLOGUE_GRAPH.p1_005?.cgId, undefined);
   assert.equal(PROLOGUE_GRAPH.p1_003?.bg, 'BG-20_throne_burning');
   assert.ok((PROLOGUE_GRAPH.p1_003?.sprites?.length || 0) >= 2, 'p1_003 renders Reven + Rex sprites over BG-20_throne_burning');
-  assert.notEqual(resolveCgAsset('CG-M01').id, 'CG-P01a', 'CG-M01 must not alias to giant-clock CG-P01a');
+  assert.equal(PROLOGUE_GRAPH.p1_006?.cgId, 'CG-P01a');
+  assert.equal(PROLOGUE_GRAPH.p1_008?.cgId, 'CG-P01b');
+  assert.equal(PROLOGUE_GRAPH.p1_010?.cgId, 'CG-P01b');
   assert.equal(PROLOGUE_GRAPH.p3_001?.cgId, 'CG-P02a');
   assert.equal(PROLOGUE_GRAPH.p3_branch_b?.cgId, 'CG-P02b');
   assert.equal(PROLOGUE_GRAPH.p3_ab_merge?.cgId, 'CG-P03');
@@ -376,7 +379,6 @@ test('sanitizeDialogueText removes Chinese/English parentheticals cleanly and ZE
 test('Image preloader lookahead (8 nodes) and chapter scanners collect deduplicated verified real WebP assets only', () => {
   const prologueLookahead = collectLookaheadAssetUrls(PROLOGUE_GRAPH, 'p1_001', 8, false);
   assert.ok(prologueLookahead.length >= 2, `Expected >=2 lookahead assets from p1_001, got ${prologueLookahead.length}`);
-  assert.ok(!prologueLookahead.some((u) => u.includes('CG-P01')), 'Prologue opening lookahead must not preload giant-clock CG-P01a/b');
   assert.ok(prologueLookahead.some((u) => u.includes('BG-20b')), 'Prologue lookahead includes BG-20b');
 
   const ch1Lookahead = collectLookaheadAssetUrls(CHAPTER1_GRAPH, 'c1_s1_001', 8, false);
@@ -502,11 +504,17 @@ test('Prologue Section 1 displays 王历 742 年 · 霜月 · 王城陷落之夜
   assert.equal(formatHudTimestamp(initialRun.timeline, PROLOGUE_GRAPH.p1_002), '王历 742 年 · 霜月 · 王城陷落之夜');
   assert.equal(formatHudTimestamp(initialRun.timeline, PROLOGUE_GRAPH.p1_003), '王历 742 年 · 霜月 · 王城陷落之夜');
 
-  // Ensure no PROLOGUE_01 node binds CG-P01a/CG-P01b
-  for (const node of Object.values(PROLOGUE_GRAPH)) {
-    if (node.section === 'PROLOGUE_01') {
-      assert.equal(node.cgId, undefined, `PROLOGUE_01 node ${node.id} must not display giant-clock CG`);
-    }
+  // Prologue Section 1 order: clockless burning throne first (p1_001..p1_c1_b), then golden-clock King CGs (CG-P01a -> CG-P01b)
+  for (const id of ['p1_001', 'p1_002', 'p1_002_p2', 'p1_003', 'p1_003_p2', 'p1_004', 'p1_004_p2', 'p1_005', 'p1_choice_1', 'p1_c1_a', 'p1_c1_b']) {
+    assert.equal(PROLOGUE_GRAPH[id]?.cgId, undefined, `Opening node ${id} stays clockless before pocket-watch reveal`);
+  }
+  for (const id of ['p1_006', 'p1_007', 'p1_007_p2']) {
+    assert.equal(PROLOGUE_GRAPH[id]?.cgId, 'CG-P01a', `Watch reveal node ${id} displays CG-P01a`);
+    assert.equal(PROLOGUE_GRAPH[id]?.hideSprites, true);
+  }
+  for (const id of ['p1_008', 'p1_008_p2', 'p1_008_react', 'p1_009', 'p1_010', 'p1_010_p2']) {
+    assert.equal(PROLOGUE_GRAPH[id]?.cgId, 'CG-P01b', `Wine toast / time freeze node ${id} displays CG-P01b`);
+    assert.equal(PROLOGUE_GRAPH[id]?.hideSprites, true);
   }
 
   // Upon entering PROLOGUE_02 (p2_001 -> p2_001b after pocket watch rewind)
@@ -594,6 +602,55 @@ test('Android hardware back button closes open modals first and requires double-
   const secondSlow = resolveAndroidBackAction({ hasOpenModal: false, lastBackPressAt: 5000, now: 7500 });
   assert.equal(secondSlow.kind, 'prompt_exit');
   assert.equal(secondSlow.nextLastBackPressAt, 7500);
+});
+
+test('CG-M03_FILTER (130) and CG-M03_REALITY (04) wire Playthrough 1 illusion and NG+ reality flash cleanly', () => {
+  const filterCg = resolveCgAsset('CG-M03_FILTER');
+  const realityCg = resolveCgAsset('CG-M03_REALITY');
+
+  assert.equal(filterCg.src, './assets/aistudio/Anima______00130__e0f61360.png');
+  assert.equal(realityCg.src, './assets/aistudio/CG_Diff_Base_00004__e9ff5646.png');
+  assert.equal(filterCg.ngPlusRealityId, 'CG-M03_REALITY');
+  assert.equal(filterCg.ngPlusRealitySrc, './assets/aistudio/CG_Diff_Base_00004__e9ff5646.png');
+  assert.equal(isRealAssetAvailable(filterCg.src), true);
+  assert.equal(isRealAssetAvailable(realityCg.src), true);
+
+  // Playthrough 1: strictly NO reality flash overlay
+  const metaP1 = createDefaultMetaState();
+  assert.equal(resolveNgPlusRealityCg(filterCg, metaP1), null);
+
+  // NG+ via ng_plus_active flag OR loop_count >= 2: resolves to CG-M03_REALITY (04)
+  const ngByFlag = resolveNgPlusRealityCg(filterCg, { ...metaP1, ng_plus_active: true });
+  assert.deepEqual(ngByFlag, {
+    id: 'CG-M03_REALITY',
+    src: './assets/aistudio/CG_Diff_Base_00004__e9ff5646.png',
+    title: realityCg.title,
+  });
+  const ngByLoop = resolveNgPlusRealityCg(filterCg, { ...metaP1, ng_plus_active: false, loop_count: 2 });
+  assert.equal(ngByLoop?.id, 'CG-M03_REALITY');
+  assert.equal(ngByLoop?.src, './assets/aistudio/CG_Diff_Base_00004__e9ff5646.png');
+
+  // Prologue p2_004 / p2_005 reference CG-M03_FILTER with hideSprites=true
+  assert.equal(PROLOGUE_GRAPH.p2_004?.cgId, 'CG-M03_FILTER');
+  assert.equal(PROLOGUE_GRAPH.p2_004?.hideSprites, true);
+  assert.equal(PROLOGUE_GRAPH.p2_005?.cgId, 'CG-M03_FILTER');
+  assert.equal(PROLOGUE_GRAPH.p2_005?.hideSprites, true);
+
+  // Lookahead preloader from p2_004 preloads BOTH 130 (illusion) and 04 (NG+ reality)
+  const lookahead = collectLookaheadAssetUrls(PROLOGUE_GRAPH, 'p2_004', 2, false);
+  assert.ok(lookahead.includes(filterCg.src), 'Preloader includes Playthrough 1 illusion CG 130');
+  assert.ok(lookahead.includes(realityCg.src), 'Preloader includes NG+ reality CG 04');
+});
+
+test('CG-P02c (kill Milia branch) resolves to uploaded CG and plays on p3_branch_c after choosing C', () => {
+  const killCg = resolveCgAsset('CG-P02c');
+  assert.equal(killCg.src, './assets/aistudio/Anima______00133__d7797b85.png');
+  assert.equal(isRealAssetAvailable(killCg.src), true);
+  assert.equal(PROLOGUE_GRAPH.p3_branch_c?.cgId, 'CG-P02c');
+  assert.equal(PROLOGUE_GRAPH.p3_branch_c?.hideSprites, true);
+
+  const choiceLookahead = collectLookaheadAssetUrls(PROLOGUE_GRAPH, 'p3_four_choice', 2, false);
+  assert.ok(choiceLookahead.includes(killCg.src), 'Preloader from p3_four_choice preloads CG-P02c');
 });
 
 

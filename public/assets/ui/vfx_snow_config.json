@@ -1,0 +1,87 @@
+{
+  "vfxId": "VFX_WINTER_SNOW",
+  "spriteSheet": "vfx_snowflake_particles_sheet.webp",
+  "grid": {
+    "cols": 3,
+    "rows": 3,
+    "frameCount": 9
+  },
+  "frostOverlay": "vfx_snow_frost_vignette.webp",
+  "presets": {
+    "light_snow": {
+      "particleCount": 45,
+      "sizeRangePx": [
+        10,
+        24
+      ],
+      "fallSpeedPxPerSec": [
+        35,
+        85
+      ],
+      "windDriftPxPerSec": [
+        -18,
+        12
+      ],
+      "swayAmplitudePx": 16,
+      "rotationDegPerSec": [
+        -35,
+        35
+      ],
+      "opacityRange": [
+        0.45,
+        0.85
+      ],
+      "frostOverlayOpacity": 0.0
+    },
+    "winter_march": {
+      "particleCount": 90,
+      "sizeRangePx": [
+        12,
+        32
+      ],
+      "fallSpeedPxPerSec": [
+        75,
+        150
+      ],
+      "windDriftPxPerSec": [
+        -65,
+        -20
+      ],
+      "swayAmplitudePx": 22,
+      "rotationDegPerSec": [
+        -60,
+        60
+      ],
+      "opacityRange": [
+        0.55,
+        0.95
+      ],
+      "frostOverlayOpacity": 0.35
+    },
+    "blizzard_storm": {
+      "particleCount": 160,
+      "sizeRangePx": [
+        14,
+        42
+      ],
+      "fallSpeedPxPerSec": [
+        140,
+        280
+      ],
+      "windDriftPxPerSec": [
+        -180,
+        -90
+      ],
+      "swayAmplitudePx": 30,
+      "rotationDegPerSec": [
+        -120,
+        120
+      ],
+      "opacityRange": [
+        0.65,
+        1.0
+      ],
+      "frostOverlayOpacity": 0.7
+    }
+  }
+}

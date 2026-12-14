@@ -201,6 +201,76 @@ body {
   animation: miliaHappyBounce 420ms cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
+/* Milia Pseudo-Live2D Animations (Pivot anchored at feet 50% 96%, parameters driven by manifest CSS vars) */
+@keyframes miliaPseudoBreath {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scaleX(var(--milia-breath-sx-max, 1.01)) scaleY(var(--milia-breath-sy-min, 0.985));
+  }
+  50% {
+    transform: translate3d(0, var(--milia-breath-ty, -3.5px), 0) scaleX(var(--milia-breath-sx-min, 0.992)) scaleY(var(--milia-breath-sy-max, 1.018));
+  }
+}
+
+.milia-live2d-breath {
+  animation: miliaPseudoBreath var(--milia-breath-period, 2800ms) ease-in-out infinite;
+  will-change: transform;
+}
+
+@keyframes miliaPseudoSway {
+  0%, 100% {
+    transform: rotate(calc(var(--milia-sway-deg, 1.8deg) * -1));
+  }
+  50% {
+    transform: rotate(var(--milia-sway-deg, 1.8deg));
+  }
+}
+
+.milia-live2d-sway {
+  animation: miliaPseudoSway var(--milia-sway-period, 4200ms) ease-in-out infinite;
+  will-change: transform;
+}
+
+@keyframes miliaJellyBounce {
+  0% {
+    transform: translate3d(0, 0, 0) scaleX(1) scaleY(1);
+  }
+  16% {
+    transform: translate3d(0, 1px, 0) scaleX(var(--milia-squash-sx, 1.06)) scaleY(var(--milia-squash-sy, 0.93));
+  }
+  44% {
+    transform: translate3d(0, var(--milia-jump-y, -14px), 0) scaleX(0.95) scaleY(1.06);
+  }
+  70% {
+    transform: translate3d(0, 0, 0) scaleX(1.04) scaleY(0.95);
+  }
+  86% {
+    transform: translate3d(0, -3px, 0) scaleX(0.985) scaleY(1.02);
+  }
+  100% {
+    transform: translate3d(0, 0, 0) scaleX(1) scaleY(1);
+  }
+}
+
+.milia-live2d-jelly {
+  animation: miliaJellyBounce 560ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  will-change: transform;
+}
+
+@keyframes miliaBubblePop {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 6px, 0) scale(0.94);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+.milia-bubble-pop {
+  animation: miliaBubblePop 190ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
 /* Portrait Staging Motions */
 @keyframes portraitHop {
   0%, 100% { transform: translate3d(0, 0, 0) scale(1.03); }
@@ -236,9 +306,9 @@ body {
   animation: portraitFadeIn 280ms ease-out both;
 }
 
-/* 120ms Flicker-Free Expression & Background Swap Fade */
+/* 180ms Flicker-Free Expression & Background Swap Fade */
 .portrait-swap-in {
-  animation: portraitFadeIn 120ms ease-out both;
+  animation: portraitFadeIn 180ms ease-out both;
 }
 
 /* Battle Cut-in Horizontal Banner */
@@ -293,6 +363,33 @@ body {
 .fx-shake-light { animation: shakeLight 320ms cubic-bezier(0.36, 0.07, 0.19, 0.97) both; }
 .fx-shake-medium { animation: shakeMedium 460ms cubic-bezier(0.36, 0.07, 0.19, 0.97) both; }
 .fx-shake-heavy { animation: shakeHeavy 620ms cubic-bezier(0.36, 0.07, 0.19, 0.97) both; }
+
+/* Temporal Watch Glitch Stage Shake (±4px medium / ±10px heavy) */
+@keyframes temporalShakeMedium {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  12% { transform: translate3d(-4px, 2px, 0); }
+  26% { transform: translate3d(4px, -3px, 0); }
+  42% { transform: translate3d(-3px, -2px, 0); }
+  58% { transform: translate3d(4px, 2px, 0); }
+  74% { transform: translate3d(-2px, 3px, 0); }
+  88% { transform: translate3d(2px, -1px, 0); }
+}
+
+@keyframes temporalShakeHeavy {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  8% { transform: translate3d(-10px, 6px, 0); }
+  18% { transform: translate3d(10px, -7px, 0); }
+  28% { transform: translate3d(-9px, -6px, 0); }
+  38% { transform: translate3d(9px, 8px, 0); }
+  48% { transform: translate3d(-10px, 4px, 0); }
+  58% { transform: translate3d(8px, -8px, 0); }
+  70% { transform: translate3d(-6px, 5px, 0); }
+  84% { transform: translate3d(4px, -3px, 0); }
+}
+
+.fx-temporal-shake-medium { animation: temporalShakeMedium 550ms steps(2, end) both; }
+.fx-temporal-shake-heavy { animation: temporalShakeHeavy 1100ms steps(2, end) both; }
+.temporal-glitch-canvas { image-rendering: pixelated; }
 
 /* Time Freeze & Crimson Watch Pulse */
 @keyframes timeFreezeFlash {
@@ -531,6 +628,9 @@ body {
 
 @media (prefers-reduced-motion: reduce) {
   .milia-sd-gpu,
+  .milia-live2d-breath,
+  .milia-live2d-sway,
+  .milia-live2d-jelly,
   .fx-shake-light,
   .fx-shake-medium,
   .fx-shake-heavy,

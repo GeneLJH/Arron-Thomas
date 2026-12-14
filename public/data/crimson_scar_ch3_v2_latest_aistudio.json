@@ -1,0 +1,5856 @@
+{
+  "schemaVersion": "2.0-aistudio-baroque-crimson",
+  "version": "2.0.0-latest",
+  "chapterId": "CHAPTER_03",
+  "title": "第三章：【王城钟楼与无声影鸦】",
+  "sourceFile": "main_03_ch3.txt",
+  "entryNode": "c3_n0001",
+  "nodes": [
+    {
+      "id": "c3_n0001",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-03",
+      "text": "《绯红刻痕 ～逆时勇者与幼年魔王的弑王谭～》第三章：【沙漏的裂纹与白衣之毒】",
+      "next": "c3_n0002"
+    },
+    {
+      "id": "c3_n0002",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-03",
+      "text": "* 时间跨度：第 4 年 · 2 月 18 日（早春寒雨）— 第 4 年 · 3 月 21 日（春分黄昏）",
+      "next": "c3_n0003"
+    },
+    {
+      "id": "c3_n0003",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-03",
+      "text": "* 衔接前置：紧接《换季间章四（第 3 年 11 月 28 日）》（间隔 2 个月 21 天，严守单次跳转 ≤ 1 季度）",
+      "next": "c3_n0004"
+    },
+    {
+      "id": "c3_n0004",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-03",
+      "text": "* 核心舞台：艾尔登皇家王城外围、白银偏殿、王家禁书库、蔷薇温室、王城钟楼回廊、贫民窟安全屋",
+      "next": "c3_n0005"
+    },
+    {
+      "id": "c3_n0005",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-03",
+      "text": "* 新登场核心女主（3 位）：",
+      "next": "c3_n0006"
+    },
+    {
+      "id": "c3_n0006",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-03",
+      "text": "* 布兰琪·维南·德·阿瓦鲁斯（纯白高塔 · 囚蝶｜19 岁｜王室白切黑病娇王女）",
+      "next": "c3_n0007"
+    },
+    {
+      "id": "c3_n0007",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-03",
+      "text": "* 梅莫莉亚·萨布里埃（逆流时砂 · 司录｜26 岁｜宫廷禁书库慵懒毒舌女巫）",
+      "next": "c3_n0008"
+    },
+    {
+      "id": "c3_n0008",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-03",
+      "text": "* 努尔·夏滕（无光暗幕 · 影刺｜18 岁｜王室暗部「影鸦」00 号三无影卫）",
+      "next": "c3_n0009"
+    },
+    {
+      "id": "c3_n0009",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-03",
+      "text": "* 关键反派与配角：胖国王雷克斯（49 岁，昏庸爽约/未亲面勇者）、内务总管弗拉特·帕拉斯、宫廷首席魔导师莫尔斯（伏笔）、影鸦教官科尔沃（幕后）、第 13 号前任勇者西格弗里德（遗物与绝笔日记）",
+      "next": "c3_n0010"
+    },
+    {
+      "id": "c3_n0010",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-03",
+      "text": "* 本章核心里程碑：拔除内务总管弗拉特（激活 flag_blanche_flatt_removed）、揭开第 13 号前任勇者与「赤金密令」固定马甲真相冰山一角、BOSS 战收编 00 号影卫努尔、触发中期主线分岔点 1（主线推进第四章 / 避世逃亡线 / 愚忠清洗线）",
+      "next": "c3_n0011"
+    },
+    {
+      "id": "c3_n0011",
+      "section": "CHAPTER_03",
+      "type": "subtitle",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-05",
+      "text": "第一节：《受诏觐见与白银偏殿的微笑剧毒》",
+      "next": "c3_n0012"
+    },
+    {
+      "id": "c3_n0012",
+      "section": "CHAPTER_03",
+      "type": "subtitle",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-05",
+      "text": "【时间】第 4 年 · 2 月 18 日 · 上午九点半（早春料峭，王城石阶覆着一层薄霜）",
+      "next": "c3_n0013"
+    },
+    {
+      "id": "c3_n0013",
+      "section": "CHAPTER_03",
+      "type": "subtitle",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "【场景 / BG】BG-21_royal_antechamber.webp（艾尔登王宫白银偏殿：高耸的彩色玻璃窗透下苍白冬末天光，廊柱镶满鎏金浮雕，高台上的暗红绒椅空无一人，案几上残留着半盘糖渍葡萄与倾倒的宝石银杯，炉火烧得旺到近乎闷热，空气里弥漫着浓甜的熏香与宿醉般的果酒味）",
+      "next": "c3_n0014"
+    },
+    {
+      "id": "c3_n0014",
+      "section": "CHAPTER_03",
+      "type": "subtitle",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "【BGM】BGM-11《镀金回廊的暗流》（低沉大提琴拨弦配轻缓华丽的羽管键琴）",
+      "next": "c3_n0015"
+    },
+    {
+      "id": "c3_n0015",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "【SE】SE_ARMOR_STEP + SE_HEAVY_DOOR（仪仗铁戟顿地声、厚重雕花橡木门缓缓推开声）",
+      "next": "c3_n0016"
+    },
+    {
+      "id": "c3_n0016",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "旁白：",
+      "next": "c3_n0017"
+    },
+    {
+      "id": "c3_n0017",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "距离北境残匪那场硬仗过去将近三个月，王城内务府的鎏金诏书终于还是送到了贫民窟外围的旧木屋门口。",
+      "next": "c3_n0018"
+    },
+    {
+      "id": "c3_n0018",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "四座险地连战连捷，融雪商道、黑沼泥泽、废弃矿坑与北境寒林的战功卷宗一层层叠进军部档案室，哪怕王城里那些习惯把功劳往自家子弟名下划拉的勋贵，这一次也没法再装作看不见那个披着磨损绯红披风的特派官。",
+      "next": "c3_n0019"
+    },
+    {
+      "id": "c3_n0019",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "可从接下诏书踏上王城白石长阶的那一刻起，雷文的后背便一直绷得像一张拉满的硬弓。",
+      "next": "c3_n0020"
+    },
+    {
+      "id": "c3_n0020",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "他下意识按了按左胸内衬里那枚冰凉坚硬的【赤金密令】，掌心竟微微沁出一层冷汗。",
+      "next": "c3_n0021"
+    },
+    {
+      "id": "c3_n0021",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "雷文（内心独白）：",
+      "next": "c3_n0022"
+    },
+    {
+      "id": "c3_n0022",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "（……见鬼。今天进了这扇门，到底会不会撞上七年前的国王本人？）",
+      "next": "c3_n0023"
+    },
+    {
+      "id": "c3_n0023",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "（三年前在燃烧的大殿里，七年后的雷克斯亲口叮嘱过——绝不准在七年前的他面前暴露穿越者的底细。这块赤金密令是七年后的他扔给我的，眼下这个年份的国王，压根就没见过我这张脸，更没亲手封过什么绯红特派官……万一他今天真坐在高台上，当着满殿近卫冷笑一声问「这泥腿子哪来的，本王何时给过你密令」，我怕是连拔剑的机会都没有，当场就得按伪造御令的刺客论处。）",
+      "next": "c3_n0024"
+    },
+    {
+      "id": "c3_n0024",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "旁白：",
+      "next": "c3_n0025"
+    },
+    {
+      "id": "c3_n0025",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "寒风卷过覆着薄霜的汉白玉石阶，吹得他肩头那件磨旧的绯红披风猎猎作响。",
+      "next": "c3_n0026"
+    },
+    {
+      "id": "c3_n0026",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "身旁半步外，菲德莉娅身着擦拭得一尘不染的礼仪白银半身甲，银白高马尾一丝不苟地束在脑后，冰蓝眼眸平静目视前方，脊背挺得像一柄出鞘的长枪。她敏锐地察觉到雷文呼吸略微沉重，侧过半张脸低声安慰了一句「别紧张，四战军功实打实摆在军部案头，内务府再刁钻也抹不掉」。",
+      "next": "c3_n0027"
+    },
+    {
+      "id": "c3_n0027",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "雷文勉强扯出一个笑，点了点头，喉结却暗暗滚动了一下。",
+      "next": "c3_n0028"
+    },
+    {
+      "id": "c3_n0028",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "抗旨不去？这念头昨晚在阁楼灯下也不是没闪过。可只要他今天敢称病推托、或者干脆带着牌子人间蒸发，不出三天，内务府和王城搜查队就会顺藤摸瓜把贫民窟那间旧木屋翻个底朝天——米蕾、安妮玛，还有这两年才好不容易稳住脚跟的同伴，全都得跟着遭殃。",
+      "next": "c3_n0029"
+    },
+    {
+      "id": "c3_n0029",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "雷文（内心独白）：",
+      "next": "c3_n0030"
+    },
+    {
+      "id": "c3_n0030",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "（……说到底，都是我自己选的路。三年前在那个下着冷雨的垃圾巷里，是我自己松开了剑柄、没杀掉那个抱着发霉面包发抖的小丫头。既然我选择留在这个时代看着她长大、没有按命令完成任务返回未来，那这趟进王宫走钢丝的浑水，再烫脚也得由我自己蹚过去。）",
+      "next": "c3_n0031"
+    },
+    {
+      "id": "c3_n0031",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "旁白：",
+      "next": "c3_n0032"
+    },
+    {
+      "id": "c3_n0032",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "想到这里，雷文深吸一口冰冷的早春空气，将胸口那丝动摇硬生生压了下去。",
+      "next": "c3_n0033"
+    },
+    {
+      "id": "c3_n0033",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "厚重的雕花橡木大门在仪仗卫兵手中缓缓向两侧推开。",
+      "next": "c3_n0034"
+    },
+    {
+      "id": "c3_n0034",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "白银偏殿宽敞得有些空旷。厚重的猩红绒毯一路铺到雕花高台脚下，炭盆里烧着昂贵的银丝无烟炭，暖意熏得人发闷，和两里外还在靠湿柴取暖的下城区简直像是隔着一道天堑。",
+      "next": "c3_n0035"
+    },
+    {
+      "id": "c3_n0035",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "雷文屏住呼吸，强作镇定地随菲德莉娅步入殿中，做好了随时面对那张肥硕傲慢面孔的准备——可当他抬眼望向高台尽头时，却不由得微微一怔。",
+      "next": "c3_n0036"
+    },
+    {
+      "id": "c3_n0036",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "高台上那张铺着金丝锦缎靠枕的巨大绒椅，竟是空的。",
+      "next": "c3_n0037"
+    },
+    {
+      "id": "c3_n0037",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "不仅没有人影，绒椅旁的镀金小几上还狼藉地摊着半盘被剥得乱七八糟的糖渍葡萄、一只打翻的高脚银杯，暗红的果酒渍顺着雪白桌布往下淌了一大片，连侍从都没来得及收拾干净，浓腻的酒气混着熏香直冲鼻腔。",
+      "next": "c3_n0038"
+    },
+    {
+      "id": "c3_n0038",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "高台左侧，只有一名四十多岁、留着修剪精致小胡子的男人正慢条斯理地拂着袖口。他身穿深紫缎面礼服，细长的眼睛眯成两道弯月，正是内务总管弗拉特·帕拉斯。见二人进来，他才皮笑肉不笑地走下两级台阶，尖细的嗓音裹着一层油滑的敷衍。",
+      "next": "c3_n0039"
+    },
+    {
+      "id": "c3_n0039",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "内务总管弗拉特·帕拉斯（躬身虚抬了抬手，神情里透着掩饰不住的轻慢）：",
+      "next": "c3_n0040"
+    },
+    {
+      "id": "c3_n0040",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "「哎呀，菲德莉娅骑士长，还有这位名震下城区的雷文大人，二位久候了。真是不巧——陛下昨夜在东苑设宴，听了新进宫的南境吟游诗班唱曲，兴致高昂，多饮了几杯陈年蜜桃烈酒，直到方才辰时末才刚歇下。这会儿宿醉未醒，头疼得紧，实在没精神来这偏殿见客。」",
+      "next": "c3_n0041"
+    },
+    {
+      "id": "c3_n0041",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "旁白：",
+      "next": "c3_n0042"
+    },
+    {
+      "id": "c3_n0042",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "菲德莉娅眉心几不可察地蹙紧了半分，按在剑柄上的五指悄然收紧。",
+      "next": "c3_n0043"
+    },
+    {
+      "id": "c3_n0043",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "菲德莉娅（声音清冷克制，却透着一丝压抑的凛然）：",
+      "next": "c3_n0044"
+    },
+    {
+      "id": "c3_n0044",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "「弗拉特总管，今日是陛下亲下鎏金诏书召见北境凯旋功臣之日。雷文特派官与近卫协防队在冰天雪地里血战数月、连平四处险地，如今我们在殿外寒风里候了半个时辰，陛下却连一面都未曾露？」",
+      "next": "c3_n0045"
+    },
+    {
+      "id": "c3_n0045",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "弗拉特·帕拉斯（不以为意地摆摆手，尖细的笑声里带着几分习以为常的油滑）：",
+      "next": "c3_n0046"
+    },
+    {
+      "id": "c3_n0046",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "「骑士长言重了。老臣一大早已经把军部那叠厚厚的战功卷宗抱进寝殿念给陛下听了——可陛下听着那些什么黑沼、废弃矿坑、北境寒林的地名，直嚷嚷耳朵发沉、听得心烦，连卷宗封皮都没掀开，隔着丝绸帐幔挥了挥手，说只要没让脏东西爬上主城墙、坏了王城春宴的雅兴，就算二位办差得力啦！」",
+      "next": "c3_n0047"
+    },
+    {
+      "id": "c3_n0047",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "旁白：",
+      "next": "c3_n0048"
+    },
+    {
+      "id": "c3_n0048",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "说着，弗拉特从侍从托盘里拈起一张轻飘飘的银票签，像打发街头杂耍艺人般随手搁在长案边角。",
+      "next": "c3_n0049"
+    },
+    {
+      "id": "c3_n0049",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "弗拉特·帕拉斯：",
+      "next": "c3_n0050"
+    },
+    {
+      "id": "c3_n0050",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "「陛下金口玉言，赏雷文大人五十枚金币、记一笔嘉奖。午后陛下醒酒后还要去西苑暖泉听曲，特意叮嘱由老臣代宣口谕、再请布兰琪王女替父王赐二位一杯热茶，也算给足了王室体面。」",
+      "next": "c3_n0051"
+    },
+    {
+      "id": "c3_n0051",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "旁白：",
+      "next": "c3_n0052"
+    },
+    {
+      "id": "c3_n0052",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "殿内炭火噼啪轻爆了一声。",
+      "next": "c3_n0053"
+    },
+    {
+      "id": "c3_n0053",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "雷文站在猩红绒毯中央，先是一股几乎令胸口发空的庆幸骤然涌上——没撞见七年前的国王本人，最要命的穿帮关口，竟然就这么稀里糊涂躲过去了。",
+      "next": "c3_n0054"
+    },
+    {
+      "id": "c3_n0054",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "可紧随其后漫上心头的，却是一阵比殿外寒霜更刺骨的荒诞与发冷。",
+      "next": "c3_n0055"
+    },
+    {
+      "id": "c3_n0055",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "雷文（内心独白）：",
+      "next": "c3_n0056"
+    },
+    {
+      "id": "c3_n0056",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "（……原来如此。我提心胆颤准备了一夜，甚至连被当场砍头怎么突围都想好了……结果人家压根就宿醉在丝绸被窝里，连从床上爬起来看一眼功臣的兴致都没有。前线近卫小队冻伤了腿、雇来的车夫险些把命丢在北境雪沟里，到头来只换来隔着帐幔的一句「别坏了春宴雅兴」和五十枚金币……七年后的那场火海，真是一点都不冤啊。）",
+      "next": "c3_n0057"
+    },
+    {
+      "id": "c3_n0057",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "旁白：",
+      "next": "c3_n0058"
+    },
+    {
+      "id": "c3_n0058",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "菲德莉娅垂在身侧的左拳微微握紧，冰蓝眼眸里闪过一丝极深、却不得不强行咽下的疲惫与难堪。",
+      "next": "c3_n0059"
+    },
+    {
+      "id": "c3_n0059",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "就在偏殿里的空气沉闷得令人作呕之际，高台右侧垂落的象牙白丝绸帷幔微微拂动，原本一直安静侍立在阴影里的少女，这才提着裙摆缓步走了下来。",
+      "next": "c3_n0060"
+    },
+    {
+      "id": "c3_n0060",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "早春淡白的天光斜斜穿过高耸的彩色玻璃窗，恰好落在她身上。",
+      "next": "c3_n0061"
+    },
+    {
+      "id": "c3_n0061",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "她身形纤细高挑，一头如初绽春樱般柔顺的淡粉色长发微卷着垂落肩头，发间仅别着一枚素雅的珍珠银簪。她穿着一袭剪裁极尽考究的纯白宫廷蕾丝长裙，领口与腰间系着几缕沉静典雅的暗红丝带，走动时裙摆如盛开的白蔷薇般轻拂过猩红绒毯，竟没有发出一丝多余的声响。",
+      "next": "c3_n0062"
+    },
+    {
+      "id": "c3_n0062",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "她的肌肤白皙得近乎透明，眉目舒展清丽，一双红宝石般的眼眸温润清澈，唇角始终噙着一抹恰到好处的温柔浅笑，端庄静雅得与高台上狼藉的残酒、以及一旁满脸精明的弗拉特格格不入。",
+      "next": "c3_n0063"
+    },
+    {
+      "id": "c3_n0063",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "她双手稳稳托着一只雕花银盘，盘上搁着一只白瓷金边茶壶与两只绘着蔷薇纹的骨瓷茶杯，行至雷文与菲德莉娅身前三步处停步，先是仪态万方地微微屈膝行礼，动作行云流水，既不失王女的端庄，又带着几分令人如沐春风的谦和。",
+      "next": "c3_n0064"
+    },
+    {
+      "id": "c3_n0064",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "布兰琪·维南·德·阿瓦鲁斯（声音轻柔清甜，语速不疾不徐，带着几分由衷的歉意与温婉）：",
+      "next": "c3_n0065"
+    },
+    {
+      "id": "c3_n0065",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "「雷文大人，菲德莉娅骑士长，二位一路辛苦了。父王昨夜饮酒过量、今日礼数简慢，实在教人汗颜，请容布兰琪代父王向二位赔个不是。方才听闻二位在殿外石阶上候了近半个时辰，二月的风还带着霜气，先饮一杯热茶驱驱寒吧。」",
+      "next": "c3_n0066"
+    },
+    {
+      "id": "c3_n0066",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "旁白：",
+      "next": "c3_n0067"
+    },
+    {
+      "id": "c3_n0067",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "说着，她将银盘轻放在一旁的暗红绒面长案上，纤细白皙的指节轻提银壶，动作优雅而娴熟地替二人斟满两杯澄澈透亮的琥珀色红茶。清甜温润的蜜桃茶香瞬间在微闷的偏殿里漾开，冲淡了原本令人不适的甜腻熏香与残酒气。",
+      "next": "c3_n0068"
+    },
+    {
+      "id": "c3_n0068",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "菲德莉娅原本紧绷的肩线也随之微微松缓了半分，向着少女郑重地单手抚胸回礼。",
+      "next": "c3_n0069"
+    },
+    {
+      "id": "c3_n0069",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "菲德莉娅（语气温和而恭谨）：",
+      "next": "c3_n0070"
+    },
+    {
+      "id": "c3_n0070",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "「劳烦布兰琪殿下亲手赐茶，臣等愧不敢当。守护商道与清剿魔患本就是骑士本分，殿下玉体金贵，这些琐事交由侍从代劳便是。」",
+      "next": "c3_n0071"
+    },
+    {
+      "id": "c3_n0071",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "布兰琪（微微摇了摇头，樱粉长发随之轻晃，眼底浮起一抹真挚而柔和的笑意，亲自将第一杯茶端到菲德莉娅面前，随后又双手捧起另一杯递向雷文）：",
+      "next": "c3_n0072"
+    },
+    {
+      "id": "c3_n0072",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "「菲德莉娅姐姐总是这样客气。你在北境风雪里替王都挡了整整一个冬天，我常在东苑的塔楼上听见报捷的钟声，心里一直念着该亲口道一声谢呢。」",
+      "next": "c3_n0073"
+    },
+    {
+      "id": "c3_n0073",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "旁白：",
+      "next": "c3_n0074"
+    },
+    {
+      "id": "c3_n0074",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "她转向雷文，目光安静地落在他披风肩头还未来得及完全融化的几粒细碎寒霜，以及他接过茶杯时指关节上几道尚未褪尽的旧剑茧上。少女的眉梢极轻地蹙了一下，流露出一种不加掩饰的怜惜与敬意。",
+      "next": "c3_n0075"
+    },
+    {
+      "id": "c3_n0075",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "布兰琪（双手稳稳托着茶托，声音轻柔得恰到好处）：",
+      "next": "c3_n0076"
+    },
+    {
+      "id": "c3_n0076",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "「这位便是雷文大人吧？这两年里，东苑的侍女们偶尔采买归来，总提起下城区有一位披着红披风、肯替流民出头的特派官。听说上个月废弃矿坑和北境寒林的仗打得极苦……您的手背还有旧伤未愈，这杯蜜桃红茶里我特意嘱咐司膳房多加了一勺暖身的姜蜜，味道或许偏甜，还望大人不要嫌弃。」",
+      "next": "c3_n0077"
+    },
+    {
+      "id": "c3_n0077",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "雷文（接过温热的骨瓷茶杯，指尖触到微烫的杯壁，面对这位毫无架子、礼数周全到挑不出半点毛病的王女，心底原本对王宫的寒意与戒备也不由得松动了几分，略显拘谨地微微颔首）：",
+      "next": "c3_n0078"
+    },
+    {
+      "id": "c3_n0078",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "「多谢殿下费心。我一个常年在外头跑腿的粗人，能喝上口热茶就挺知足了，哪儿还敢挑味道。」",
+      "next": "c3_n0079"
+    },
+    {
+      "id": "c3_n0079",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "布兰琪（掩唇极轻地笑了一声，笑声如风铃清脆克制，丝毫不见轻佻，反而带着几分少女特有的温婉羞怯）：",
+      "next": "c3_n0080"
+    },
+    {
+      "id": "c3_n0080",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "「大人过谦了。若没有您与骑士长在城外奔波，王城里的炭火又哪能烧得这样安稳呢？我常年居于东苑，帮不上什么大忙，也就只能替诸位泡一壶合口的热茶罢了。」",
+      "next": "c3_n0081"
+    },
+    {
+      "id": "c3_n0081",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "旁白：",
+      "next": "c3_n0082"
+    },
+    {
+      "id": "c3_n0082",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "她的话说得恳切又妥帖，举手投足间尽是教养极佳的王室淑女风范，任谁看了，都会觉得这是一位生性良善、温婉知礼，却在腐朽王宫里多少有些身不由己的深宫王女。",
+      "next": "c3_n0083"
+    },
+    {
+      "id": "c3_n0083",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "然而，这份短暂的暖意很快便被一声刺耳的轻咳打断了。",
+      "next": "c3_n0084"
+    },
+    {
+      "id": "c3_n0084",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "一旁的弗拉特·帕拉斯显然对布兰琪的体恤全无耐心，他皮笑肉不笑地清了清嗓子，慢条斯理地摊开手里那本镶金边的黑色名册，蘸饱墨水的鹅毛笔悬在纸面上，那双精明阴冷的小眼睛重新锁死了雷文。",
+      "next": "c3_n0085"
+    },
+    {
+      "id": "c3_n0085",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "弗拉特·帕拉斯（语气温和得近乎黏腻，字字却暗藏机锋）：",
+      "next": "c3_n0086"
+    },
+    {
+      "id": "c3_n0086",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "「王女殿下真是菩萨心肠、体恤臣工。只是老臣翻遍了内务府近五年的官籍名册，竟找不到雷文大人的出身封地与举荐文书。赤金密令虽是真品，可毕竟关乎王室体面，陛下刚才既然让老臣把嘉奖办妥，老臣也得顺手把履历补录齐全。雷文大人，趁着茶还没凉，能否告知下官您的师承籍贯、以及前年入冬前究竟是由哪位大人举荐领受的赤金密令？日后也好为您请赏啊。」",
+      "next": "c3_n0087"
+    },
+    {
+      "id": "c3_n0087",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "旁白：",
+      "next": "c3_n0088"
+    },
+    {
+      "id": "c3_n0088",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "雷文捏着瓷杯杯耳的手指骤然一紧！",
+      "next": "c3_n0089"
+    },
+    {
+      "id": "c3_n0089",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "刚因为没撞见国王而放下半截的心，瞬间又被弗拉特这句话狠狠提到了嗓子眼。",
+      "next": "c3_n0090"
+    },
+    {
+      "id": "c3_n0090",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "布兰琪（闻言微微一怔，下意识轻声替雷文圆场，眉眼间流露出一丝恰如其分的为难与柔和）：",
+      "next": "c3_n0091"
+    },
+    {
+      "id": "c3_n0091",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "「弗拉特总管，雷文大人方才从寒风里进来，热茶还一口没动呢。官籍文书的事，不如改日再请军部与内务府慢慢核对可好？」",
+      "next": "c3_n0092"
+    },
+    {
+      "id": "c3_n0092",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "弗拉特·帕拉斯（躬身行了个敷衍至极的礼，眼底却闪过一丝居高临下的敷衍，丝毫没把这位无权无势的王女放在眼里）：",
+      "next": "c3_n0093"
+    },
+    {
+      "id": "c3_n0093",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "「殿下心善，只是王室规矩废不得，官籍核验更是耽搁不得。您平日深居东苑，不懂朝堂档案的严苛之处，这件事还是交由老臣按章程办妥吧。……雷文大人，您请说？」",
+      "next": "c3_n0094"
+    },
+    {
+      "id": "c3_n0094",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "旁白：",
+      "next": "c3_n0095"
+    },
+    {
+      "id": "c3_n0095",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "布兰琪闻言轻轻抿了抿唇，没有再与内务总管争执，只是安静地退回茶案旁垂下眼帘，纤细的手指无意识地轻扣在银盘边缘，那副欲言又止、却又无力干预朝臣的柔弱模样，越发衬得弗拉特咄咄逼人。",
+      "next": "c3_n0096"
+    },
+    {
+      "id": "c3_n0096",
+      "section": "CHAPTER_03",
+      "type": "subtitle",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "【分支选择 1：面对内务总管弗拉特借“补录履历”之名的当面试探】",
+      "next": "c3_n0097"
+    },
+    {
+      "id": "c3_n0097",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "* 选项 1-A：正面亮出四次战功卷宗，反问内务府为何至今扣压前线伤兵抚恤与粮饷",
+      "next": "c3_n0098"
+    },
+    {
+      "id": "c3_n0098",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "* 选项 1-B：顺坡下驴装作不懂宫廷弯绕的粗人，借西南矿坑怪异魔晶由头，顺口讨要接地气的王宫档案室查阅签",
+      "next": "c3_n0099"
+    },
+    {
+      "id": "c3_n0099",
+      "section": "CHAPTER_03",
+      "type": "subtitle",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "【分支 1-A：正面亮剑，反呛内务府】",
+      "next": "c3_n0100"
+    },
+    {
+      "id": "c3_n0100",
+      "section": "CHAPTER_03",
+      "type": "dialogue",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "speaker": "后台数值变更",
+      "text": "trust['fidelia'] + 10, affection['fidelia'] + 5, affection['blanche'] + 10, slum_morale + 10, awakening + 5, loyal_tendency - 5, royal_alert + 10%",
+      "next": "c3_n0101"
+    },
+    {
+      "id": "c3_n0101",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "雷文（深吸一口气压下心头波澜，没有接弗拉特递来的话茬，先把手里那杯温热的蜜桃红茶稳稳搁回案上，反手从披风内袋抽出一叠边角磨毛、却盖满城防与战地军印的羊皮卷宗，稳稳拍在弗拉特面前的案几上，声音平静却字字清晰）：",
+      "next": "c3_n0102"
+    },
+    {
+      "id": "c3_n0102",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "「我的出身很简单，弗拉特总管——一个替陛下在前线砍怪物、替王都守住北道商路的二线卒子罢了。赤金密令是陛下亲授，方才总管替陛下宣旨嘉奖时也没说这块牌子有假。比起查我祖上三代打铁还是种地，我倒有件正经事想请教总管大人。」",
+      "next": "c3_n0103"
+    },
+    {
+      "id": "c3_n0103",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "旁白：",
+      "next": "c3_n0104"
+    },
+    {
+      "id": "c3_n0104",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "弗拉特捏着鹅毛笔的手指猛地一僵，一滴黑墨啪嗒砸在雪白的羊皮纸上，洇开一团丑陋的黑斑。",
+      "next": "c3_n0105"
+    },
+    {
+      "id": "c3_n0105",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "雷文却像没看见似的，指尖逐一敲过那叠卷宗最上面几页鲜红的伤亡名录。",
+      "next": "c3_n0106"
+    },
+    {
+      "id": "c3_n0106",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "雷文：",
+      "next": "c3_n0107"
+    },
+    {
+      "id": "c3_n0107",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "「去年秋天的黑沼流寇、今年初春的废弃矿坑，还有九月北境那一仗，近卫协防小队折了六名轻伤员，雇来押运粮草的车夫冻坏了三个。按《王室军功抚恤条例》，这笔抚恤银早在去年入冬前就该从内务府拨发下来，可直到今天，那些人连半枚铜板都没摸着。总管大人既然这么看重‘规矩和体面’，这笔拖了半年的抚恤，是不是也该顺手补录齐全？」",
+      "next": "c3_n0108"
+    },
+    {
+      "id": "c3_n0108",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "旁白：",
+      "next": "c3_n0109"
+    },
+    {
+      "id": "c3_n0109",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "偏殿内瞬间静得针落可闻。",
+      "next": "c3_n0110"
+    },
+    {
+      "id": "c3_n0110",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "菲德莉娅眼底骤然亮起一道压抑不住的锐光，上前一步，靴跟在青石地砖上磕出一声清脆脆响。",
+      "next": "c3_n0111"
+    },
+    {
+      "id": "c3_n0111",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "菲德莉娅（声音清冷笃定，直接替雷文压阵）：",
+      "next": "c3_n0112"
+    },
+    {
+      "id": "c3_n0112",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "「雷文特派官所言句句属实。这几份抚恤申领单均经近卫第一队核验盖印，确实滞留在内务府司库已逾三月。弗拉特总管若事务繁杂无暇批阅，我今日便可代为呈送巴尔克大元帅案头。」",
+      "next": "c3_n0113"
+    },
+    {
+      "id": "c3_n0113",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "弗拉特·帕拉斯（脸上那层假笑险些挂不住，眼角肌肉微微抽动了两下，随即干笑一声合上名册）：",
+      "next": "c3_n0114"
+    },
+    {
+      "id": "c3_n0114",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "「呵呵……原来是下面司库书吏办事怠慢了。雷文大人真是爱兵如子，骑士长也一向铁面无私。下官这就回去严查司库，三日内定将抚恤如数拨付。今日就不打扰二位品茶了，告辞。」",
+      "next": "c3_n0115"
+    },
+    {
+      "id": "c3_n0115",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "旁白：",
+      "next": "c3_n0116"
+    },
+    {
+      "id": "c3_n0116",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "望着弗拉特略显狼狈的背影匆匆消失在廊道尽头，一直安静立在茶案旁的布兰琪这才轻轻舒了一口气。她抬手用绣着白蔷薇的素雅丝帕按了按胸口，望向雷文的红宝石眼眸里盈满由衷的敬佩与柔和亮光，柔弱无害得让人很难对她生出半点防备。",
+      "next": "c3_n0117"
+    },
+    {
+      "id": "c3_n0117",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "布兰琪（声音轻柔如常，带着几分如释重负的真挚笑意）：",
+      "next": "c3_n0118"
+    },
+    {
+      "id": "c3_n0118",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "「……方才真是替大人捏了一把冷汗呢。弗拉特总管平日里在宫中言语一向刻薄，连许多老臣都要让他三分。雷文大人不仅不惧他的刁难，心里头挂念的还全是前线受伤的士兵与车夫……能见到您这样正直坦荡的骑士，真是艾尔登王都的福气。」",
+      "next": "c3_n0119"
+    },
+    {
+      "id": "c3_n0119",
+      "section": "CHAPTER_03",
+      "type": "subtitle",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "【分支 1-B：藏锋装愚，顺势讨要档案室查阅签】",
+      "next": "c3_n0120"
+    },
+    {
+      "id": "c3_n0120",
+      "section": "CHAPTER_03",
+      "type": "dialogue",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "speaker": "后台数值变更",
+      "text": "trust['blanche'] + 10, affection['blanche'] + 5, royal_alert - 5%, trust['fidelia'] - 5",
+      "next": "c3_n0121"
+    },
+    {
+      "id": "c3_n0121",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "雷文（暗暗稳住心神，不慌不忙地挠了挠后脑勺，顺势装出头一回进大殿的乡下武夫模样，顺手端起布兰琪递来的热茶大大咧咧抿了一口，笑着摊开手）：",
+      "next": "c3_n0122"
+    },
+    {
+      "id": "c3_n0122",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "「总管大人这可问倒我了。我哪有什么显赫师承封地呀，就是个替王室跑腿卖命的粗人。前年陛下觉得我干活利索、嘴严实，暗中把赤金密令丢给我去下城区查魔患——总管要是真想记档案，写个『王室特派无名卒』就成，反正陛下刚赏的五十枚金币别记错名字就行。」",
+      "next": "c3_n0123"
+    },
+    {
+      "id": "c3_n0123",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "旁白：",
+      "next": "c3_n0124"
+    },
+    {
+      "id": "c3_n0124",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "弗拉特眼底飞快闪过一丝轻蔑。在他眼里，只要是个贪财怕麻烦的平民粗汉，就远比死脑筋的贵族骑士好拿捏得多。他正打算顺势敷衍两句打发走人，雷文却忽然话锋一转，笑眯眯地把空茶杯搁回托盘。",
+      "next": "c3_n0125"
+    },
+    {
+      "id": "c3_n0125",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "雷文：",
+      "next": "c3_n0126"
+    },
+    {
+      "id": "c3_n0126",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "「不过总管大人刚才既然提起要替我请赏，我这粗汉倒真有个不情之请。上个月在西南废弃矿坑深处刨出来的几块残缺魔晶石，上面附着的蚀刻纹路邪门得很，连下城区的老铁匠伏特大叔敲了半辈子铁器都看不出门道，只说十年前矿脉封禁时宫廷老卷宗里或许留着底本。总管大人掌管内务府大小印鉴，能不能顺手赏我一张去外廷档案室翻查矿籍旧图录的手谕？等把这批邪门矿晶查得明明白白，下回陛下召见，总管大人脸上不也添一份光彩不是？」",
+      "next": "c3_n0127"
+    },
+    {
+      "id": "c3_n0127",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "旁白：",
+      "next": "c3_n0128"
+    },
+    {
+      "id": "c3_n0128",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "弗拉特眯起那双精明的小眼睛，居高临下地反复打量着雷文。在他眼里，一个只盯着废矿残渣、连索要赏赐都只敢讨一张落灰旧纸签的泥腿子武夫，既好哄骗又上不得台面。外廷档案室尽是内务府的书吏眼线，随手批一张通行签既能打发掉这个缠人的粗汉，还能把人彻底控在视线之内；更何况，他顺手把早已年久失修、落满蛛网的西翼旧书塔也圈进查阅范围，不过是想让这粗汉在漫天尘灰里白耗力气。",
+      "next": "c3_n0129"
+    },
+    {
+      "id": "c3_n0129",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "弗拉特·帕拉斯（脸上重新浮出圆滑油腻的轻慢假笑，随手从案边抽出一张盖着内务府紫蜡印的通行签，甚至在末尾顺笔划了一道西翼旧书塔的偏僻批注，轻飘飘递给雷文）：",
+      "next": "c3_n0130"
+    },
+    {
+      "id": "c3_n0130",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "「雷文大人为国事如此勤勉，下官自然成人之美。外廷档案库与西翼旧书塔的偏门你自去翻检便是，只是旧纸易碎，切莫惊扰了内廷清静。那下官还有公务在身，就不奉陪了。」",
+      "next": "c3_n0131"
+    },
+    {
+      "id": "c3_n0131",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "旁白：",
+      "next": "c3_n0132"
+    },
+    {
+      "id": "c3_n0132",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "待弗拉特迈着轻快得意的步子离开偏殿，站在一旁的菲德莉娅眉心轻蹙，冰蓝眼眸中闪过一丝对雷文刻意逢迎装愚的淡淡不解与微愠；而一直垂眸静立在茶案旁的布兰琪却微笑着提壶替雷文续上半杯热茶，柔顺的眉眼里带着几分掩饰极好的赞赏与柔和。",
+      "next": "c3_n0133"
+    },
+    {
+      "id": "c3_n0133",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "布兰琪（微倾过身，蜜桃茶香随雪白袖摆轻漾，语气温婉动听）：",
+      "next": "c3_n0134"
+    },
+    {
+      "id": "c3_n0134",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "「雷文大人真是心思缜密呢。方才见弗拉特总管步步紧逼查验出身，我还担心您年轻气盛会当场动怒，没想到您三言两语便装痴化解了杀机，还顺理成章拿到了内务府的查档手谕……您看似不拘小节，骨子里却比谁都沉得住气呢。」",
+      "next": "c3_n0135"
+    },
+    {
+      "id": "c3_n0135",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "旁白：",
+      "next": "c3_n0136"
+    },
+    {
+      "id": "c3_n0136",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "偏殿的炭火渐渐燃成暗红。",
+      "next": "c3_n0137"
+    },
+    {
+      "id": "c3_n0137",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "菲德莉娅被军部传令兵召去交接北境俘虏押解文书，临走前低声叮嘱雷文「王宫内苑人心鬼蜮，切莫单独与内务府官吏争执」，便先行步出偏殿。",
+      "next": "c3_n0138"
+    },
+    {
+      "id": "c3_n0138",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "雷文独自沿着漫长的白石蔷薇回廊往外走，刚拐过一处被修剪齐整的冬青拱门，前方却忽然传来一声轻巧的惊呼。",
+      "next": "c3_n0139"
+    },
+    {
+      "id": "c3_n0139",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "一条绣着银线白蔷薇与暗红丝带的精致丝帕，不偏不倚飘落在了雷文脚前半步的青石板上。",
+      "next": "c3_n0140"
+    },
+    {
+      "id": "c3_n0140",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "走廊尽头只有一名少女正扶着石柱微微回眸——正是刚才退下的布兰琪。此刻她身边竟连一名贴身侍女也没有，四下寂静无声，只有廊外寒风吹过枯枝的细响。",
+      "next": "c3_n0141"
+    },
+    {
+      "id": "c3_n0141",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "布兰琪（指尖轻抵唇边，脸上仍挂着那抹温婉柔弱的浅笑，声音压得极轻，眼底却头一次透出一丝不同于偏殿里的审慎与深意）：",
+      "next": "c3_n0142"
+    },
+    {
+      "id": "c3_n0142",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "「呀……真是不小心，风把帕子吹到雷文大人脚边了呢。弗拉特的眼线刚被我借口取点心支去了东廊，我们大概有……三分钟的安静时间哦。」",
+      "next": "c3_n0143"
+    },
+    {
+      "id": "c3_n0143",
+      "section": "CHAPTER_03",
+      "type": "subtitle",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "【分支选择 2：面对在无人回廊刻意截住自己的王女布兰琪】",
+      "next": "c3_n0144"
+    },
+    {
+      "id": "c3_n0144",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "* 选项 2-A：拾起丝帕，压低声音直截了当地试探她为何甘愿冒着被监视的风险私下搭话",
+      "next": "c3_n0145"
+    },
+    {
+      "id": "c3_n0145",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "* 选项 2-B：礼貌替她拍去丝帕上的浮尘递还，顺口提醒她廊外风寒、别弄脏了纯白裙摆",
+      "next": "c3_n0146"
+    },
+    {
+      "id": "c3_n0146",
+      "section": "CHAPTER_03",
+      "type": "subtitle",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "【分支 2-A：直指棋局，试探白衣王女的底牌】",
+      "next": "c3_n0147"
+    },
+    {
+      "id": "c3_n0147",
+      "section": "CHAPTER_03",
+      "type": "dialogue",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "speaker": "后台数值变更",
+      "text": "trust['blanche'] + 15, affection['blanche'] + 5, awakening + 5, loyal_tendency - 5",
+      "next": "c3_n0148"
+    },
+    {
+      "id": "c3_n0148",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "雷文（弯腰拾起那方带着淡淡苦杏仁与蔷薇冷香的丝帕，没有急着递过去，而是抬眼直视她那双澄澈得反常的红眸，声音压得很低）：",
+      "next": "c3_n0149"
+    },
+    {
+      "id": "c3_n0149",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "「殿下，三分钟很短，咱们就别绕弯子了。你特意支开侍女、又故意算准时间在这条回廊截住我，肯定不只是为了让我替你捡一块帕子。弗拉特监视你，你讨厌这间偏殿里的一切——你想从我这个外来特派官手里换什么？」",
+      "next": "c3_n0150"
+    },
+    {
+      "id": "c3_n0150",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "旁白：",
+      "next": "c3_n0151"
+    },
+    {
+      "id": "c3_n0151",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "寒风掠过石廊，吹起布兰琪耳畔几缕柔软的樱粉卷发。",
+      "next": "c3_n0152"
+    },
+    {
+      "id": "c3_n0152",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "少女听完这句毫不客气的直白试探，脸上那副温婉柔顺的微笑微微顿了半拍，随即如水面泛起涟漪般轻轻收起几分，取而代之的是一种远比外表深沉冷静的通透目光。她向前轻迈两步，纤细的手指轻轻捏住丝帕另一角，却没有立刻抽走，而是借着力道极近地仰视着雷文。",
+      "next": "c3_n0153"
+    },
+    {
+      "id": "c3_n0153",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "布兰琪（声音依旧轻柔，字句却褪去了殿内的客套，透出罕见的清醒与锋芒）：",
+      "next": "c3_n0154"
+    },
+    {
+      "id": "c3_n0154",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "「和聪明人说话果然省心呢，雷文。你猜得没错——弗拉特表面是父王的总管，实则是拴在我脖子上的那条链子。只要他还在内务府坐着，这王宫里我说过的每一句话、见过的每一个人，不到半个时辰就会一字不落地摆上父王的餐桌。」",
+      "next": "c3_n0155"
+    },
+    {
+      "id": "c3_n0155",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "旁白：",
+      "next": "c3_n0156"
+    },
+    {
+      "id": "c3_n0156",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "她指尖一松，把丝帕重新叠好收回袖中，同时顺势将一枚冰凉的鎏金小徽签悄悄滑进雷文掌心。",
+      "next": "c3_n0157"
+    },
+    {
+      "id": "c3_n0157",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "布兰琪（唇角重新扬起那抹温婉得体的微笑，退回一步恢复优雅的距离）：",
+      "next": "c3_n0158"
+    },
+    {
+      "id": "c3_n0158",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "「我想和你做一笔交易。替我拔掉弗拉特这根钉子，作为预付定金——外廷档案库尽是弗拉特的眼线书吏，你要查十年前的矿脉与旧案，去那里只会打草惊蛇。这枚是我私藏的西翼旧书塔偏门徽签，那里住着一位连父王和弗拉特都懒得招惹的古怪管理员，平日根本无人盯防，更藏着不少未被内务府删改的旧卷录。对了……私下见面时，别叫我什么王女殿下，更别提阿瓦鲁斯那个令我疲倦的姓氏。叫我布兰琪就好。」",
+      "next": "c3_n0159"
+    },
+    {
+      "id": "c3_n0159",
+      "section": "CHAPTER_03",
+      "type": "subtitle",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "【分支 2-B：温柔递帕，意外敲开囚蝶心防】",
+      "next": "c3_n0160"
+    },
+    {
+      "id": "c3_n0160",
+      "section": "CHAPTER_03",
+      "type": "dialogue",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "speaker": "后台数值变更",
+      "text": "affection['blanche'] + 15, trust['blanche'] + 5, corruption - 5（若>0）",
+      "next": "c3_n0161"
+    },
+    {
+      "id": "c3_n0161",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "雷文（俯身捡起丝帕，仔细拍掉边角沾上的一点石阶寒霜，才稳稳递回她摊开的掌心里，目光扫过她微微发红的指尖，语气自然得像在叮嘱自家妹妹）：",
+      "next": "c3_n0162"
+    },
+    {
+      "id": "c3_n0162",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "「帕子没脏。不过二月的风口冷得很，殿下穿这么薄的蕾丝裙子站在石柱后头等我，手都冻凉了。王宫里是非多，白裙子最容易沾灰——真有什么事需要帮忙，直说就是，没必要自己吹冷风。」",
+      "next": "c3_n0163"
+    },
+    {
+      "id": "c3_n0163",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "旁白：",
+      "next": "c3_n0164"
+    },
+    {
+      "id": "c3_n0164",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "布兰琪伸出的指尖在半空中极其细微地顿了一下。",
+      "next": "c3_n0165"
+    },
+    {
+      "id": "c3_n0165",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "从懂事起，王宫里向她躬身的人要么贪图她王女的身份、要么只把她当作装点门面的瓷娃娃，像这样丝毫不带奉承算计、只低头留意她手指凉不凉的实在话，她活了十九年还是头一回听见。",
+      "next": "c3_n0166"
+    },
+    {
+      "id": "c3_n0166",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "少女白皙的耳尖极其罕见地泛起一抹极淡的绯红。她迅速垂下长睫掩去眼底一瞬的怔愣，指尖轻轻蜷起握住那方还带着雷文掌心余温的丝帕，声音竟比刚才软了几分。",
+      "next": "c3_n0167"
+    },
+    {
+      "id": "c3_n0167",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "布兰琪（微不可察地轻叹了一声，重新抬眼时眼底带着几分真切而隐秘的炽热）：",
+      "next": "c3_n0168"
+    },
+    {
+      "id": "c3_n0168",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "「……真是个奇怪的人。明明一身铁腥味，说话却比宫廷礼仪官还让人措手不及。雷文，你知不知道，在这座冰冷的王宫里对我说这种温柔话，可是很容易让我当真的哦。」",
+      "next": "c3_n0169"
+    },
+    {
+      "id": "c3_n0169",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "旁白：",
+      "next": "c3_n0170"
+    },
+    {
+      "id": "c3_n0170",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "她上前一步，踮起脚尖，动作轻柔得像在替出征骑士佩戴护身符，将一枚刻着蔷薇纹的鎏金徽签悄悄别进了雷文红披风的内领扣眼。",
+      "next": "c3_n0171"
+    },
+    {
+      "id": "c3_n0171",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "布兰琪（声音轻柔如耳语，带着一丝令人心动的期待）：",
+      "next": "c3_n0172"
+    },
+    {
+      "id": "c3_n0172",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "「这是通往王宫西翼旧书塔偏门的引路徽签。外廷档案室全是弗拉特安插的书吏，你去查矿脉旧案难免被他抓住把柄；西翼荒塔平日无人踏足，守塔的也是位不问世事的隐秘管理员，正适合避开眼线查阅旧档。还有……以后只有我们两个人的时候，别叫我王女殿下，只叫我布兰琪好不好？过些日子，我在蔷薇温室等你喝茶。」",
+      "next": "c3_n0173"
+    },
+    {
+      "id": "c3_n0173",
+      "section": "CHAPTER_03",
+      "type": "subtitle",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-11",
+      "text": "第二节：《初探西翼古塔：逆流时砂的冷眼试探》",
+      "next": "c3_n0174"
+    },
+    {
+      "id": "c3_n0174",
+      "section": "CHAPTER_03",
+      "type": "subtitle",
+      "bg": "BG-06_forge_workshop.webp",
+      "bgm": "BGM-05",
+      "text": "【时间】第 4 年 · 2 月 22 日 · 午后两点（细雨淅沥，王城西翼古塔寒雾缭绕）",
+      "next": "c3_n0175"
+    },
+    {
+      "id": "c3_n0175",
+      "section": "CHAPTER_03",
+      "type": "subtitle",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-05",
+      "text": "【场景 / BG】BG-22_forbidden_library.webp（王家禁书库西翼旧塔：直通穹顶的古老橡木书架层层叠叠，无数泛黄羊皮卷轴散发着干燥的陈墨与木香，高窗外雨丝斜织，中央凌乱堆满典籍的圆桌旁，悬着数只缓缓倒流着淡紫流沙的水晶沙漏；厚重铁门门槛处隐约流转着一圈常人难以察觉的暗金禁锢法纹）",
+      "next": "c3_n0176"
+    },
+    {
+      "id": "c3_n0176",
+      "section": "CHAPTER_03",
+      "type": "subtitle",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "【BGM】BGM-12《静止沙漏的红茶会》（空灵八音盒旋律夹杂慵懒大提琴与细微钟摆滴答声）",
+      "next": "c3_n0177"
+    },
+    {
+      "id": "c3_n0177",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "【SE】SE_DOOR_CREAK + SE_TEACUP_CLINK（古木铁门沉重推开声、瓷杯轻碰茶托的清脆声响）",
+      "next": "c3_n0178"
+    },
+    {
+      "id": "c3_n0178",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "旁白：",
+      "next": "c3_n0179"
+    },
+    {
+      "id": "c3_n0179",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "四天后，借着细雨遮掩，雷文避开外廷档案室巡逻的内务府眼线，凭着布兰琪给的那枚鎏金偏门徽签，循着偏僻幽深的荒径推开了西翼古塔那扇覆盖着青苔的黑铁木门。",
+      "next": "c3_n0180"
+    },
+    {
+      "id": "c3_n0180",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "跨过门槛的一瞬，门槛下方极细微的一缕暗金符文若隐若现地流转了一瞬，雷文顿觉耳畔喧嚣的落雨声骤然截断，周遭瞬间坠入一片脱离外界律动的死寂。扑面而来的是干燥的陈墨、旧羊皮纸以及一缕极幽微的微苦红茶香。高耸的圆形拱顶下矗立着层层叠叠的巨大橡木书架，而在虚空之中，竟浮悬着数只淡紫流沙正违背常理缓缓逆向攀升的水晶沙漏。",
+      "next": "c3_n0181"
+    },
+    {
+      "id": "c3_n0181",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "忽然，一道懒洋洋、带着微哑尾音与浓郁戏谑的成熟女声，自二层回廊背光的书架暗影里幽幽滑落。",
+      "next": "c3_n0182"
+    },
+    {
+      "id": "c3_n0182",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "梅莫莉亚·萨布里埃（斜倚在雕花木栏边，赤着一双纤秀白皙的脚踝随意晃荡着，单手托着一只尚在蒸腾白雾的金边骨瓷茶杯，紫罗兰色的猫眼微阖，眼角那颗泪痣在魔法油灯下显得格外妖冶倦怠）：",
+      "next": "c3_n0183"
+    },
+    {
+      "id": "c3_n0183",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "「哎呀呀……今天这扇锈死快半年的偏门是吹了哪阵邪风？连内务府那群闻着铜臭味钻营的走狗都嫌晦气的荒塔，居然跌跌撞撞闯进来一只浑身沾满铁锈、泥浆，还裹着一身廉价早春雨水气的……红披风小狗？」",
+      "next": "c3_n0184"
+    },
+    {
+      "id": "c3_n0184",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "旁白：",
+      "next": "c3_n0185"
+    },
+    {
+      "id": "c3_n0185",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "雷文瞳孔微缩，本能地反手搭住剑柄，沉稳地抬眼望向二楼回廊。",
+      "next": "c3_n0186"
+    },
+    {
+      "id": "c3_n0186",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "那名自称管理员的女子正赤足踏着盘旋木梯缓步而下。她生着一头如夜色泼墨般微卷的黑紫长发，身着一袭极其宽大松散、滚着繁复暗紫蕾丝的哥特式长法袍，领口歪斜地露出一段白玉般的优美锁骨与修长脖颈。她行至圆桌对面三步远处停住，并未取出魔杖，只是漫不经心地托腮吸了吸小巧的鼻翼。",
+      "next": "c3_n0187"
+    },
+    {
+      "id": "c3_n0187",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "然而下一秒，她眼底那份近乎无聊的慵懒笑意便倏然敛去了半寸，那双紫罗兰色的瞳孔深处泛起一抹洞察世事的冰冷深邃。",
+      "next": "c3_n0188"
+    },
+    {
+      "id": "c3_n0188",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "梅莫莉亚（轻啜了一口杯中热红茶，语调带着毒舌又百无聊赖的冷笑，目光看似散漫地从雷文被雨水打湿的披风领口扫过）：",
+      "next": "c3_n0189"
+    },
+    {
+      "id": "c3_n0189",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "「……哈，难怪老远就闻到一股令人反胃的微弱酸腐味。小家伙，你手里攥着内务府批的那张废纸签，兜里还塞着东苑那位瓷娃娃王女给的偏门路引，跑到我这间与世隔绝的破书库来，又是想演哪一出忠臣查案的无聊戏码？」",
+      "next": "c3_n0190"
+    },
+    {
+      "id": "c3_n0190",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "雷文（松开剑柄，从内衬取出从西南废矿带回的魔晶拓印图纸与卷宗，沉稳摊在桌前）：",
+      "next": "c3_n0191"
+    },
+    {
+      "id": "c3_n0191",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "「在下雷文，受军部委任清剿外围魔患。上月在西南废弃矿脉挖出了带有王室特殊蚀刻纹路的共鸣魔晶，外廷档案库对此语焉不详。内务府与布兰琪殿下的手谕均准许查阅古塔旧藏，特来翻阅十年前废矿封禁与当年宫廷魔导师备案的原本档案。」",
+      "next": "c3_n0192"
+    },
+    {
+      "id": "c3_n0192",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "梅莫莉亚（发出两声干涩而讽刺的轻笑，广袖随手一拂，一股无形气流从三层书架夹层中精准抽出了两卷泛黄甚至边缘被虫蛀蚀空的残破羊皮纸，重重砸在桌角）：",
+      "next": "c3_n0193"
+    },
+    {
+      "id": "c3_n0193",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "「我叫梅莫莉亚·萨布里埃，一个被困在无时之塔里自称永远二十岁的看门老古董。你要的『死人字迹』就在这儿了——十年前西南矿脉因为所谓『地脉魔力枯竭』被宫廷首席魔导师莫尔斯亲自下令封禁，同年所有矿工卷宗尽数移交内务府封存。不过嘛……我劝你省省力气吧，红披风小狗。」",
+      "next": "c3_n0194"
+    },
+    {
+      "id": "c3_n0194",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "旁白：",
+      "next": "c3_n0195"
+    },
+    {
+      "id": "c3_n0195",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "女巫斜倚在杂乱的旧书堆旁，眼神冷漠如冰封的深潭，指尖在虚空中缓缓倒流的紫色水晶沙漏上轻蔑地叩击了两下。",
+      "next": "c3_n0196"
+    },
+    {
+      "id": "c3_n0196",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "梅莫莉亚（唇角勾勒着残酷而疲惫的弧度，冷冷嘲弄道）：",
+      "next": "c3_n0197"
+    },
+    {
+      "id": "c3_n0197",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "「连王宫前殿里弗拉特那条油滑老狗的刁难试探，你都还没琢磨明白怎么应付过去呢，倒有闲心踩着泥水跑到这儿来翻十年前被王座亲手碾碎的旧骨头？十个像你这样满腔热血的平民卒子冲进王宫，九个半天黑前就会变成护城河里的死浮尸。你真以为凭两张旧纸就能在王都这潭烂泥里翻起浪花？……等你真有本事活着把偏殿那潭死水彻底搅浑，再来我面前大放厥词吧。」",
+      "next": "c3_n0198"
+    },
+    {
+      "id": "c3_n0198",
+      "section": "CHAPTER_03",
+      "type": "subtitle",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "【分支选择 3：初入古塔，面对守塔女巫梅莫莉亚居高临下的冷嘲与十年前残卷】",
+      "next": "c3_n0199"
+    },
+    {
+      "id": "c3_n0199",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "* 选项 3-A：压下心头波澜，借着昏黄灯影专注研读泛黄残卷，冷静追问十年前矿脉封禁批条与宫廷魔导师莫尔斯签署记录间的自相矛盾之处",
+      "next": "c3_n0200"
+    },
+    {
+      "id": "c3_n0200",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "* 选项 3-B：坦然拉开圆桌前的旧木椅大方落座，自顾自倒上一杯热茶，当面戳穿她嘴上冷言赶客、实则早备下双杯且门槛擦得一尘不染的寂寞防备",
+      "next": "c3_n0201"
+    },
+    {
+      "id": "c3_n0201",
+      "section": "CHAPTER_03",
+      "type": "subtitle",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "【分支 3-A：秉烛明察，抽丝剥茧探旧案】",
+      "next": "c3_n0202"
+    },
+    {
+      "id": "c3_n0202",
+      "section": "CHAPTER_03",
+      "type": "dialogue",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "speaker": "后台数值变更",
+      "text": "awakening + 5, loyal_tendency - 5, trust['memoria'] + 15, affection['memoria'] + 10",
+      "next": "c3_n0203"
+    },
+    {
+      "id": "c3_n0203",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "雷文（神色丝毫未受言语讥讽的影响，他沉稳地将佩剑解下平置于案几一侧以示敬重，俯下身借着魔法油灯的光芒，指尖轻缓拂开羊皮卷上厚积的浮尘，目光如鹰隼般敏锐地扫过泛黄的朱砂批语）：",
+      "next": "c3_n0204"
+    },
+    {
+      "id": "c3_n0204",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "「若真怕死，我三年前就不会接这枚烫手的密令。梅莫莉亚小姐，与其把唇舌耗在挖苦一个平民特派官身上，不如请教你一眼——十年前深秋这卷封矿批复，末尾盖的是宫廷首席魔导师莫尔斯的秘银私印，可内文关于『高阶共鸣水晶矿脉开采竭尽』的结论，所引用的能流测算术式，分明是内务府工造司伪造的折损模版。当年莫尔斯大人正值执掌法师塔全盛之期，怎么可能连如此明显的能流造假公文都会签字放行？」",
+      "next": "c3_n0205"
+    },
+    {
+      "id": "c3_n0205",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "旁白：",
+      "next": "c3_n0206"
+    },
+    {
+      "id": "c3_n0206",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "古塔之内除了沙漏中极其细碎的沙沙声，一时静得落针可闻。",
+      "next": "c3_n0207"
+    },
+    {
+      "id": "c3_n0207",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "梅莫莉亚端着骨瓷茶杯的纤指倏然在半空中定格了半拍。她那双看似微阖的紫罗兰猫眼里，原本波澜不兴的漫不经心与倦意，第一次被一丝真真切切的惊诧所取代。在过去的漫长岁月里，闯入这间高塔的愣头青不计其数，但绝大多数要么被她的恶劣毒舌激得面红耳赤拔剑相向，要么诚惶诚恐跪地祈求指引——像雷文这样完全无视言语攻击、仅用一眼就能在堆积如山的繁杂枯燥旧公文里精准揪出核心逻辑破绽的凡人，简直屈指可数。",
+      "next": "c3_n0208"
+    },
+    {
+      "id": "c3_n0208",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "梅莫莉亚（眼底掠过一抹极隐蔽的深沉异彩，唇角微挑，语气却依然维系着那层慵懒的面具）：",
+      "next": "c3_n0209"
+    },
+    {
+      "id": "c3_n0209",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "「……哎呀，倒是小瞧了你这双常年握剑磨出粗茧的招子，居然比内务府那些戴金丝眼镜的老学究还要毒辣三分。莫尔斯当年为什么睁一只眼闭一只眼？哼，小家伙，朝堂上的水深得很，有时候大魔导师闭上眼睛，不是因为他瞎，而是因为闭上眼睛能从王座底下分得更大一块血淋淋的肥肉。」",
+      "next": "c3_n0210"
+    },
+    {
+      "id": "c3_n0210",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "旁白：",
+      "next": "c3_n0211"
+    },
+    {
+      "id": "c3_n0211",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "女巫优雅地转动着手腕上的茶杯，漫不经心地将另一卷刻着深邃星轨图谱的羊皮卷推到雷文眼皮底下，随即转过身去，宽大的暗紫法袍在阴影里拖曳出一片冷清的弧度。",
+      "next": "c3_n0212"
+    },
+    {
+      "id": "c3_n0212",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "梅莫莉亚（背对着雷文，语气虽冷，却罕见地带上了一缕真正的提点）：",
+      "next": "c3_n0213"
+    },
+    {
+      "id": "c3_n0213",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "「卷宗尽可以看，别把口水滴在我擦干净的书架上就行。不过好心奉劝你一句：你今天在白银偏殿扫了弗拉特的颜面，那只老狐狸决不会善罢甘休。先把脖子上的脑袋保住吧——若是连眼前内务府这点下三滥的脏手段都应付不过去，查到莫尔斯头上的时候，你连骨灰都留不下来。」",
+      "next": "c3_n0214"
+    },
+    {
+      "id": "c3_n0214",
+      "section": "CHAPTER_03",
+      "type": "subtitle",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-05",
+      "text": "【分支 3-B：客反为主，笑破女巫孤垒心】",
+      "next": "c3_n0215"
+    },
+    {
+      "id": "c3_n0215",
+      "section": "CHAPTER_03",
+      "type": "dialogue",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-05",
+      "speaker": "后台数值变更",
+      "text": "awakening + 5, loyal_tendency - 5, affection['memoria'] + 15, trust['memoria'] + 10",
+      "next": "c3_n0216"
+    },
+    {
+      "id": "c3_n0216",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-05",
+      "text": "雷文（并没有被她冷言冷语的下马威吓退，反而爽朗地轻笑了一声，直接拉开圆桌旁那张雕刻着旧蔷薇纹路的宽大高背椅大马金刀地坐下，顺手拎起桌上那只热气袅袅的银茶壶，极其自然地替桌边另一只空置的骨瓷白杯斟满琥珀色的茶汤，随后端起茶杯向她致意般轻晃了一下）：",
+      "next": "c3_n0217"
+    },
+    {
+      "id": "c3_n0217",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-05",
+      "text": "「梅莫莉亚小姐嘴上嫌我这粗人带着泥水和铁腥味，恨不得下一秒就把我扫地出门——可这偏殿圆桌上，分明在开门前就摆好了两只烫过的干净茶杯；连刚才我踩进门槛时，脚下的古旧青石板都擦洗得纤尘不染、甚至连一点陈年积灰都没有。既然在这座孤塔里寂寞得只能数倒流的沙子玩，客人冒雨登门讨杯热茶，又何必非得裹上一层扎人的铁刺呢？」",
+      "next": "c3_n0218"
+    },
+    {
+      "id": "c3_n0218",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-05",
+      "text": "旁白：",
+      "next": "c3_n0219"
+    },
+    {
+      "id": "c3_n0219",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-05",
+      "text": "半空中缓慢倒流的数只紫色沙漏似乎在这一瞬微不可察地停滞了半拍。",
+      "next": "c3_n0220"
+    },
+    {
+      "id": "c3_n0220",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-05",
+      "text": "梅莫莉亚那张总是挂着戏谑神色的娇美面庞罕见地僵硬了一下，白皙的耳根以肉眼可见的速度悄然飞上一抹羞恼的薄红。她维持了不知多少岁月的漫不经心与神秘莫测，竟被眼前这个毫无宫廷礼数、大咧咧反客为主的年轻武夫，三言两语直白粗暴地戳破了那层掩饰孤寂的薄薄硬壳。",
+      "next": "c3_n0221"
+    },
+    {
+      "id": "c3_n0221",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-05",
+      "text": "梅莫莉亚（咬着细白银牙冷笑了一声，广袖轻拂间，冷不防在桌底抬起一只光洁微凉的小脚，不轻不重地在雷文坚硬的膝甲边缘踢了一记）：",
+      "next": "c3_n0222"
+    },
+    {
+      "id": "c3_n0222",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-05",
+      "text": "「……哈！你这不知天高地厚的乡下野狗，谁准你擅自碰我的白瓷杯了？摆两只杯子是因为老娘乐意一只装红茶一只赏冷水，门槛干净是因为我萨布里埃家素有洁癖——就凭你也配谈什么寂寞？！」",
+      "next": "c3_n0223"
+    },
+    {
+      "id": "c3_n0223",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-05",
+      "text": "旁白：",
+      "next": "c3_n0224"
+    },
+    {
+      "id": "c3_n0224",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-05",
+      "text": "雷文挨了这一下，不痛不痒地咧嘴笑了笑，神色自若地啜饮了一口甘洌温润的红茶，甚至惬意地舒展了一下被雨水浸冷的肩膀。梅莫莉亚双臂抱胸靠在桌角，微恼地瞪了他半晌，眼底那层冰冷而戒备的坚冰却终究在这股毫无城府的市井烟火气面前彻底融化了开来。",
+      "next": "c3_n0225"
+    },
+    {
+      "id": "c3_n0225",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-05",
+      "text": "梅莫莉亚（重新坐回自己的软椅上，单手托腮，没好气地翻了个千娇百媚的白眼，将两份十年前的矿籍残卷推到他面前）：",
+      "next": "c3_n0226"
+    },
+    {
+      "id": "c3_n0226",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-05",
+      "text": "「喝了老娘的顶级茶，最好把正事办漂亮点。十年前莫尔斯封矿的原本记录全在这儿，字迹模糊的地方自己去点魔法灯。不过丑话说在前头：外头弗拉特已经开始暗中调集人手排查你的底细了。要是过几天你在内廷被那条恶犬啃得骨头都不剩，以后可就再没人有资格坐在这儿喝我的红茶了……给我活着滚出去，听懂了吗？」",
+      "next": "c3_n0227"
+    },
+    {
+      "id": "c3_n0227",
+      "section": "CHAPTER_03",
+      "type": "subtitle",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "text": "第三节：《白衣之毒：蔷薇温室的宫廷反间计》",
+      "next": "c3_n0228"
+    },
+    {
+      "id": "c3_n0228",
+      "section": "CHAPTER_03",
+      "type": "subtitle",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "text": "【时间】第 4 年 · 3 月 3 日 · 深夜十一点（寒风渐息，王宫东翼玻璃蔷薇温室灯影幽微）",
+      "next": "c3_n0229"
+    },
+    {
+      "id": "c3_n0229",
+      "section": "CHAPTER_03",
+      "type": "subtitle",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-05",
+      "text": "【场景 / BG】BG-23_rose_conservatory.webp（王宫蔷薇温室：穹顶玻璃蒙着细密夜露，成片深红与纯白冬蔷薇在暖气管道烘托下艳丽盛放，藤蔓深处摆着一张白漆铁艺茶桌，桌上一只银质茶壶正袅袅冒着白烟）",
+      "next": "c3_n0230"
+    },
+    {
+      "id": "c3_n0230",
+      "section": "CHAPTER_03",
+      "type": "subtitle",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "【BGM】BGM-13《白蔷薇与暗红鸩酒》（冷艳优雅的小提琴独奏配紧张潜行低音）",
+      "next": "c3_n0231"
+    },
+    {
+      "id": "c3_n0231",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "【SE】SE_GLASS_DOOR + SE_TEACUP_POUR（玻璃门轻合声、茶水倾注入瓷杯声）",
+      "next": "c3_n0232"
+    },
+    {
+      "id": "c3_n0232",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "旁白：",
+      "next": "c3_n0233"
+    },
+    {
+      "id": "c3_n0233",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "离开禁书库不过九天，弗拉特的暗箭便如期而至。",
+      "next": "c3_n0234"
+    },
+    {
+      "id": "c3_n0234",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "当天傍晚，菲德莉娅快马加鞭赶到贫民窟外围报信：内务总管弗拉特已经暗中起草了一道奏折，准备在明日早朝指控雷文「伪造履历、私闯王家禁书库、勾结下城激进派」，同时借机彻底封死布兰琪王女的东苑宫门、把她身边最后两名旧侍女一并换掉。",
+      "next": "c3_n0235"
+    },
+    {
+      "id": "c3_n0235",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "深夜十一点，借着菲德莉娅在温室花园外围替二人兜底放哨，雷文悄无声息推开了蔷薇温室的侧门。",
+      "next": "c3_n0236"
+    },
+    {
+      "id": "c3_n0236",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "满室浓郁的蔷薇花香扑面而来，香气深处却极隐蔽地夹杂着一丝极淡的冷冽草药与暗红汁液苦甜气味，正顺着花坛石砖缝隙幽幽渗出。布兰琪仍穿着一袭纯白蕾丝长裙，暗红丝带在腰间系成精致蝴蝶结。她正拿着一把小巧的银剪，慢条斯理地剪去一枝带刺白蔷薇上发枯的边叶。一根锋利的硬刺擦过她葱白的指节、渗出一粒嫣红血珠，她却连睫毛都没颤动半分，面不改色地拿起丝帕漫不经心地擦拭掉血迹，那道细小的创口竟在短短几息间悄然收口合拢。听见脚步声，她连头也没回，嘴角便先弯起一抹甜美得令人脊背发凉的弧度。",
+      "next": "c3_n0237"
+    },
+    {
+      "id": "c3_n0237",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "布兰琪（放下银剪，轻拍指尖沾染的露水，转身盈盈一笑）：",
+      "next": "c3_n0238"
+    },
+    {
+      "id": "c3_n0238",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "「你来得很准时呢，雷文。菲德莉娅骑士长在外头替我们望风吧？真是位忠心又好用的好姐姐呢——不过今夜的主角，可是弗拉特那只不知死活的老鼠。」",
+      "next": "c3_n0239"
+    },
+    {
+      "id": "c3_n0239",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "旁白：",
+      "next": "c3_n0240"
+    },
+    {
+      "id": "c3_n0240",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "她指尖轻推，将一只沉甸甸的暗红丝绒匣子滑到铁艺茶桌中央。",
+      "next": "c3_n0241"
+    },
+    {
+      "id": "c3_n0241",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "雷文打开匣盖，目光微凝——里面整整齐齐码着三本内务府真正的采购暗账、七张盖有弗拉特私印的宫廷珍宝转卖契约，以及一小包用油纸仔细包好的淡灰色香料粉末。",
+      "next": "c3_n0242"
+    },
+    {
+      "id": "c3_n0242",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "布兰琪（俯身靠近雷文，纤细指尖轻轻点过那包灰色香料，声音甜糯得像在谈论午后甜点，说出的话却字字淬毒）：",
+      "next": "c3_n0243"
+    },
+    {
+      "id": "c3_n0243",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "「弗拉特以为自己把我关在白塔里就能一手遮天，却忘了这座王宫里每一个被他克扣过赏钱的侍童、每一个被他打骂过的花匠，都更愿意听我的话呢。他不仅三年里暗吞了王室采买库十万金币，上个月为了省钱，还把掺了劣质迷香的次等龙涎香献进了父王的寝殿。雷文，只要明天早上把这批东西送进正确的手里，弗拉特连午饭都吃不上就会被拖进死牢哦。」",
+      "next": "c3_n0244"
+    },
+    {
+      "id": "c3_n0244",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "雷文（抬眼凝视着眼前笑靥如花的王女，心头暗叹这位白衣王女的手段比商会区那群老狐狸狠厉十倍）：",
+      "next": "c3_n0245"
+    },
+    {
+      "id": "c3_n0245",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "「你连退路和证物都备齐了，找我来，是缺一个能在御前或者私宅替你扣动扳机的人。」",
+      "next": "c3_n0246"
+    },
+    {
+      "id": "c3_n0246",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "布兰琪（忽然伸出两根冰凉的手指，轻轻勾住雷文红披风的领口边缘，整个人微倾着靠向他，指尖虽泛着微凉，贴近雷文脖颈与耳畔的呼吸却带着一种反常滚烫而黏腻的潮热，眼底闪烁着病态而炽热的偏执亮光）：",
+      "next": "c3_n0247"
+    },
+    {
+      "id": "c3_n0247",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "「因为只有你不会背叛我呀，雷文。你和这王宫里所有恶心的虫子都不一样。现在有两个法子能把弗拉特彻底按死——你是想陪我玩一场最省力的宫廷掉包戏，还是更喜欢和菲德莉娅一起直接抄了他的老窝？」",
+      "next": "c3_n0248"
+    },
+    {
+      "id": "c3_n0248",
+      "section": "CHAPTER_03",
+      "type": "subtitle",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "【分支选择 4：针对内务总管弗拉特的宫廷反间计方案】",
+      "next": "c3_n0249"
+    },
+    {
+      "id": "c3_n0249",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "* 选项 4-A：采用布兰琪的宫廷掉包计——在弗拉特明日呈送国王的早宴酒账里暗中夹带这批铁证，借胖国王的贪婪与多疑亲手将他打入死牢",
+      "next": "c3_n0250"
+    },
+    {
+      "id": "c3_n0250",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "* 选项 4-B：与菲德莉娅连夜突袭弗拉特私宅暗库，先一步抢出他用来要挟布兰琪与前朝旧臣的私密信件，再人赃并获押赴偏殿",
+      "next": "c3_n0251"
+    },
+    {
+      "id": "c3_n0251",
+      "section": "CHAPTER_03",
+      "type": "subtitle",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "【分支 4-A：借刀杀人，御前酒账掉包计】",
+      "next": "c3_n0252"
+    },
+    {
+      "id": "c3_n0252",
+      "section": "CHAPTER_03",
+      "type": "dialogue",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "speaker": "后台数值变更",
+      "text": "affection['blanche'] + 15, trust['blanche'] + 15, corruption + 5, royal_alert + 5%, trust['fidelia'] - 5, 激活 story_flags.push('flag_blanche_flatt_removed')",
+      "next": "c3_n0253"
+    },
+    {
+      "id": "c3_n0253",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "雷文（沉吟两秒，伸手把那包劣质迷香与三本暗账原样收进丝绒匣，抬眼迎上布兰琪期待的目光，嘴角勾起一丝冷峻弧度）：",
+      "next": "c3_n0254"
+    },
+    {
+      "id": "c3_n0254",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "「抄私宅动静太大，弗拉特在内务府经营十几年，万一走漏风声反咬菲德莉娅越权查抄重臣，反而麻烦。既然陛下最在意的是自己的钱袋子和性命——那就用你的法子。把暗账和这包劣质龙涎香掉包进他明天早上亲自呈送的早宴贡单里。让雷克斯陛下亲手拆开这份大礼，比任何骑士作证都管用。」",
+      "next": "c3_n0255"
+    },
+    {
+      "id": "c3_n0255",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "旁白：",
+      "next": "c3_n0256"
+    },
+    {
+      "id": "c3_n0256",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "布兰琪闻言，眸子里顿时绽开一朵近乎妖冶的明艳笑意。",
+      "next": "c3_n0257"
+    },
+    {
+      "id": "c3_n0257",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "她像只终于等来心仪共犯的纯白蝴蝶，毫不客气地绕过茶桌，轻轻扑到雷文身侧，双手捧起他粗糙的右手贴在自己微凉的脸颊旁蹭了蹭。指节虽然微凉，但贴在他手背肌肤上的呼吸与脸颊深处的体温，却烫得惊人，满溢着一种毫不掩饰的滚烫占有欲。",
+      "next": "c3_n0258"
+    },
+    {
+      "id": "c3_n0258",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "布兰琪（声音轻柔缠绵，带着掩饰不住的兴奋与占有欲）：",
+      "next": "c3_n0259"
+    },
+    {
+      "id": "c3_n0259",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "「啊……我果然没有看错你，雷文。你比我想象的还要懂这间王宫的规矩呢。放心吧，早宴司膳房的掌事是我母后当年提拔起来的旧人，今晚就能神不知鬼不觉把弗拉特的漆封盒换掉。明天辰时，父王拆开盒子闻见那股劣质迷香、又看见自己被偷走的十万金币账目时，那张肥脸一定精彩极了。」",
+      "next": "c3_n0260"
+    },
+    {
+      "id": "c3_n0260",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "旁白：",
+      "next": "c3_n0261"
+    },
+    {
+      "id": "c3_n0261",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "次日清晨的王宫果然炸开了锅。",
+      "next": "c3_n0262"
+    },
+    {
+      "id": "c3_n0262",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "胖国王雷克斯在早宴上暴跳如雷，当场砸碎了三只金盘，咆哮着命近卫军将跪地哀嚎求饶的弗拉特扒掉紫袍、戴上铁镣押入重刑死牢。连带着弗拉特安插在东苑的十几名眼线也被连根拔起，一夜间清扫得干干净净。",
+      "next": "c3_n0263"
+    },
+    {
+      "id": "c3_n0263",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "午后，卸下枷锁的布兰琪独自站在蔷薇温室窗前，望着远处阴沉的天空，指尖轻轻摩挲着雷文昨夜留下的那枚铜扣，唇角扬起志得意满的弧度。",
+      "next": "c3_n0264"
+    },
+    {
+      "id": "c3_n0264",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "布兰琪（低声呢喃，像在许下永不反悔的誓约）：",
+      "next": "c3_n0265"
+    },
+    {
+      "id": "c3_n0265",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "「讨厌的链子终于断掉了呢……从今晚起，我的棋盘里只留你一个骑士哦，雷文。谁敢碰你一下，我就替你把他的茶杯换成最甜的毒药。」",
+      "next": "c3_n0266"
+    },
+    {
+      "id": "c3_n0266",
+      "section": "CHAPTER_03",
+      "type": "subtitle",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "【分支 4-B：雷霆夜袭，截密函连根拔除】",
+      "next": "c3_n0267"
+    },
+    {
+      "id": "c3_n0267",
+      "section": "CHAPTER_03",
+      "type": "dialogue",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "speaker": "后台数值变更",
+      "text": "trust['fidelia'] + 15, affection['fidelia'] + 10, affection['blanche'] + 10, trust['blanche'] + 15, slum_morale + 10, awakening + 5, loyal_tendency - 5, royal_alert + 15%, 激活 story_flags.push('flag_blanche_flatt_removed')",
+      "next": "c3_n0268"
+    },
+    {
+      "id": "c3_n0268",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "雷文（摇了摇头，手指稳稳按住暗红丝绒匣的锁扣，目光沉静地望向温室玻璃门外那道挺拔的银白身影）：",
+      "next": "c3_n0269"
+    },
+    {
+      "id": "c3_n0269",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "「借国王的手除掉他确实省事，可弗拉特这种老狐狸，私宅里肯定还留着用来要挟你和前朝旧臣的备份密函。万一他临死反扑把那些脏水泼到你头上，就得不偿失了。今晚我和菲德莉娅凭赤金密令直接夜袭他的私宅暗库，先把能要挟你的密函全部截出来烧干净，再连人带十万金币的赃物一起押到偏殿。」",
+      "next": "c3_n0270"
+    },
+    {
+      "id": "c3_n0270",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "旁白：",
+      "next": "c3_n0271"
+    },
+    {
+      "id": "c3_n0271",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "布兰琪微微怔了一瞬。她原本以为雷文只会挑最省力的借刀杀人，压根没料到他第一时间想到的，竟是替自己把后患与把柄连根拔净。",
+      "next": "c3_n0272"
+    },
+    {
+      "id": "c3_n0272",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "少女长长的眼睫轻轻颤了颤，那股冰冷的算计感竟罕见地消退了几分，眼底浮起一层真切而危险的滚烫色泽。",
+      "next": "c3_n0273"
+    },
+    {
+      "id": "c3_n0273",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "布兰琪（轻轻叹了口气，转身从温室暗格里取出一张手绘的弗拉特私宅暗门图递给雷文，指尖顺势在雷文掌心恋恋不舍地划过）：",
+      "next": "c3_n0274"
+    },
+    {
+      "id": "c3_n0274",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "「……真讨厌，雷文。你总是这样不讲道理地替人把退路都想好，害得我连装作冷酷交易都没法装下去了呢。这是他书房壁炉后的暗门机关图，他最看重的几封黑函全锁在左数第二格铁匣里。」",
+      "next": "c3_n0275"
+    },
+    {
+      "id": "c3_n0275",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "旁白：",
+      "next": "c3_n0276"
+    },
+    {
+      "id": "c3_n0276",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "两小时后，弗拉特位于王城内环的奢华私宅火把通明。",
+      "next": "c3_n0277"
+    },
+    {
+      "id": "c3_n0277",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "雷文手持赤金密令率先破门，菲德莉娅率领亲信近卫锁死所有退路。衣冠不整的弗拉特还想叫嚣内务总管特权，却在菲德莉娅亲手撬开壁炉暗库、拖出满箱沾满灰尘的宫廷金器与十万金币私账的瞬间彻底瘫软在地。雷文趁着混乱悄然取走左数第二格铁匣里的私人密函，当着随后赶来「偶遇」的布兰琪的面，将那叠足以要挟王女的肮脏纸页尽数投入了壁炉炭火。",
+      "next": "c3_n0278"
+    },
+    {
+      "id": "c3_n0278",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "菲德莉娅（望着被押走的弗拉特与满屋金银，冰蓝眼眸里闪过一丝深沉的疲惫与动摇，低声对雷文道）：",
+      "next": "c3_n0279"
+    },
+    {
+      "id": "c3_n0279",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "「……内务总管尚且如此贪渎成性，陛下却视若无睹、甚至险些纵容他构陷功臣。雷文，若不是今晚亲眼见到这间暗库，我几乎不敢相信王城中枢已经烂到了这步田地。」",
+      "next": "c3_n0280"
+    },
+    {
+      "id": "c3_n0280",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "布兰琪（站在火光摇曳的廊檐下，轻轻挽住雷文的手臂，声音甜美如蜜却带着不容置疑的独占）：",
+      "next": "c3_n0281"
+    },
+    {
+      "id": "c3_n0281",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-13",
+      "text": "「谢谢你替我烧掉那些脏东西，我的专属骑士。弗拉特没了，以后东苑的门，只对你一个人随时敞开哦。」",
+      "next": "c3_n0282"
+    },
+    {
+      "id": "c3_n0282",
+      "section": "CHAPTER_03",
+      "type": "subtitle",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "第四节：《第 13 号断剑与 00 号归零突袭》",
+      "next": "c3_n0283"
+    },
+    {
+      "id": "c3_n0283",
+      "section": "CHAPTER_03",
+      "type": "subtitle",
+      "bg": "BG-12_palace_rose_greenhouse.webp",
+      "bgm": "BGM-04",
+      "text": "【时间】第 4 年 · 3 月 12 日 · 夜里十点半至午夜（寒风呼啸，王城自西翼古塔至高架石廊笼罩于冰冷杀机之中）",
+      "next": "c3_n0284"
+    },
+    {
+      "id": "c3_n0284",
+      "section": "CHAPTER_03",
+      "type": "subtitle",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-04",
+      "text": "【场景 / BG】BG-22_forbidden_library.webp → BG-24_clocktower_corridor.webp（王家禁书库西翼古塔 → 王城旧钟楼高架石廊：残破哥特石拱柱割裂惨白月光，三十米下为干涸嶙峋的护城河乱石沟，冷风如鬼魅呜咽）",
+      "next": "c3_n0285"
+    },
+    {
+      "id": "c3_n0285",
+      "section": "CHAPTER_03",
+      "type": "subtitle",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "【BGM】BGM-12《静止沙漏的红茶会》→ 骤变 BGM-14《无光暗幕的归零裁决》（急促电子节拍融合锐利金属擦鸣与冰冷弦乐）",
+      "next": "c3_n0286"
+    },
+    {
+      "id": "c3_n0286",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "【SE】SE_LOCK_OPEN + SE_BLADE_FLASH + SE_METAL_CLASH（黑檀重锁弹开轰鸣、无声短刃破空破风声、长剑招架金铁暴鸣）",
+      "next": "c3_n0287"
+    },
+    {
+      "id": "c3_n0287",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "旁白：",
+      "next": "c3_n0288"
+    },
+    {
+      "id": "c3_n0288",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "弗拉特倒台下狱后的第九天深夜，一只通体由泛黄纸页折叠、羽翼边缘流转着淡紫流沙的黑紫纸鸦，无声划破贫民窟的夜雾，在雷文窗前掷下一枚刻着沙漏纹样的黑蜡引信。",
+      "next": "c3_n0289"
+    },
+    {
+      "id": "c3_n0289",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "夜里十点半，雷文再次循着偏门踏入西翼古塔。这一次，塔内悬浮的水晶沙漏流速紊乱到了极点，漫天倒流的淡紫光斑如暴风雨前的尘埃剧烈震荡。",
+      "next": "c3_n0290"
+    },
+    {
+      "id": "c3_n0290",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "梅莫莉亚（斜倚在二层木栏前，原本披散的黑紫长发被一根素黑发带随意挽起，神情不再有一丝白日的散漫，紫罗兰色的瞳孔深处燃烧着一种近乎灼目的郑重与冷酷）：",
+      "next": "c3_n0291"
+    },
+    {
+      "id": "c3_n0291",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "「……精彩，真是一出无可挑剔的漂亮戏。前十三批戴项圈的红披风猎犬，个个把王廷规矩奉若神明，唯独你这条野狗，进城不到一个月，居然真借着后宫那只纯白病娇的手，把内务府经营了十几年的老总管连皮带肉活活扒了下来、踹进了死牢。」",
+      "next": "c3_n0292"
+    },
+    {
+      "id": "c3_n0292",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "旁白：",
+      "next": "c3_n0293"
+    },
+    {
+      "id": "c3_n0293",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "她赤足踏下阶梯，径直行至古塔最阴暗角落里一座高达数丈的黑檀木巨柜前。她双手合印，三道繁复幽邃的暗金封印符文在空气中轰然脆响弹开！伴随着沉重的机簧声，沉封已久的黑檀柜门向两侧沉重洞开！",
+      "next": "c3_n0294"
+    },
+    {
+      "id": "c3_n0294",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "梅莫莉亚面无表情地探入其中，极其干脆地将三件沉重而冰冷的器物，「咣当」一声重重掼在了雷文面前的橡木圆桌上！",
+      "next": "c3_n0295"
+    },
+    {
+      "id": "c3_n0295",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "烟尘呛鼻。",
+      "next": "c3_n0296"
+    },
+    {
+      "id": "c3_n0296",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "雷文垂眸看去，全身血液瞬间凝固如冰！",
+      "next": "c3_n0297"
+    },
+    {
+      "id": "c3_n0297",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "桌面上横陈着的，是一柄自中段被极其锋锐、平整利落的刀法齐齐切断的重型精钢断阔剑，剑柄布条染满干涸发黑的血污；",
+      "next": "c3_n0298"
+    },
+    {
+      "id": "c3_n0298",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "断剑身旁，静静躺着一枚与他胸前内衬中分毫不差、连背面细微刻痕走向都一模一样的【赤金密令】；",
+      "next": "c3_n0299"
+    },
+    {
+      "id": "c3_n0299",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "而在两者下方，则压着半本被发黑黏稠血迹浸泡得硬化的羊皮手记。",
+      "next": "c3_n0300"
+    },
+    {
+      "id": "c3_n0300",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "梅莫莉亚（双手撑着桌面逼视着雷文，冷冽如霜的语调里透着撕裂幻象的残酷真实）：",
+      "next": "c3_n0301"
+    },
+    {
+      "id": "c3_n0301",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "「别用那种见鬼的眼神瞪着我，小家伙。你从不是什么独一无二的救世勇者，这间塔里躺着的东西，属于你的上一任——第十三次轮回里被推倒重置的特派官，西格弗里德·克罗斯！好好翻翻他的绝笔吧：『……密令是固定马甲，勇者不过是王室消耗品，一旦产生自我意识，清道夫就会上门……快逃，或者烧了王座……』而斩断他胸膛与阔剑的，正是王室暗部『影鸦』序列中最顶尖的无情兵器——编号 00 号！」",
+      "next": "c3_n0302"
+    },
+    {
+      "id": "c3_n0302",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "旁白：",
+      "next": "c3_n0303"
+    },
+    {
+      "id": "c3_n0303",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "雷文喉结剧烈滚动，死死扣住桌沿，指节发白近乎泛青。西格弗里德那道被利刃一刀毙命的断痕，触目惊心。",
+      "next": "c3_n0304"
+    },
+    {
+      "id": "c3_n0304",
+      "section": "CHAPTER_03",
+      "type": "dialogue",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "speaker": "后台数值剧烈震荡",
+      "text": "awakening + 15, loyal_tendency - 10！",
+      "next": "c3_n0305"
+    },
+    {
+      "id": "c3_n0305",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "梅莫莉亚（直视雷文眼底的震动与剧烈清醒，语气低沉而严厉地发出终极预警）：",
+      "next": "c3_n0306"
+    },
+    {
+      "id": "c3_n0306",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "「你弄倒弗拉特，又在王城高调追查旧档，科尔沃的暗影早已将你标记为『异常觉醒品』。走出这座塔门的一刻，猎犬与清道夫的绞索就会彻底收紧。……滚吧！活着冲出今晚的死局，你才配真正踏进这场反抗宿命的棋盘！」",
+      "next": "c3_n0307"
+    },
+    {
+      "id": "c3_n0307",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "旁白：",
+      "next": "c3_n0308"
+    },
+    {
+      "id": "c3_n0308",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "雷文深吸一口冰冷刺骨的空气，将断剑的惨烈深深烙进脑海，转身大步迈出古塔偏门。",
+      "next": "c3_n0309"
+    },
+    {
+      "id": "c3_n0309",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "然而，当他沿着无人的王城西侧高架石廊疾行至中段时，贴身藏着的子盘怀表毫无预兆地发出一阵刺骨震颤！",
+      "next": "c3_n0310"
+    },
+    {
+      "id": "c3_n0310",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "【SE】SE_BLADE_FLASH（没有破风声，只有两道极细的金属切空气微响）",
+      "next": "c3_n0311"
+    },
+    {
+      "id": "c3_n0311",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "【特效】红闪 + 轻震（SHAKE_LIGHT）",
+      "next": "c3_n0312"
+    },
+    {
+      "id": "c3_n0312",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "旁白：",
+      "next": "c3_n0313"
+    },
+    {
+      "id": "c3_n0313",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "头顶哥特石拱的死角阴影里，两道哑光黑刃无声交错，直割雷文颈动脉！",
+      "next": "c3_n0314"
+    },
+    {
+      "id": "c3_n0314",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "旁白：",
+      "next": "c3_n0315"
+    },
+    {
+      "id": "c3_n0315",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "雷文汗毛倒竖，凭着三年来挨刀攒下的本能猛地朝侧前方扑滚，反手拔剑向后斜撩！",
+      "next": "c3_n0316"
+    },
+    {
+      "id": "c3_n0316",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "【SE】SE_METAL_CLASH（刺耳火星在黑廊炸开）",
+      "next": "c3_n0317"
+    },
+    {
+      "id": "c3_n0317",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "雷文（撑地半跪，急喘）：",
+      "next": "c3_n0318"
+    },
+    {
+      "id": "c3_n0318",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "「什么人？！」",
+      "next": "c3_n0319"
+    },
+    {
+      "id": "c3_n0319",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "旁白：",
+      "next": "c3_n0320"
+    },
+    {
+      "id": "c3_n0320",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "清冷月光落在十步外的石栏顶端。一道纤细黑影轻巧落在窄窄的石棱上，连半粒灰尘都没惊起。",
+      "next": "c3_n0321"
+    },
+    {
+      "id": "c3_n0321",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "旁白：",
+      "next": "c3_n0322"
+    },
+    {
+      "id": "c3_n0322",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "她留着利落冰冷的银白短发，左眼蒙着黑眼罩与白绷带，唯一露出的右眼是一枚毫无波澜的浅灰瞳孔；黑色夜行紧身衣外缠着层层白绷带，双手反握一双哑光无声短刃。",
+      "next": "c3_n0323"
+    },
+    {
+      "id": "c3_n0323",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "努尔·夏滕（声音平直冰冷，听不出半点起伏）：",
+      "next": "c3_n0324"
+    },
+    {
+      "id": "c3_n0324",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "「目标确认。异常特派官，雷文·卢普。依据科尔沃阁下密令——执行【归零】。」",
+      "next": "c3_n0325"
+    },
+    {
+      "id": "c3_n0325",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "雷文（握剑的指节骤紧，想起禁书库里被薄刃齐斩的阔剑）：",
+      "next": "c3_n0326"
+    },
+    {
+      "id": "c3_n0326",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "「影鸦 00 号？！杀掉第 13 号西格弗里德的也是你？！」",
+      "next": "c3_n0327"
+    },
+    {
+      "id": "c3_n0327",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "努尔·夏滕（浅灰右眼微微一眨，身形骤然沉入廊柱阴影）：",
+      "next": "c3_n0328"
+    },
+    {
+      "id": "c3_n0328",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "「检索失败。无此记录。预计归零耗时：三分钟。开始。」",
+      "next": "c3_n0329"
+    },
+    {
+      "id": "c3_n0329",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "【强制章节 BOSS 战：王室暗部“影鸦”00 号 · 努尔·夏滕】",
+      "next": "c3_n0330"
+    },
+    {
+      "id": "c3_n0330",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "* 战斗机制：努尔拥有极高速度与【暗影连斩】多段破防技，每两回合进入【无声隐匿】状态；需依靠雷文精准防反打断连段，并在护盾击破（Break）窗口压制其反击节奏。",
+      "next": "c3_n0331"
+    },
+    {
+      "id": "c3_n0331",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "【SE】SE_BLADE_FLASH + SE_FLESH_IMPACT（刀光闪过，皮甲撕裂）",
+      "next": "c3_n0332"
+    },
+    {
+      "id": "c3_n0332",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "【特效】红闪 + 轻震（SHAKE_LIGHT）",
+      "next": "c3_n0333"
+    },
+    {
+      "id": "c3_n0333",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "旁白：",
+      "next": "c3_n0334"
+    },
+    {
+      "id": "c3_n0334",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "太快了！雷文刚抬剑挡住正面虚晃，左臂轻甲已悄无声息被划开一道深口，温热鲜血顺着肘弯淌下！",
+      "next": "c3_n0335"
+    },
+    {
+      "id": "c3_n0335",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "旁白：",
+      "next": "c3_n0336"
+    },
+    {
+      "id": "c3_n0336",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "他急忙回身横扫——长剑却劈了个空。右肋骤然一凉，又是一道见血的浅口！",
+      "next": "c3_n0337"
+    },
+    {
+      "id": "c3_n0337",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "雷文（连退三步，后背发凉，咬牙暗骂）：",
+      "next": "c3_n0338"
+    },
+    {
+      "id": "c3_n0338",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "「眼睛根本追不上她……速度完全不在一个档次！」",
+      "next": "c3_n0339"
+    },
+    {
+      "id": "c3_n0339",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "旁白：",
+      "next": "c3_n0340"
+    },
+    {
+      "id": "c3_n0340",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "努尔没给他半息喘气的时间，脚尖点地无声再扑，双刃一上一下直取咽喉与腰腹。",
+      "next": "c3_n0341"
+    },
+    {
+      "id": "c3_n0341",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "旁白：",
+      "next": "c3_n0342"
+    },
+    {
+      "id": "c3_n0342",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "她彻底舍弃了防御，每一刀都是同归于尽的换命打法——雷文仓促硬架，虎口被高频连击震得发麻，整个人被压得节节败退！",
+      "next": "c3_n0343"
+    },
+    {
+      "id": "c3_n0343",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "雷文（脑中飞转，耶格高台与粮库窄道的教训瞬间闪过）：",
+      "next": "c3_n0344"
+    },
+    {
+      "id": "c3_n0344",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "「宽敞走廊里跟她拼速度是找死！必须把她的路线缩死！」",
+      "next": "c3_n0345"
+    },
+    {
+      "id": "c3_n0345",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "【SE】SE_FOOTSTEP_STONE（靴跟急擦青石板）",
+      "next": "c3_n0346"
+    },
+    {
+      "id": "c3_n0346",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "旁白：",
+      "next": "c3_n0347"
+    },
+    {
+      "id": "c3_n0347",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "雷文猛地撤步，后背死死抵住两根粗石柱之间不足三尺的窄缝，把三百六十度的死角硬生生压缩成面前一线！",
+      "next": "c3_n0348"
+    },
+    {
+      "id": "c3_n0348",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "旁白：",
+      "next": "c3_n0349"
+    },
+    {
+      "id": "c3_n0349",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "努尔身形一闪贴柱切入，白绷带带起一丝极轻的草药苦味。",
+      "next": "c3_n0350"
+    },
+    {
+      "id": "c3_n0350",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "雷文（干脆闭上追不上黑影的双眼，把全部感官押在耳朵与肩头）：",
+      "next": "c3_n0351"
+    },
+    {
+      "id": "c3_n0351",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "「眼睛骗人，风声和鞋底擦石的声音骗不了人……左边！」",
+      "next": "c3_n0352"
+    },
+    {
+      "id": "c3_n0352",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "【SE】SE_FLESH_IMPACT + SE_METAL_CLASH（利刃擦肩入肉，紧接着一声死锁金铁爆鸣！）",
+      "next": "c3_n0353"
+    },
+    {
+      "id": "c3_n0353",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "【特效】闪白 + 微定格 0.2s + 重震（SHAKE_MEDIUM）+ 红白大字 BREAK!!",
+      "next": "c3_n0354"
+    },
+    {
+      "id": "c3_n0354",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "旁白：",
+      "next": "c3_n0355"
+    },
+    {
+      "id": "c3_n0355",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "他没去盲目对砍，反而沉肩硬吃左肩半寸皮肉伤，用肩甲死死夹住努尔刺来的右刃！",
+      "next": "c3_n0356"
+    },
+    {
+      "id": "c3_n0356",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "旁白：",
+      "next": "c3_n0357"
+    },
+    {
+      "id": "c3_n0357",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "趁她双刃被卡住零点二秒的空当，雷文拧腕一绞磕飞左刃，长剑顺着石柱内侧直抵她毫无防备的咽喉半寸前——却硬生生刹住了剑锋！",
+      "next": "c3_n0358"
+    },
+    {
+      "id": "c3_n0358",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "旁白：",
+      "next": "c3_n0359"
+    },
+    {
+      "id": "c3_n0359",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "那一瞬间，那双死寂的浅灰瞳孔竟微不可察地僵住了零点一秒。",
+      "next": "c3_n0360"
+    },
+    {
+      "id": "c3_n0360",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "雷文（呼吸粗重，左肩与左臂同时渗血，低吼）：",
+      "next": "c3_n0361"
+    },
+    {
+      "id": "c3_n0361",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "「刚才你明明能撤步！为什么硬吃我这记剑脊震击？！科尔沃把你当什么使唤？！」",
+      "next": "c3_n0362"
+    },
+    {
+      "id": "c3_n0362",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "努尔·夏滕（面无表情，声音第一次卡顿了半拍）：",
+      "next": "c3_n0363"
+    },
+    {
+      "id": "c3_n0363",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "「……兵器，没有惜命条款。完成归零，即可回收。」",
+      "next": "c3_n0364"
+    },
+    {
+      "id": "c3_n0364",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "【SE】SE_WOOD_CRACK（百年风化石栏在重压下咔嚓崩裂！）",
+      "next": "c3_n0365"
+    },
+    {
+      "id": "c3_n0365",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "【特效】重震（SHAKE_HEAVY, 0.5s）",
+      "next": "c3_n0366"
+    },
+    {
+      "id": "c3_n0366",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "旁白：",
+      "next": "c3_n0367"
+    },
+    {
+      "id": "c3_n0367",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "努尔脚下借力蹬踏的石栏外缘轰然塌碎！她重心彻底踩空，朝着三十米下尖石嶙峋的干涸河沟直直坠去！",
+      "next": "c3_n0368"
+    },
+    {
+      "id": "c3_n0368",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "旁白：",
+      "next": "c3_n0369"
+    },
+    {
+      "id": "c3_n0369",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "她甚至没伸手抓石壁，只是顺从地松开双刃，安静闭上眼，静静等着报废。",
+      "next": "c3_n0370"
+    },
+    {
+      "id": "c3_n0370",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "【SE】SE_CLOTH_RUSTLE（暗红披风破风扑出）",
+      "next": "c3_n0371"
+    },
+    {
+      "id": "c3_n0371",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "旁白：",
+      "next": "c3_n0372"
+    },
+    {
+      "id": "c3_n0372",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "雷文连剑都没顾上收，半个身子猛地探出断栏，右手死死攥住她缠满白绷带的纤细手腕！",
+      "next": "c3_n0373"
+    },
+    {
+      "id": "c3_n0373",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "【SE】SE_BODY_THUD（肩骨重重磕在断石棱角上的闷响）",
+      "next": "c3_n0374"
+    },
+    {
+      "id": "c3_n0374",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "旁白：",
+      "next": "c3_n0375"
+    },
+    {
+      "id": "c3_n0375",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "下坠的死沉力道几乎把他也拖下去，受伤的左肩狠狠磕在断石上，痛得雷文眼前发黑。",
+      "next": "c3_n0376"
+    },
+    {
+      "id": "c3_n0376",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "旁白：",
+      "next": "c3_n0377"
+    },
+    {
+      "id": "c3_n0377",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "他咬破舌尖，凭着打铁练就的双臂死力，青筋暴起，硬生生把少女一把拽回了冰冷石廊！",
+      "next": "c3_n0378"
+    },
+    {
+      "id": "c3_n0378",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "【SE】SE_BODY_THUD（两人重重滚落青石板）",
+      "next": "c3_n0379"
+    },
+    {
+      "id": "c3_n0379",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "旁白：",
+      "next": "c3_n0380"
+    },
+    {
+      "id": "c3_n0380",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "双刃滑出三米远。努尔刚撑起半寸，整个人突然剧烈抽搐，唇角呛出一口带着刺鼻苦草药味的暗红淤血！",
+      "next": "c3_n0381"
+    },
+    {
+      "id": "c3_n0381",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "旁白：",
+      "next": "c3_n0382"
+    },
+    {
+      "id": "c3_n0382",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "违背常理的剧烈情绪震荡引爆了她体内常年淤积的麻痹药反噬。她左眼黑眼罩边缘骤然透出灼热暗灰微光，少女额角冷汗直冒，弓起脊背死死抠住青石板。",
+      "next": "c3_n0383"
+    },
+    {
+      "id": "c3_n0383",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "努尔·夏滕（浅灰右眼直盯着雷文，声线断续，第一次露出茫然）：",
+      "next": "c3_n0384"
+    },
+    {
+      "id": "c3_n0384",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "「……逻辑冲突……目标三次放弃致命反击……并自损耐久回收兵器……左眼咒印……惩罚警报……」",
+      "next": "c3_n0385"
+    },
+    {
+      "id": "c3_n0385",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "旁白：",
+      "next": "c3_n0386"
+    },
+    {
+      "id": "c3_n0386",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "话还没说完，那道暗灰微光猛地一闪，少女闷哼一声，彻底脱力晕厥在了冰冷的石板上。",
+      "next": "c3_n0387"
+    },
+    {
+      "id": "c3_n0387",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "雷文（内心独白）：",
+      "next": "c3_n0388"
+    },
+    {
+      "id": "c3_n0388",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "（……麻烦大了。左眼底下那东西多半是科尔沃用来定位和惩罚叛逃者的咒印。放任她躺在这儿，天亮前影鸦的搜查队就能摸上来把她拖回去销毁；可要直接把一个带着王室追踪咒印的死士领回贫民窟安全屋，万一引来影鸦抄家，米蕾和安妮玛全得完蛋……）",
+      "next": "c3_n0389"
+    },
+    {
+      "id": "c3_n0389",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "旁白：",
+      "next": "c3_n0390"
+    },
+    {
+      "id": "c3_n0390",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "雷文咬了咬牙，迅速作出了决断。",
+      "next": "c3_n0391"
+    },
+    {
+      "id": "c3_n0391",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-12",
+      "text": "他先弯腰拾起那枚崩断的影鸦铁牌和沾血黑袖，探身抛进了三十米下漆黑嶙峋的护城河乱石沟——让明天前来搜查的影鸦斥候看到断栏与血衣，先坐实「00 号坠崖报废」的假象。紧接着，他迅速收起她的双刃，扯下披风内衬裹住少女冰凉轻瘦的身躯，避开所有主干道巡逻，连夜把人扛进了下城区最深处、伊芙蕾丝地下酒馆那间砌着厚重铅铜隔音暗墙的秘密地窖。",
+      "next": "c3_n0392"
+    },
+    {
+      "id": "c3_n0392",
+      "section": "CHAPTER_03",
+      "type": "subtitle",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "【场景切换】BG-08_tavern_cellar.webp（伊芙蕾丝地下酒馆秘密暗室：潮湿微凉的厚重石壁夹着隔绝魔力波动的铅板，墙角堆着旧橡木酒桶，一盏昏黄油灯在木桌上安静跳动，空气里弥漫着苦艾草药汤与陈酒的淡淡清香）",
+      "next": "c3_n0393"
+    },
+    {
+      "id": "c3_n0393",
+      "section": "CHAPTER_03",
+      "type": "subtitle",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "【时间】第 4 年 · 3 月 13 日 · 凌晨四点（雨丝渐歇，地窖寂静无声）",
+      "next": "c3_n0394"
+    },
+    {
+      "id": "c3_n0394",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "旁白：",
+      "next": "c3_n0395"
+    },
+    {
+      "id": "c3_n0395",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "整整三个小时的紧急排毒后，安妮玛擦去额角细汗，轻声嘱咐雷文「她体内积攒的苦铁草麻痹药太重，我先用苦艾煎剂和银盐冷敷暂时压住了她左眼眼罩下的咒印波动，加上伊芙蕾丝这间地窖的厚铅石壁——老板娘说这厚铅石墙是前朝留下来的老底子，连高塔的探针都透不进来——外头一时半会儿绝探不到她的气息。不过她醒来时神智未必清醒，为了防她暴起自毁，手腕我暂时用麻绳系了一下」，随后便随伊芙蕾丝退到外间守门。",
+      "next": "c3_n0396"
+    },
+    {
+      "id": "c3_n0396",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "油灯灯芯发出极轻的「噼啪」声。",
+      "next": "c3_n0397"
+    },
+    {
+      "id": "c3_n0397",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "窄木板床上，少女的眼睫极其轻微地颤动了一下，随后猛地睁开了那只浅灰色的右眼。",
+      "next": "c3_n0398"
+    },
+    {
+      "id": "c3_n0398",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "没有惊呼，没有迷茫的问句。醒来的第一秒，她便本能地用腕力极轻地试了试麻绳的松紧度，紧接着目光像一把冰冷的尺子，迅速丈量了木桌到自己咽喉的距离、墙角酒桶的遮蔽死角，最后才落在坐在两步外旧木凳上的雷文身上。",
+      "next": "c3_n0399"
+    },
+    {
+      "id": "c3_n0399",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "她的双刃就明晃晃搁在油灯旁的木桌上，离她不过三步远。",
+      "next": "c3_n0400"
+    },
+    {
+      "id": "c3_n0400",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "努尔·夏滕（声音依然平直沙哑，目光死死盯着雷文左臂已经重新包扎好的白布，毫无起伏地开口）：",
+      "next": "c3_n0401"
+    },
+    {
+      "id": "c3_n0401",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "「……环境确认：封闭地下石室。魔力传导被未知金属墙体阻断。左眼定位咒印信号微弱。……雷文·卢普，你没有杀我，也没有把我交给王城近卫领赏，反而替我压制了药性反噬。按照影鸦条例，任务失败且被目标活捉的兵器，应当立刻咬碎后槽牙毒囊自毁。……我的毒囊，刚才也被你取走了。」",
+      "next": "c3_n0402"
+    },
+    {
+      "id": "c3_n0402",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "旁白：",
+      "next": "c3_n0403"
+    },
+    {
+      "id": "c3_n0403",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "她微微偏过头，浅灰色的右眼直勾勾盯住雷文，像在审视一道无论怎么演算都解不开的死题。",
+      "next": "c3_n0404"
+    },
+    {
+      "id": "c3_n0404",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "努尔·夏滕：",
+      "next": "c3_n0405"
+    },
+    {
+      "id": "c3_n0405",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "「……为什么要留着一个注定要杀你的残次品？你打算对我施加刑讯，还是打算把我交给教官科尔沃换取赦免？」",
+      "next": "c3_n0406"
+    },
+    {
+      "id": "c3_n0406",
+      "section": "CHAPTER_03",
+      "type": "subtitle",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "【分支选择 5：面对在地下暗室醒来、依然冰冷戒备且随时准备自毁的 00 号影卫努尔】",
+      "next": "c3_n0407"
+    },
+    {
+      "id": "c3_n0407",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "* 选项 5-A：起身走近床沿，亲手解开她手腕上的麻绳，替她换掉手臂上渗血的旧绷带，平静告诉她「坠崖假死已经替你做好了，等毒清了、脑子清醒了，走留随你自己决定」",
+      "next": "c3_n0408"
+    },
+    {
+      "id": "c3_n0408",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "* 选项 5-B：没有急着讲道理，而是把一只用油纸包得严严实实、还带着炭火余温的烤红薯放在她手边木凳上，冷静提出一场平等的「休战观察协议」",
+      "next": "c3_n0409"
+    },
+    {
+      "id": "c3_n0409",
+      "section": "CHAPTER_03",
+      "type": "subtitle",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "【分支 5-A：解缚换药，把选择权交还给活人】",
+      "next": "c3_n0410"
+    },
+    {
+      "id": "c3_n0410",
+      "section": "CHAPTER_03",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "speaker": "后台数值变更",
+      "text": "affection['null'] + 15, trust['null'] + 10, corruption - 5（若>0）, 努尔·夏滕进入【暂挂观察期】（安置于地下酒馆暗室清毒，绝不暴露安全屋）",
+      "next": "c3_n0411"
+    },
+    {
+      "id": "c3_n0411",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "雷文（叹了口气，既没有去拿桌上的长剑，也没有摆出审讯者的架势，只是端起桌角那碗安妮玛留下的温热草药水与干净纱布，慢步走到窄床边蹲下身，手指直接探向她手腕上绑着的麻绳）：",
+      "next": "c3_n0412"
+    },
+    {
+      "id": "c3_n0412",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "「别动。我可没兴趣对一个刚从悬崖底下捞上来的伤员用刑，更没打算把你交回那个往你眼睛里刻咒印的疯子手里。刚才把你的铁牌和血袖扔进护城河沟了，天亮后影鸦只会当你摔死在断崖底下，科尔沃暂时找不到这儿来。」",
+      "next": "c3_n0413"
+    },
+    {
+      "id": "c3_n0413",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "旁白：",
+      "next": "c3_n0414"
+    },
+    {
+      "id": "c3_n0414",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "麻绳啪嗒一声松开滑落在地。",
+      "next": "c3_n0415"
+    },
+    {
+      "id": "c3_n0415",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "努尔的十指瞬间绷紧成随时可以锁喉的致命手刀——只要暴起，零点三秒内她就能扭断眼前毫无防备的男人的气管。可她垂眸看着雷文完全没有躲闪的后颈，又看着他只是动作极轻、甚至有些笨拙地解开她左臂上那圈早已被血水浸透发硬的旧绷带，用温热的湿布一点点擦净石棱擦伤的血痂，手刀竟在半寸外硬生生僵住了。",
+      "next": "c3_n0416"
+    },
+    {
+      "id": "c3_n0416",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "十几年来，教官科尔沃只在她任务延迟一秒时往她脖颈扎进冰冷的镇定针，从未有人为了不弄疼她而刻意放轻缠纱布的力道。",
+      "next": "c3_n0417"
+    },
+    {
+      "id": "c3_n0417",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "雷文（利落地替她系好最后一个纱布结，顺手把那碗温热的苦艾草药搁在她触手可及的床头，起身退回两步，神色平静坦荡）：",
+      "next": "c3_n0418"
+    },
+    {
+      "id": "c3_n0418",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "「你手腕这么细，流出来的血也是热的。会流血、会疼、摔下去会死的东西，就不是什么破兵器，是个活生生的人。现在你体内全是科尔沃常年灌的苦铁草麻痹药，脑子被药水和咒印压得浑浑噩噩的，我逼你做决定也不公平。这阵子你就安心待在这间地窖里，让修女帮你把残毒清干净。等毒清了、你彻底清醒过来，想走、还是想拿回那两把短刃再跟我打一场，全由你自己选。」",
+      "next": "c3_n0419"
+    },
+    {
+      "id": "c3_n0419",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "旁白：",
+      "next": "c3_n0420"
+    },
+    {
+      "id": "c3_n0420",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "地窖里静得只剩油灯灯芯轻微的爆响。",
+      "next": "c3_n0421"
+    },
+    {
+      "id": "c3_n0421",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "努尔低头盯着手腕上空荡荡的勒痕，又缓缓抬头看着雷文坦然转过去收拾药碗的后背。左眼黑眼罩下的咒印忽然又传来一阵尖锐刺痛，无声催促着她「立刻执行归零」，可少女却面无表情地按住眼罩边缘，硬生生把那股痛意咽了回去。",
+      "next": "c3_n0422"
+    },
+    {
+      "id": "c3_n0422",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "良久，她极轻地吸了一口气，用那种平板却莫名郑重的汇报腔，一字一顿地吐出一句新记录。",
+      "next": "c3_n0423"
+    },
+    {
+      "id": "c3_n0423",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "努尔·夏滕：",
+      "next": "c3_n0424"
+    },
+    {
+      "id": "c3_n0424",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "「……记录更新。目标解除束缚，未实施控制，且提供伪造身亡掩护与清毒条件。当前机体受苦铁草残毒影响，逻辑判定存在偏差。……雷文·卢普，00 号【归零】指令暂时挂起。进入临时观察协议，期限至残药清除完毕。在此期间，我不杀你。」",
+      "next": "c3_n0425"
+    },
+    {
+      "id": "c3_n0425",
+      "section": "CHAPTER_03",
+      "type": "subtitle",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "【分支 5-B：温热停战，以真相立下观察协议】",
+      "next": "c3_n0426"
+    },
+    {
+      "id": "c3_n0426",
+      "section": "CHAPTER_03",
+      "type": "dialogue",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "speaker": "后台数值变更",
+      "text": "trust['null'] + 15, affection['null'] + 10, awakening + 5, 努尔·夏滕进入【暂挂观察期】（安置于地下酒馆暗室清毒，绝不暴露安全屋）",
+      "next": "c3_n0427"
+    },
+    {
+      "id": "c3_n0427",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "雷文（没有急着凑近解绳，而是从披风内袋里摸出一只用油纸包得严严实实、还透着炭火余温的烤红薯——原本是昨晚买来打算带回下城当夜宵的——走过去稳稳搁在床边木凳上，随后拔出匕首利落划断她腕间麻绳，退回两步坐下，语气像在谈一笔堂堂正正的买卖）：",
+      "next": "c3_n0428"
+    },
+    {
+      "id": "c3_n0428",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "「省省力气吧。我要是想拿你去向王室领赏，刚才在断栏边松手就行，何必白挨石棱磕断半边肩膀把你拖回来。你的铁牌和血袖我已经丢进护城河沟伪造坠崖了，科尔沃暂时查不到这间铅墙地窖。」",
+      "next": "c3_n0429"
+    },
+    {
+      "id": "c3_n0429",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "旁白：",
+      "next": "c3_n0430"
+    },
+    {
+      "id": "c3_n0430",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "努尔迅速收回获得自由的双手，指尖却没有扑向桌上的短刃，而是微微一顿——那股透过油纸散出来的滚烫焦甜香气，极其突兀地钻进了她常年只闻见血腥与苦铁草味的鼻腔。",
+      "next": "c3_n0431"
+    },
+    {
+      "id": "c3_n0431",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "努尔·夏滕（浅灰色的右眼从烤红薯缓缓移到雷文脸上，语气冰冷审慎）：",
+      "next": "c3_n0432"
+    },
+    {
+      "id": "c3_n0432",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "「……你救我，伪造我的死亡，还找人替我压制左眼咒印。王室暗部没有免费的交易。雷文·卢普，你想从 00 号手里交换什么？」",
+      "next": "c3_n0433"
+    },
+    {
+      "id": "c3_n0433",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "雷文（身体微微前倾，双肘撑在膝盖上，目光直白而坦诚）：",
+      "next": "c3_n0434"
+    },
+    {
+      "id": "c3_n0434",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "「很简单，咱们签个临时休战观察协议。你刚才自己也说了，任务失败回去，科尔沃只会把你销毁重置；留在这间地窖里，我请全城手艺最好的修女帮你把体内那些压制情绪和痛觉的苦铁草残药清干净，以后有机会，我再带你一起把科尔沃和影鸦的底细翻个底朝天。」",
+      "next": "c3_n0435"
+    },
+    {
+      "id": "c3_n0435",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "旁白：",
+      "next": "c3_n0436"
+    },
+    {
+      "id": "c3_n0436",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "他顿了顿，指了指木桌上那两柄哑光短刃。",
+      "next": "c3_n0437"
+    },
+    {
+      "id": "c3_n0437",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "雷文：",
+      "next": "c3_n0438"
+    },
+    {
+      "id": "c3_n0438",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "「作为交换，在残毒清干净之前，你暂时别替王室和科尔沃杀人，也别自毁。你只管冷眼看着——看看我这个王室口中的『异常特派官』，到底是个该被归零的祸害，还是那个躲在王城背后拿活人当耗材的科尔沃更像怪物。等哪天你毒清了、看明白了，到时候你是转身走人，还是拿起桌上的刀继续执行归零，我绝不拦你。这笔买卖，划算吗？」",
+      "next": "c3_n0439"
+    },
+    {
+      "id": "c3_n0439",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "旁白：",
+      "next": "c3_n0440"
+    },
+    {
+      "id": "c3_n0440",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "昏黄灯光在石壁上轻轻摇曳。努尔沉默地盯着雷文看了整整五秒，随后缓缓伸出苍白纤细的手指，拿起那块烫得指尖发麻的烤红薯，剥开一点焦黑的外皮，极其谨慎地咬下极小一口。",
+      "next": "c3_n0441"
+    },
+    {
+      "id": "c3_n0441",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "滚烫软糯的甜味在舌尖化开的一瞬，她死水般的浅灰右眼微不可察地轻颤了一下。",
+      "next": "c3_n0442"
+    },
+    {
+      "id": "c3_n0442",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "努尔·夏滕（低头看着掌心里冒热气的食物，声音依旧平直，却第一次多了一丝极轻的顿挫）：",
+      "next": "c3_n0443"
+    },
+    {
+      "id": "c3_n0443",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "「……甜味。档案库未录入该味觉参数。……条件核算完毕，生还率与情报收益均高于返回影鸦据点。雷文·卢普，临时观察协议成立。00 号【归零】指令暂挂，期限至残毒清除且目标评估结束。」",
+      "next": "c3_n0444"
+    },
+    {
+      "id": "c3_n0444",
+      "section": "CHAPTER_03",
+      "type": "subtitle",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "第五节：《春分抉择：裂纹中的三条岔路》",
+      "next": "c3_n0445"
+    },
+    {
+      "id": "c3_n0445",
+      "section": "CHAPTER_03",
+      "type": "subtitle",
+      "bg": "BG-05_town_tavern_warm.webp",
+      "bgm": "BGM-12",
+      "text": "【时间】第 4 年 · 3 月 21 日 · 黄昏六点（春分微雨，亦是雷文 24 岁生日）",
+      "next": "c3_n0446"
+    },
+    {
+      "id": "c3_n0446",
+      "section": "CHAPTER_03",
+      "type": "subtitle",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-12",
+      "text": "【场景 / BG】BG-05_safehouse_dusk.webp（贫民窟安全屋二楼阁楼与门廊：窗外细雨如丝，屋檐下挂着暖黄油灯，楼下飘来炖肉与烤面包的温暖香气，桌案上静静搁着那枚表面裂开一道发丝般细纹的子盘怀表，窗台上停着一只由泛黄书页与淡紫流沙折成的黑紫纸鸦使魔）",
+      "next": "c3_n0447"
+    },
+    {
+      "id": "c3_n0447",
+      "section": "CHAPTER_03",
+      "type": "subtitle",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "【BGM】BGM-15《微雨中的十字路口》（低沉缓慢的钢琴独奏，夹杂远处温柔的屋内人声与细雨敲窗声）",
+      "next": "c3_n0448"
+    },
+    {
+      "id": "c3_n0448",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "【SE】SE_RAIN_SOFT + SE_WATCH_TICK（细雨沙沙声、怀表齿轮发出轻微不规则“咔哒”颤音）",
+      "next": "c3_n0449"
+    },
+    {
+      "id": "c3_n0449",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "旁白：",
+      "next": "c3_n0450"
+    },
+    {
+      "id": "c3_n0450",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "九天后的春分，细雨润湿了艾尔登王都的青石街道。",
+      "next": "c3_n0451"
+    },
+    {
+      "id": "c3_n0451",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "安全屋楼下罕见地挤满了一屋子人，热闹得像过节一样。",
+      "next": "c3_n0452"
+    },
+    {
+      "id": "c3_n0452",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "经过这几年安稳日子，米蕾已经拔高到快齐雷文肩头，褪去了初遇时的瘦骨嶙峋，淡蓝紫短发被安妮玛修剪得柔顺整齐，左额发丝间那只淡蓝紫色小独角在暖黄灯光下泛着柔和微光。她正系着干净的棉布围裙，手脚麻利地帮安妮玛把刚出锅的炖牛肉端上长桌，一看见雷文下楼便眼睛弯成月牙，脆生生喊了声「雷文哥哥，今天是春分，安妮玛姐姐说你去年提过今天是你生日，我们偷偷烤了蜂蜜大麦蛋糕哦！」",
+      "next": "c3_n0453"
+    },
+    {
+      "id": "c3_n0453",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "长桌另一侧，菲德莉娅已经换下全甲，正严肃地帮卡莲和菲莉丝把抢来抢去的烤香肠平均分进盘子。菲莉丝嘴里叼着半截香肠，趁着换盘子的空当凑到雷文耳边，压低声音冲他挤了挤眼，带回地下酒馆暗室的最新口信——",
+      "next": "c3_n0454"
+    },
+    {
+      "id": "c3_n0454",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "菲莉丝（小声嘀咕，神色难得收起几分玩笑）：",
+      "next": "c3_n0455"
+    },
+    {
+      "id": "c3_n0455",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "「对了雷文，老板娘让我捎句话给你。地窖里那个浑身缠白绷带的冷脸小姑娘，今天总算肯自己咽下半块烤红薯和热汤了，也没再试图拿脑袋磕墙自毁——不过安妮玛说，一到这种阴雨天，她左眼眼罩底下那道咒印还是会发烫作痛，目前全靠苦艾药敷和铅墙硬压着。酒馆那边口风紧得很，外头影鸦搜了几天护城河沟，压根没摸到下城来，你放心吧。」",
+      "next": "c3_n0456"
+    },
+    {
+      "id": "c3_n0456",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "旁白：",
+      "next": "c3_n0457"
+    },
+    {
+      "id": "c3_n0457",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "雷文微微颔首，心底那块悬着的石头总算落地几分。把努尔安置在伊芙蕾丝的铅墙地窖而非这间安全屋，既护住了米蕾，也给了那头伤痕累累的孤狼一个真正能喘口气的观察期。",
+      "next": "c3_n0458"
+    },
+    {
+      "id": "c3_n0458",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "桌角还摆着一封刚由东苑信使秘密送达的暗红火漆信，上面是布兰琪秀气又危险的字迹——",
+      "next": "c3_n0459"
+    },
+    {
+      "id": "c3_n0459",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "「春分安好，我的骑士。弗拉特入狱后，宫廷首席魔导师莫尔斯昨日向父王递了密折，圣殿大主教多米尼克也在频繁调动审判庭卫队，王城很快就要起风了。别忘了你的承诺哦。——布兰琪」",
+      "next": "c3_n0460"
+    },
+    {
+      "id": "c3_n0460",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "雷文独自走上二楼阁楼，推开半扇木窗透气。",
+      "next": "c3_n0461"
+    },
+    {
+      "id": "c3_n0461",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "微凉的雨雾拂过脸颊。一只由泛黄羊皮纸折成、羽翼边缘流转着微弱淡紫流沙的黑紫纸鸦悄无声息落在了湿漉漉的窗台上，歪头用黑豆般的眼睛扫了一眼楼下热闹的灯火，随后松开喙，丢下一张沾着淡淡红茶渍的折纸便笺。",
+      "next": "c3_n0462"
+    },
+    {
+      "id": "c3_n0462",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "雷文拆开便笺，上面是梅莫莉亚龙飞凤舞又慵懒毒舌的字迹——",
+      "next": "c3_n0463"
+    },
+    {
+      "id": "c3_n0463",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "「致第十四号笨蛋小狗：隔着结界都听见影鸦那边乱成一锅粥，到处都在护城河沟里捞 00 号的尸首呢。能从当年砍死十三号的死神刀下活下来已经够罕见，居然还能替她伪造假死把人藏进下城地窖观察，倒真是我旁观十三轮回里头一回见到的新鲜戏码。既然你没按蠢剧本死在半路，就养精蓄锐吧——圣殿那边最近动静极不寻常，大主教多米尼克连夜调动了审判庭，地牢里藏着连王室都忌惮的秘密。等你撑过下一场风暴，再来塔里陪姐姐喝热茶。——永远二十岁的梅莫莉亚」",
+      "next": "c3_n0464"
+    },
+    {
+      "id": "c3_n0464",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "雷文收起那张带着淡淡茶香的便笺，从怀里掏出陪伴了自己整整四年的王室子盘怀表，放在掌心借着油灯光细看。",
+      "next": "c3_n0465"
+    },
+    {
+      "id": "c3_n0465",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "青铜表盘的正中央，赫然多了一道头发丝般细微却触目惊心的暗红裂纹。",
+      "next": "c3_n0466"
+    },
+    {
+      "id": "c3_n0466",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "齿轮走动的滴答声不再规律，时而急促，时而像快要窒息般骤然卡顿半拍。",
+      "next": "c3_n0467"
+    },
+    {
+      "id": "c3_n0467",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "脑海里，西格弗里德那本跨轮回留存的染血日记、弗拉特私宅里堆积如山的赃物、努尔面对“第 13 号”时毫无记忆的冰冷眼神与左眼渗光的痛苦咒印、梅莫莉亚被结界锁死在古塔里的自嘲神情、还有楼下米蕾和伙伴们毫无防备的欢声笑语，一幕幕在眼前剧烈交错。",
+      "next": "c3_n0468"
+    },
+    {
+      "id": "c3_n0468",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "风暴已经压到了城墙脚下。站在第 4 年春分的门槛上，雷文握紧掌心微微发烫的裂纹怀表，必须作出决定今后命运走向的重大抉择——",
+      "next": "c3_n0469"
+    },
+    {
+      "id": "c3_n0469",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "【主线核心分岔点 1：中期命运三大轨道抉择】",
+      "next": "c3_n0470"
+    },
+    {
+      "id": "c3_n0470",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "* 选项 6-A（推进主线第四章）：「逃跑解决不了任何问题，低头只会变成下一个西格弗里德——留下来，把圣殿和王室藏在暗处的底牌全部掀开！」",
+      "next": "c3_n0471"
+    },
+    {
+      "id": "c3_n0471",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "* 选项 6-B（进入避世逃亡线分岔）：「……受够了这群疯子的棋盘和轮回。趁王城的大火还没烧到这间屋子，今晚就带上米蕾（或心中最牵挂之人），彻底逃离艾尔登王都。」",
+      "next": "c3_n0472"
+    },
+    {
+      "id": "c3_n0472",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "* 选项 6-C（进入愚忠清洗线分岔）：「把这些多余的怀疑全部压下去……我只是奉旨办事的特派官，只要按王室指令把任务走完，就能结束这一切回到原来的世界。」",
+      "next": "c3_n0473"
+    },
+    {
+      "id": "c3_n0473",
+      "section": "CHAPTER_03",
+      "type": "subtitle",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "【分支 6-A：直面风暴，推进第四章（真·反叛 / 孤勇 / Chaos 主干）】",
+      "next": "c3_n0474"
+    },
+    {
+      "id": "c3_n0474",
+      "section": "CHAPTER_03",
+      "type": "dialogue",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "speaker": "后台数值变更",
+      "text": "awakening + 15, loyal_tendency - 15, 正式锁定推进至 第四章【碎裂的滤镜与地牢之月】",
+      "next": "c3_n0475"
+    },
+    {
+      "id": "c3_n0475",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "雷文（五指猛地收拢，将那枚带着裂纹的子盘怀表稳稳攥回掌心，眼底最后一丝犹豫彻底散尽，只剩下铁匠抡锤落砧般的决绝）：",
+      "next": "c3_n0476"
+    },
+    {
+      "id": "c3_n0476",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "「……如果逃出这座城，就能换来一辈子的安稳，那前十三任里早就有人跑掉了。可只要那座王座和背后那件秘宝还在运转，不管逃到天涯海角，下一场火照样会烧到米蕾、烧到这屋里每一个人的头上。」",
+      "next": "c3_n0477"
+    },
+    {
+      "id": "c3_n0477",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "旁白：",
+      "next": "c3_n0478"
+    },
+    {
+      "id": "c3_n0478",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "他把梅莫莉亚的茶渍便笺仔细折好收进贴身内袋，朝窗台上那只静静注视着自己的纸鸦使魔抬了抬下巴，嘴角勾起一抹干脆利落的笑意。",
+      "next": "c3_n0479"
+    },
+    {
+      "id": "c3_n0479",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "雷文（对着窗台上的纸鸦低声开口，隔着整座雨夜王都向西翼古塔里的女巫给出回应）：",
+      "next": "c3_n0480"
+    },
+    {
+      "id": "c3_n0480",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "「替我带句话给你们家那位被关在塔里的大魔女——别急着替我收尸，圣殿这趟浑水我蹚定了。等查清地牢里的底细，我拎两包热乎的蜂蜜司康去塔里找她喝茶。」",
+      "next": "c3_n0481"
+    },
+    {
+      "id": "c3_n0481",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "旁白：",
+      "next": "c3_n0482"
+    },
+    {
+      "id": "c3_n0482",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "纸鸦使魔听懂了他的话，轻巧地抖了抖沾着雨丝的纸翼，发出一声极轻的沙沙笑响，随即化作一缕淡紫微光消散在春夜细雨中。",
+      "next": "c3_n0483"
+    },
+    {
+      "id": "c3_n0483",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "雷文转身走下木梯，楼下温暖的炉火与热闹的笑声瞬间包裹了全身。他笑着接过米蕾端上来的第一块热乎蜂蜜蛋糕，目光扫过满屋并肩而坐的伙伴——菲德莉娅、卡莲、菲莉丝、安妮玛、奥蕾莉亚、蒂克塔，以及藏身酒馆地窖静静观察着他的努尔、王宫暗处静候讯号的布兰琪与西翼高塔里的梅莫莉亚。",
+      "next": "c3_n0484"
+    },
+    {
+      "id": "c3_n0484",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "第 4 年的春雨淅淅沥沥打在屋瓦上。沙漏已经出现裂纹，白衣之毒已然破局；接下来等待着他们的，将是彻底撕碎虚伪假象的圣殿迷雾与全城风暴。",
+      "next": "c3_n0485"
+    },
+    {
+      "id": "c3_n0485",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "（剧情无缝衔接至 第四章：【碎裂的滤镜与地牢之月】（第 5 年 · 圣殿教廷 & 全城大暴动））",
+      "next": "c3_n0486"
+    },
+    {
+      "id": "c3_n0486",
+      "section": "CHAPTER_03",
+      "type": "subtitle",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "【分支 6-B：倦鸟归林，切入【避世逃亡线】分岔】",
+      "next": "c3_n0487"
+    },
+    {
+      "id": "c3_n0487",
+      "section": "CHAPTER_03",
+      "type": "dialogue",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "speaker": "系统提示",
+      "text": "已触发中期路线分岔——【避世逃亡线】（若确认放弃王都棋局，将跳过第四～五章王都决战，直接进入避世逃亡终局分支：携米蕾逃亡且好感 ≥ 50 导向【桃源的灰烬】，未达 50 导向【陌路逃亡】；或按当前满好感/高羁绊女主导向【黑市雌雄大盗】/【边境的微小祈祷】/【终身买断的贴身保镖】/【冲破云海的飞空艇】/【永不打烊的微醺之夜】/【旧庄园的温柔乡】等专属避世结局）",
+      "next": "c3_n0488"
+    },
+    {
+      "id": "c3_n0488",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "雷文（低头看着掌心那道越来越刺眼的暗红裂纹，长长吐出一口沉闷的白气，肩膀在无人看见的阁楼阴影里悄然垮下了半分）：",
+      "next": "c3_n0489"
+    },
+    {
+      "id": "c3_n0489",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "「……十四个人，一个接一个被扔进这座腐烂的城里当柴烧。王座上坐着的是疯子，圣殿里藏着的是骗子，连时间本身都是别人的玩具。我不过是个铁匠的儿子，凭什么要拿楼下那些人的命去替阿瓦鲁斯家收拾烂摊子？」",
+      "next": "c3_n0490"
+    },
+    {
+      "id": "c3_n0490",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "旁白：",
+      "next": "c3_n0491"
+    },
+    {
+      "id": "c3_n0491",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "他合上怀表盖，指腹轻轻摩挲着冰冷的铜壳，目光穿过木窗望向王都西侧那条菲莉丝早年画给他的城外暗道方向。雨夜视野低，城门换防松懈，只要趁今夜动身，带着米蕾和愿意同行的人一路向南翻过边境山脉，找一座谁也不认识艾尔登王室的偏僻小镇开一间小小铁匠铺，或许真的能躲开那场注定降临的灭顶之火。",
+      "next": "c3_n0492"
+    },
+    {
+      "id": "c3_n0492",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "楼下，米蕾正端着刚切好的蜂蜜蛋糕轻快跑上木梯，一推开门便敏锐察觉到雷文眼底沉甸甸的决意。",
+      "next": "c3_n0493"
+    },
+    {
+      "id": "c3_n0493",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "米蕾（小跑过来轻轻拉住雷文的衣袖，蓝紫眼眸清澈而毫不迟疑）：",
+      "next": "c3_n0494"
+    },
+    {
+      "id": "c3_n0494",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "「雷文哥哥……是不是王城那边又要出大事了？没关系的，不管哥哥决定留在这里，还是今晚就离开王都去很远很远的地方——只要牵着哥哥的手，米蕾去哪里都愿意。」",
+      "next": "c3_n0495"
+    },
+    {
+      "id": "c3_n0495",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "旁白：",
+      "next": "c3_n0496"
+    },
+    {
+      "id": "c3_n0496",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "春分夜的细雨渐渐转密。窗台上的黑紫纸鸦沉默地看了雷文一眼，无声振翅没入漆黑雨幕。当雷文亲手吹熄阁楼上的油灯、背起行囊走向后巷暗门的那一刻，王都的高塔与棋局被他彻底甩在了身后——然而，避开风暴的人，究竟能否真正逃过时间闭环尽头的余烬，唯有远方的边境长路才能给出答案。",
+      "next": "c3_n0497"
+    },
+    {
+      "id": "c3_n0497",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "（系统弹出路线分岔确认：确认进入【避世逃亡线】终局篇，或回退选项继续主线）",
+      "next": "c3_n0498"
+    },
+    {
+      "id": "c3_n0498",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "【避世逃亡线 · 临行分流：《春分雨夜 · 最后一次敲门》】",
+      "next": "c3_n0499"
+    },
+    {
+      "id": "c3_n0499",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "（玩家确认进入【避世逃亡线】后触发。系统按后台隐藏数值自动亮灯筛选可同行人选，由玩家手动决定今夜去敲谁的门，绝不互相覆盖：）",
+      "next": "c3_n0500"
+    },
+    {
+      "id": "c3_n0500",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "* 【常驻保底选项 · 米蕾通用核心线】：「带上楼下的米蕾，趁夜只带她一起离开艾尔登」",
+      "next": "c3_n0501"
+    },
+    {
+      "id": "c3_n0501",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "* （后台分流：awakening ≥ 60 → 【无法闭上的眼】；否则 affection['milia'] ≥ 50 → 【桃源的灰烬】；否则 → 【陌路逃亡】）",
+      "next": "c3_n0502"
+    },
+    {
+      "id": "c3_n0502",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "* 【动态亮灯 · 菲莉丝线】（需 affection['felis'] ≥ 50 且 trust['felis'] ≥ 35）：「把米蕾安顿给安妮玛医馆，趁夜去敲菲莉丝的阁楼木窗」 → 锁定进入 【黑市雌雄大盗】",
+      "next": "c3_n0503"
+    },
+    {
+      "id": "c3_n0503",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "* 【动态亮灯 · 安妮玛线】（需 affection['anima'] ≥ 50 且 trust['anima'] ≥ 35）：「把米蕾托付给菲德莉娅与伊芙蕾丝，去地下医馆问安妮玛愿不愿意同行」 → 锁定进入 【边境的微小祈祷】",
+      "next": "c3_n0504"
+    },
+    {
+      "id": "c3_n0504",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "* 【动态亮灯 · 奥蕾莉亚线】（需 affection['aurelia'] ≥ 50 且 trust['aurelia'] ≥ 35）：「去多尔商会，接下奥蕾莉亚的海外商路长约」 → 锁定进入 【终身买断的贴身保镖】",
+      "next": "c3_n0505"
+    },
+    {
+      "id": "c3_n0505",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "* 【动态亮灯 · 蒂克塔线】（需 affection['ticta'] ≥ 50 且 trust['ticta'] ≥ 35）：「去地下工坊，陪蒂克塔修复废矿洞里的浮空魔导帆船」 → 锁定进入 【冲破云海的飞空艇】",
+      "next": "c3_n0506"
+    },
+    {
+      "id": "c3_n0506",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "* 【动态亮灯 · 伊芙蕾丝线】（需 affection['ivresse'] ≥ 50 且 trust['ivresse'] ≥ 35）：「去午夜绯酿酒馆，把佩剑挂到伊芙蕾丝的吧台后面」 → 锁定进入 【永不打烊的微醺之夜】",
+      "next": "c3_n0507"
+    },
+    {
+      "id": "c3_n0507",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "* 【动态亮灯 · 埃琳娜＋克莱尔线】（需母女双人均 affection ≥ 50 且 trust ≥ 35）：「去瓦尔海特旧宅，连夜护送母女俩离开王都前往旧庄园」 → 锁定进入 【旧庄园的温柔乡】",
+      "next": "c3_n0508"
+    },
+    {
+      "id": "c3_n0508",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "【敲门过渡演出 · 菲莉丝分支（衔接《黑市雌雄大盗》）】",
+      "next": "c3_n0509"
+    },
+    {
+      "id": "c3_n0509",
+      "section": "CHAPTER_03",
+      "type": "subtitle",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "【时间】第 4 年 · 3 月 21 日 · 夜里九点半（春分冷雨淅沥，下城区窄巷阁楼）",
+      "next": "c3_n0510"
+    },
+    {
+      "id": "c3_n0510",
+      "section": "CHAPTER_03",
+      "type": "subtitle",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "【场景 / BG】BG-06_blackmarket_alley.webp（黑市边缘二楼狭小阁楼外檐：冷雨敲打青瓦，一格暖黄油灯从木窗缝里透出微光）",
+      "next": "c3_n0511"
+    },
+    {
+      "id": "c3_n0511",
+      "section": "CHAPTER_03",
+      "type": "subtitle",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "【BGM】BGM-15《微雨中的十字路口》（轻柔缓慢的钢琴与细雨底噪）",
+      "next": "c3_n0512"
+    },
+    {
+      "id": "c3_n0512",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "旁白：",
+      "next": "c3_n0513"
+    },
+    {
+      "id": "c3_n0513",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "春分夜的细雨浸凉了艾尔登的石板路。",
+      "next": "c3_n0514"
+    },
+    {
+      "id": "c3_n0514",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "雷文先劝着米蕾跟安妮玛回地下医馆后院暂住，又把安全屋里积攒的半袋银币、一封托付信和米蕾最爱的蜂蜜酱留在了桌面——他把王宫追查的矛头揽在自己身上，只盼着自己离开王都后，影鸦与内务府的视线也能一并挪走。",
+      "next": "c3_n0515"
+    },
+    {
+      "id": "c3_n0515",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "离开安全屋后，雷文没有直接往西墙走，而是拐进了黑市边缘那条熟悉的窄巷，踩着湿滑的木梯爬上二楼外廊，屈起指节在亮着昏黄油灯的旧木窗上轻敲了三下。",
+      "next": "c3_n0516"
+    },
+    {
+      "id": "c3_n0516",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "「笃、笃、笃。」",
+      "next": "c3_n0517"
+    },
+    {
+      "id": "c3_n0517",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "屋里先是一声极轻的银铃脆响，紧接着窗户「吱呀」拉开一道缝，一颗乱蓬蓬的橘红色小脑袋探了出来。菲莉丝嘴里还叼着一根刚擦完的细钢撬锁针，看清雨夜里浑身湿透的雷文，琥珀色的大眼睛顿时瞪圆了。",
+      "next": "c3_n0518"
+    },
+    {
+      "id": "c3_n0518",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "菲莉丝（拿掉嘴里的撬锁针，压低声音冲他瞪眼，却还是迅速拉宽窗扇把他拽进檐下避雨）：",
+      "next": "c3_n0519"
+    },
+    {
+      "id": "c3_n0519",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "「喂，大笨蛋，大晚上的不留在安全屋切生日蛋糕，淋成落汤鸡跑来敲我窗户干嘛？……等等，你这表情不对劲。王宫里那帮肥猪又派影鸦盯上你了？」",
+      "next": "c3_n0520"
+    },
+    {
+      "id": "c3_n0520",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "雷文（没有绕弯子，伸手拂去额前滴落的雨水，借着窗内暖黄的油灯光直直望进她那双灵动的琥珀眸子里，声音低而稳）：",
+      "next": "c3_n0521"
+    },
+    {
+      "id": "c3_n0521",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "「菲莉丝，我受够这座城了。前任特派官的断剑、王座底下的脏事、还有怎么也走不完的死局……今晚十一点半，我要从西墙废弃排污暗道离开艾尔登，再也不回来了。米蕾我已经安顿去安妮玛医馆了。临走前，我想问你一句——」",
+      "next": "c3_n0522"
+    },
+    {
+      "id": "c3_n0522",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "旁白：",
+      "next": "c3_n0523"
+    },
+    {
+      "id": "c3_n0523",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "檐外春雨沙沙作响。雷文顿了半拍，目光落在她颈间那枚熟悉的小银铃上。",
+      "next": "c3_n0524"
+    },
+    {
+      "id": "c3_n0524",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "雷文：",
+      "next": "c3_n0525"
+    },
+    {
+      "id": "c3_n0525",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "「这王都的烂摊子我不想管了。隔壁公国天大地大，缺个身手靠谱、能替你放风背赃物袋的搭档——你愿不愿意，今晚跟我一起走？」",
+      "next": "c3_n0526"
+    },
+    {
+      "id": "c3_n0526",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "旁白：",
+      "next": "c3_n0527"
+    },
+    {
+      "id": "c3_n0527",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "狭小的阁楼窗前瞬间安静得只剩雨声。",
+      "next": "c3_n0528"
+    },
+    {
+      "id": "c3_n0528",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "菲莉丝捏着撬锁针的指尖微微一僵，琥珀色的大眼睛里先是掠过一丝猝不及防的错愕，紧接着，去年盛夏那场雷雨屋檐下的体温与心跳，似乎在这一刻猛地撞回胸口。少女白皙的耳根在油灯光下悄悄泛起一抹滚烫的绯红，她盯着雷文看了足足三秒，忽然咧开嘴，露出那颗标志性的小虎牙，笑得比窗外的春雷还干脆利落。",
+      "next": "c3_n0529"
+    },
+    {
+      "id": "c3_n0529",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "菲莉丝（一把把撬锁针插回大腿绑带，反手从床底拽出早就备好的防水皮包，压低声音冲他扬起下巴）：",
+      "next": "c3_n0530"
+    },
+    {
+      "id": "c3_n0530",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "「哟，还当你要讲什么感天动地的肉麻告别呢——结果是拐本大盗私奔啊？行啊！早看艾尔登这帮抠门贵族不顺眼了！不过你得先在西墙暗道口等我两个钟头，我得先把黑市后街藏的那两个应急钱罐子全挖出来，连同账本交给安妮玛修女和伊芙老板娘，把灰石院那帮小鬼头未来两年的吃穿炭火全安顿妥当！」",
+      "next": "c3_n0531"
+    },
+    {
+      "id": "c3_n0531",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "旁白：",
+      "next": "c3_n0532"
+    },
+    {
+      "id": "c3_n0532",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "她伸出微凉的指尖在雷文湿漉漉的胸甲上轻轻一戳，顺手扯下一团油布塞进颈间银铃，让它彻底收声。",
+      "next": "c3_n0533"
+    },
+    {
+      "id": "c3_n0533",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "菲莉丝（眼底亮得像燃起两簇小野火，唇角弯起狡黠又滚烫的弧度）：",
+      "next": "c3_n0534"
+    },
+    {
+      "id": "c3_n0534",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "「十一点半，西墙旧排污栅栏口，不见不散！敢迟到一分钟，本大盗就自己单飞去隔壁公国发大财，把你一个人扔在雨里哭鼻子哦♪」",
+      "next": "c3_n0535"
+    },
+    {
+      "id": "c3_n0535",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "（无缝衔接至独立终局文档：剧本：中期分岔终局 · 避世逃亡线【黑市雌雄大盗（菲莉丝专属结局）】）",
+      "next": "c3_n0536"
+    },
+    {
+      "id": "c3_n0536",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "【敲门过渡演出 · 米蕾默认分支】",
+      "next": "c3_n0537"
+    },
+    {
+      "id": "c3_n0537",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "时间：第 4 年 3 月 21 日 22:00（春分雨夜）",
+      "next": "c3_n0538"
+    },
+    {
+      "id": "c3_n0538",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "地点：贫民窟 · 地下医馆后院木门",
+      "next": "c3_n0539"
+    },
+    {
+      "id": "c3_n0539",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "细雨斜斜地敲在青石板上，溅起一层细密的水雾。雷文推开半掩的木门时，廊下那盏旧油灯还亮着。米蕾没有睡，身上裹着洗得发白的灰毛毯，蜷在门廊的木台阶上，怀里紧紧抱着一只早已收拾妥当的粗布包袱。听见脚步声，少女猛地抬起头，看清来人是满身雨水的雷文，立刻赤脚跳下台阶跑了过来。",
+      "next": "c3_n0540"
+    },
+    {
+      "id": "c3_n0540",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "她没有问王城里发生了什么，也没有多嘴去追问那些大人之间的肮脏事，只盯着雷文眼底压不住的疲惫看了两秒，便懂事地吸了吸鼻子，把布包袱往肩上一甩——包袱口露出半截那枚她一直珍藏的旧铁星发卡，里头还塞着半罐舍不得吃完的蜂蜜酱。",
+      "next": "c3_n0541"
+    },
+    {
+      "id": "c3_n0541",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "「雷文哥，你决定走啦？」米蕾仰起小脸，声音轻却很稳，「那正好，我也早就收拾好了。蜂蜜酱我还留了半罐，路上够我们啃好几天干粮了。」",
+      "next": "c3_n0542"
+    },
+    {
+      "id": "c3_n0542",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "雷文胸口发紧，伸手揉了揉她微湿的发顶，把自己的外披风解下来严严实实地罩在她肩上：「嗯，王城这地方待不下去了。雷文哥带你去个安静的地方，以后不用再整天提心吊胆。」",
+      "next": "c3_n0543"
+    },
+    {
+      "id": "c3_n0543",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "米蕾用力点头，冰凉的小手稳稳攥住雷文的衣角，像小时候那样紧跟在他身侧。一大一小两道身影隐入细雨，避开巡逻火把，径直奔向 23:30 的西墙暗道。",
+      "next": "c3_n0544"
+    },
+    {
+      "id": "c3_n0544",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "> 【系统跳转】23:30 汇合西墙暗道，进入《剧本：中期分岔终局 · 避世逃亡线【米蕾核心三结局：桃源的灰烬／陌路逃亡／无法闭上的眼】》，根据当前米蕾好感与信任判定对应结局分支。",
+      "next": "c3_n0545"
+    },
+    {
+      "id": "c3_n0545",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "【敲门过渡演出 · 安妮玛分支】",
+      "next": "c3_n0546"
+    },
+    {
+      "id": "c3_n0546",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "时间：第 4 年 3 月 21 日 21:45（春分雨夜）",
+      "next": "c3_n0547"
+    },
+    {
+      "id": "c3_n0547",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "地点：贫民窟 · 地下医馆偏门",
+      "next": "c3_n0548"
+    },
+    {
+      "id": "c3_n0548",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "偏门的木缝里透出一线暖黄的烛光。雷文抬手轻叩三声，门开了半扇，露出安妮玛系着亚麻围裙、正准备熄灯的身影。雷文没有多说废话，只从怀里掏出那只一直贴身收着的苦艾安魂干花药包，轻轻递到她眼前。淡淡的草药清苦味在雨夜里散开，安妮玛的指尖微微一颤，瞬间读懂了那声敲门背后沉甸甸的分量。",
+      "next": "c3_n0549"
+    },
+    {
+      "id": "c3_n0549",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "她没有惊慌，也没有劝雷文留下，只拉着他进檐下，拿干布细细替他擦去眉梢上的雨水，声音轻柔却带着不容置疑的笃定：「王城的风声越来越紧，我就猜到迟早会有这一晚。」",
+      "next": "c3_n0550"
+    },
+    {
+      "id": "c3_n0550",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "安妮玛转身回到药柜前，在微烛下提笔飞快地写下三张字迹工整的草药配伍单与病患交接清单，连同医馆的备用铜钥匙一并封进牛皮纸袋，交由隔壁守夜的老药师天明后转交伊芙蕾丝，请他们代为照看医馆里的穷苦病患与米蕾。做完这一切，她利落地背起磨得发亮的旧皮药箱，披上深青色防雨斗篷，回头朝雷文弯起温柔的眉眼：「你的耳鸣还没彻底断根，我哪能放你一个人往外头的雨夜里闯。走吧，雷文，去西墙暗道。」",
+      "next": "c3_n0551"
+    },
+    {
+      "id": "c3_n0551",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "> 【系统跳转】23:30 汇合西墙暗道，进入《剧本：中期分岔终局 · 避世逃亡线【边境的微小祈祷（安妮玛专属结局）】》。",
+      "next": "c3_n0552"
+    },
+    {
+      "id": "c3_n0552",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "【敲门过渡演出 · 奥蕾莉亚分支】",
+      "next": "c3_n0553"
+    },
+    {
+      "id": "c3_n0553",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "时间：第 4 年 3 月 21 日 21:50（春分雨夜）",
+      "next": "c3_n0554"
+    },
+    {
+      "id": "c3_n0554",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "地点：商业区 · 多尔商会顶楼账房",
+      "next": "c3_n0555"
+    },
+    {
+      "id": "c3_n0555",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "顶楼账房的壁炉余火未熄，红木长案上摊着几本刚合拢的海外航运账册。雷文推开侧门走进来，径直把那张烫金边角已略微起毛的无期限头等舱船票按在桌面正中。",
+      "next": "c3_n0556"
+    },
+    {
+      "id": "c3_n0556",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "奥蕾莉亚搁下鹅毛笔，抬眸扫过那张船票，先是微微一怔，随即唇角勾起一抹既骄傲又柔软的弧度：「哟，我的专属保镖终于肯来兑现这张终身合同了？我还以为你打算在王城那摊泥潭里泡到发霉呢。」",
+      "next": "c3_n0557"
+    },
+    {
+      "id": "c3_n0557",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "她起身时丝毫不见慌乱，抬手摇响桌角的银铃唤来老管家塞巴斯蒂安，三言两语便下达了早已演练过无数次的海外资产转移指令；紧接着又亲手签下一张面额丰厚的见票即付金汇票，嘱托塞巴斯蒂安务必转交地下医馆的安妮玛，替他们妥善照看米蕾日后的衣食起居。交代完毕，奥蕾莉亚随手抓起一件驼色羊绒斗篷披在肩上，踩着清脆的高跟步子走到雷文身旁，自然地挽住他的手臂：「走吧，23:30 南郊秘银暗港，『黄金天平号』的锚绳可不等人。」",
+      "next": "c3_n0558"
+    },
+    {
+      "id": "c3_n0558",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "> 【系统跳转】23:30 赴南郊秘银暗港登「黄金天平号」，进入《剧本：中期分岔终局 · 避世逃亡线【终身买断的贴身保镖（奥蕾莉亚专属结局）】》。",
+      "next": "c3_n0559"
+    },
+    {
+      "id": "c3_n0559",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "【敲门过渡演出 · 蒂克塔分支】",
+      "next": "c3_n0560"
+    },
+    {
+      "id": "c3_n0560",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "时间：第 4 年 3 月 21 日 21:55（春分雨夜）",
+      "next": "c3_n0561"
+    },
+    {
+      "id": "c3_n0561",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "地点：城西 · 地下魔导工坊",
+      "next": "c3_n0562"
+    },
+    {
+      "id": "c3_n0562",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "工坊里还留着炭火与机油混合的温热气息，工作台上摊着画满铅笔标注的飞空艇升力翼草图。雷文敲开沉重的铁门，把那枚被他摩挲得发亮的【初号机 · 一号副驾驶铜牌】在掌心亮了出来。",
+      "next": "c3_n0563"
+    },
+    {
+      "id": "c3_n0563",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "蒂克塔正叼着扳手拧螺丝，见状护目镜差点从额头滑到鼻尖，眼眶瞬间红了一圈，却很快把扳手往桌上一拍，咧嘴露出带着机油印子的灿烂笑容：「笨蛋雷文！我就知道你没打算自己一个人偷偷溜走，副驾驶的位置我一直给你留着呢！」",
+      "next": "c3_n0564"
+    },
+    {
+      "id": "c3_n0564",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "里间传来一声沉稳的咳嗽，伏特大宗师叼着熄了火的铜烟斗走了出来。老人只扫了一眼雷文湿透的披风与门外阴沉的雨夜，便彻底看透王城即将变天。他没有多劝一句，只反手把一把擦得锃亮的旧锻锤和半袋精炼秘银塞进蒂克塔鼓囊囊的帆布背包，又重重拍了拍雷文的肩膀：「滚吧，小子，把这丫头和她那架破飞空艇看好了。米蕾那丫头我会顺带照看着，不用回头。」蒂克塔含泪向师父深鞠一躬，背起沉甸甸的工具包一把抓住雷文的手腕，冲进雨幕直奔 23:30 的西墙暗道。",
+      "next": "c3_n0565"
+    },
+    {
+      "id": "c3_n0565",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "> 【系统跳转】23:30 汇合西墙暗道，进入《剧本：中期分岔终局 · 避世逃亡线【冲破云海的飞空艇（蒂克塔专属结局）】》。",
+      "next": "c3_n0566"
+    },
+    {
+      "id": "c3_n0566",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "【敲门过渡演出 · 伊芙蕾丝分支】",
+      "next": "c3_n0567"
+    },
+    {
+      "id": "c3_n0567",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "时间：第 4 年 3 月 21 日 22:05（春分雨夜）",
+      "next": "c3_n0568"
+    },
+    {
+      "id": "c3_n0568",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "地点：旧城区 · 黑夜酒馆后巷暗门",
+      "next": "c3_n0569"
+    },
+    {
+      "id": "c3_n0569",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "后巷的铜铃在雨风里轻轻晃动。雷文从衣袋里摸出那把带着细密雕花的葡萄藤银钥匙，插进暗门锁孔轻轻一拧，推开了门。吧台后只亮着一盏琥珀色的矮灯，伊芙蕾丝正倚在橡木台边慢条斯理地擦着最后一只高脚杯。听见门轴轻响，她抬眼望见雷文掌心那把银钥匙，紫罗兰色的眼眸微微一亮，唇角漾开一抹意料之中的慵懒笑意：「我就知道，这把钥匙迟早会帮我把你带回来。」",
+      "next": "c3_n0570"
+    },
+    {
+      "id": "c3_n0570",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "她放下酒杯，动作干脆利落地从柜底抽出几本记录着王城暗线往来的旧暗网账册，尽数丢进壁炉火盆里，静静看着火舌把那些秘密烧成灰烬；随后从暗格金库里拆出三成金票装进封漆袋，留书托人转交安妮玛，请她代为照看米蕾。临出门前，伊芙蕾丝撑开一把黑绸伞，伸出纤长的手指将门廊外那块木牌轻轻翻面——露出了背面早已刻好的四个字：「永久歇业」。她顺势挽住雷文的胳膊，贴着他耳畔轻笑：「走吧，老板娘今晚要跟她的专属调酒学徒私奔去西墙暗道了。」",
+      "next": "c3_n0571"
+    },
+    {
+      "id": "c3_n0571",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "> 【系统跳转】23:30 汇合西墙暗道，进入《剧本：中期分岔终局 · 避世逃亡线【永不打烊的微醺之夜（伊芙蕾丝专属结局）】》。",
+      "next": "c3_n0572"
+    },
+    {
+      "id": "c3_n0572",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "【敲门过渡演出 · 埃琳娜＆克莱尔分支】",
+      "next": "c3_n0573"
+    },
+    {
+      "id": "c3_n0573",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "时间：第 4 年 3 月 21 日 22:10（春分雨夜）",
+      "next": "c3_n0574"
+    },
+    {
+      "id": "c3_n0574",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "地点：旧贵族区 · 瓦尔海特旧宅大门",
+      "next": "c3_n0575"
+    },
+    {
+      "id": "c3_n0575",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "防风马灯在斑驳的铁艺门廊下投出柔和的光晕。雷文敲响铜环，亮出怀中仔细收好的双枝幽兰手帕与瓦尔海特银徽扣。门扇拉开的瞬间，埃琳娜与克莱尔几乎同时站在玄关里。埃琳娜温婉的眉眼瞬间软了下来，一眼便读懂了雷文的来意；一旁的克莱尔原本还抱起双臂想照例哼上一声，目光落到雷文湿透的肩头与掌心那对幽兰信物上，耳尖立刻染上一层薄红，嘴硬地别过脸去：「哼、算你还有点担当，知道这种时候不能把我们母女丢在王城里！」",
+      "next": "c3_n0576"
+    },
+    {
+      "id": "c3_n0576",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "埃琳娜掩唇轻笑，牵起女儿的手回书房取出一只雕花木匣——里面安放着瓦尔海特家最后的幽兰印章匣与几件先祖遗物；同时将早已写妥的托付信与一袋银币交给忠心的老仆，嘱咐他天亮后送往地下医馆，拜托安妮玛照看米蕾。片刻后，母女二人换上利落的深色旅行斗篷，一左一右自然地握住了雷文的手。门外细雨如织，三人却相视一笑，并肩迈入夜色，直奔 23:30 的西墙暗道。",
+      "next": "c3_n0577"
+    },
+    {
+      "id": "c3_n0577",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "> 【系统跳转】23:30 汇合西墙暗道，进入《剧本：中期分岔终局 · 避世逃亡线【旧庄园的温柔乡（埃琳娜＆克莱尔专属结局）】》。",
+      "next": "c3_n0578"
+    },
+    {
+      "id": "c3_n0578",
+      "section": "CHAPTER_03",
+      "type": "subtitle",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "【分支 6-C：闭目听命，切入【愚忠清洗线】分岔】",
+      "next": "c3_n0579"
+    },
+    {
+      "id": "c3_n0579",
+      "section": "CHAPTER_03",
+      "type": "dialogue",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "speaker": "后台数值变更",
+      "text": "loyal_tendency + 25, awakening - 20（受 awakening_floor 保护不跌破底色）, slum_morale - 15, royal_alert - 20%；系统提示：已触发中期路线分岔——【愚忠清洗线】（若确认压抑怀疑、继续执行王室清洗指令，将收束于体制殉葬分支：【换皮的火海】/【迟来的刀】，或对应高好感女主专属愚忠结局：菲德莉娅【铁血双璧】/ 努尔【两个兵器的余生】/ 布兰琪【笼中金丝雀】/ 圣女双子【圣殿幕后的秘密祈祷】）",
+      "next": "c3_n0580"
+    },
+    {
+      "id": "c3_n0580",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "雷文（死死按住剧烈跳动的太阳穴，把梅莫莉亚的话和西格弗里德那本血淋淋的日记强行从脑海深处抹开，手指用力将裂纹怀表重新塞回胸口最深处，脸色一点点冷硬下来）：",
+      "next": "c3_n0581"
+    },
+    {
+      "id": "c3_n0581",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "「……别想了。想得越多，死得越快。西格弗里德之所以落得那个下场，是因为他管了太多不该管的闲事。我只是个奉国王敕令回来清理隐患的二线守备小队长——只要按赤金密令把王室交办的任务彻彻底底走完，只要把所有动摇秩序的祸根清理干净，秘宝就会把我送回原来的世界……」",
+      "next": "c3_n0582"
+    },
+    {
+      "id": "c3_n0582",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "旁白：",
+      "next": "c3_n0583"
+    },
+    {
+      "id": "c3_n0583",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "阁楼外的春雨冰冷刺骨，透过窗缝渗进屋里，把原本温暖的炖肉香气冲得稀薄发淡。",
+      "next": "c3_n0584"
+    },
+    {
+      "id": "c3_n0584",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "雷文伸手扶住腰间那柄早已磨得锋利无比的制式长剑，掌心老茧贴着冰凉铁柄，竟生出一种近乎麻木的奇异平静。楼下传来菲德莉娅略带关切的呼唤声，他深吸一口气，压下眼底翻涌的暗影，面无表情地整理好绯红披风的领扣，随手将桌上那张沾着茶渍的便笺揉成一团丢进了熄灭的炭灰盆。",
+      "next": "c3_n0585"
+    },
+    {
+      "id": "c3_n0585",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "他甚至清楚，一旦自己重新戴紧王室的项圈、去地窖向正处于观察期的努尔亮出归顺的决心，那位冷冰冰的 00 号影卫便会判定「异常警报解除」，与他一同默契抹平钟楼那夜的波澜，双双退回王座阴影下，继续当一对没有感情的清道夫。",
+      "next": "c3_n0586"
+    },
+    {
+      "id": "c3_n0586",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "雷文（对着窗玻璃上模糊陌生的倒影，低声重复了一遍那句曾让自己深信不疑的铁律）：",
+      "next": "c3_n0587"
+    },
+    {
+      "id": "c3_n0587",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "「……一切都是为了王国的长治久安。多余的同情，只会毁掉整场任务。」",
+      "next": "c3_n0588"
+    },
+    {
+      "id": "c3_n0588",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "旁白：",
+      "next": "c3_n0589"
+    },
+    {
+      "id": "c3_n0589",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "窗台边，那只黑紫纸鸦安静地目睹了一切，发出一声干涩冷清的沙沙轻响，带着彻骨的失望与冷意，随即在雨水中溃散成一捧冰冷的淡紫流沙。又一头红披风猎犬，终究还是亲手替自己系紧了脖子上的赤金项圈。",
+      "next": "c3_n0590"
+    },
+    {
+      "id": "c3_n0590",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "（系统弹出路线分岔确认：确认进入【愚忠清洗线】终局篇，或回退选项继续主线）",
+      "next": "c3_n0591"
+    },
+    {
+      "id": "c3_n0591",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "【愚忠清洗线 · 临行分流：《春分雨夜 · 重新系紧项圈》】",
+      "next": "c3_n0592"
+    },
+    {
+      "id": "c3_n0592",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "（玩家确认进入【愚忠清洗线】后触发。系统按后台隐藏数值自动亮灯筛选可并肩或托付的体制内人选，由玩家手动决定今夜向何处递交效忠令，绝不互相覆盖：）",
+      "next": "c3_n0593"
+    },
+    {
+      "id": "c3_n0593",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "* 【常驻保底选项 · 贫民窟最终指令（米蕾核心双结局）】：「按赤金密令最底层的死命令，独自转身走下木梯，趁今夜彻底了结贫民窟里的目标波长」",
+      "next": "c3_n0594"
+    },
+    {
+      "id": "c3_n0594",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "* （后台分流：affection['milia'] ≥ 50 → 【迟来的刀】；否则 → 【换皮的火海】）",
+      "next": "c3_n0595"
+    },
+    {
+      "id": "c3_n0595",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "* 【动态亮灯 · 菲德莉娅线】（需 affection['fidelia'] ≥ 50 且 trust['fidelia'] ≥ 35）：「趁雨夜赶赴王城近卫营房，与菲德莉娅联名递交肃清折，以铁血秩序碾平一切动荡」 → 锁定进入 【铁血双璧】",
+      "next": "c3_n0596"
+    },
+    {
+      "id": "c3_n0596",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "* 【动态亮灯 · 努尔线】（需 affection['null'] ≥ 50 且 trust['null'] ≥ 35）：「推开黑夜酒馆地窖暗门，向 00 号影卫亮出重新戴紧的赤金密令，解除异常警报、双双退回王座阴影」 → 锁定进入 【两个兵器的余生】",
+      "next": "c3_n0597"
+    },
+    {
+      "id": "c3_n0597",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "* 【动态亮灯 · 布兰琪线】（需 affection['blanche'] ≥ 50、trust['blanche'] ≥ 35 且激活 flag_blanche_flatt_removed）：「夜访东苑蔷薇温室，把长剑与忠诚亲手交到王女布兰琪掌中，任由她替自己系上暗红丝带」 → 锁定进入 【笼中金丝雀】",
+      "next": "c3_n0598"
+    },
+    {
+      "id": "c3_n0598",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "* 【动态亮灯 · 圣殿双子线】（需 loyal_tendency ≥ 50）：「暂缓对贫民窟的收网，先以皇家特派督察身份奉旨进驻圣殿教廷整肃异端」 → 锁定进入愚忠第 4～5 年圣殿清洗篇 【圣殿幕后的秘密祈祷】",
+      "next": "c3_n0599"
+    },
+    {
+      "id": "c3_n0599",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "【衔接入轨演出 · 贫民窟最终指令（衔接《换皮的火海／迟来的刀》）】",
+      "next": "c3_n0600"
+    },
+    {
+      "id": "c3_n0600",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "时间：第 4 年 3 月 21 日 22:30（春分雨夜）",
+      "next": "c3_n0601"
+    },
+    {
+      "id": "c3_n0601",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "地点：贫民窟安全屋 · 二楼木梯口",
+      "next": "c3_n0602"
+    },
+    {
+      "id": "c3_n0602",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "阁楼里的油灯被雷文亲手掐灭，屋里瞬间只剩窗外透进来的冷白雨光。他把那枚带着细微裂纹的子盘怀表贴身按在左胸，冰凉的青铜表壳隔着粗布衬衣微微搏动，无声提醒着他三年前那个未曾完成的死命令。",
+      "next": "c3_n0603"
+    },
+    {
+      "id": "c3_n0603",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "木梯下方，热气腾腾的炖肉香气早已散去大半，客人们陆续冒雨散去，只剩米蕾还亮着一盏小油灯，蹲在炉灶边仔仔细细地把剩下的蜂蜜大麦蛋糕用油纸包好，留着明天早上给雷文当干粮。听见楼梯吱呀作响，少女转过身，怀里还抱着那块用油纸裹得方方正正的蛋糕，蓝紫眼眸里映着跳跃的火光：「雷文哥哥，蛋糕我替你收好啦，明天一早热一热就能吃……」",
+      "next": "c3_n0604"
+    },
+    {
+      "id": "c3_n0604",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "雷文站在阴影里，右手缓缓按上冰冷的剑柄，指节因用力过度而泛出惨白。他没有去接那块还带着余温的油纸包，只是盯着少女左额发丝间那只泛着微光的淡蓝紫色小独角，声音干涩得像两块生锈的铁皮互相摩擦：「米蕾，把油灯放下……跟我去一趟后院。」",
+      "next": "c3_n0605"
+    },
+    {
+      "id": "c3_n0605",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "> 【系统跳转】进入《剧本：中期分岔终局 · 愚忠清洗线【核心双结局：换皮的火海／迟来的刀】》，根据当前米蕾好感度（affection['milia'] ≥ 50 与否）自动判定对应结局。",
+      "next": "c3_n0606"
+    },
+    {
+      "id": "c3_n0606",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "【衔接入轨演出 · 菲德莉娅分支（衔接《铁血双璧》）】",
+      "next": "c3_n0607"
+    },
+    {
+      "id": "c3_n0607",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "时间：第 4 年 3 月 21 日 22:15（春分雨夜）",
+      "next": "c3_n0608"
+    },
+    {
+      "id": "c3_n0608",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "地点：王城内环 · 近卫第一队值宿营房",
+      "next": "c3_n0609"
+    },
+    {
+      "id": "c3_n0609",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "春雨顺着营房铁皮屋檐哗啦啦砸落。雷文推开沉重的橡木门时，菲德莉娅正伏在长案前借着烛火核对北境防务图，肩头还披着那件上次暴雨夜替她烘干过的银灰斗篷。听见脚步声，她抬起头，看清雷文身上早已收起所有犹疑、重新绷得笔直的制式绯红披风，冰蓝眼眸微微一震。",
+      "next": "c3_n0610"
+    },
+    {
+      "id": "c3_n0610",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "雷文走上前，将怀中那块擦得一尘不染的赤金密令与自己亲手起草的《下城肃清与防务整顿联名折》稳稳按在案头——旁边压着的，正是阶段 II 暴雨夜里她亲手系在他剑柄上的那缕银白剑穗。",
+      "next": "c3_n0611"
+    },
+    {
+      "id": "c3_n0611",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "「菲德莉娅，我不再去查那些没完没了的旧账了。」雷文声音低沉而克制，「乱世里讲仁慈只会死更多人。王城需要铁一样的秩序——你守白银法典，我替陛下做那把脏手的刀。明天早朝，我们一起把这份折子递上去。」",
+      "next": "c3_n0612"
+    },
+    {
+      "id": "c3_n0612",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "菲德莉娅凝视着那缕银白剑穗，又望向雷文眼底深处压抑得近乎冷酷的决意，长久地沉默了三秒。最终，她缓缓起身，反手扣紧白银护腕，伸手握住雷文冰凉的右手，指节交扣得极紧：「……既然这是你选的路，雷文，哪怕前面是无尽的血与火，白银誓盾也绝不会松开你的手。」",
+      "next": "c3_n0613"
+    },
+    {
+      "id": "c3_n0613",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "> 【系统跳转】进入《剧本：中期分岔终局 · 愚忠清洗线【铁血双璧（菲德莉娅专属结局）】》。",
+      "next": "c3_n0614"
+    },
+    {
+      "id": "c3_n0614",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "【衔接入轨演出 · 努尔分支（衔接《两个兵器的余生》）】",
+      "next": "c3_n0615"
+    },
+    {
+      "id": "c3_n0615",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "时间：第 4 年 3 月 21 日 22:20（春分雨夜）",
+      "next": "c3_n0616"
+    },
+    {
+      "id": "c3_n0616",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "地点：旧城区 · 黑夜酒馆地下铅墙暗室",
+      "next": "c3_n0617"
+    },
+    {
+      "id": "c3_n0617",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "铅墙暗室里安静得能听见灯油燃烧的细响。雷文推开沉重的暗门时，努尔正安静坐在窄木板床边，手里握着那只阶段 II 测温时留下的黄铜水银体温计，浅灰色的右眼在昏黄灯光下毫无波澜地迎上他的目光。",
+      "next": "c3_n0618"
+    },
+    {
+      "id": "c3_n0618",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "雷文反手插上铁闩，走到木桌前，把那双一直由他代为保管的哑光无声短刃推回她面前，随后将自己胸前的赤金密令轻轻按在双刃之间。",
+      "next": "c3_n0619"
+    },
+    {
+      "id": "c3_n0619",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "「观察期结束了，00 号。」雷文的声音平静得近乎空洞，「我不会去查科尔沃的底细，也不会掀翻王座。西格弗里德之所以会死，是因为他忘了自己只是一件消耗品。从今晚起，异常警报解除——我重新戴回王室的项圈，你也不用再躲在这间暗无天日的地窖里当死人。」",
+      "next": "c3_n0620"
+    },
+    {
+      "id": "c3_n0620",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "努尔垂眸看着桌上的双刃与赤金密令，又抬头盯着雷文那双褪去了所有锋芒、只剩冷硬顺从的眼眸。左眼眼罩下的咒印没有发烫，反而罕见地彻底归于死寂。片刻后，少女伸出缠满白绷带的纤细手指，轻轻覆上雷文冰凉的手背，语调平直却带着一丝外人绝难听出的依恋：「……指令核验通过。目标恢复标准兵器属性。雷文·卢普，既然你决定留在阴影里，00 号便与你共享同一条锁链。从今夜起，只听你与王命的指令。」",
+      "next": "c3_n0621"
+    },
+    {
+      "id": "c3_n0621",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "> 【系统跳转】进入《剧本：中期分岔终局 · 愚忠清洗线【两个兵器的余生（努尔专属结局）】》。",
+      "next": "c3_n0622"
+    },
+    {
+      "id": "c3_n0622",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "【衔接入轨演出 · 布兰琪分支（衔接《笼中金丝雀》）】",
+      "next": "c3_n0623"
+    },
+    {
+      "id": "c3_n0623",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "时间：第 4 年 3 月 21 日 22:25（春分雨夜）",
+      "next": "c3_n0624"
+    },
+    {
+      "id": "c3_n0624",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "地点：艾尔登王宫东苑 · 蔷薇温室",
+      "next": "c3_n0625"
+    },
+    {
+      "id": "c3_n0625",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "夜雨拍打着高耸的玻璃穹顶，满室白蔷薇在暖气里散发着甜腻到发晕的冷香。雷文推开侧门时，王女布兰琪正独自坐在白漆铁艺茶桌旁，手里慢条斯理地绕着一根暗红色丝绸缎带——那是阶段 II 温室茶会里，她曾半开玩笑说要替他系在手腕上的颜色。",
+      "next": "c3_n0626"
+    },
+    {
+      "id": "c3_n0626",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "看见雷文湿透的绯红披风与主动解下、双手捧到茶桌上的制式长剑，王女布兰琪那双红宝石般的眼眸骤然亮起一抹近乎妖冶的狂喜与温柔。",
+      "next": "c3_n0627"
+    },
+    {
+      "id": "c3_n0627",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "「王女殿下，弗拉特已经倒了，王城的风浪我也懒得再替那些不相干的人去挡。」雷文单膝轻触冰凉的温室花砖，抬眸望进她滚烫的眼底，「只要你开口，从今晚起，我的剑只替东苑与王室清理碍眼的东西。」",
+      "next": "c3_n0628"
+    },
+    {
+      "id": "c3_n0628",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "布兰琪赤脚轻快地绕过茶桌，俯下身，冰凉纤细的指尖温柔地捧起雷文的脸颊，滚烫的呼吸拂过他的耳廓，亲手将那根暗红丝带一圈圈缠上他的右手腕并打了一个精致无比的蝴蝶结：「……啊，我就知道，我的骑士最终一定会回到我身边呢。外头风那么冷，何必去管什么狗屁真理？乖乖留在我的蔷薇温室里，当只只听我一个人话的金丝雀不好吗？」",
+      "next": "c3_n0629"
+    },
+    {
+      "id": "c3_n0629",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "> 【系统跳转】进入《剧本：中期分岔终局 · 愚忠清洗线【笼中金丝雀（布兰琪专属结局）】》。",
+      "next": "c3_n0630"
+    },
+    {
+      "id": "c3_n0630",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "【衔接入轨演出 · 圣殿双子分支（衔接《圣殿幕后的秘密祈祷》）】",
+      "next": "c3_n0631"
+    },
+    {
+      "id": "c3_n0631",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "时间：第 4 年 3 月 21 日 22:30（春分雨夜）",
+      "next": "c3_n0632"
+    },
+    {
+      "id": "c3_n0632",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "地点：王城内环 · 圣殿外庭白石长阶",
+      "next": "c3_n0633"
+    },
+    {
+      "id": "c3_n0633",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "雷文没有走向贫民窟，也没有折返东苑，而是冒着春分冷雨独自登上圣殿外庭高耸的白石长阶。他从披风内袋取出早已备好的赤金密令与王室特派督察手谕，亲手递给阶前持戟肃立的审判庭卫兵。",
+      "next": "c3_n0634"
+    },
+    {
+      "id": "c3_n0634",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "「奉陛下敕令，内务府旧案牵连甚广，特派官雷文·卢普自明日起进驻圣殿外廷，协助大主教多米尼克阁下整肃异端、清查神谕档案。」",
+      "next": "c3_n0635"
+    },
+    {
+      "id": "c3_n0635",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "沉重的青铜圣门在雨夜中轰然向内推开，冷白的圣灯洒满漫长回廊。雷文踩着冰冷的大理石地面一步步走入那座庞大而压抑的纯白圣殿——他尚且不知道，在这座看似神圣无瑕的高塔最深处，有一双截然不同却血脉相连的眼睛，正隔着铁窗与祭坛，等待着他以皇家督察之名筑起一座游走于刀锋之上的秘密牢笼。",
+      "next": "c3_n0636"
+    },
+    {
+      "id": "c3_n0636",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "> 【系统跳转】切入愚忠第 4～5 年圣殿清洗篇，进入《剧本：中期分岔终局 · 愚忠清洗线【圣殿幕后的秘密祈祷（索莱尔＆露娜专属结局）】》。",
+      "next": "c3_n0637"
+    },
+    {
+      "id": "c3_n0637",
+      "section": "CHAPTER_03",
+      "type": "subtitle",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "【第三章完结结算与系统状态更新】",
+      "next": "c3_n0638"
+    },
+    {
+      "id": "c3_n0638",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "* 章节日期跨度：第 4 年 · 2 月 18 日 — 第 4 年 · 3 月 21 日（历时 32 天，单次跨度严格 ≤ 1 季度）",
+      "next": "c3_n0639"
+    },
+    {
+      "id": "c3_n0639",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "* 新结识 / 关联角色：",
+      "next": "c3_n0640"
+    },
+    {
+      "id": "c3_n0640",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "* 布兰琪·维南·德·阿瓦鲁斯（王宫暗线盟友，好感/信赖轨道正式开启）",
+      "next": "c3_n0641"
+    },
+    {
+      "id": "c3_n0641",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "* 梅莫莉亚·萨布里埃（禁书库时间盲区软禁观测者/暗线军师，好感/信赖轨道正式开启）",
+      "next": "c3_n0642"
+    },
+    {
+      "id": "c3_n0642",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "* 努尔·夏滕（BOSS 战后假死脱身，安置于伊芙蕾丝地下酒馆铅墙暗室清毒，进入【归零指令暂挂 · 临时观察期】，好感/信赖轨道正式开启；彻底倒戈留待第四章暴动见证与第五章斩杀科尔沃拔除左眼咒印）",
+      "next": "c3_n0643"
+    },
+    {
+      "id": "c3_n0643",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "* 关键主线里程碑激活：",
+      "next": "c3_n0644"
+    },
+    {
+      "id": "c3_n0644",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "* story_flags.push('flag_blanche_flatt_removed')（弗拉特倒台下狱，布兰琪脱离贴身监视，已满足其后期阶段 III/IV 心结前置锁）",
+      "next": "c3_n0645"
+    },
+    {
+      "id": "c3_n0645",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "* 解锁【前任勇者西格弗里德跨轮回遗物档案】（第 13 号断剑与绝笔日记残页收录）",
+      "next": "c3_n0646"
+    },
+    {
+      "id": "c3_n0646",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "* 触发中期主线分岔点 1（选 6-A 锁定推进第四章【碎裂的滤镜与地牢之月】；选 6-B/6-C 开放避世逃亡线/愚忠清洗线中期分岔）",
+      "next": "c3_n0647"
+    },
+    {
+      "id": "c3_n0647",
+      "section": "CHAPTER_03",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "* 下一章预告衔接：第 5 年初 · 第四章：【碎裂的滤镜与地牢之月】（圣殿教廷区、双子圣女索莱尔 & 露娜登场、全城暴动（一周目子盘不碎、良知派含泪分道；二周目携逆频谐振楔子硬拆子盘破妄）、破妄后梅莫莉亚和盘托出莫尔斯窃取秘宝与初代魔王真相、努尔结束观察期正式站队）",
+      "next": "c3_n0647_end"
+    },
+    {
+      "id": "c3_n0647_end",
+      "section": "CHAPTER_03",
+      "type": "chapter_end",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-15",
+      "text": "第三章完结",
+      "next": null
+    }
+  ]
+}

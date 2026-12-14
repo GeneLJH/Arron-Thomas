@@ -1,0 +1,6114 @@
+{
+  "schemaVersion": "2.0-aistudio-baroque-crimson",
+  "version": "1.0.0",
+  "chapterId": "EXPEDITION_Y4",
+  "title": "第 4 年：远征间章与换季废萌日常",
+  "sourceFile": "y4_expedition_verified.txt",
+  "entryNode": "y4_n0001",
+  "nodes": [
+    {
+      "id": "y4_n0001",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "《绯红刻痕 ～逆时勇者与幼年魔王的弑王谭～》",
+      "next": "y4_n0002"
+    },
+    {
+      "id": "y4_n0002",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第 4 年：双高阶战备副本与换季废萌间章",
+      "next": "y4_n0003"
+    },
+    {
+      "id": "y4_n0003",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "本设定与正文文档紧密承接 剧本：第三章【沙漏的裂纹与白衣之毒】（终点止于第 4 年 3 月 21 日春分），承继 第 2～3 年：四副本战功远征与换季废萌间章 确立的 5 → 6 → 7 → 8 阶梯难度系统架构，在第 4 年以 两座高阶战备远征副本（9 关 → 10 关，合计 19 关，引入多中 BOSS 机制、战地休整回满与二周目【精英直通】） 及 三段换季废萌日常间章（第 4 年夏 / 秋 / 第 5 年初冬，单篇严格 ≥ 5,000 纯中文字） 为核心骨架，按照单次跨度不超过一个季度的稳健节奏，严密推进至第 5 年 2 月下旬主线第四章【碎裂的滤镜与地牢之月】。",
+      "next": "y4_n0004"
+    },
+    {
+      "id": "y4_n0004",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "核心规则与铁幕设定",
+      "next": "y4_n0005"
+    },
+    {
+      "id": "y4_n0005",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "1. 路线 A（一周目铁幕原则）：两座副本所有作战目标均严格限定为失控古魔导构装、高危真魔物及勾结黑金的武装走私雇佣兵（执行【违禁词官话替换】），坚决杜绝伤及平民；同时在二周目暗线中暗中搜集打造【逆频谐振楔子】所必需的两项终极核心材料。",
+      "next": "y4_n0006"
+    },
+    {
+      "id": "y4_n0006",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "2. 防数值膨胀规则：所有换季间章结算严格维持 0 好感 / 0 信任 / 0 银币，仅赋予战术休整效果 soul_wear -10。",
+      "next": "y4_n0007"
+    },
+    {
+      "id": "y4_n0007",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "3. 历法编排日程：",
+      "next": "y4_n0008"
+    },
+    {
+      "id": "y4_n0008",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 第 4 年 6 月 15 日：换季间章五（INT_Y4_SUMMER_05）",
+      "next": "y4_n0009"
+    },
+    {
+      "id": "y4_n0009",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 第 4 年 8 月 18 日：副本五【赤晶裂谷 · 魔导旧矿核心清剿】（9 关）",
+      "next": "y4_n0010"
+    },
+    {
+      "id": "y4_n0010",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 第 4 年 9 月 24 日：换季间章六（INT_Y4_AUTUMN_06）",
+      "next": "y4_n0011"
+    },
+    {
+      "id": "y4_n0011",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 第 4 年 11 月 20 日：副本六【黑雾海峡 · 走私武装舰队与海渊魔兽清剿】（10 关）",
+      "next": "y4_n0012"
+    },
+    {
+      "id": "y4_n0012",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 第 5 年 1 月 18 日：换季间章七（INT_Y5_WINTER_07）",
+      "next": "y4_n0013"
+    },
+    {
+      "id": "y4_n0013",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 第 5 年 2 月下旬：主线第四章【碎裂的滤镜与地牢之月】",
+      "next": "y4_n0014"
+    },
+    {
+      "id": "y4_n0014",
+      "section": "EXPEDITION_Y4",
+      "type": "subtitle",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第一部分：第 4 年双高阶战备副本配置表（9 关 → 10 关 · 共 19 关）",
+      "next": "y4_n0015"
+    },
+    {
+      "id": "y4_n0015",
+      "section": "EXPEDITION_Y4",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "副本五",
+      "text": "【赤晶裂谷 · 魔导旧矿核心清剿】",
+      "next": "y4_n0016"
+    },
+    {
+      "id": "y4_n0016",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 战役定位：西南废弃矿脉深层塌陷后暴露的古代魔导赤晶裂谷。该区域充斥着高密度真魔物与失控古构装体，为全员锻造换装【四阶秘银精钢】武器并开采特种谐振矿石。",
+      "next": "y4_n0017"
+    },
+    {
+      "id": "y4_n0017",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 二周目精英直通节点：第 3 关、第 6 关、第 9 关。",
+      "next": "y4_n0018"
+    },
+    {
+      "id": "y4_n0018",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "关卡编号",
+      "next": "y4_n0019"
+    },
+    {
+      "id": "y4_n0019",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "场景名称",
+      "next": "y4_n0020"
+    },
+    {
+      "id": "y4_n0020",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "敌方组合",
+      "next": "y4_n0021"
+    },
+    {
+      "id": "y4_n0021",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "敌方生命值（HP）",
+      "next": "y4_n0022"
+    },
+    {
+      "id": "y4_n0022",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "护盾格数",
+      "next": "y4_n0023"
+    },
+    {
+      "id": "y4_n0023",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "弱点属性",
+      "next": "y4_n0024"
+    },
+    {
+      "id": "y4_n0024",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "核心战术机制与行为模式",
+      "next": "y4_n0025"
+    },
+    {
+      "id": "y4_n0025",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第 1 关",
+      "next": "y4_n0026"
+    },
+    {
+      "id": "y4_n0026",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "裂谷表层矿道碎石坡",
+      "next": "y4_n0027"
+    },
+    {
+      "id": "y4_n0027",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "赤晶工蚁 ×3、裂岩掘地蛛 ×2",
+      "next": "y4_n0028"
+    },
+    {
+      "id": "y4_n0028",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "工蚁每只 780、掘地蛛每只 920",
+      "next": "y4_n0029"
+    },
+    {
+      "id": "y4_n0029",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "3 格",
+      "next": "y4_n0030"
+    },
+    {
+      "id": "y4_n0030",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "突刺/破甲、魔导/震荡",
+      "next": "y4_n0031"
+    },
+    {
+      "id": "y4_n0031",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "掘地蛛首回合潜地遁形，需在第二回合破土前预留菲德莉娅横剑铁壁嘲讽拦截其破甲突袭。",
+      "next": "y4_n0032"
+    },
+    {
+      "id": "y4_n0032",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第 2 关",
+      "next": "y4_n0033"
+    },
+    {
+      "id": "y4_n0033",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "崩塌魔晶轨道中转站",
+      "next": "y4_n0034"
+    },
+    {
+      "id": "y4_n0034",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "结晶飞刃蝠 ×3、重装变异盲蜥 ×2",
+      "next": "y4_n0035"
+    },
+    {
+      "id": "y4_n0035",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "飞蝠每只 750、盲蜥每只 1,150",
+      "next": "y4_n0036"
+    },
+    {
+      "id": "y4_n0036",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "4 格",
+      "next": "y4_n0037"
+    },
+    {
+      "id": "y4_n0037",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "突刺/破甲、奥术/圣光/时流",
+      "next": "y4_n0038"
+    },
+    {
+      "id": "y4_n0038",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "飞刃蝠施加群体高频风刃打击，盲蜥具备 30% 斩击常态反伤，需由魔导/奥术位优先点杀。",
+      "next": "y4_n0039"
+    },
+    {
+      "id": "y4_n0039",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第 3 关",
+      "next": "y4_n0040"
+    },
+    {
+      "id": "y4_n0040",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "废弃升降井熔融平台",
+      "next": "y4_n0041"
+    },
+    {
+      "id": "y4_n0041",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "【一号中 BOSS】赤晶熔核巨蝎 ×1、伴生熔幼蝎 ×2",
+      "next": "y4_n0042"
+    },
+    {
+      "id": "y4_n0042",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "熔核巨蝎 2,400、幼蝎每只 600",
+      "next": "y4_n0043"
+    },
+    {
+      "id": "y4_n0043",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "7 格",
+      "next": "y4_n0044"
+    },
+    {
+      "id": "y4_n0044",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "突刺/破甲、魔导/震荡",
+      "next": "y4_n0045"
+    },
+    {
+      "id": "y4_n0045",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "一号中 BOSS 战。巨蝎尾刺每 3 回合蓄力发射全屏熔融射线，击破护盾可打断其蓄力；熔幼蝎阵亡时向巨蝎反哺 150 点护盾值。中 BOSS 击破奖励：全员永久生命 +50、防御 +5；触发【战地营地 1】，全员 HP/MP 补满，且可从【晶化甲片（防御+10%）】、【淬火磨刀石（暴击+8%）】、【清凉泉水（减伤5%）】中任选一项生效至关底。",
+      "next": "y4_n0046"
+    },
+    {
+      "id": "y4_n0046",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第 4 关",
+      "next": "y4_n0047"
+    },
+    {
+      "id": "y4_n0047",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "古代重工废料分拣场",
+      "next": "y4_n0048"
+    },
+    {
+      "id": "y4_n0048",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "废弃自走防卫球 ×2、晶化掘削构装 ×2",
+      "next": "y4_n0049"
+    },
+    {
+      "id": "y4_n0049",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "防卫球每只 1,020、构装每只 1,300",
+      "next": "y4_n0050"
+    },
+    {
+      "id": "y4_n0050",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "4 格",
+      "next": "y4_n0051"
+    },
+    {
+      "id": "y4_n0051",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "魔导/震荡、突刺/破甲",
+      "next": "y4_n0052"
+    },
+    {
+      "id": "y4_n0052",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "防卫球死后进入自爆倒计时（1 回合），需在自爆前完成单点击破或拉开绝对防御屏障。",
+      "next": "y4_n0053"
+    },
+    {
+      "id": "y4_n0053",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第 5 关",
+      "next": "y4_n0054"
+    },
+    {
+      "id": "y4_n0054",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "荧光深渊悬桥遗迹",
+      "next": "y4_n0055"
+    },
+    {
+      "id": "y4_n0055",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "裂谷潜行巨颚兽 ×1、晶化飞刃蝠 ×3",
+      "next": "y4_n0056"
+    },
+    {
+      "id": "y4_n0056",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "巨颚兽 1,650、飞蝠每只 820",
+      "next": "y4_n0057"
+    },
+    {
+      "id": "y4_n0057",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "5 格",
+      "next": "y4_n0058"
+    },
+    {
+      "id": "y4_n0058",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "魔导/震荡、奥术/圣光/时流",
+      "next": "y4_n0059"
+    },
+    {
+      "id": "y4_n0059",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "悬桥狭窄地形限制战位，前排受击概率提升 50%，需保持卡莲高仇恨吸引与护盾覆盖。",
+      "next": "y4_n0060"
+    },
+    {
+      "id": "y4_n0060",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第 6 关",
+      "next": "y4_n0061"
+    },
+    {
+      "id": "y4_n0061",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "萨布里埃古重工闸门",
+      "next": "y4_n0062"
+    },
+    {
+      "id": "y4_n0062",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "【二号中 BOSS】失控古萨布里埃守门傀儡 ×1、防卫浮游炮 ×2",
+      "next": "y4_n0063"
+    },
+    {
+      "id": "y4_n0063",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "守门傀儡 2,900、浮游炮每只 720",
+      "next": "y4_n0064"
+    },
+    {
+      "id": "y4_n0064",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "8 格",
+      "next": "y4_n0065"
+    },
+    {
+      "id": "y4_n0065",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "魔导/震荡、突刺/破甲",
+      "next": "y4_n0066"
+    },
+    {
+      "id": "y4_n0066",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "二号中 BOSS 战。守门傀儡自带高压防御矩阵，浮游炮存活时傀儡受伤害降低 40%；傀儡每回合挥舞巨锤扫击前排，概率附带 1 回合眩晕。中 BOSS 击破奖励：全员永久攻击 +8、魔防 +4%；掉落【古萨布里埃纹路碎片】（二周目暗线材料：证实其与梅莫莉亚先祖刻印同源）；触发【战地营地 2】，全队状态回满，自选强化保留。",
+      "next": "y4_n0067"
+    },
+    {
+      "id": "y4_n0067",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第 7 关",
+      "next": "y4_n0068"
+    },
+    {
+      "id": "y4_n0068",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "充能导管回廊断裂带",
+      "next": "y4_n0069"
+    },
+    {
+      "id": "y4_n0069",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "高压电磁守卫 ×2、赤晶工蚁群 ×3",
+      "next": "y4_n0070"
+    },
+    {
+      "id": "y4_n0070",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "电磁守卫每只 1,280、工蚁每只 850",
+      "next": "y4_n0071"
+    },
+    {
+      "id": "y4_n0071",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "5 格",
+      "next": "y4_n0072"
+    },
+    {
+      "id": "y4_n0072",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "魔导/震荡、奥术/圣光/时流",
+      "next": "y4_n0073"
+    },
+    {
+      "id": "y4_n0073",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "电磁守卫释放链状闪电，若受击目标处于潮湿或导电状态则造成双倍伤害与打断施法。",
+      "next": "y4_n0074"
+    },
+    {
+      "id": "y4_n0074",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第 8 关",
+      "next": "y4_n0075"
+    },
+    {
+      "id": "y4_n0075",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "核心主反应炉下层外环",
+      "next": "y4_n0076"
+    },
+    {
+      "id": "y4_n0076",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "精英构装镇压者 ×2、裂岩狂暴蛛 ×2",
+      "next": "y4_n0077"
+    },
+    {
+      "id": "y4_n0077",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "镇压者每只 1,450、狂暴蛛每只 1,100",
+      "next": "y4_n0078"
+    },
+    {
+      "id": "y4_n0078",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "6 格",
+      "next": "y4_n0079"
+    },
+    {
+      "id": "y4_n0079",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "魔导/震荡、突刺/破甲",
+      "next": "y4_n0080"
+    },
+    {
+      "id": "y4_n0080",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "镇压者展开前推力场，强行将我方前排击退至后排，打乱阵型站位，需迅速调整站位。",
+      "next": "y4_n0081"
+    },
+    {
+      "id": "y4_n0081",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第 9 关",
+      "next": "y4_n0082"
+    },
+    {
+      "id": "y4_n0082",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "赤晶中枢反应堆穹顶",
+      "next": "y4_n0083"
+    },
+    {
+      "id": "y4_n0083",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "【关底大 BOSS】古代魔导泰坦 ×1",
+      "next": "y4_n0084"
+    },
+    {
+      "id": "y4_n0084",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "3,100（二阶段重整）",
+      "next": "y4_n0085"
+    },
+    {
+      "id": "y4_n0085",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "10 格",
+      "next": "y4_n0086"
+    },
+    {
+      "id": "y4_n0086",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "魔导/震荡、突刺/破甲、奥术/圣光/时流",
+      "next": "y4_n0087"
+    },
+    {
+      "id": "y4_n0087",
+      "section": "EXPEDITION_Y4",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "关底双阶段终极战。阶段一",
+      "text": "重拳轰击前排单体，背部连发魔晶散弹覆盖后排，血量每下降 25% 释放一次全场震荡波。阶段二（生命值 ≤ 50% 触发）：泰坦进入【高频过载】状态，攻击力提升 30%，每 2 回合进行全屏毁灭级【终焉虹吸射线】充能，必须在充能回合内集中火力彻底击破其 10 格护盾造成 Break 硬直，否则将承受毁灭级真实伤害打击。",
+      "next": "y4_n0088"
+    },
+    {
+      "id": "y4_n0088",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 关底结算奖励：",
+      "next": "y4_n0089"
+    },
+    {
+      "id": "y4_n0089",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 资金收益：funds +650 银币",
+      "next": "y4_n0090"
+    },
+    {
+      "id": "y4_n0090",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 基础属性增幅：全员永久成长（HP +180、攻击 +22、防御 +18、魔防 +15%）",
+      "next": "y4_n0091"
+    },
+    {
+      "id": "y4_n0091",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 装备革新：全队兵刃装备升级为【四阶秘银精钢】",
+      "next": "y4_n0092"
+    },
+    {
+      "id": "y4_n0092",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 关键道具掉落：【高纯度赤晶共鸣核 ×1】（一周目充作蒂克塔高阶破甲震荡弹核心；二周目作为梅莫莉亚与蒂克塔联合熔铸【逆频谐振楔子】的核心基材 1/2）",
+      "next": "y4_n0093"
+    },
+    {
+      "id": "y4_n0093",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 系统标记：更新 cleared_dungeons 记录；解锁副本五二周目精英直通；战后剧场压入槽位 S5（theater_queue[] 均摊结算）。",
+      "next": "y4_n0094"
+    },
+    {
+      "id": "y4_n0094",
+      "section": "EXPEDITION_Y4",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "副本六",
+      "text": "【黑雾海峡 · 走私武装舰队与海渊魔兽清剿】",
+      "next": "y4_n0095"
+    },
+    {
+      "id": "y4_n0095",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 战役定位：王都南郊黑雾海峡外海航道。清剿与马库斯残党及部分教廷暗桩暗中勾连的走私武装雇佣舰队，配合肃清深海伴生真魔兽，全面保障奥蕾莉亚多尔商会通往海外的秘银海运命脉，为第 5 年正面抗击王都重装禁卫与审判厅战力奠定面板基础。",
+      "next": "y4_n0096"
+    },
+    {
+      "id": "y4_n0096",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 二周目精英直通节点：第 3 关、第 6 关、第 8 关、第 10 关。",
+      "next": "y4_n0097"
+    },
+    {
+      "id": "y4_n0097",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "关卡编号",
+      "next": "y4_n0098"
+    },
+    {
+      "id": "y4_n0098",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "场景名称",
+      "next": "y4_n0099"
+    },
+    {
+      "id": "y4_n0099",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "敌方组合",
+      "next": "y4_n0100"
+    },
+    {
+      "id": "y4_n0100",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "敌方生命值（HP）",
+      "next": "y4_n0101"
+    },
+    {
+      "id": "y4_n0101",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "护盾格数",
+      "next": "y4_n0102"
+    },
+    {
+      "id": "y4_n0102",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "弱点属性",
+      "next": "y4_n0103"
+    },
+    {
+      "id": "y4_n0103",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "核心战术机制与行为模式",
+      "next": "y4_n0104"
+    },
+    {
+      "id": "y4_n0104",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第 1 关",
+      "next": "y4_n0105"
+    },
+    {
+      "id": "y4_n0105",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雾港外海破浪巡航线",
+      "next": "y4_n0106"
+    },
+    {
+      "id": "y4_n0106",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "黑雾快艇斥候 ×3、深海枪头鱼怪 ×2",
+      "next": "y4_n0107"
+    },
+    {
+      "id": "y4_n0107",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "斥候每只 950、鱼怪每只 1,080",
+      "next": "y4_n0108"
+    },
+    {
+      "id": "y4_n0108",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "4 格",
+      "next": "y4_n0109"
+    },
+    {
+      "id": "y4_n0109",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "斩击、心理/威压",
+      "next": "y4_n0110"
+    },
+    {
+      "id": "y4_n0110",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "斥候发射致盲烟雾弹使命中率下降 25%，鱼怪具备突进水刺打穿前排轻甲，需迅速破盾。",
+      "next": "y4_n0111"
+    },
+    {
+      "id": "y4_n0111",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第 2 关",
+      "next": "y4_n0112"
+    },
+    {
+      "id": "y4_n0112",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "触礁沉船迷雾残骸区",
+      "next": "y4_n0113"
+    },
+    {
+      "id": "y4_n0113",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "走私轻弩手 ×2、海渊攀爬潜伏者 ×3",
+      "next": "y4_n0114"
+    },
+    {
+      "id": "y4_n0114",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "弩手每只 980、潜伏者每只 1,120",
+      "next": "y4_n0115"
+    },
+    {
+      "id": "y4_n0115",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "4 格",
+      "next": "y4_n0116"
+    },
+    {
+      "id": "y4_n0116",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "斩击、突刺/破甲",
+      "next": "y4_n0117"
+    },
+    {
+      "id": "y4_n0117",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "潜伏者伏于残骸死角背刺后排支援位，弩手施加浸润毒液降低全队治疗成效。",
+      "next": "y4_n0118"
+    },
+    {
+      "id": "y4_n0118",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第 3 关",
+      "next": "y4_n0119"
+    },
+    {
+      "id": "y4_n0119",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "走私护卫舰「破浪者号」甲板",
+      "next": "y4_n0120"
+    },
+    {
+      "id": "y4_n0120",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "【一号中 BOSS】黑雾重盾接舷队长 ×1、精锐走私刀客 ×2",
+      "next": "y4_n0121"
+    },
+    {
+      "id": "y4_n0121",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "接舷队长 3,200、刀客每只 1,200",
+      "next": "y4_n0122"
+    },
+    {
+      "id": "y4_n0122",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "8 格",
+      "next": "y4_n0123"
+    },
+    {
+      "id": "y4_n0123",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "突刺/破甲、心理/威压",
+      "next": "y4_n0124"
+    },
+    {
+      "id": "y4_n0124",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "一号中 BOSS 战。队长架设黑铁壁垒为侧翼刀客承担 50% 伤害，生命值降至半数时狂暴咆哮强化全员伤害。中 BOSS 击破奖励：全员永久 HP +60、物防 +8；触发【战地休整 1】，全队状态补满，提供 1 份战地海鱼干（物理减伤 +6%）。",
+      "next": "y4_n0125"
+    },
+    {
+      "id": "y4_n0125",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第 4 关",
+      "next": "y4_n0126"
+    },
+    {
+      "id": "y4_n0126",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "漩涡外围甲板接舷桥",
+      "next": "y4_n0127"
+    },
+    {
+      "id": "y4_n0127",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "变异海藻拟态怪 ×2、暴徒长枪兵 ×2",
+      "next": "y4_n0128"
+    },
+    {
+      "id": "y4_n0128",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "拟态怪每只 1,320、长枪兵每只 1,250",
+      "next": "y4_n0129"
+    },
+    {
+      "id": "y4_n0129",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "5 格",
+      "next": "y4_n0130"
+    },
+    {
+      "id": "y4_n0130",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "斩击、奥术/圣光/时流",
+      "next": "y4_n0131"
+    },
+    {
+      "id": "y4_n0131",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "拟态怪释放黏稠水草缠绕拘束我方行动次序，长枪兵形成拒马阵型封锁前排突进位。",
+      "next": "y4_n0132"
+    },
+    {
+      "id": "y4_n0132",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第 5 关",
+      "next": "y4_n0133"
+    },
+    {
+      "id": "y4_n0133",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "暗礁怒涛狂暴水域",
+      "next": "y4_n0134"
+    },
+    {
+      "id": "y4_n0134",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "狂暴深海电鳗 ×2、黑潮巨齿鲨 ×1",
+      "next": "y4_n0135"
+    },
+    {
+      "id": "y4_n0135",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "电鳗每只 1,380、巨齿鲨 1,850",
+      "next": "y4_n0136"
+    },
+    {
+      "id": "y4_n0136",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "6 格",
+      "next": "y4_n0137"
+    },
+    {
+      "id": "y4_n0137",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "突刺/破甲、魔导/震荡",
+      "next": "y4_n0138"
+    },
+    {
+      "id": "y4_n0138",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "巨齿鲨咬碎前排护甲（防御降低 30% 持续 2 回合），电鳗周期性释放大范围放电麻痹。",
+      "next": "y4_n0139"
+    },
+    {
+      "id": "y4_n0139",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第 6 关",
+      "next": "y4_n0140"
+    },
+    {
+      "id": "y4_n0140",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "沉船墓地深渊裂隙上空",
+      "next": "y4_n0141"
+    },
+    {
+      "id": "y4_n0141",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "【二号中 BOSS】深渊触须海魔 · 利维坦幼体 ×1、深海腐蚀母体 ×1",
+      "next": "y4_n0142"
+    },
+    {
+      "id": "y4_n0142",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "利维坦幼体 3,600、腐蚀母体 1,400",
+      "next": "y4_n0143"
+    },
+    {
+      "id": "y4_n0143",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "9 格",
+      "next": "y4_n0144"
+    },
+    {
+      "id": "y4_n0144",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "魔导/震荡、奥术/圣光/时流",
+      "next": "y4_n0145"
+    },
+    {
+      "id": "y4_n0145",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "二号中 BOSS 战。四条巨型触须每回合造成无视护甲的重压伤害，母体持续喷涂高酸墨汁降低我方全抗性；必须优先击杀母体避免酸雾累积。中 BOSS 击破奖励：全员永久魔防 +10、攻击 +10；触发【战地休整 2】，状态全满，获得【抗酸药剂】增益。",
+      "next": "y4_n0146"
+    },
+    {
+      "id": "y4_n0146",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第 7 关",
+      "next": "y4_n0147"
+    },
+    {
+      "id": "y4_n0147",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "走私武装补给驳船上层",
+      "next": "y4_n0148"
+    },
+    {
+      "id": "y4_n0148",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "甲板重弩车座 ×2、雇佣重甲禁卫 ×2",
+      "next": "y4_n0149"
+    },
+    {
+      "id": "y4_n0149",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "弩车每座 1,550、重甲禁卫每只 1,600",
+      "next": "y4_n0150"
+    },
+    {
+      "id": "y4_n0150",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "6 格",
+      "next": "y4_n0151"
+    },
+    {
+      "id": "y4_n0151",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "突刺/破甲、魔导/震荡",
+      "next": "y4_n0152"
+    },
+    {
+      "id": "y4_n0152",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "弩车蓄力发射破甲巨矢贯穿直线战位，禁卫施展战吼嘲讽强制转移攻击目标。",
+      "next": "y4_n0153"
+    },
+    {
+      "id": "y4_n0153",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第 8 关",
+      "next": "y4_n0154"
+    },
+    {
+      "id": "y4_n0154",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "旗舰外围阻击防线",
+      "next": "y4_n0155"
+    },
+    {
+      "id": "y4_n0155",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "【三号中 BOSS】暗潮炼金炮手统领 ×1、炼金掷弹兵 ×2",
+      "next": "y4_n0156"
+    },
+    {
+      "id": "y4_n0156",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "炮手统领 3,800、掷弹兵每只 1,350",
+      "next": "y4_n0157"
+    },
+    {
+      "id": "y4_n0157",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "8 格",
+      "next": "y4_n0158"
+    },
+    {
+      "id": "y4_n0158",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "斩击、心理/威压",
+      "next": "y4_n0159"
+    },
+    {
+      "id": "y4_n0159",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "三号中 BOSS 战。统领指挥炮群覆盖全场轰炸，周期性铺设灼烧与冰冻混合地面；掷弹兵每隔 2 回合投掷炼金闪光弹干扰施法节奏。中 BOSS 击破奖励：全员永久速度 +4、全抗性 +5%；触发【战地休整 3】，补满状态。",
+      "next": "y4_n0160"
+    },
+    {
+      "id": "y4_n0160",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第 9 关",
+      "next": "y4_n0161"
+    },
+    {
+      "id": "y4_n0161",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "黑雾旗舰主甲板登舰梯",
+      "next": "y4_n0162"
+    },
+    {
+      "id": "y4_n0162",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "走私魔导督战官 ×1、武装死士剑士 ×3",
+      "next": "y4_n0163"
+    },
+    {
+      "id": "y4_n0163",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "督战官 1,900、死士每只 1,450",
+      "next": "y4_n0164"
+    },
+    {
+      "id": "y4_n0164",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "6 格",
+      "next": "y4_n0165"
+    },
+    {
+      "id": "y4_n0165",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "魔导/震荡、奥术/圣光/时流",
+      "next": "y4_n0166"
+    },
+    {
+      "id": "y4_n0166",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "督战官为死士施加嗜血狂化，死士生命值归零时进行强行反扑一击，需预留抵消护盾。",
+      "next": "y4_n0167"
+    },
+    {
+      "id": "y4_n0167",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第 10 关",
+      "next": "y4_n0168"
+    },
+    {
+      "id": "y4_n0168",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "黑雾旗舰「噬金号」指挥台",
+      "next": "y4_n0169"
+    },
+    {
+      "id": "y4_n0169",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "【关底终极大 BOSS】魔导舰长 · 巴尔萨泽 ×1",
+      "next": "y4_n0170"
+    },
+    {
+      "id": "y4_n0170",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "4,200（二阶段巨舰连动）",
+      "next": "y4_n0171"
+    },
+    {
+      "id": "y4_n0171",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "12 格",
+      "next": "y4_n0172"
+    },
+    {
+      "id": "y4_n0172",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "斩击、突刺/破甲、心理/威压",
+      "next": "y4_n0173"
+    },
+    {
+      "id": "y4_n0173",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "关底双阶段大 BOSS 战。阶段一：挥舞魔导重剑实施三连斩打击，呼叫舰载副炮定点精准狙击我方后排。阶段二（生命值 ≤ 50% 触发）：巴尔萨泽接驳整艘魔导巡航舰主反应核心，进入【超频过载】。全场被浓烈黑雾覆盖，闪避率上升 15%，每 3 回合启动主舷侧魔导重炮施行覆盖式歼灭射击，考验全队破盾集火压制与防御链衔接。",
+      "next": "y4_n0174"
+    },
+    {
+      "id": "y4_n0174",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 关底结算奖励：",
+      "next": "y4_n0175"
+    },
+    {
+      "id": "y4_n0175",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 资金收益：funds +850 银币",
+      "next": "y4_n0176"
+    },
+    {
+      "id": "y4_n0176",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 基础属性增幅：全员永久成长（HP +240、攻击 +28、防御 +24、全队速度 +8、破盾效率 +20%）",
+      "next": "y4_n0177"
+    },
+    {
+      "id": "y4_n0177",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 战略收益：彻底肃清黑雾航道，保全海外秘银输送补给线，为第 5 章攻坚储备充足特种合金",
+      "next": "y4_n0178"
+    },
+    {
+      "id": "y4_n0178",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 关键道具掉落：【无焊缝古合金共振片 ×1】（一周目充作特制防震高阶护甲片；二周目集齐【逆频谐振楔子】材料 2/2，达成第四章安全拆解子盘的硬性前置）",
+      "next": "y4_n0179"
+    },
+    {
+      "id": "y4_n0179",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "* 系统标记：更新 cleared_dungeons 记录；解锁副本六二周目精英直通；战后剧场压入槽位 S6（theater_queue[] 均摊结算）。",
+      "next": "y4_n0180"
+    },
+    {
+      "id": "y4_n0180",
+      "section": "EXPEDITION_Y4",
+      "type": "subtitle",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第二部分：换季间章五完整正文",
+      "next": "y4_n0181"
+    },
+    {
+      "id": "y4_n0181",
+      "section": "EXPEDITION_Y4",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "换季间章五",
+      "text": "《初夏铅墙地窖的冰镇酸梅汤、温室茶会与纸鸦快递》",
+      "next": "y4_n0182"
+    },
+    {
+      "id": "y4_n0182",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "Scene I5-1｜上午十点：安全屋冰碗与西翼高塔的「纸鸦外卖单」",
+      "next": "y4_n0183"
+    },
+    {
+      "id": "y4_n0183",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "初夏的日光穿透城郊林梢，在王都外围这处看似破败的农庄青石小院里投下斑驳的光斑。六月中旬的干燥热浪已早早漫过了石墙与木篱，庭院角落那口深打入地脉的水井四周漫着一层薄薄的青苔，木质水桶刚从井底深处摇上来，桶壁挂着细密的冰冷水珠，在刺目的白光下蒸腾起一丝微凉的白雾。",
+      "next": "y4_n0184"
+    },
+    {
+      "id": "y4_n0184",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "小院主屋的后廊下，十四岁的米蕾正挽起细布围裙的袖口，露出一双清瘦却已初具少女柔韧线条的手臂。她站在一只半人高、箍着双重铸铁圈的厚木桶旁，白皙的鼻尖上沁出几颗细小的汗珠，正拿着一柄长柄木勺，慢条斯理地搅动着那半桶深褐澄净的浆液。熬煮透彻的山楂、乌梅与干桂花散发着酸甜中透着草木微涩的醇香，几大块刚刚由卡莲用粗麻布包裹、以宽刃短刀砸碎的地窖陈冰在木勺的推挤下相互撞击，发出清脆悦耳的「叮咚」声。",
+      "next": "y4_n0185"
+    },
+    {
+      "id": "y4_n0185",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「米蕾，冰块不能放得太急。若是化得过快，梅干渗出的酸涩味就会盖住桂花蜜的回甘。」安妮玛坐在檐廊下的一张矮竹椅上，膝盖上摊着几张泛黄的药草烘焙笔记。她低头用细银研钵捣碎着最后一小撮晒干的金丝木槿花瓣，语气平静如水，「另外，待会儿装瓶时，记得先将表层的浮沫滤掉三次。雷文的胃经不起粗糙残渣的磨损，即便他自己从不开口挑剔。」",
+      "next": "y4_n0186"
+    },
+    {
+      "id": "y4_n0186",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「我知道的，安妮玛小姐。我特意让蒂克塔姐姐用细铜丝和双层白麻布做了一个超细的漏斗，保准连一粒碎桂花屑都不会沉在桶底。」米蕾转过身来，抬手用手帕轻轻擦拭掉额头的细汗，脸上露出一抹毫无杂质的笑意。",
+      "next": "y4_n0187"
+    },
+    {
+      "id": "y4_n0187",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "十四岁的米蕾身材拔高了不少，那头淡蓝紫色柔软的长发被一根粗布发带利落地束在脑后，眼眸明亮沉静，虽说常年居于这处必须时刻警戒四周动静的安全屋内，身上却见不到半点深闺少女的娇气。她舀起半勺冰镇酸梅汤，倒在粗瓷小碗里端给安妮玛，随后又盛了一碗，快步走到廊柱边。",
+      "next": "y4_n0188"
+    },
+    {
+      "id": "y4_n0188",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "廊柱下，卡莲正毫无形象地背靠着粗糙的杉木柱子席地而坐。那头如烈火般耀眼夺目的红发被她高高梳成了一束蓬松的单马尾，随着她粗鲁地用手背扇风而前后晃动。因为酷暑难耐，她扯松了领口的皮质束带，露出线条分明的锁骨与被日光晒成健康小麦色的修长脖颈。而在那厚实散乱的赤红发丝缝隙间，两只毛茸茸的赤红兽耳正因为院内干燥的热流而微微耷拉着，每当干燥的南风吹过廊檐，那双小巧的耳朵便极其烦躁地快速轻抖两下，试图将贴在绒毛上的汗汽抖落。",
+      "next": "y4_n0189"
+    },
+    {
+      "id": "y4_n0189",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「给，卡莲姐姐，加了两勺槐花蜜的，已经镇得冰凉了。」米蕾将粗瓷碗递到她面前。",
+      "next": "y4_n0190"
+    },
+    {
+      "id": "y4_n0190",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "卡莲喉头滚动了一下，也不客气，接过来仰头便是一大口咽下。冰凉彻骨的酸甜顺着食道直冲肺腑，激得她那对原本无精打采耷拉着的兽耳猛地竖立而起，绒毛一根根炸开，整个人像从沉睡中骤然惊醒般打了个激灵。",
+      "next": "y4_n0191"
+    },
+    {
+      "id": "y4_n0191",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「活过来了……简直像在死人堆里喝到了雪水！」卡莲长长地舒了一口气，用手背抹了抹下巴上沾着的红褐色水滴，将空碗递回给米蕾，赤红的眼瞳里满是畅快，「雷文呢？那家伙从清晨起就蹲在西厢房跟那些破旧链甲较劲，连早饭也只嚼了两块干硬的黑麦面包，他难道是铁打的不知冷热么？」",
+      "next": "y4_n0192"
+    },
+    {
+      "id": "y4_n0192",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「他在检查后半程战备的防潮蜡层。」",
+      "next": "y4_n0193"
+    },
+    {
+      "id": "y4_n0193",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "一道沉稳低哑的嗓音从厢房门帘后传来。雷文掀起厚重遮光的亚麻门帘走入廊下，身上穿着便于劳作的洗旧灰麻短衫，两截坚实的小臂上隐隐带着几道浅褐色的磨痕。他目光掠过院落，确认了四周暗桩上的隐蔽挂铃完好无损，这才在木桶旁的木凳上坐下。",
+      "next": "y4_n0194"
+    },
+    {
+      "id": "y4_n0194",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "米蕾立刻弯起眼睛，盛了满满一木碗冰镇酸梅汤递到雷文手心。冰凉的陶壁触碰到他粗糙满是老茧的掌心，雷文低头喝了一大半，酸甜冰冽的凉意在胸腔内化开，平复了体内因高压巡查而紧绷的神经。",
+      "next": "y4_n0195"
+    },
+    {
+      "id": "y4_n0195",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「水温正合适，辛苦你了，米蕾。」雷文语气低缓。",
+      "next": "y4_n0196"
+    },
+    {
+      "id": "y4_n0196",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「不辛苦的！」米蕾双手背在身后，嘴角抿着小小的弧度，「后院井水很深，冰块在木桶夹层里能撑上一整天。只要大家喝得舒服就好。」",
+      "next": "y4_n0197"
+    },
+    {
+      "id": "y4_n0197",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "话音未落，院门外那道被繁茂藤蔓覆盖的土墙上方，忽然传来一阵极其轻微却异常急促的破空声。",
+      "next": "y4_n0198"
+    },
+    {
+      "id": "y4_n0198",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "卡莲头顶的赤红兽耳瞬间转了个方向，手掌已按上了横在膝头的大剑剑柄。雷文同样眼神微凝，然而尚未等他有所动作，一只通体漆黑、周身隐隐泛着微弱幽紫魔力荧光的折纸乌鸦便穿透了遮阳棚的缝隙，扑棱棱地落在了小院水井边的青石井沿上。",
+      "next": "y4_n0199"
+    },
+    {
+      "id": "y4_n0199",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "那纸鸦并非活物，而是由极薄的高阶魔导羊皮纸折叠而成。它落稳后，两颗由黑曜石粉末点缀的纸眼珠机械地转了半圈，尖尖的纸喙张开，吐出了一张被卷成细筒、系着一根深紫色丝带的字条。",
+      "next": "y4_n0200"
+    },
+    {
+      "id": "y4_n0200",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「又是那只讨厌的鸟……」蒂克塔的声音恰在此刻从小院木作坊的偏门里冒了出来。",
+      "next": "y4_n0201"
+    },
+    {
+      "id": "y4_n0201",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "十九岁的工装少女头顶扎着蓬松的棕色卷发高丸子头，鼻梁上架着一副大圆框防护镜，穿着一身沾满机油的深蓝工装背带裤，手里还捏着一把细小的黄铜游标卡尺，横眉冷对地瞪着那只纸鸦。",
+      "next": "y4_n0202"
+    },
+    {
+      "id": "y4_n0202",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「整个王都，除了西翼高塔里那个成天把自己关在黑屋子里装腔作势的‘大魔女’，没人会用这种费力不讨好的传信手段！本天才前天刚修好的院落隐匿微阵，全被这东西穿了个窟窿！」",
+      "next": "y4_n0203"
+    },
+    {
+      "id": "y4_n0203",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "蒂克塔大步走上前，纤细敏捷的手指正要将那纸鸦抓起来扔进水桶，纸鸦却灵活地跳开一步，嘴里吐出的羊皮纸卷「啪」地一声掉在水桶边的木托盘上。",
+      "next": "y4_n0204"
+    },
+    {
+      "id": "y4_n0204",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文抬手制止了脾气火爆的工装少女，伸手拾起纸卷，解开紫丝带。",
+      "next": "y4_n0205"
+    },
+    {
+      "id": "y4_n0205",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "纸面上落着几行极其工整、却透着一股漫不经心慵懒意味的细长花体字。没有抬头，也没有落款，但那字迹间散发的极微弱曼陀罗冷香，早已昭示了书写者的身份：「致院落里负责采办杂务的红披风杂役：",
+      "next": "y4_n0206"
+    },
+    {
+      "id": "y4_n0206",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "王都外城东南街区那家老多尔商行名下的点心坊，今早辰时第三炉应当出炉了掺有白苜蓿蜂蜜的甜司康。若是你还没被平民窟闷热的臭汗熏晕过去，午后申时之前，送两打温热的司康、以及两壶加了双倍薄荷与碎冰的红茶到西翼塔偏门石阶的信箱处。",
+      "next": "y4_n0207"
+    },
+    {
+      "id": "y4_n0207",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "顺带一提，附纸上那份所谓‘全新改进型发条弹簧图纸’简直是对机械学的侮辱。那只头发炸成鸟窝的齿轮丫头若是不懂重力回力轴的公差配合，大可以去给城防军的运马车修轮子，不必拿这种垃圾来污染高塔的窗棂。",
+      "next": "y4_n0208"
+    },
+    {
+      "id": "y4_n0208",
+      "section": "EXPEDITION_Y4",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "附",
+      "text": "别忘了司康表面要烤出微焦的金黄外壳。若是送来时凉透了，今晚送去黑夜酒馆的清毒药剂解析卷轴，你就自己试着用舌头去舔净上面的墨水吧。」",
+      "next": "y4_n0209"
+    },
+    {
+      "id": "y4_n0209",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「啪！」蒂克塔一把将黄铜卡尺拍在石桌上，棕卷丸子头上的碎发气得微微翘起，像个被点燃的小火药桶：「这臭婆娘！她说谁的图纸是垃圾？！那是本天才熬了三个通宵、专门为四阶重装连弩改良的减震轴！她一个成天躺在软榻上连路都懒得走的魔女，懂得什么叫金属疲劳公差？！」",
+      "next": "y4_n0210"
+    },
+    {
+      "id": "y4_n0210",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "卡莲忍不住扑哧一声笑了出来，笑声牵动了头顶的兽耳一颤一颤：「小螺丝，你省省力气吧。上次你隔着信纸骂她，结果第二天早晨你的工作台被一圈冰霜黏菌封得死死的，凿了整整一个上午才把工具抠出来。跟那个毒舌女人斗嘴，你哪次赢过？」",
+      "next": "y4_n0211"
+    },
+    {
+      "id": "y4_n0211",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "米蕾走上前，小心翼翼地收起纸鸦掉在托盘上的细长纸条，看着上面关于司康烘焙成色的严苛要求，忍不住轻声说道：「梅莫莉亚小姐被血脉封印锁在塔里，夏天一定更难受吧。西翼高塔虽然背阴，但石室常年不通风，石墙内部又吸热。雷文先生，我们待会儿多装两罐酸梅汤一起送过去吧？比红茶更解暑呢。」",
+      "next": "y4_n0212"
+    },
+    {
+      "id": "y4_n0212",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文将纸卷折好收起，转头看向米蕾，眼中掠过一丝温和：「嗯，听你的。酸梅汤多带一份。不过司康还是得去多尔商行买，那座塔里的主子挑剔得很，若不是刚出炉的口感，她一眼就能看破。」",
+      "next": "y4_n0213"
+    },
+    {
+      "id": "y4_n0213",
+      "section": "EXPEDITION_Y4",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "安妮玛在廊下轻描淡写地插了一句",
+      "text": "「顺便将我刚刚研磨好的木槿冰晶粉带两包给她。她强行压制血脉反噬，夏日燥热最易引发魔力脉络逆流。嘴上越是刻薄，内腑烧得便越厉害。」",
+      "speakerId": "anima",
+      "next": "y4_n0214"
+    },
+    {
+      "id": "y4_n0214",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「记下了。」雷文点头，站起身来拍打掉短衫上的灰尘，「我先去一趟黑夜酒馆。地窖那边的观察期快到节点了，算算日子，安妮玛的新方子也该让那孩子服下了。」",
+      "next": "y4_n0215"
+    },
+    {
+      "id": "y4_n0215",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "Scene I5-2｜正午十二点：前朝铅墙地窖的冰汤、猫抓门缝与冷面冷笑话",
+      "next": "y4_n0216"
+    },
+    {
+      "id": "y4_n0216",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "正午的日头升至中天，王都下城区的逼仄石巷在滚烫的日光下散发着陈腐麦秆与石灰水的气味。",
+      "next": "y4_n0217"
+    },
+    {
+      "id": "y4_n0217",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「黑夜酒馆」那扇低矮厚重的橡木后门紧闭着，斑驳的门板上布满了经年累月的暗色油垢。雷文手提一只沉甸甸的隔热藤编食盒，另一只手扣动了门环上特定的三长两短节奏。",
+      "next": "y4_n0218"
+    },
+    {
+      "id": "y4_n0218",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "几秒钟后，门轴发出低沉生涩的摩擦声，开了一道仅容一人侧身通过的缝隙。",
+      "next": "y4_n0219"
+    },
+    {
+      "id": "y4_n0219",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "伊芙蕾丝倚在门框内侧，一头柔顺的淡紫长发随意地用一支雕花银簪挽在脑后，身上穿着一袭剪裁贴身却毫无多余修饰的墨绿暗纹长裙。她手里摇着一把黑羽折扇，扇骨在指间灵活地翻转，带起一阵清幽淡雅的雪松冷香。",
+      "next": "y4_n0220"
+    },
+    {
+      "id": "y4_n0220",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「你倒是准时，外头的太阳毒得能把地面的沥青晒化，你居然还愿意顶着正午的大太阳穿街过巷。」伊芙蕾丝侧身让开通道，唇角挂着一丝若有若无的戏谑笑意，目光落在雷文手中的食盒上，「让我闻闻……山楂、乌梅，还有多尔商行特供的槐花蜜？看来那位被你藏在城郊的小姑娘，手艺越发精进了。」",
+      "next": "y4_n0221"
+    },
+    {
+      "id": "y4_n0221",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「也有你的一份，在食盒最上层。」雷文反手关严厚重的后门，门内阴凉潮湿的气流瞬间将室外的酷暑隔绝在外。",
+      "next": "y4_n0222"
+    },
+    {
+      "id": "y4_n0222",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「算你还有点良心。」伊芙蕾丝收拢折扇，轻轻在雷文肩头虚点了一下，「不过你今天来得正巧，那孩子今天上午刚刚醒过来，苦铁草的残毒在她胃里折腾了快三个月，今天清晨安妮玛送来的第一批中和剂起效了，吐出了一大口黑血，这会儿整个人像只被拔了爪子的幼猫似的缩在角落里呢。」",
+      "next": "y4_n0223"
+    },
+    {
+      "id": "y4_n0223",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "两人穿过酒馆幽暗的后堂，推开一道暗门，顺着向下盘旋的狭窄石阶步入深处。",
+      "next": "y4_n0224"
+    },
+    {
+      "id": "y4_n0224",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "这里的地表深达数十尺，是前朝时期遗留下来、由高密度铅板整体浇筑的防魔隔音密室。四周的墙壁呈一种灰败压抑的铅灰色，连一丝微弱的魔力波动也无法穿透这层沉重的金属壁障。空气阴冷沉闷，只有挂在墙壁铁架上的鲸油灯散发着昏黄如豆的光亮。",
+      "next": "y4_n0225"
+    },
+    {
+      "id": "y4_n0225",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "在通往最里间铅门的长廊拐角处，一个纤细的身影正趴在厚重的铅铁门缝边，整个人几乎贴成了纸片状。",
+      "next": "y4_n0226"
+    },
+    {
+      "id": "y4_n0226",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "十九岁的菲莉丝那头蓬松凌乱的橘红色短发支棱着，整个人像只敏捷灵巧的小野猫般死死贴在厚重的铅铁门边。",
+      "next": "y4_n0227"
+    },
+    {
+      "id": "y4_n0227",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "她一只手死死攥住颈间那只系在皮质项圈上的小银铃不让其发出声响，两只耳朵屏气凝神地凑在铜锁孔旁，偷听着里面的动静。",
+      "next": "y4_n0228"
+    },
+    {
+      "id": "y4_n0228",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「菲莉丝。」伊芙蕾丝的声音不轻不重地在她头顶响起。",
+      "next": "y4_n0229"
+    },
+    {
+      "id": "y4_n0229",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「喵呜？！」菲莉丝像踩了弹簧一样整个人从地上弹了起来，后背紧紧贴着冰冷的铅壁，两只小手慌乱地在胸前胡乱挥舞，颈间的小银铃叮当作响，「老板娘！雷、雷文大人！我什么都没看！我发誓我只是路过！绝对不是想看那个可怕的冰块脸小刺客在里面做什么！」",
+      "next": "y4_n0230"
+    },
+    {
+      "id": "y4_n0230",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "伊芙蕾丝无奈地摇了摇头，伸出青葱般的玉指，精准地一把揪住了菲莉丝后颈处的软肉，像拎一只顽皮的小猫一样将她提到了自己身侧。",
+      "next": "y4_n0231"
+    },
+    {
+      "id": "y4_n0231",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「在酒馆里混了这么久，偷窥的潜行功夫还是这般三脚猫。」伊芙蕾丝轻哼了一声，松开手指，顺手用折扇在她脑门上轻轻敲了一记，「滚回前厅擦你的酒杯去。若是打破了一只水晶高脚杯，这个月的肉干补贴全扣光。」",
+      "next": "y4_n0232"
+    },
+    {
+      "id": "y4_n0232",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「痛呜……知道了啦，小气的老板娘！」菲莉丝揉着脑门，委屈巴巴地吐了吐舌头，但在溜走之前，那双圆溜溜的明亮眼眸还是忍不住往雷文手里的食盒上瞟了好几眼，「雷文大人，那里面装的是酸梅汤对不对？我闻到甜味了！给我留一碗啊！」",
+      "next": "y4_n0233"
+    },
+    {
+      "id": "y4_n0233",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "说完，伴随着一阵轻巧杂乱的碎步声，菲莉丝飞快地消失在旋转石阶的阴影中。",
+      "next": "y4_n0234"
+    },
+    {
+      "id": "y4_n0234",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文收回目光，拿出伊芙蕾丝递过来的三把沉重黄铜钥匙，逐一插进铅门的三个不同锁孔内，伴随着沉重的簧片回弹声，厚达半尺的铅板门被缓缓推开。",
+      "next": "y4_n0235"
+    },
+    {
+      "id": "y4_n0235",
+      "section": "EXPEDITION_Y4",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "密室内的陈设简陋至极",
+      "text": "一张铺着粗麻被褥的铁架床，一张固定在地面上的石桌，以及墙角一盏微弱的油灯。",
+      "next": "y4_n0236"
+    },
+    {
+      "id": "y4_n0236",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "在地窖最深处、也是背光最浓重的墙角，那个娇小的身影正蜷缩在阴影中。",
+      "next": "y4_n0237"
+    },
+    {
+      "id": "y4_n0237",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "努尔穿着一身宽松单薄的灰色粗亚麻病服，长发被粗糙地剪成齐肩的短发，凌乱地遮住大半张苍白的侧脸。那只浅灰色的右眼在昏暗中呈现出一种近乎盲目的空洞与戒备，而在右眼瞳孔深处，隐隐有一抹极淡的灰白雾气随着呼吸轻轻流转。她像一柄被收在残破铁鞘里的匕首，听到开门声的刹那，整个人微不可察地绷紧，右手下意识地扣向身侧没有兵刃的空床板。",
+      "next": "y4_n0238"
+    },
+    {
+      "id": "y4_n0238",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "然而在看清走进来的人是雷文与伊芙蕾丝后，那股几乎化为实质的杀机才悄无声息地散去，但身体依然紧绷如弓弦。",
+      "next": "y4_n0239"
+    },
+    {
+      "id": "y4_n0239",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「感觉怎么样？」雷文走上前，没有靠得太近，在石桌旁停下脚步，将藤编食盒放在桌上。",
+      "next": "y4_n0240"
+    },
+    {
+      "id": "y4_n0240",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "努尔没有立刻回答。她缓缓动了动干裂苍白的嘴唇，声音沙哑得像两块砂纸在相互磨砺，没有任何声调起伏：「……胃部灼烧感降低了约三成。脉搏恢复至每分钟五十二次，神经末梢麻痹感自指尖退至肘弯。结论：尚未丧失行动力，但无法执行标准暗杀规程。」",
+      "next": "y4_n0241"
+    },
+    {
+      "id": "y4_n0241",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文没有接她那冰冷僵硬的军械式汇报，只是伸手揭开食盒的第一层盖子。",
+      "next": "y4_n0242"
+    },
+    {
+      "id": "y4_n0242",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "白雾升腾间，一个盛着红褐色清亮浆液的冰瓷碗被端了出来，伴随而来的还有两只烤得外皮焦黑裂开、冒着滚烫甜香的红薯，以及一只装着淡绿色粘稠药剂的细颈玻璃瓶。",
+      "next": "y4_n0243"
+    },
+    {
+      "id": "y4_n0243",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「安妮玛给的新药剂，用来彻底中和残存的苦铁草根毒。」雷文将药瓶和温热的烤红薯推到桌沿，「不过在喝药之前，先喝点这个。米蕾特意为你调的，加了桂花蜜。」",
+      "next": "y4_n0244"
+    },
+    {
+      "id": "y4_n0244",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "努尔浅灰色的瞳孔微微缩了一下。她将视线从雷文脸上移到那个散发着冰冷白雾的瓷碗上，迟疑了足足三秒钟，才撑着冰冷的床沿，极其缓慢地挪动步子走向石桌。她的动作机械而僵硬，每走一步，锁骨处便隐隐凸起苍白的骨节，但背脊始终挺得笔直。",
+      "next": "y4_n0245"
+    },
+    {
+      "id": "y4_n0245",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "她在石凳上坐下，双手端起瓷碗。",
+      "next": "y4_n0246"
+    },
+    {
+      "id": "y4_n0246",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "冰镇的凉意顺着陶土传递到她毫无血色的指尖，她低头看了一眼碗中倒映出的昏暗油灯倒影，没有用勺子，而是像在战场上测试未知液体一样，极其谨慎地浅浅抿了一小口。",
+      "next": "y4_n0247"
+    },
+    {
+      "id": "y4_n0247",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "极度冰冽的寒意伴随着浓郁透骨的酸味瞬间在舌尖炸裂开来。",
+      "next": "y4_n0248"
+    },
+    {
+      "id": "y4_n0248",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "对于一个常年服用破坏味觉的苦铁草、近三个月来只能靠寡淡无味的米汤勉强维生的人来说，这种高浓度的酸甜刺激无异于一场味觉的雷暴。",
+      "next": "y4_n0249"
+    },
+    {
+      "id": "y4_n0249",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "努尔那张常年毫无波动的苍白面容在这一瞬间出现了极其微小的裂痕。她那只浅灰色的右眼猛地睁大，眉心以肉眼可见的幅度剧烈地蹙起，整张精致小巧的面孔皱成了一团，两腮微微抽搐了一下，嘴唇抿得极紧，整个人像是被迎面打了一记闷拳，僵在原地一动不动。",
+      "next": "y4_n0250"
+    },
+    {
+      "id": "y4_n0250",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "旁边的伊芙蕾丝折扇掩口，发出一声极轻的轻笑。",
+      "next": "y4_n0251"
+    },
+    {
+      "id": "y4_n0251",
+      "section": "EXPEDITION_Y4",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "雷文眼底也浮现出一丝浅淡的弧度",
+      "text": "「怎么？太酸了？」",
+      "speakerId": "reven",
+      "next": "y4_n0252"
+    },
+    {
+      "id": "y4_n0252",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "过了好半晌，努尔才艰难地将那口冰镇酸梅汤咽了下去。她极其严肃地吸了一口气，放下瓷碗，双手规规矩矩地平放在膝盖上，抬起头，用毫无起伏的汇报语调一本正经地开口：",
+      "next": "y4_n0253"
+    },
+    {
+      "id": "y4_n0253",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「……报告长官。液体入口瞬间，口腔黏膜判定遭受高浓度弱酸性物质袭击，痛觉受体产生百分之四十的误报脉冲。随后，胃部原本由毒素引起的隐痛被强烈的寒冷感压制。最终结论：这是一种……极具欺骗性、能够短时间内麻痹受害者神经的高效战术致冷合剂。建议列入……常规补给清单。」",
+      "next": "y4_n0254"
+    },
+    {
+      "id": "y4_n0254",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "密室内安静了一瞬。",
+      "next": "y4_n0255"
+    },
+    {
+      "id": "y4_n0255",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "伊芙蕾丝终于忍不住，折扇敲在掌心，清脆的笑声在铅墙回荡：「战术致冷合剂？扑哧……雷文，你听听，这孩子居然把小姑娘费尽心思熬的酸梅汤当成战术毒剂了。真是个不懂风情的小死脑筋。」",
+      "next": "y4_n0256"
+    },
+    {
+      "id": "y4_n0256",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文拿起小刀，将一只焦黄流蜜的烤红薯切成两半，递到努尔面前：「不管是什么合剂，喝光它。然后把药喝了，把红薯吃完。这是命令。」",
+      "next": "y4_n0257"
+    },
+    {
+      "id": "y4_n0257",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「……遵命，长官。」",
+      "next": "y4_n0258"
+    },
+    {
+      "id": "y4_n0258",
+      "section": "EXPEDITION_Y4",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "努尔听到",
+      "speakerId": "null",
+      "text": "「命令」二字，紧绷的身体反而明显放松了下来。她端起瓷碗，这一次没有迟疑，大口大口地将酸甜冰凉的液体灌入腹中。虽然每喝一口，那纤细的眉头依然会下意识地微微抽动，但那苍白泛青的面颊上，却在冰凉与甜意交织的刺激下，极罕见地浮现出了一抹极淡、极轻微的健康血色。",
+      "next": "y4_n0259"
+    },
+    {
+      "id": "y4_n0259",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "看着女孩小口小口啃着热气腾腾的红薯，雷文转头看向伊芙蕾丝：「王宫那边有动静么？」",
+      "next": "y4_n0260"
+    },
+    {
+      "id": "y4_n0260",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "伊芙蕾丝收敛了笑意，压低了嗓音，眼眸中流露出一丝深意：「王女在温室里为你备了下午茶。拔除了弗拉特那个碍事的眼线后，我们那位看似柔弱的小殿下，胃口可是越来越大了。你待会儿过去，可得小心别被她那些沾着蜜糖的蛛丝给缠死了。」",
+      "next": "y4_n0261"
+    },
+    {
+      "id": "y4_n0261",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "Scene I5-3｜午后三点：蔷薇温室的初夏冰茶会与暗红花露",
+      "next": "y4_n0262"
+    },
+    {
+      "id": "y4_n0262",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "午后三点的王宫东翼，空气中充斥着初夏特有的慵懒与灼热。",
+      "next": "y4_n0263"
+    },
+    {
+      "id": "y4_n0263",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "然而穿过那扇由白银与精钢铸造的镂空雕花拱门，踏入东翼深处的巨型皇家蔷薇温室时，一股混杂着潮湿水汽与浓郁花香的清凉感便迎面扑来。温室顶棚由上千块经过魔导附魔的浅绿半透明琉璃拼嵌而成，将烈日过滤成柔和如茵的微光。数以千计的重瓣白蔷薇、粉斑月季与不知名的热带攀援藤蔓在白石雕琢的花架间肆意生长，水雾喷淋装置在半空中喷洒出如同晨雾般的细密水汽。",
+      "next": "y4_n0264"
+    },
+    {
+      "id": "y4_n0264",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "温室中央的一处白大理石凉亭内，菲德莉娅正襟危坐。",
+      "next": "y4_n0265"
+    },
+    {
+      "id": "y4_n0265",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "这位年轻的白银骑士团长今天罕见地没有穿戴全套的精钢板甲，而是换上了一身剪裁挺拔干练的深蓝修身骑士常服。白银狮鹫徽章别在立领下方，腰间依然束着整齐的佩剑武装带，一头利落的银白高马尾梳理得一丝不苟。她双手平放在石桌边缘，神情端庄严肃，甚至透着几分如临大敌的紧绷。",
+      "next": "y4_n0266"
+    },
+    {
+      "id": "y4_n0266",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "而在石桌的另一侧，王室王女布兰琪正慵懒地倚靠在一张铺着厚实白鹅绒垫的藤编贵妃椅上。",
+      "next": "y4_n0267"
+    },
+    {
+      "id": "y4_n0267",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "布兰琪穿着一袭近乎透明的浅粉色雪纺长裙，裙摆如层叠的花瓣般散落在白石地面上。她那头如月光般纯净的银白微卷长发垂落在肩头，未施粉黛的娇颜在温室柔光的照耀下显得晶莹剔透，纯洁得宛如晨曦中初绽的花蕾。",
+      "next": "y4_n0268"
+    },
+    {
+      "id": "y4_n0268",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「菲德莉娅卿，放轻松些。」布兰琪的声音极其轻柔，像羽毛拂过琴弦，带着少女特有的甜糯与无辜，「今天只是私下里的初夏答谢茶会。多亏了白银骑士团与治安署的协同配合，前些日子盘踞在下城区的弗拉特走私暗桩才能被连根拔除。若非如此，我这王室偏殿的窗台下，恐怕至今还游荡着那些不三不四的眼线呢。」",
+      "next": "y4_n0269"
+    },
+    {
+      "id": "y4_n0269",
+      "section": "EXPEDITION_Y4",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "菲德莉娅微微颔首，声音铿锵有力",
+      "text": "「肃清王畿治安隐患乃骑士团分内之责，殿下不必挂怀。倒是殿下身体初愈，温室水汽过盛，仍需保重贵体。」",
+      "speakerId": "fidelia",
+      "next": "y4_n0270"
+    },
+    {
+      "id": "y4_n0270",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「有卿在，我自然是极安心的。」布兰琪掩唇轻笑，眼眸弯成两道纯洁无瑕的月牙。",
+      "next": "y4_n0271"
+    },
+    {
+      "id": "y4_n0271",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "正说话间，凉亭外传来一阵轻稳的脚步声。",
+      "next": "y4_n0272"
+    },
+    {
+      "id": "y4_n0272",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文穿过被修剪整齐的灌木花廊走入凉亭。他换了一身低调整洁的深灰色侍从常服，神色沉静自若，向着石桌旁的两人抚胸行礼。",
+      "next": "y4_n0273"
+    },
+    {
+      "id": "y4_n0273",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「雷文阁下，快请坐。」布兰琪眼眸微微一亮，那张温婉纯良的俏脸上绽开一抹惊喜的红晕，仿佛只是个见到熟客的寻常贵族少女，「你若是再不来，这壶刚刚用冰晶石镇透的白蜜桃冷萃茶，可就要失了那层最清冽的果香了。」",
+      "next": "y4_n0274"
+    },
+    {
+      "id": "y4_n0274",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文在石桌下首的石凳落座。侍女上前为他斟上一杯泛着淡粉色泽的冷茶，杯壁凝结着晶莹的水珠，散发出浓郁甜腻的蜜桃香气。",
+      "next": "y4_n0275"
+    },
+    {
+      "id": "y4_n0275",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「谢殿下。」雷文端起茶杯，轻轻抿了一口。",
+      "next": "y4_n0276"
+    },
+    {
+      "id": "y4_n0276",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "菲德莉娅的目光在雷文身上停留了一瞬，确认他身上没有带伤后，原本紧绷的肩线几不可察地微微放松了一些。她转向布兰琪，正色道：「殿下，关于弗拉特遗留账册的清查，按王室律令，下周便需移交审判厅归档——」",
+      "next": "y4_n0277"
+    },
+    {
+      "id": "y4_n0277",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「公事何必急于这一时呢，菲德莉娅卿？」布兰琪温软地打断了她，亲自端起白瓷茶点盘，递向菲德莉娅，「尝尝这道蜜渍樱桃酥吧，宫廷主厨今晨特意为你我准备的，甜度极淡，正合卿的口味。」",
+      "next": "y4_n0278"
+    },
+    {
+      "id": "y4_n0278",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "菲德莉娅依言伸手去接茶盘，目光微微低垂，专注于端正自己的礼仪仪态。",
+      "next": "y4_n0279"
+    },
+    {
+      "id": "y4_n0279",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "然而就在菲德莉娅低头接过茶盘的一瞬间，坐在贵妃椅上的布兰琪身姿微微前倾，那只宽大雪纺衣袖遮掩下的雪白玉手，却宛如一道无声游动的灵蛇，极其突兀地顺着石桌下方探了过来。",
+      "next": "y4_n0280"
+    },
+    {
+      "id": "y4_n0280",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "微凉、细嫩却异常柔软的指尖，带着一种近乎贪婪的笃定，悄无声息地勾住了雷文垂在膝头的深灰衣袖。",
+      "next": "y4_n0281"
+    },
+    {
+      "id": "y4_n0281",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文身形纹丝不动，甚至连呼吸的节奏都没有改变半分，只是目光冷淡地抬起，迎向布兰琪那双看似纯洁无瑕的浅粉色眼眸。",
+      "next": "y4_n0282"
+    },
+    {
+      "id": "y4_n0282",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文身形纹丝不动，甚至连呼吸的节奏都没有改变半分，只是目光冷淡地抬起，迎向布兰琪那双看似纯洁无瑕的玫瑰红眼眸。",
+      "next": "y4_n0283"
+    },
+    {
+      "id": "y4_n0283",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "布兰琪完全没有松手的意思。她甚至借着调整坐姿的动作，身子又向前探了半寸，那只纤细的食指顺着雷文的衣袖缓缓向上滑移，隔着薄薄的布料，轻轻摩挲着他手腕内侧搏动的脉门。与此同时，她转头对着正在低头品尝点心的菲德莉娅微笑道：「说起来，王城近来天气愈发燥热，连东翼温室里的白蔷薇都有些蔫了呢。」",
+      "next": "y4_n0284"
+    },
+    {
+      "id": "y4_n0284",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "而在那温婉如水的话语遮掩下，少女微启的朱唇却借着侧头的死角，对着雷文吐出极低、极细微、却透着反常滚烫与恶毒戏谑的气音：",
+      "next": "y4_n0285"
+    },
+    {
+      "id": "y4_n0285",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「……你身上的味道变了呢，雷文卿。除了草药味……还有下城区那些肮脏老鼠身上特有的死尸味。看来，你背着菲德莉娅姐姐，在底下藏了很可爱的小宠物呢？」",
+      "next": "y4_n0286"
+    },
+    {
+      "id": "y4_n0286",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文反手微微一震，一股极其内敛的寸劲顺着手腕筋膜迸发而出，在不惊动空气的情况下，精准地将布兰琪那不安分的微凉指尖弹开半寸。",
+      "next": "y4_n0287"
+    },
+    {
+      "id": "y4_n0287",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "布兰琪眼底闪过一丝异样兴奋的潮红，却借势收回了手，仿佛什么都没发生一般端起茶杯，纯真无邪地抿了一口。",
+      "next": "y4_n0288"
+    },
+    {
+      "id": "y4_n0288",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "菲德莉娅此时恰好抬起头来，神色如常地说道：「夏日修剪温室枝条是常例。若是人手不足，骑士团下属的后勤营可以抽调几名杂役过来协助。」",
+      "next": "y4_n0289"
+    },
+    {
+      "id": "y4_n0289",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「那便劳烦卿费心了。」布兰琪巧笑嫣然。",
+      "next": "y4_n0290"
+    },
+    {
+      "id": "y4_n0290",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文神色平淡地放下茶杯，目光看似漫不经心地掠过凉亭四周的花架。",
+      "next": "y4_n0291"
+    },
+    {
+      "id": "y4_n0291",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "在距离凉亭约莫二十步开外、温室最深处的一处背阴白石花坛边缘，茂密的白蔷薇花丛掩映之间，摆放着一套小巧精密的炼金玻璃器具。而在那只细长弯曲的试管底部，正残留着数滴极其浓稠、隐隐散发着微弱暗红荧光的神秘汁液。那汁液黏附在内壁上，与周围纯净的白蔷薇花瓣形成了触目惊心的对比，甚至连滴落处的一小片泥土，都呈现出一种反常的焦黑色泽。",
+      "next": "y4_n0292"
+    },
+    {
+      "id": "y4_n0292",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文的目光在那只暗红玻璃小瓶上停顿了半秒，随即移开视线，平静开口：「殿下温室深处培育的品种，似乎有些与众不同。」",
+      "next": "y4_n0293"
+    },
+    {
+      "id": "y4_n0293",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "布兰琪顺着他的视线望去，脸上没有丝毫被撞破的慌乱，反而露出一副略带孩子气的娇憨与苦恼，漫不经心地轻笑道：「哎呀，被阁下看见了呢。那可不是什么名贵品种，只是内务府的炼金师近来送来的一批新试剂。据说有些白蔷薇生来就带着恶劣的死皮与寄生虫，寻常的水肥根本喂不熟它们，必须用这种加了‘特种矿物微量元素’的浓缩营养液去浇灌根须，才能让它们乖乖拔掉身上的毒刺，开出漂亮温顺的花朵呢。」",
+      "next": "y4_n0294"
+    },
+    {
+      "id": "y4_n0294",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "说到「拔掉身上的毒刺」几个字时，布兰琪的视线若有若无地在雷文脸上刮过，眼底深处掠过一抹冰冷彻骨的病态幽光。",
+      "next": "y4_n0295"
+    },
+    {
+      "id": "y4_n0295",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "菲德莉娅微微皱眉，出于骑士对危险炼金药剂的本能警惕，沉声道：「宫廷炼金术士调制的东西往往含有重金属毒性，殿下千金之躯，日常赏花还是莫要靠得太近为好。」",
+      "next": "y4_n0296"
+    },
+    {
+      "id": "y4_n0296",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「多谢卿的叮嘱，我省得的。」布兰琪乖巧地点头，双手捧着温热的茶杯，像一个完全受教的纯良妹妹。",
+      "next": "y4_n0297"
+    },
+    {
+      "id": "y4_n0297",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文垂下眼帘，手指轻轻在冰冷的茶杯壁上摩挲了一下。",
+      "next": "y4_n0298"
+    },
+    {
+      "id": "y4_n0298",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "暗红色的高浓度微光汁液、焦黑的泥土、强烈的腐蚀性……那绝不是什么给花卉使用的营养液。在这座看似封闭祥和的皇家温室深处，这位彻底挣脱了枷锁的王女，显然已经借着王室的资源遮掩，悄然搭建起了属于她自己的微型魔导药理实验台。",
+      "next": "y4_n0299"
+    },
+    {
+      "id": "y4_n0299",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "Scene I5-4｜黄昏六点半：西翼古塔偏门送点心与初夏晚风归途",
+      "next": "y4_n0300"
+    },
+    {
+      "id": "y4_n0300",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "黄昏时分，天际的烈日终于褪去了逼人的酷烈，化作一片漫天铺展的深红与金橙相间的晚霞。微凉的暮风从王都外围的原野上吹来，卷起城墙垛口上几面残破的旗帜，发出猎猎声响。",
+      "next": "y4_n0301"
+    },
+    {
+      "id": "y4_n0301",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "王城西翼，偏僻幽暗的古塔脚下。",
+      "next": "y4_n0302"
+    },
+    {
+      "id": "y4_n0302",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "这里常年被高耸的主殿阴影笼罩，厚重坚硬的花岗岩石阶缝隙里长满了深绿色的潮湿苔藓。四周极其安静，除了偶尔掠过树梢的归巢暮鸦，几乎听不到任何宫廷卫队的巡逻脚步声——自从数年前那场惨烈的血脉暴动之后，整座西翼高塔便被教廷与王室联手布下的三重封印彻底隔绝，成了王城内人人避之不及的幽禁禁区。",
+      "next": "y4_n0303"
+    },
+    {
+      "id": "y4_n0303",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文手里拎着一只双层食盒，腰间悬挂着特许通行的黑铁徽签，一步一步走上斑驳的石阶，在古塔侧面一扇半虚掩着的厚重包铁木门前停下了脚步。",
+      "next": "y4_n0304"
+    },
+    {
+      "id": "y4_n0304",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "门内没有点灯，昏暗得如同一口深井。",
+      "next": "y4_n0305"
+    },
+    {
+      "id": "y4_n0305",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文没有敲门，只是将食盒放在门槛内侧的青石地面上，随后伸手揭开了盖子。",
+      "next": "y4_n0306"
+    },
+    {
+      "id": "y4_n0306",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "最下层，是用厚棉布严密包裹、至今依然散发着滚烫麦香与浓郁白苜蓿蜂蜜甜香的二十四枚新鲜司康饼，金黄酥脆的外壳上还挂着诱人的焦糖色泽；而在上层，则是两只凝结着冰霜的厚陶罐，里面装满了加了双倍薄荷叶的冰镇红茶，以及米蕾特意多装的一大罐冰镇酸梅汤。此外，两个小小的防潮油纸包端端正正地压在陶罐旁，里面装着安妮玛亲手研磨的木槿冰晶粉。",
+      "next": "y4_n0307"
+    },
+    {
+      "id": "y4_n0307",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "\"哼……踩着申时的尾巴才送过来。红披风的小狗，你的脚程比我想象中还要迟钝呢。\"",
+      "next": "y4_n0308"
+    },
+    {
+      "id": "y4_n0308",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「哼……踩着申时的尾巴才送过来。红披风的小狗，你的脚程比我想象中还要迟钝呢。」",
+      "next": "y4_n0309"
+    },
+    {
+      "id": "y4_n0309",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文抬起头。",
+      "next": "y4_n0310"
+    },
+    {
+      "id": "y4_n0310",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "古塔二层的木质回廊边，并没有点燃蜡烛。一位身形高挑纤细的黑发女子正斜倚在雕花木栏杆旁。她身上仅裹着一袭极其宽大松垮的深紫色丝绒睡袍，领口大敞，露出大片白得近乎透明的肌肤与精致的锁骨。一头如瀑布般浓密的微卷黑发随意地披散在肩头与胸前，几缕发丝甚至垂落到了栏杆外侧。",
+      "next": "y4_n0311"
+    },
+    {
+      "id": "y4_n0311",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "最引人注目的，是她那一双直接悬空垂在栏杆边缘的纤细赤足。足踝玲珑剔透，脚趾如粉白珍珠般圆润，正伴随着黄昏微凉的晚风，在半空中极其惬意、百无聊赖地一晃一晃。",
+      "next": "y4_n0312"
+    },
+    {
+      "id": "y4_n0312",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "她单手托着香腮，那双狭长深邃、泛着幽紫色泽的眼眸居高临下地俯视着门槛边的雷文，唇角挂着一丝惯有的刻薄冷笑，但那苍白略显憔悴的病容上，却在闻到新鲜司康与冰茶香气的瞬间，微不可察地掠过了一抹极淡的松快。",
+      "next": "y4_n0313"
+    },
+    {
+      "id": "y4_n0313",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「多尔商行的点心师傅压了炉温，出炉晚了一刻钟。」雷文神色未变，语气低缓沉静。",
+      "next": "y4_n0314"
+    },
+    {
+      "id": "y4_n0314",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「借口倒是找得冠冕堂皇。」",
+      "next": "y4_n0315"
+    },
+    {
+      "id": "y4_n0315",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "梅莫莉亚轻嗤了一声，修长纤细的玉臂在虚空中随意一勾。",
+      "next": "y4_n0316"
+    },
+    {
+      "id": "y4_n0316",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "半空中那只原本悬停在横梁上的纸鸦立刻扑棱棱落入食盒，下一刻，一团微弱柔和的紫黑色暗影魔力如水流般包裹住食盒，稳稳当当地将它托举而起，悬浮着升上了二层回廊，轻轻落在了她的赤足旁。",
+      "next": "y4_n0317"
+    },
+    {
+      "id": "y4_n0317",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "梅莫莉亚伸出两根葱白如玉的手指，拈起一枚滚烫焦香的司康，轻轻咬了一小口。",
+      "next": "y4_n0318"
+    },
+    {
+      "id": "y4_n0318",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "外酥里嫩的面体与蜂蜜的清甜在舌尖化开，女人的眉尖极轻微地舒展了一下，但嘴上却依旧毫不留情：「火候勉强算合格，但黄油揉搓的时间显然差了半分钟，内部气孔还是粗了些。下城区的平民点心坊，终究上不得台面。」",
+      "next": "y4_n0319"
+    },
+    {
+      "id": "y4_n0319",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "尽管嘴上这般嫌弃，她另一只手却已极其熟练地揭开了冰镇陶罐的木塞，将冰凉彻骨的液体倒进了一只高脚琉璃杯中。在看到旁边另一罐颜色明显更深、带着山楂桂花香气的浆液以及那两包药粉时，梅莫莉亚动作微微停顿了一下。",
+      "next": "y4_n0320"
+    },
+    {
+      "id": "y4_n0320",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「那罐是米蕾熬的酸梅汤，药粉是安妮玛给的，压制夏日血脉反噬。」雷文站在门槛外说道。",
+      "next": "y4_n0321"
+    },
+    {
+      "id": "y4_n0321",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "梅莫莉亚端着琉璃杯，垂眸看着下方站在暮色中的男人，眼神在深紫色的阴影中微微闪烁了一下。",
+      "next": "y4_n0322"
+    },
+    {
+      "id": "y4_n0322",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「哼……多管闲事的一群乡下村姑。」",
+      "next": "y4_n0323"
+    },
+    {
+      "id": "y4_n0323",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "她冷哼了一声，将杯中的冰饮一饮而尽。极度的冰冽顺着咽喉滑下，瞬间驱散了她体内因常年幽闭与血脉锁链折磨而积郁的烦热。她舒服地微微眯起长眸，赤足在半空中晃动的频率慢了下来，整个人像一只吃饱喝足后在阳光下打盹的慵懒黑豹。",
+      "next": "y4_n0324"
+    },
+    {
+      "id": "y4_n0324",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "过了片刻，梅莫莉亚将空杯放在栏杆上，居高临下地俯视着雷文，指尖漫不经心地上下一划：",
+      "next": "y4_n0325"
+    },
+    {
+      "id": "y4_n0325",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「喂，红披风。」",
+      "next": "y4_n0326"
+    },
+    {
+      "id": "y4_n0326",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「嗯？」",
+      "next": "y4_n0327"
+    },
+    {
+      "id": "y4_n0327",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「你最近若是打算带着你那群铁罐头出门活动筋骨，最好别往西南走。」梅莫莉亚的声音压低了几分，透出一股魔女特有的敏锐与深沉，「最近几天，西翼这处残破法阵的底层谐振一直在发出噪音。西南方向那座废弃了快两百年的古代魔导赤晶矿脉……地脉深处那几只失控的大家伙，魔力脉冲波动得像发情的疯狗一样剧烈。若是盲目闯进去，小心被那些上古老铁块碾成铁皮罐头。」",
+      "next": "y4_n0328"
+    },
+    {
+      "id": "y4_n0328",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文目光微动，迎向高塔阴影中那双狭长的紫眸。",
+      "next": "y4_n0329"
+    },
+    {
+      "id": "y4_n0329",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "西南赤晶裂谷……魔导矿脉异常震荡。",
+      "next": "y4_n0330"
+    },
+    {
+      "id": "y4_n0330",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "这正与他计划中两个月后必须踏足的战备核心区域完全吻合。",
+      "next": "y4_n0331"
+    },
+    {
+      "id": "y4_n0331",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「多谢提醒。」雷文抚胸，言语间带着一份不易察觉的敬重。",
+      "next": "y4_n0332"
+    },
+    {
+      "id": "y4_n0332",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「滚吧。看着你身上那股骑士团的死板规矩就让人作呕。」梅莫莉亚挥了挥手，转过身去，拖着宽大的紫色丝绒睡袍懒洋洋地缩回了阴暗深邃的石室内，只留下一道清冷孤傲的背影，以及一句随风飘散的慵懒低语，「下次送司康……记得让商行多加两勺碎核桃仁。」",
+      "next": "y4_n0333"
+    },
+    {
+      "id": "y4_n0333",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "铁门在微风中发出轻微的吱呀声，重新掩上。",
+      "next": "y4_n0334"
+    },
+    {
+      "id": "y4_n0334",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文收回视线，转身走下长满苔藓的石阶。",
+      "next": "y4_n0335"
+    },
+    {
+      "id": "y4_n0335",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "走出古塔区域时，天色已彻底暗了下来。夏夜的晚风吹拂在脸上，带来原野草木特有的清新气息。王都街市上的灯火逐一亮起，喧闹的叫卖声与市井烟火气在暮色中蒸腾。",
+      "next": "y4_n0336"
+    },
+    {
+      "id": "y4_n0336",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文迎着初夏清爽的晚风，脚步沉稳地穿过一条条交错的小巷，向着城郊那处静谧的安全屋走去。",
+      "next": "y4_n0337"
+    },
+    {
+      "id": "y4_n0337",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "半个时辰后，当他推开农庄小院那扇掩映在绿藤下的木栅门时，院落内已是一片温暖的灯火。",
+      "next": "y4_n0338"
+    },
+    {
+      "id": "y4_n0338",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "小院中央的石桌上，点着两盏驱蚊的艾草油灯，散发出淡淡的青草清香。十四岁的米蕾正端着一只巨大的木盘从厨房走出来，木盘里整整齐齐地码放着切成弯月形状、红瓤黑子、表皮凝着细密水珠的冰镇大西瓜。",
+      "next": "y4_n0339"
+    },
+    {
+      "id": "y4_n0339",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「雷文！你可算回来了！」",
+      "next": "y4_n0340"
+    },
+    {
+      "id": "y4_n0340",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "卡莲正大马金刀地坐在石凳上，迫不及待地伸手抓起一块西瓜塞进嘴里，红汁四溢，头顶那对赤红的兽耳随着大口咀嚼而欢快地前后扑闪着。",
+      "next": "y4_n0341"
+    },
+    {
+      "id": "y4_n0341",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "蒂克塔推了推大圆框防护镜，在一旁神采飞扬地跟安妮玛比划着新绘制的齿轮比例，菲德莉娅不知何时也换下了常服，端坐在一角安静地替米蕾分发着竹叉。",
+      "next": "y4_n0342"
+    },
+    {
+      "id": "y4_n0342",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「雷文先生，快来坐下吃西瓜吧，井水镇了足足两个时辰呢，甜得很！」米蕾放下木盘，抬起头迎向走进院落的雷文，脸颊在温暖的油灯光芒映照下洋溢着毫无阴霾的纯真笑容。",
+      "next": "y4_n0343"
+    },
+    {
+      "id": "y4_n0343",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文反手扣紧院门木栓，走到石桌旁坐下，从米蕾手中接过那一瓣冰凉沁甜的西瓜。",
+      "next": "y4_n0344"
+    },
+    {
+      "id": "y4_n0344",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "清凉的甜意在齿颊间漫开，伴随着院内众人琐碎而鲜活的笑骂声，将白日里潜藏在铅墙地窖、蔷薇深处与古塔阴影中的种种暗流，悄无声息地融化在这初夏静谧深沉的晚风里。",
+      "next": "y4_n0345"
+    },
+    {
+      "id": "y4_n0345",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "系统结算与节点状态更新",
+      "next": "y4_n0346"
+    },
+    {
+      "id": "y4_n0346",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "{",
+      "next": "y4_n0347"
+    },
+    {
+      "id": "y4_n0347",
+      "section": "EXPEDITION_Y4",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "\"system_type\"",
+      "text": "\"Intermission_Evaluation\",",
+      "next": "y4_n0348"
+    },
+    {
+      "id": "y4_n0348",
+      "section": "EXPEDITION_Y4",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "\"node_id\"",
+      "text": "\"INT_Y4_SUMMER_05\",",
+      "next": "y4_n0349"
+    },
+    {
+      "id": "y4_n0349",
+      "section": "EXPEDITION_Y4",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "\"calendar_date\"",
+      "text": "\"Year 4 - June 15\",",
+      "next": "y4_n0350"
+    },
+    {
+      "id": "y4_n0350",
+      "section": "EXPEDITION_Y4",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "\"rewards\"",
+      "text": "{",
+      "next": "y4_n0351"
+    },
+    {
+      "id": "y4_n0351",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "\"favorability_change\": 0,",
+      "next": "y4_n0352"
+    },
+    {
+      "id": "y4_n0352",
+      "section": "EXPEDITION_Y4",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "\"trust_change\"",
+      "text": "0,",
+      "next": "y4_n0353"
+    },
+    {
+      "id": "y4_n0353",
+      "section": "EXPEDITION_Y4",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "\"funds_change\"",
+      "text": "0,",
+      "next": "y4_n0354"
+    },
+    {
+      "id": "y4_n0354",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "\"soul_wear_recovery\": -10",
+      "next": "y4_n0355"
+    },
+    {
+      "id": "y4_n0355",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "},",
+      "next": "y4_n0356"
+    },
+    {
+      "id": "y4_n0356",
+      "section": "EXPEDITION_Y4",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "\"flags_updated\"",
+      "text": "{",
+      "next": "y4_n0357"
+    },
+    {
+      "id": "y4_n0357",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "\"metaState.seen_scenes\": [",
+      "next": "y4_n0358"
+    },
+    {
+      "id": "y4_n0358",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "\"INT_Y4_SUMMER_05\"",
+      "next": "y4_n0359"
+    },
+    {
+      "id": "y4_n0359",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "],",
+      "next": "y4_n0360"
+    },
+    {
+      "id": "y4_n0360",
+      "section": "EXPEDITION_Y4",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "\"intel_flags\"",
+      "text": "[",
+      "next": "y4_n0361"
+    },
+    {
+      "id": "y4_n0361",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "\"nuer_poison_clearing_stage_1\",",
+      "next": "y4_n0362"
+    },
+    {
+      "id": "y4_n0362",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "\"blanche_secret_rose_lab_hint\",",
+      "next": "y4_n0363"
+    },
+    {
+      "id": "y4_n0363",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "\"memoria_red_crystal_valley_omen\"",
+      "next": "y4_n0364"
+    },
+    {
+      "id": "y4_n0364",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "]",
+      "next": "y4_n0365"
+    },
+    {
+      "id": "y4_n0365",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "},",
+      "next": "y4_n0366"
+    },
+    {
+      "id": "y4_n0366",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "\"next_progression\": {",
+      "next": "y4_n0367"
+    },
+    {
+      "id": "y4_n0367",
+      "section": "EXPEDITION_Y4",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "\"target_node\"",
+      "text": "\"DUNGEON_05_RED_CRYSTAL_VALLEY\",",
+      "next": "y4_n0368"
+    },
+    {
+      "id": "y4_n0368",
+      "section": "EXPEDITION_Y4",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "\"scheduled_date\"",
+      "text": "\"Year 4 - August 18\",",
+      "next": "y4_n0369"
+    },
+    {
+      "id": "y4_n0369",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "\"preparation_state\": \"Fourth_Tier_Mithril_Steel_Prep\"",
+      "next": "y4_n0370"
+    },
+    {
+      "id": "y4_n0370",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "}",
+      "next": "y4_n0371"
+    },
+    {
+      "id": "y4_n0371",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "}",
+      "next": "y4_n0372"
+    },
+    {
+      "id": "y4_n0372",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "",
+      "next": "y4_n0373"
+    },
+    {
+      "id": "y4_n0373",
+      "section": "EXPEDITION_Y4",
+      "type": "subtitle",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第三部分：换季间章六完整正文",
+      "next": "y4_n0374"
+    },
+    {
+      "id": "y4_n0374",
+      "section": "EXPEDITION_Y4",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "换季间章六",
+      "text": "《秋风烤鱼、旧衣柜的银铃铛与雨夜酒馆的暖膏》",
+      "next": "y4_n0375"
+    },
+    {
+      "id": "y4_n0375",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "Scene I6-1｜午后两点：护城河秋风烤鱼与「工坊自动翻面烤架」大捷",
+      "next": "y4_n0376"
+    },
+    {
+      "id": "y4_n0376",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "九月下旬的西郊原野，天空高远清旷，早秋的草浪泛起一片柔和微涩的金黄。自八月十八日那场历经九道险关、彻底荡平古代魔导泰坦的赤晶裂谷远征大捷以来，整整一个多月的时间里，众人紧绷近一整年的筋骨终于迎来了难得的休整期。",
+      "next": "y4_n0377"
+    },
+    {
+      "id": "y4_n0377",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "护城河上游的碎石浅滩边，微凉的秋风拂过岸边如拂尘般摇曳的白芦苇丛，空气里弥漫着清甜的水汽、晒干的野薄荷香与柴火燃烧特有的松脂气息。河滩高处平整的青石台上，正架着一团烧得红白相间、毫无呛人黑烟的优质无烟果木炭。",
+      "next": "y4_n0378"
+    },
+    {
+      "id": "y4_n0378",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "然而此刻最引人注目的，绝非普通的柴火铁网，而是一座立在炭火正上方、足有半人宽、完全由黄铜齿轮与精钢传动连杆拼装而成的精密机械怪兽。",
+      "next": "y4_n0379"
+    },
+    {
+      "id": "y4_n0379",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「听好了！都给本天才把眼睛瞪大看清楚！」蒂克塔双手叉在工装背带裤纤细的腰肢上，高高挽起的棕卷丸子头晃动着，圆框镜片后满是神气活现的光芒，脆生生又骄傲地向着围坐四周的众人炫耀，「上次在夏日集市，那个把烤鸡飞出十丈高的旧发条早被本天才当废铁熔了！本天才这次足足闭关改进了半个月，加装了整整六重红铜限速棘轮与双向游丝阻尼减震摆！每转动三十息，主齿轮轴便会自动带动六根穿鱼钢钎平稳翻面一百八十度！误差绝不超过半根发丝的厚度！」",
+      "next": "y4_n0380"
+    },
+    {
+      "id": "y4_n0380",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "工装少女一边自信满满地扬着下巴，一边用沾着机油的纤细拇指狠狠按下了机械侧面的主发条卡扣。",
+      "next": "y4_n0381"
+    },
+    {
+      "id": "y4_n0381",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "伴随着一阵令人牙酸的「咔嗒、咔嗒」清脆机簧咬合声，六根并排横架在炭火上方的四阶秘银精钢签子，当真以肉眼可见的稳健匀速缓缓转动起来。串在签子上的肥美秋刀鱼与清甜河鲈已经被剖洗得极干净，鱼鳞刮净，两面整齐地划开了三道斜刀口。金黄透亮的野山茶油被炭火的温热逼出，顺着焦脆微卷的鱼皮表面滋滋作响地往外冒着油花，滴在滚烫的石炭上，瞬间升腾起一股带着焦香、粗盐与干迷迭香复合香气的浓郁白烟。",
+      "next": "y4_n0382"
+    },
+    {
+      "id": "y4_n0382",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「运转居然真的一点都不颠簸。连滴落多余鱼油的角度都顺着铜导流槽排开了……蒂克塔，若是能将这套棘轮总成拆解为民用烹饪模组，下个月多尔商行在王都上东区推行的‘秋季庄园野炊套装’，单价至少能再往上抬两成金币。」",
+      "next": "y4_n0383"
+    },
+    {
+      "id": "y4_n0383",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "坐在一旁的克莱尔也微微抬起头。这位留着一头优雅金棕色卷发的没落贵族千金神态矜持，一边姿态端庄地用一把小巧精致的银餐刀细致地削着脆红苹果，一边微挑起精致秀丽的眉梢。她轻哼了一声，带着几分傲娇与嘴硬，却又极为认真地从旧贵族庄园采买与礼仪审美角度点评道：",
+      "next": "y4_n0384"
+    },
+    {
+      "id": "y4_n0384",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「不仅是商用流水。虽然外壳全是用冰冷丑陋的黄铜搭成的毫无贵族雅致可言的铁疙瘩，但运转起来居然没有熏人的油烟，火候受热也挑不出失礼的焦斑……勉强能配得上摆进庄园秋日茶会的草坪边上了。小工匠……这次本小姐倒是不打算挑你的刺了。」",
+      "next": "y4_n0385"
+    },
+    {
+      "id": "y4_n0385",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "能同时得到王都最大财阀掌舵人与挑剔贵族千金的当面认可，蒂克塔得意得鼻尖都快翘到了天上，双手叉腰扬着下巴：「哼哼！那是自然！本天才可是最顶尖的机械发明家——」",
+      "next": "y4_n0386"
+    },
+    {
+      "id": "y4_n0386",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「哇！鱼皮翻过来了！那条肚子鼓鼓的河鲈马上就要熟透了！」卡莲完全没听工装少女的自吹自擂，整个人像只狩猎状态下的雌豹般半蹲在炭火堆边，那双赤红璀璨的兽瞳死死盯着烤架上滋滋流油的鱼肉，鼻翼飞快地耸动着，喉头明显咽了一大口口水。那头烈火般耀眼的红发被秋风吹得微微散乱，发间那对毛茸茸的赤红犬耳兴奋得前后急速扇动。",
+      "next": "y4_n0387"
+    },
+    {
+      "id": "y4_n0387",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "她实在按捺不住，伸手抄起旁边备用的小铁夹，急吼吼地想抢在机械翻面之前将最靠外侧的一尾秋刀鱼夹下来：「米蕾！快拿粗陶盘子来！这焦糖色简直绝了，我先替大家尝尝熟透了没有——」",
+      "next": "y4_n0388"
+    },
+    {
+      "id": "y4_n0388",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「卡莲姐姐！小心那个出油槽的边缘！」后方传来米蕾急促却温软的提醒声。",
+      "next": "y4_n0389"
+    },
+    {
+      "id": "y4_n0389",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "然而话音未落，卡莲的铁夹尖端猛地碰到了滚烫的黄铜导油槽，一颗烧得滚烫的焦黄鱼油星子「啪」地一声爆裂飞溅而起，精准无比地擦过了她的脸颊侧面，落在了她左耳根部那一小簇极为敏感细腻的绒毛上！",
+      "next": "y4_n0390"
+    },
+    {
+      "id": "y4_n0390",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「嗷呜——！」",
+      "next": "y4_n0391"
+    },
+    {
+      "id": "y4_n0391",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "卡莲整个人如同被电流击中般猛地向后倒跃了半丈，原地炸起一团草屑。她那一对原本肆意扑闪的赤红兽耳在千分之一秒内彻底「炸毛」，所有的绒毛全部直挺挺地倒竖而起，两只耳朵绷得笔直，像是两根被拉紧的赤色小天线，喉咙里更是下意识地发出了一声委屈至极的呜咽。",
+      "next": "y4_n0392"
+    },
+    {
+      "id": "y4_n0392",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "全场安静了一瞬，随即蒂克塔扶着大圆框防护镜爆发出一阵清脆欢快的嘲笑，连向来威严庄重的奥蕾莉亚也忍不住用丝绢掩住嘴角，偏过头去肩膀微微发颤。卡莲的脸颊瞬间从脖颈红到了耳尖，手忙脚乱地伸出两只手掌，死死捂住头顶那对炸毛的耳朵，硬生生把它们强行往下按，嘴硬地大声嚷嚷：",
+      "next": "y4_n0393"
+    },
+    {
+      "id": "y4_n0393",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「笑什么笑！是这秋风太邪门了！我那是战术性后撤！谁被油星烫到了？根本一点都不痛！」",
+      "next": "y4_n0394"
+    },
+    {
+      "id": "y4_n0394",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「好了好了，别按了，越按毛越乱。」",
+      "next": "y4_n0395"
+    },
+    {
+      "id": "y4_n0395",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "十四岁半的米蕾端着一只巨大的木盘快步走上前来。经过一年多的成长，少女的身段已然彻底抽条拔高，洗得干干净净的浅亚麻色围裙系在她越发纤细柔软的腰间，那头淡蓝紫色柔顺的长发在脑后盘成了一个温婉大方的高发髻。她的举手投足间早已褪去了昔日初逃出地牢时的瑟缩与怯懦，取而代之的是一种令人心安的从容与持重。",
+      "next": "y4_n0396"
+    },
+    {
+      "id": "y4_n0396",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "米蕾从袖中掏出一方浸过冰凉井水的细棉手帕，动作极其轻柔地拉下卡莲那双死死按着脑袋的双手，踮起脚尖，仔细替她擦去耳根处那一点微小的焦油渍，又用指腹轻轻替她顺了顺炸开的红绒毛：",
+      "next": "y4_n0397"
+    },
+    {
+      "id": "y4_n0397",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「卡莲姐姐莫急，鱼肉就要透骨香才好吃。第一尾最肥的秋刀鱼腹肉，我本就是特意给你留着的呢。」",
+      "next": "y4_n0398"
+    },
+    {
+      "id": "y4_n0398",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "少女指尖微凉柔和的触感瞬间抚平了皮肉上的灼痛，卡莲头顶那对竖立的红耳终于慢慢软化下来，乖乖地贴在发丝间蹭了蹭米蕾的手心，嘴里嘟囔着含糊不清的感谢。",
+      "next": "y4_n0399"
+    },
+    {
+      "id": "y4_n0399",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "米蕾转过身来，动作麻利地将刚出炉的焦香烤鱼一一卸在厚木案板上。她双手握着小巧的切肉骨刀，刀刃在鱼腹侧面利落一划，精准剔除大刺，随后将外脆里嫩、泛着热腾腾油脂香气的焦黄鱼肉，连同早晨烤好的粗麦白芝麻夹饼、几片解腻的野茴香嫩叶，整整齐齐地码成一份份香气扑鼻的夹肉烤饼，亲自分发到每一个人的手中。",
+      "next": "y4_n0400"
+    },
+    {
+      "id": "y4_n0400",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "当米蕾端着最后一份走到坐在岸边青石上的雷文身旁时，她脸上露出了温暖清透的笑靥：「雷文先生，这是加了双倍野茴香碎和双面焦皮的，趁热吃吧。八月在裂谷矿道里啃了一个多月的干麦饼，今天可得把亏空的元气补回来。」",
+      "next": "y4_n0401"
+    },
+    {
+      "id": "y4_n0401",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文接过温热沉实的麦饼，咬下一大口。外层麦饼酥脆焦香，包裹着的秋刀鱼肉汁水丰盈、鲜咸中透着草木香辛料的甘醇，一股熨帖的暖流自胃部悄然扩散至四肢百骸，彻底驱散了初秋原野上的凉意。",
+      "next": "y4_n0402"
+    },
+    {
+      "id": "y4_n0402",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「手艺越来越好了，米蕾。」雷文低声道。",
+      "next": "y4_n0403"
+    },
+    {
+      "id": "y4_n0403",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "米蕾眉眼弯弯地在他身旁坐下，两手抱着膝盖，看着河滩上为了抢夺最后半条烤鲈鱼而与蒂克塔争得面红耳赤的卡莲，轻声感叹道：「只要大家能像现在这样平平安安地坐在一起吃上一顿热乎饭，比什么都好。」",
+      "next": "y4_n0404"
+    },
+    {
+      "id": "y4_n0404",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "Scene I6-2｜傍晚六点：安全屋旧衣柜里钻出的猫与商会海航密信",
+      "next": "y4_n0405"
+    },
+    {
+      "id": "y4_n0405",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "傍晚未过六点，原本晴朗湛蓝的天空骤然低垂聚拢起一层厚重潮湿的铅灰色阴云。凛冽的秋风裹挟着细密微寒的雨丝，自王都北部的山谷间呼啸扫下，将街巷上的干燥尘土与枯黄落叶打得湿漉黏腻。",
+      "next": "y4_n0406"
+    },
+    {
+      "id": "y4_n0406",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "众人陆续自河滩散去，回到王都城郊那处静谧的安全屋小院中。",
+      "next": "y4_n0407"
+    },
+    {
+      "id": "y4_n0407",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "主屋东侧的储物偏房内，一盏悬挂在木梁下方的黄铜防风油灯洒下昏黄温暖的光圈。空气里弥漫着防蛀的干燥樟脑草香、晒干的薰衣草与经年旧木料的沉静味道。窗外秋雨沙沙作响，雨水顺着灰瓦屋檐连绵不绝地滴落在窗台下的大石水缸里，发出规律空灵的嗒嗒脆响。",
+      "next": "y4_n0408"
+    },
+    {
+      "id": "y4_n0408",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "房内，雷文正半蹲在一只半人多高的沉重实木旧衣柜前，帮着米蕾与埃琳娜将去年封存的厚毛毯、羊毛斗篷与防寒皮袄逐一清点翻出。仲秋一过，王都的气温往往会断崖式暴跌，必须提前备好换季御寒的衣物。",
+      "next": "y4_n0409"
+    },
+    {
+      "id": "y4_n0409",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「这件灰兔毛领披风的内衬有些脱线了，待会儿吃过晚饭，我用双股蜡线重新压一道锁边缝。」米蕾跪坐在厚草席上，熟练地将衣物分门别类折叠齐整，忽然鼻翼轻轻嗅了嗅，疑惑地抬起头，「奇怪……雷文先生，埃琳娜阿姨，你们有没有闻到一股很浓的烤鱼焦香味？像是从衣柜最底层的暗格里飘出来的？」",
+      "next": "y4_n0410"
+    },
+    {
+      "id": "y4_n0410",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "正抱着一摞干爽棉被的埃琳娜也停下动作，慈和的脸上浮现出一丝不解：「怎么会呢？换季衣柜向来只放樟脑香囊，绝不可能把吃食收在这里面呀……」",
+      "next": "y4_n0411"
+    },
+    {
+      "id": "y4_n0411",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文眼神微动，目光落在了衣柜最底部那扇半掩着的厚木抽屉缝隙上。",
+      "next": "y4_n0412"
+    },
+    {
+      "id": "y4_n0412",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "在那条仅有一指宽的漆黑缝隙中，赫然垂挂着一截系着小银铃的浅栗色发带，以及半只偷偷溜在外面的软皮短靴尖。而随着抽屉内某种极有节奏的轻微呼噜声，那只小银铃正极其悠闲、毫无戒备地在半空中一晃、一晃，发出细微的叮咚声响。",
+      "next": "y4_n0413"
+    },
+    {
+      "id": "y4_n0413",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文面无表情地伸出手，一把拉开了沉重的底抽屉。",
+      "next": "y4_n0414"
+    },
+    {
+      "id": "y4_n0414",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「喵呜——？！」",
+      "next": "y4_n0415"
+    },
+    {
+      "id": "y4_n0415",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "抽屉拉开的瞬间，一团混乱的布料堆里猛地爆发出一声惊慌失措的叫唤。只见平日里动作轻灵敏捷的大盗少女菲莉丝，此刻正陷入了前所未有的战术绝境——她不知何时将脑袋和上半身硬生生钻进了一件卡莲去年淘汰下来的厚羊毛旧战袍里，由于两只手肘卡在袖筒深处挣脱不得，宽大的领口直接卡在了她的腋下，整个人像个被捆扎结实的灰色大布袋，只露出一双光溜溜的小腿在外面胡乱蹬踏。",
+      "next": "y4_n0416"
+    },
+    {
+      "id": "y4_n0416",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "而更滑稽的是，即便身处如此狼狈的险境，她那张从领口缝隙中勉强挤出来的小脸上，嘴里还死死叼着半截下午米蕾特意打包封存在油纸包里的焦香烤秋刀鱼干，腮帮子鼓得像只松鼠，颈间的银铃铛随着身躯扭动叮当作响，圆溜溜的明眸因为惊恐与护食瞪得极大！",
+      "next": "y4_n0417"
+    },
+    {
+      "id": "y4_n0417",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「呜呜！呜呜呜！（放开我！这是本小姐凭本事潜入捡到的战利品！）」菲莉丝一边拼命蹬腿，一边含糊不清地抗议，蓬松的短发在旧衣服里乱蹭，颈间的银铃铛响成一片。",
+      "next": "y4_n0418"
+    },
+    {
+      "id": "y4_n0418",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "米蕾先是惊得轻呼了一声，随即忍不住扑哧一声笑弯了腰，赶忙上前小心翼翼地帮她解开缠死在后颈处的衣带：「菲莉丝小姐！你怎么会躲在这里呀？外头下这么大的雨，你是什么时候溜进来的？」",
+      "next": "y4_n0419"
+    },
+    {
+      "id": "y4_n0419",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文拎着旧战袍的领子，像拔萝卜一样把浑身沾满羊毛絮的菲莉丝从抽屉里提溜了出来。重获自由的贼猫少女迅速把最后一口焦香鱼肉咽进肚子里，抹了抹嘴角，一边揉着被勒红的手腕，一边心虚地四处张望，最后梗着脖子在雷文面前强撑气势：",
+      "next": "y4_n0420"
+    },
+    {
+      "id": "y4_n0420",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「咳……咳咳！雷文大人！这叫正当的斥候巡察！下大雨了嘛，下城区的屋顶滑得根本站不住脚，我顺着通风管溜进来避避雨顺便检查一下防潮设施……绝不是顺着烤鱼香味翻窗进来的！喵呜！」",
+      "next": "y4_n0421"
+    },
+    {
+      "id": "y4_n0421",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "敲门声打断了屋内的嬉闹。雷文神色一凛，示意米蕾与菲莉丝留在房内，自己反手合上房门，快步穿过回廊走向前厅。",
+      "next": "y4_n0422"
+    },
+    {
+      "id": "y4_n0422",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "拉开厚重的院门，秋雨中站着一位身披防雨黑油布斗篷的高瘦老者。尽管夜雨倾盆，老者身上的斗篷边缘却被打理得一尘不染，银白的发丝梳理得极其严谨，手中撑着一把宽大的黑骨雨伞，正是多尔商会的大管家塞巴斯蒂安。",
+      "next": "y4_n0423"
+    },
+    {
+      "id": "y4_n0423",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「雷文阁下，深夜冒昧造访，实在失礼。」塞巴斯蒂安微微欠身致意，从怀中贴身内衬取出一枚用双层火漆严密封口的黑皮铜扣圆筒，递到雷文手中，神色比平日凝重了数倍，「这是大小姐亲笔密信。事关重大，必须当面呈交阁下。」",
+      "next": "y4_n0424"
+    },
+    {
+      "id": "y4_n0424",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文侧身将老管家迎入檐廊下避雨，当场捏碎火漆，抽出了信筒中的羊皮密卷。卷轴上落着奥蕾莉亚那笔锋凌厉挺拔的亲笔字迹：",
+      "next": "y4_n0425"
+    },
+    {
+      "id": "y4_n0425",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「致雷文：",
+      "next": "y4_n0426"
+    },
+    {
+      "id": "y4_n0426",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "午后烤鱼一聚尚未尽兴，未料突生变故。两刻钟前，多尔商会驻王都南郊外海的远洋护航总管带回绝密战报。过去半个月内，南郊黑雾海峡外海航道频繁遭遇不明武装舰队拦截。对方悬挂无标识黑帆，装备有教廷审判厅早期淘汰的高阶魔导连发重弩与精钢覆甲巡航舰，行动极为狠辣，已击沉商会两艘大型货船。",
+      "next": "y4_n0427"
+    },
+    {
+      "id": "y4_n0427",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "更严峻的是，海峡深渊裂隙中的高危真魔兽群受魔导重炮噪音与暗血诱饵刺激，已开始大举上浮伴生。那是多尔商会通往海外唯一的秘银精钢矿石输送命脉，一旦在入冬前被彻底掐断，全员开春正面抗击王都重装禁卫与教廷审判厅的军备补给将直接陷入瘫痪。",
+      "next": "y4_n0428"
+    },
+    {
+      "id": "y4_n0428",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "经商会核心决议，多尔武装舰队已进入一级战备。按航海潮汐推算，今年十一月二十日初冬大潮退去之时，乃是撕开海峡黑雾迷锁的唯一战机窗口。届时，我将亲率主力战舰出海，亟需你与精锐小队全员登舰协同作战，彻底清剿黑雾舰队与海渊魔兽！",
+      "next": "y4_n0429"
+    },
+    {
+      "id": "y4_n0429",
+      "section": "EXPEDITION_Y4",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "附",
+      "text": "黑雾深处探明存有一艘前朝古战舰残骸，据古籍推演所需的那枚【无焊缝古合金共振片】，大概率便封存在旗舰主指挥台的保险箱中。海峡暗礁与重舰层层设防，望做好连番恶战的极限战备。",
+      "next": "y4_n0430"
+    },
+    {
+      "id": "y4_n0430",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文借着昏黄的油灯光芒将密卷读完，深邃的瞳孔深处掠过一抹冰冷的杀机。他将羊皮纸凑到灯火旁点燃，看着纸灰在微风中卷落入水缸，随即向塞巴斯蒂安郑重颔首：",
+      "next": "y4_n0431"
+    },
+    {
+      "id": "y4_n0431",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「转告奥蕾莉亚大小姐。十一月二十日，我与全队必定准时在南郊雾港登舰。黑雾海峡那群硕鼠，一个也休想活着逃回深海。」",
+      "next": "y4_n0432"
+    },
+    {
+      "id": "y4_n0432",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "塞巴斯蒂安抚胸深施一礼，撑开黑伞，重新隐没在茫茫的秋雨夜色之中。",
+      "next": "y4_n0433"
+    },
+    {
+      "id": "y4_n0433",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "Scene I6-3｜深夜九点半：秋雨酒馆的微醺挑逗与意外扯落的衣襟",
+      "next": "y4_n0434"
+    },
+    {
+      "id": "y4_n0434",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "夜色渐深，秋雨未停，反而随着夜风愈发绵密凄紧。冰凉的雨丝如千万根银针般倾泻在王都下城区的逼仄石板路上，街道两侧的排水沟里水流湍急，翻滚着污浊的白沫。",
+      "next": "y4_n0435"
+    },
+    {
+      "id": "y4_n0435",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文披着厚重的防雨油布连帽斗篷，手里拎着一只用双层防潮棉布严密裹着的沉甸甸竹篮，快步穿过纵横交错的昏暗巷弄，在黑夜酒馆那扇低矮熟悉的橡木后门前停步。门环按照特定节奏扣响，门轴应声拉开一条缝隙。",
+      "next": "y4_n0436"
+    },
+    {
+      "id": "y4_n0436",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "迈入屋内，一股与室外凄风苦雨截然不同的融融暖意瞬间扑面而来。今夜秋雨严寒，酒馆早在半个时辰前便已熄灯打烊，挂上了客满歇业的木牌。前厅的油灯尽数熄灭，唯独后堂深处那座巨大的红砖壁炉里，正噼噼啪啪地燃烧着干燥的劈柴与红松木炭，赤红的金光在大理石地砖上跳跃荡漾。",
+      "next": "y4_n0437"
+    },
+    {
+      "id": "y4_n0437",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "在靠近壁炉的木质屏风旁，一只盛满了滚烫热水的大橡木浴桶正蒸腾起浓郁湿润的白茫茫水汽。空气里弥漫着陈年杜松子酒的微醺烈香、晒干的野生接骨木果香，以及某种专属于成熟女子沐浴后特有的淡雅雪松体香。",
+      "next": "y4_n0438"
+    },
+    {
+      "id": "y4_n0438",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "伊芙蕾丝正慵懒地斜倚在通往二层楼梯口的雕花木栏杆边。她显然刚刚沐浴完毕，一头如丝绸般柔顺丰盈的淡紫色长发湿漉漉地披散在削肩与饱满的胸前，几滴晶莹的水珠顺着发梢滴落在锁骨处白皙细腻的肌肤上，又悄然滑入衣襟深处。她身上只松松垮垮地裹着一袭极薄、极柔软的酒红色暗纹真丝睡袍，腰间的丝质束带系得极其随意，领口大开，随着她的呼吸起伏，若隐若现地勾勒出惊心动魄的曼妙身段。",
+      "next": "y4_n0439"
+    },
+    {
+      "id": "y4_n0439",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "她白皙修长的玉指间正端着半杯泛着琥珀光泽的高纯度蒸馏烈酒，双颊泛着一层迷离诱人的酡红，长长的睫毛下，那双狭长勾人的紫眸波光流转，透着几分微醺的慵懒与戏谑：",
+      "next": "y4_n0440"
+    },
+    {
+      "id": "y4_n0440",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「哎呀……瞧瞧是谁冒着这么大的夜雨钻进来了？我们那位成天板着一张死人脸的雷文队长，莫不是在外面被冰雨淋透了骨头，特意跑来向老娘讨一杯热酒驱寒的？」",
+      "next": "y4_n0441"
+    },
+    {
+      "id": "y4_n0441",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文反手关好门扉，摘下滴水的兜帽，将手中的防潮竹篮放在石桌上：「下午大家在城外烤了些秋刀鱼与肥河鲈，米蕾特意留了几尾最鲜嫩的，让我给你和地窖送过来。趁热吃，鱼腹里酿了紫苏和干姜，驱寒最好。」",
+      "next": "y4_n0442"
+    },
+    {
+      "id": "y4_n0442",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「噗……小姑娘的手艺固然贴心，可比起冷冰冰的鱼肉，小哥淋了这么一身湿冷的秋雨，难道不觉得……老娘亲手给你端一盆热水擦擦背、或者干脆脱了湿衣服跳进浴桶里，陪老娘喝上两杯暖暖身子更受用么？」",
+      "next": "y4_n0443"
+    },
+    {
+      "id": "y4_n0443",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "伊芙蕾丝唇角含笑，拖着软缎拖鞋，步态轻盈甚至带着几分酒后的虚浮，慢悠悠地顺着楼梯台阶走下。她手里抓着一方干燥松软的白羊毛大浴巾，径直走到了雷文面前。",
+      "next": "y4_n0444"
+    },
+    {
+      "id": "y4_n0444",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "两人相距不过半尺，女子身上温热湿润的水汽与浓郁的酒香瞬间将雷文整个人笼罩。伊芙蕾丝踮起脚尖，伸出双臂将宽大的羊毛毛巾搭在雷文宽阔坚实的双肩上，随后双手顺势搭在他的胸口，仰着那张倾国倾城的绝美面庞，吐气如兰，温热微甜的气息轻轻拂过雷文的下颌：",
+      "next": "y4_n0445"
+    },
+    {
+      "id": "y4_n0445",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「怎么？心跳得这么快？平常在战场上杀人不眨眼的红披风，怎么到了这没人的暖屋子里，反倒僵得像块生铁了？嗯？」",
+      "next": "y4_n0446"
+    },
+    {
+      "id": "y4_n0446",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "她半真半假地娇笑着，身子故意向前微倾，整个人几乎带着微醺的重量软软地倚进雷文怀中，显然又在使出她那套滴水不漏的风尘招数拿男人寻开心。",
+      "next": "y4_n0447"
+    },
+    {
+      "id": "y4_n0447",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文眉头微蹙，正欲后撤一步拉开距离，然而脚下的战靴刚踩在浴桶旁被水汽溅湿的大理石地砖上，鞋底竟冷不防微微一滑！",
+      "next": "y4_n0448"
+    },
+    {
+      "id": "y4_n0448",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "身体平衡骤失的瞬间，雷文出于顶尖战士的本能反应，下意识地伸出右臂去揽住向前倾倒的伊芙蕾丝的肩膀，试图稳住两人的身形。然而伊芙蕾丝本就酒劲上涌、步履轻浮，在惊呼声中下意识地侧身躲闪，雷文的手掌未能按实肩头，粗糙带着老茧的指掌瞬间挂住了她身上那件极为光滑松垮的酒红真丝睡袍！",
+      "next": "y4_n0449"
+    },
+    {
+      "id": "y4_n0449",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「嘶啦——」",
+      "next": "y4_n0450"
+    },
+    {
+      "id": "y4_n0450",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "一声极轻微却清脆的丝帛拉扯声在寂静的后堂中响起。真丝睡袍左侧的领口与系带竟被瞬间扯滑而下，整片衣料顺着女子圆润光滑的左肩滑落，露出了大半个雪白温润的后背！",
+      "next": "y4_n0451"
+    },
+    {
+      "id": "y4_n0451",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "然而，映入雷文眼帘的，并非风月场中令人遐思的旖旎春光。",
+      "next": "y4_n0452"
+    },
+    {
+      "id": "y4_n0452",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "在壁炉炽烈跳跃的赤红炭火映照下，伊芙蕾丝那片原本羊脂白玉般毫无瑕疵的背脊至后腰左侧处，竟赫然横亘着一道足有半尺多长、边缘微微泛白外翻、宛如蜈蚣般狰狞刺目的陈年旧刀疤！那道伤口深可见骨，位置险恶至极，若是再偏前半寸，便会当场洞穿后心肺叶；伤痕两侧的皮肉组织呈现出经年累月反复撕裂愈合后的僵硬褶皱，足以证明当年造成这道伤势的凶刃是何等淬毒狠辣，而伤者又是如何在鬼门关前硬生生熬过濒死与恶寒！",
+      "next": "y4_n0453"
+    },
+    {
+      "id": "y4_n0453",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "刹那间，空气仿佛被彻底抽干。",
+      "next": "y4_n0454"
+    },
+    {
+      "id": "y4_n0454",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "整个温暖的后堂陷入了一种死一般的窒息与凝固。壁炉里的柴火噼啪爆开一粒火星，声音响得刺耳。",
+      "next": "y4_n0455"
+    },
+    {
+      "id": "y4_n0455",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文瞳孔剧烈收缩，悬在半空的手掌僵硬如铁。作为历经无数生死搏杀的铁血兵刃，他一眼就能看出——那绝对不是街头流氓互殴能留下的痕迹。那是唯有军中顶尖刺客在背后施展绝杀背刺、旨在彻底清理门户时才会留下的致命刀痕！",
+      "next": "y4_n0456"
+    },
+    {
+      "id": "y4_n0456",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "十年前……政变、背叛、坠河……",
+      "next": "y4_n0457"
+    },
+    {
+      "id": "y4_n0457",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文喉结滚动了一下，猛地收回手掌，目光死死盯着那道旧伤，嗓音低沉沙哑到了极点，带着一股压抑不住的震动：",
+      "next": "y4_n0458"
+    },
+    {
+      "id": "y4_n0458",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「这道伤……究竟是怎么来的？」",
+      "next": "y4_n0459"
+    },
+    {
+      "id": "y4_n0459",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "在衣衫滑落的最初半秒内，伊芙蕾丝整个人僵直得如同一尊石雕。她眼底那层伪装出来的迷离醉意与轻浮笑闹在千分之一秒内彻底消散殆尽，取而代之的，是一种前所未有的冰冷、锋利，以及深藏在骨髓深处、几乎难以自抑的凄厉黯然。",
+      "next": "y4_n0460"
+    },
+    {
+      "id": "y4_n0460",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "但仅仅过了一瞬，那种常年游走在刀尖与泥潭中的恐怖自控力便重新占据了上风。",
+      "next": "y4_n0461"
+    },
+    {
+      "id": "y4_n0461",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "伊芙蕾丝没有尖叫，也没有惊慌失措地遮掩。她只是极其从容地转过身去，抬起修长柔嫩的手臂，优雅地将滑落的酒红睡袍重新拉起，掩盖住肩头与背后的狰狞疤痕，修长的玉指动作熟练地在腰间重新系紧丝带。当她再次转过身面向雷文时，那张绝美的容颜上已经重新挂回了滴水不漏、风情万种的慵懒浅笑，仿佛方才的一切只是一场无足轻重的幻觉：",
+      "next": "y4_n0462"
+    },
+    {
+      "id": "y4_n0462",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「哎呀呀……雷文小哥，你下手可真是越来越粗鲁了呢。老娘这件可是从南境商队高价收来的波斯真丝，扯坏了你赔得起么？」",
+      "next": "y4_n0463"
+    },
+    {
+      "id": "y4_n0463",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "她伸出食指，漫不经心地理了理散落在胸前的湿发，语气轻描淡写得像是在谈论昨夜的天气：",
+      "next": "y4_n0464"
+    },
+    {
+      "id": "y4_n0464",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「至于那道陈年老口子……早年间老娘不懂事，在南边边境的小酒馆里当侍应，惹恼了几个喝多了马尿的佣兵杂碎，被背后冷不防划拉了一刀罢了。能在泥潭里爬着活到现在的人，身上谁还没几条见不得人的烂疮口子？值当你这副大惊小怪的模样。」",
+      "next": "y4_n0465"
+    },
+    {
+      "id": "y4_n0465",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "她偏过头去，端起桌上的烈酒一饮而尽，动作极快，喉咙剧烈地吞咽着，借着抬头的动作掩饰住了眼底深处那一抹稍纵即逝的水汽。",
+      "next": "y4_n0466"
+    },
+    {
+      "id": "y4_n0466",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文站在原地，没有戳破她那错漏百出的谎言。但他眼眸深处的寒光却沉凝如海。",
+      "next": "y4_n0467"
+    },
+    {
+      "id": "y4_n0467",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "十年前的血仇、暗无天日的追杀、被最信任之人背叛的致命一刀……那些曾经被掩埋在王都浮华暗影下的真相残片，在这一刻，深深地烙印在了他的记忆最深处，化作了一道再也无法抹平的无声誓约。",
+      "next": "y4_n0468"
+    },
+    {
+      "id": "y4_n0468",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "Scene I6-4｜深夜十一点：铅墙地窖外的第一眼月光",
+      "next": "y4_n0469"
+    },
+    {
+      "id": "y4_n0469",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "深夜将尽，窗外喧嚣凄紧的秋雨在不知不觉中悄然停歇。",
+      "next": "y4_n0470"
+    },
+    {
+      "id": "y4_n0470",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "浓重厚积的乌云被高空的晚风缓缓吹散，露出了浩瀚深邃的藏青色夜空。几颗稀疏而明亮的寒星在云隙间闪烁，而一轮冰轮般圆润清澈的秋月，正破开残云，将皎洁纯净的万道清辉无声洒向沉睡中的王都街市。",
+      "next": "y4_n0471"
+    },
+    {
+      "id": "y4_n0471",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文推开通往地窖深处那道厚达半尺的高密度铅门。",
+      "next": "y4_n0472"
+    },
+    {
+      "id": "y4_n0472",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "阴冷沉闷的密室内，那盏挂在铁架上的昏黄油灯依旧微弱如豆。然而与两个多月前初夏时相比，坐在石桌旁的那个娇小身影却已然发生了脱胎换骨般的变化。",
+      "next": "y4_n0473"
+    },
+    {
+      "id": "y4_n0473",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "努尔身上换上了一件整洁厚实的深灰细呢收口秋季常服，原本被胡乱剪断的短发被梳理得服服帖帖，垂在耳际。经过安妮玛长达数月的新型药剂调理，她体内蓄积多年的苦铁草残毒已被清除了七成以上。那张曾经苍白如石膏、毫无活人血色的精致小脸，此刻泛着一层淡淡的红润；那只一度盲目灰蒙的右眼，瞳孔中的灰雾也淡去了大半，显露出属于少女本真的清冷与敏锐。",
+      "next": "y4_n0474"
+    },
+    {
+      "id": "y4_n0474",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "石桌上，一只白瓷罐内盛着雷文刚送下来的温热鱼汤。浓白如牛乳的汤汁里漂浮着几缕清香的紫苏叶，努尔正双手捧着陶勺，小口小口、极其认真地喝着，每一口咽下，苍白的小鼻尖上便会沁出一层极细密的微汗。",
+      "next": "y4_n0475"
+    },
+    {
+      "id": "y4_n0475",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "听到脚步声，努尔立刻放下陶勺，像个接受检阅的受训士兵般挺直脊背，端正地坐在石凳上，仰起脸看向雷文：",
+      "next": "y4_n0476"
+    },
+    {
+      "id": "y4_n0476",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "\"报告长官。药剂服用完毕，鱼汤摄入量达标百分之八十。胃部灼痛感清零，左肘神经末梢感知恢复率达成百分之八十五。结论：机体功能恢复进展良好。\"",
+      "next": "y4_n0477"
+    },
+    {
+      "id": "y4_n0477",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「报告长官。药剂服用完毕，鱼汤摄入量达标百分之八十。胃部灼痛感清零，左肘神经末梢感知恢复率达成百分之八十五。结论：机体功能恢复进展良好。」",
+      "next": "y4_n0478"
+    },
+    {
+      "id": "y4_n0478",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文走上前，没有像往常那样检视她的伤情，只是低头看了一眼密室狭窄压抑的四壁。在这处深埋地底数十尺、为了隔绝追踪而用高纯度铅板完全浇筑的绝密囚笼里，这孩子已经像只折翼的雏鸟般被困了快大半年，从未见过哪怕一丝真正的天光。",
+      "next": "y4_n0479"
+    },
+    {
+      "id": "y4_n0479",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文转头向外看了一眼。此时已过深夜子时，黑夜酒馆早已彻底沉睡，四周暗桩挂铃平静无声，雨后清冷的空气顺着通风井口缓缓渗入，正是全天防卫最空旷宁静的时刻。",
+      "next": "y4_n0480"
+    },
+    {
+      "id": "y4_n0480",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文将视线移回努尔脸上，解下身上那件干爽温热的厚羊毛大披风，轻轻罩在女孩单薄的肩头，随后伸出手，握住了她纤细得近乎脆弱的手腕：",
+      "next": "y4_n0481"
+    },
+    {
+      "id": "y4_n0481",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「跟我来。」",
+      "next": "y4_n0482"
+    },
+    {
+      "id": "y4_n0482",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "努尔浅灰色的瞳孔骤然收缩，身体本能地紧绷了一下，但在感受到雷文粗糙掌心传来的沉稳体温后，那股防御机制悄然卸下。她顺从地站起身，亦步亦趋地跟在雷文身后。",
+      "next": "y4_n0483"
+    },
+    {
+      "id": "y4_n0483",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "两人顺着盘旋陡峭的狭窄石阶一步步向上攀登。铅墙那压抑死寂的铁锈味逐渐退去，取而代之的，是泥土被雨水冲刷后的清新草木香，以及深秋夜风那略带刺骨的寒意。",
+      "next": "y4_n0484"
+    },
+    {
+      "id": "y4_n0484",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "推开后堂通往天井小院的木门，雷文牵着努尔在回廊厚实的飞檐阴影下停住了脚步。",
+      "next": "y4_n0485"
+    },
+    {
+      "id": "y4_n0485",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "夜雨已歇，庭院青石地面上积着一层薄薄的清澈雨水，水面上倒映着头顶澄澈高远的夜空。而在两人抬头望向虚空的刹那，那轮毫无遮掩、皎洁如白玉盘的深秋明月，正将亿万道冷冽而纯净的银色月辉倾泻在整座小院之中。",
+      "next": "y4_n0486"
+    },
+    {
+      "id": "y4_n0486",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "努尔的身躯猛地僵住了。",
+      "next": "y4_n0487"
+    },
+    {
+      "id": "y4_n0487",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "她呆呆地仰着那张精致冰凉的小脸，睁大了那双浅灰色的瞳孔，一动不动地凝望着天幕正中央那轮巨大清冷的明月。清澈的月光落在她额前柔软的发丝上，落在她纤长的睫毛上，也落在了她那只曾经被黑暗与剧毒彻底侵蚀的眼瞳深处。",
+      "next": "y4_n0488"
+    },
+    {
+      "id": "y4_n0488",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "在那座惨绝人寰的秘密暗杀培养所里，所有的训练、折磨与杀戮都在阴暗潮湿的地下坑道中进行。在她的整个童年与少年时代，天空只存在于发黄发霉的军用战术图册里，是一串冰冷单调的经纬度与射程风速参数。",
+      "next": "y4_n0489"
+    },
+    {
+      "id": "y4_n0489",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "夜风拂过回廊，卷起地面的微小水波。时间在这一刻仿佛静止了整整五分钟，谁也没有开口打破这片深邃的静谧。",
+      "next": "y4_n0490"
+    },
+    {
+      "id": "y4_n0490",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "良久，努尔那只被雷文握在掌心里的小手，忽然极轻微、极罕见地轻轻回握了一下他的指尖。",
+      "next": "y4_n0491"
+    },
+    {
+      "id": "y4_n0491",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "女孩微微偏过头，看着身旁神色冷峻沉稳的男人，用依然平直干涩、却明显带着一丝微弱困惑与奇异安宁的嗓音，极轻地呢喃道：",
+      "next": "y4_n0492"
+    },
+    {
+      "id": "y4_n0492",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「……以前在教廷暗杀部队的生理学档案里……教官写过，月光是虚妄的反射，其本质是绝对零度与冰冷的谎言。」",
+      "next": "y4_n0493"
+    },
+    {
+      "id": "y4_n0493",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "她再次抬起头，迎向那片浩瀚温柔的银辉，长长的睫毛在月光下轻轻颤动：",
+      "next": "y4_n0494"
+    },
+    {
+      "id": "y4_n0494",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「……可是，今晚站在这里……站在长官你的身旁看它。」",
+      "next": "y4_n0495"
+    },
+    {
+      "id": "y4_n0495",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「它好像……真的一点都不冷。」",
+      "next": "y4_n0496"
+    },
+    {
+      "id": "y4_n0496",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文眼底掠过一抹极不易察觉的柔和，抬手替她拉紧了披风的领扣，低声道：",
+      "next": "y4_n0497"
+    },
+    {
+      "id": "y4_n0497",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「因为黑夜终究会过去。」",
+      "next": "y4_n0498"
+    },
+    {
+      "id": "y4_n0498",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "月光如水，静静地洗涤着檐廊下的两道身影，将深秋的寒意与潜藏的宿命，温柔地封存在这片宁静的清辉之中。",
+      "next": "y4_n0499"
+    },
+    {
+      "id": "y4_n0499",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "系统结算与节点状态更新",
+      "next": "y4_n0500"
+    },
+    {
+      "id": "y4_n0500",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "{",
+      "next": "y4_n0501"
+    },
+    {
+      "id": "y4_n0501",
+      "section": "EXPEDITION_Y4",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "\"system_type\"",
+      "text": "\"Intermission_Evaluation\",",
+      "next": "y4_n0502"
+    },
+    {
+      "id": "y4_n0502",
+      "section": "EXPEDITION_Y4",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "\"node_id\"",
+      "text": "\"INT_Y4_AUTUMN_06\",",
+      "next": "y4_n0503"
+    },
+    {
+      "id": "y4_n0503",
+      "section": "EXPEDITION_Y4",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "\"calendar_date\"",
+      "text": "\"Year 4 - September 24\",",
+      "next": "y4_n0504"
+    },
+    {
+      "id": "y4_n0504",
+      "section": "EXPEDITION_Y4",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "\"rewards\"",
+      "text": "{",
+      "next": "y4_n0505"
+    },
+    {
+      "id": "y4_n0505",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "\"favorability_change\": 0,",
+      "next": "y4_n0506"
+    },
+    {
+      "id": "y4_n0506",
+      "section": "EXPEDITION_Y4",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "\"trust_change\"",
+      "text": "0,",
+      "next": "y4_n0507"
+    },
+    {
+      "id": "y4_n0507",
+      "section": "EXPEDITION_Y4",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "\"funds_change\"",
+      "text": "0,",
+      "next": "y4_n0508"
+    },
+    {
+      "id": "y4_n0508",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "\"soul_wear_recovery\": -10",
+      "next": "y4_n0509"
+    },
+    {
+      "id": "y4_n0509",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "},",
+      "next": "y4_n0510"
+    },
+    {
+      "id": "y4_n0510",
+      "section": "EXPEDITION_Y4",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "\"flags_updated\"",
+      "text": "{",
+      "next": "y4_n0511"
+    },
+    {
+      "id": "y4_n0511",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "\"metaState.seen_scenes\": [",
+      "next": "y4_n0512"
+    },
+    {
+      "id": "y4_n0512",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "\"INT_Y4_AUTUMN_06\"",
+      "next": "y4_n0513"
+    },
+    {
+      "id": "y4_n0513",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "],",
+      "next": "y4_n0514"
+    },
+    {
+      "id": "y4_n0514",
+      "section": "EXPEDITION_Y4",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "\"intel_flags\"",
+      "text": "[",
+      "next": "y4_n0515"
+    },
+    {
+      "id": "y4_n0515",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "\"ticta_rotisserie_masterpiece_success\",",
+      "next": "y4_n0516"
+    },
+    {
+      "id": "y4_n0516",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "\"philiss_closet_raid_scout\",",
+      "next": "y4_n0517"
+    },
+    {
+      "id": "y4_n0517",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "\"aurelia_black_mist_channel_crisis\",",
+      "next": "y4_n0518"
+    },
+    {
+      "id": "y4_n0518",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "\"yvresse_past_fatal_scar_witnessed\",",
+      "next": "y4_n0519"
+    },
+    {
+      "id": "y4_n0519",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "\"nuer_poison_clearing_stage_2\",",
+      "next": "y4_n0520"
+    },
+    {
+      "id": "y4_n0520",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "\"nuer_first_moonlight_awakening\"",
+      "next": "y4_n0521"
+    },
+    {
+      "id": "y4_n0521",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "]",
+      "next": "y4_n0522"
+    },
+    {
+      "id": "y4_n0522",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "},",
+      "next": "y4_n0523"
+    },
+    {
+      "id": "y4_n0523",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "\"next_progression\": {",
+      "next": "y4_n0524"
+    },
+    {
+      "id": "y4_n0524",
+      "section": "EXPEDITION_Y4",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "\"target_node\"",
+      "text": "\"DUNGEON_06_BLACK_MIST_STRAIT\",",
+      "next": "y4_n0525"
+    },
+    {
+      "id": "y4_n0525",
+      "section": "EXPEDITION_Y4",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "\"scheduled_date\"",
+      "text": "\"Year 4 - November 20\",",
+      "next": "y4_n0526"
+    },
+    {
+      "id": "y4_n0526",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "\"preparation_state\": \"High_Seas_Mithril_Naval_Fleet_Prep\"",
+      "next": "y4_n0527"
+    },
+    {
+      "id": "y4_n0527",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "}",
+      "next": "y4_n0528"
+    },
+    {
+      "id": "y4_n0528",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "}",
+      "next": "y4_n0529"
+    },
+    {
+      "id": "y4_n0529",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "",
+      "next": "y4_n0530"
+    },
+    {
+      "id": "y4_n0530",
+      "section": "EXPEDITION_Y4",
+      "type": "subtitle",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第四部分：换季间章七完整正文",
+      "next": "y4_n0531"
+    },
+    {
+      "id": "y4_n0531",
+      "section": "EXPEDITION_Y4",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "换季间章七",
+      "text": "《雪夜热红酒、十五岁的新披风与暴风雨前的圣殿钟声》",
+      "next": "y4_n0532"
+    },
+    {
+      "id": "y4_n0532",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "Scene I7-1｜傍晚六点：黑雾凯旋庆功与十五岁的新披风衬里",
+      "next": "y4_n0533"
+    },
+    {
+      "id": "y4_n0533",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "元月十八日的黄昏，深冬暴雪如同一张遮蔽苍穹的白茫茫巨网，呼啸着席卷了整座王都。城郊静谧的安全农庄外，呼啸的北风将厚重积雪卷上一人多高的木篱与屋檐，枯枝在狂暴风雪中发出沉闷断裂声，然而推开安全屋主厅那扇挂着厚实双层鹿皮挡风帘的栎木门，扑面而来的却是一整屋热气腾腾、暖意融融的欢声笑语。",
+      "next": "y4_n0534"
+    },
+    {
+      "id": "y4_n0534",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "自十一月二十日那场凶险万分的黑雾海峡远征告捷以来，已过去了近两月。多尔商会通往海外的秘银精钢海运命脉被彻底打通，整整八艘吃水深沉的远洋重型货船在新年伊始破浪靠港，源源不断的特种精炼锭与四阶军用物资被暗中转运至城郊地下库房，彻底奠定了全队在即将到来的开春正面硬撼王畿主力禁卫的战备基石。今夜既是战役大捷后的年末庆功，亦是这群游走于刀尖与铁幕阴影下的同伴们难得齐聚的年节夜宴。",
+      "next": "y4_n0535"
+    },
+    {
+      "id": "y4_n0535",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "主厅中央那座巨大的红砖壁炉里，粗壮干燥的松木柴块在赤红炭火中噼啪爆开一粒粒火星。正对壁炉的长条栎木桌上，一只翻滚着浓白热气的大铁锅散发出极其诱人的海鲜复合香气。奥蕾莉亚今日脱下了商会大掌柜那袭缀满金线与黑貂皮滚边的奢华朝服，换了一身利落高雅的暗酒红收腰丝绒常服，修长白皙的手指握着一柄长柄银勺，正微微挑着秀眉，优雅地盛起一碗泛着金黄油光、沉甸甸浸满深海贝肉与雪蟹钳的浓稠热汤：",
+      "next": "y4_n0536"
+    },
+    {
+      "id": "y4_n0536",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「尝尝吧。这可是本小姐专程吩咐破浪号水手从南境温水海湾带回来的第一批‘月影金贝’，辅以南境多尔庄园酒窖里陈酿了十二年的干白葡萄酒与新鲜迷迭香慢火煨炖了三个时辰。若非看在你们在黑雾海峡替商会剁碎了整整一支雇佣舰队的份上，便是王都上议院那群老贵族捧着成箱的金币，也休想从本小姐的私库里分走哪怕一滴原汤。」",
+      "next": "y4_n0537"
+    },
+    {
+      "id": "y4_n0537",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "她话音未落，站在她身后侧、身穿笔挺黑燕尾服的老管家塞巴斯蒂安便已经极其自然地递上了一方温热洁白的亚麻餐巾，面无表情、语调刻板地轻声开口：",
+      "next": "y4_n0538"
+    },
+    {
+      "id": "y4_n0538",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「大小姐，请容老仆纠正。您口中这锅珍贵原汤在煨炖至两个时辰时，由于您亲自下厨操作失误、险些错将整整半罐粗盐当成白胡椒倒进锅里，若非后厨的安妮玛小姐及时用两块吸味生土豆与双倍淡奶油进行战术抢救，此刻这锅所谓的高阶海鲜浓汤，大概只能用来当做腌制战马皮鞍的重卤盐水了。」",
+      "next": "y4_n0539"
+    },
+    {
+      "id": "y4_n0539",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「噗——！咳咳咳！」",
+      "next": "y4_n0540"
+    },
+    {
+      "id": "y4_n0540",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "围坐在壁炉地毯上正抱着一大块焦黄烤肉狂啃的卡莲当场呛了一大口热气，整个人笑得前仰后合，一头如烈焰般夺目张扬的红发在炭火映照下剧烈晃动，头顶那对毛茸茸的赤狐兽耳更是兴奋地前后疾速抖动：",
+      "next": "y4_n0541"
+    },
+    {
+      "id": "y4_n0541",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「哈哈哈哈！我就说大掌柜怎么可能突然转性会做饭了！原来差点把锅底给腌透了！」",
+      "next": "y4_n0542"
+    },
+    {
+      "id": "y4_n0542",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「塞、巴、斯、蒂、安！」奥蕾莉亚原本高傲冷艳的俏脸瞬间涨得通红，银勺险些捏弯，咬牙切齿地瞪着身旁宛如雕塑般纹丝不动的老管家，「本小姐下个月就扣光你订购雪茄的所有津贴！」",
+      "next": "y4_n0543"
+    },
+    {
+      "id": "y4_n0543",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「能够为您纠正财务流水，乃是多尔家族首席管家的终身荣幸，大小姐。」塞巴斯蒂安微微躬身，神色自若地将托盘里的热红酒分发到各个座位前。",
+      "next": "y4_n0544"
+    },
+    {
+      "id": "y4_n0544",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "厅内顿时爆发出一阵哄笑。菲莉丝趴在长桌一角的柔软羊毛软凳上，晃悠着双腿，颈间的银铃铛随着笑意叮当作响，手里灵巧地用筷子夹起盘子里的一颗海鲜丸子，嘴里塞得鼓鼓囊囊：「唔唔……好吃！管他是盐水还是奶油，只要能吃到海鲜肉丸，菲莉丝就是奥蕾莉亚大小姐最忠诚的探子！卡莲大狗你别抢我的海蟹腿！那是我的！」",
+      "next": "y4_n0545"
+    },
+    {
+      "id": "y4_n0545",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "趁着两人你推我搡谁也不肯松手，一旁的奥蕾莉亚优雅地探出银夹，云淡风轻地把那截最肥美的雪蟹腿直接夹进了自己碗里，红宝石猫眼弯成月牙，慢悠悠端起果酒补了一刀：「二位争什么，这蟹腿生来就该入我口中——接着吵，接着抢，本小姐倒要看看今日鹿死谁手！」话音一落，卡莲和菲莉丝齐刷刷僵在原地，满厅顿时又炸开一阵拍桌大笑。",
+      "next": "y4_n0546"
+    },
+    {
+      "id": "y4_n0546",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「叫谁大狗呢！小馋猫，有本事从本大爷的铁爪底下抢过去啊！」卡莲横起油乎乎的手臂，示威般呲起小虎牙，两只尖耳朵立得笔直，作势欲扑，两女顿时在桌角闹成一团，带起一阵清脆甜腻的娇嗔与笑骂。",
+      "next": "y4_n0547"
+    },
+    {
+      "id": "y4_n0547",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "在一片热烈欢腾的气氛中，坐在窗下藤椅上的雷文目光沉稳柔和。他正端起一杯温热甘洌的热红酒，身侧的偏厅木门轻响，一道纤秀灵动的身影迈着轻盈无声的碎步走了出来。",
+      "next": "y4_n0548"
+    },
+    {
+      "id": "y4_n0548",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "十五岁的米蕾在刚刚过去的这一年里又悄然拔高了半截。曾经那个骨瘦如柴、瑟缩在地牢角落里满身血污与冻疮的小女孩，如今已彻底蜕变为了身姿高挑修长、眉目如画的清丽少女。她穿着一身洗得干干净净的暖白色粗花呢高领长裙，腰间扎着一条浅褐色柔软细鹿皮带，那头柔顺的淡蓝紫色长发垂在胸前，被两根红色丝带编成了整齐温婉的鱼骨发辫。少女白皙红润的面庞在壁炉暖光的映衬下泛着一层羊脂玉般的柔润光泽，眼眸清澈深邃，沉静自若中透着一股唯有在血火淬炼后方能沉淀出的温柔与坚定。",
+      "next": "y4_n0549"
+    },
+    {
+      "id": "y4_n0549",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "此刻，少女手中正小心翼翼地捧着一件被折叠得极齐整的厚重衣物。那正是雷文常年披在肩头、随他历经无数次生死厮杀的那件标志性绯红披风。",
+      "next": "y4_n0550"
+    },
+    {
+      "id": "y4_n0550",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「雷文先生，披风缝好了。」米蕾走到雷文身前，嘴角抿起一抹恬静温暖的笑意，将衣物在他面前轻轻抖开。",
+      "next": "y4_n0551"
+    },
+    {
+      "id": "y4_n0551",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "这件原本被刀剑与血雨浸染得有些发硬磨损的深红斗篷外层，已经被米蕾用天然植物油脂反复洗涤晾晒得柔软如新；而在斗篷的内侧，原本单薄粗糙的旧布衬里被彻底拆卸，取而代之的是一层缝制得天衣无缝、极尽平整细腻的浅灰色厚软山羊绒内衬。每一处压边都走着规整紧密的双股马鞍针脚，领口处更是缝上了一圈厚实保暖的灰兔毛滚边，手掌覆上去，绵密温软的暖意瞬间穿透指尖。",
+      "next": "y4_n0552"
+    },
+    {
+      "id": "y4_n0552",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「前些天埃琳娜阿姨托商队送来了一整匹北境特等山羊绒，说是年节贺礼。我看您旧披风的内衬在黑雾海峡被海水泡得有些板结发硬，就趁着这几天把它全部换成了羊绒内层。」米蕾站在雷文身后，轻柔地将厚重温暖的绯红披风披在男人的宽阔双肩上，两只柔软修长的素手绕过他的脖颈，极其细致熟练地替他系紧胸前的双重黑铁锁扣，指尖掠过他喉结时带着淡淡的干草与甜柑清香，「这样无论外头的暴雪有多大，骑马巡夜时前胸和后背都不会再透进阴寒的风了。」",
+      "next": "y4_n0553"
+    },
+    {
+      "id": "y4_n0553",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文抬手按了按肩头温软沉实的羊绒，深邃冷峻的眼眸深处泛起一丝温和的涟漪：「针脚很密，辛苦你了，米蕾。」",
+      "next": "y4_n0554"
+    },
+    {
+      "id": "y4_n0554",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「一点都不辛苦的。」米蕾眉眼弯弯，顺势坐在雷文身侧的软木圆凳上，双手捧着一杯加了肉桂条的苹果甜茶，看着厅内打闹的同伴们，轻声呢喃道，「能替雷文先生缝披风，是我每年最高兴的事情呢。」",
+      "next": "y4_n0555"
+    },
+    {
+      "id": "y4_n0555",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "此时，靠窗的石台上，两件特殊的物件静静陈列在厚重的积雪窗框内侧。",
+      "next": "y4_n0556"
+    },
+    {
+      "id": "y4_n0556",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "那是方才由暗线送入安全屋的两份节庆贺礼。左侧是一只极其精致小巧的纯黑漆木方盒，盒角雕刻着繁复的王室蔷薇暗纹，系着一根泛着丝绸光泽的暗红色锦带——那是王宫东翼那位看似纯真温软、实则步步为营的大王女布兰琪托密使暗中送来的。方盒开启后，里面盛放着数包由宫廷秘法风干、散发着浓烈甜腻香气的极品白蜜桃果干，而在果干下方的夹层里，压着一张带着幽微曼陀罗花香的秀气短笺。短笺上的字迹柔媚纤细，字里行间却隐隐透着一股病态而滚烫的粘稠占有欲：",
+      "next": "y4_n0557"
+    },
+    {
+      "id": "y4_n0557",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「致我唯一的守护骑士雷文卿：",
+      "next": "y4_n0558"
+    },
+    {
+      "id": "y4_n0558",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "听闻卿自黑雾归来，未曾折损一片羽翼，妾身在温室中方能安然阖眼。东翼偏殿的白蔷薇在寒冬中被新试剂浇灌得极好，已然褪尽了粗糙的死皮，开出了唯独顺服于我的娇艳颜色。待到春暖雪融、冰霜消退之日，这整座王城的重门叠锁，终将为卿我二人彻底敞开。这些蜜桃干极甜，卿定要一人独自吃完，莫要教那些不知礼数的野猫分了去……」",
+      "next": "y4_n0559"
+    },
+    {
+      "id": "y4_n0559",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文面色平淡地收回目光，看向了右侧那只静静蜷缩在窗台阴影里的东西。",
+      "next": "y4_n0560"
+    },
+    {
+      "id": "y4_n0560",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "那是一只通体漆黑、边缘隐隐流转着暗紫魔力辉光的折纸乌鸦。西翼禁地高塔中的大魔女梅莫莉亚并未现身，但那只由高阶魔导羊皮纸折成的纸鸦此刻喙中正衔着一卷极小的细羊皮卷。雷文伸手取下展开，纸上龙飞凤舞地落着几行带着冷冽墨香的花体小楷：",
+      "next": "y4_n0561"
+    },
+    {
+      "id": "y4_n0561",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「命硬的红披风：",
+      "next": "y4_n0562"
+    },
+    {
+      "id": "y4_n0562",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "在黑雾海峡泡了一个月海水居然还没淹死在海渊鱼腹里，勉强算你那身生铁骨头有点用处。送来的秘银原石成色尚可，本座顺手替你洗练了一遍共振频段。高塔外的探针这几日聒噪得像群死苍蝇，神殿那帮脑满肠肥的神棍大概连觉都睡不安稳了。窝在下城区的烂狗窝里把你的破刀磨利些吧，若是开春时被神圣十字军一枪挑飞了脑袋，可没人替你去收尸。」",
+      "next": "y4_n0563"
+    },
+    {
+      "id": "y4_n0563",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "毒舌讥讽的文字之下，羊皮纸边角处却极其细致地附带着数个手绘的萨布里埃古重工核心频率公式，笔触严密无缺。雷文指尖泛起微弱劲力，将两张便笺悄然收入贴身皮甲之内。",
+      "next": "y4_n0564"
+    },
+    {
+      "id": "y4_n0564",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "Scene I7-2｜晚上九点：寒夜暗递的温热暖膏",
+      "next": "y4_n0565"
+    },
+    {
+      "id": "y4_n0565",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "夜色渐深，时针悄然滑向晚上九点。安全屋内的欢宴在浓郁的酒香与饱足的困倦中渐渐收歇。卡莲与菲莉丝早已在一旁的地毯上并排睡得四仰八叉，奥蕾莉亚也在老管家的护送下乘着遮蔽风雪的马车返回商会别院，众人各自回房歇息。",
+      "next": "y4_n0566"
+    },
+    {
+      "id": "y4_n0566",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "而在王都下城区，呼啸的暴风雪将整条逼仄石巷封冻成了惨白的冰窟。黑夜酒馆早已掩上了厚重的橡木前门，只有昏黄的鲸油灯光在吧台后方投下狭长斑驳的阴影。",
+      "next": "y4_n0567"
+    },
+    {
+      "id": "y4_n0567",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "壁炉内的柴火燃烧殆尽，化作一堆暗红的余烬。伊芙蕾丝独自站在吧台后侧，身上只穿了一袭宽松暗沉的墨绿羊绒开衫，双手正麻利而机械地擦拭着一只只剔透的水晶高脚杯。然而每当她弯腰将洗净的酒具放进下方木柜时，她的左手总会下意识地死死抵在后腰左侧偏上的位置，原本红润的唇瓣微微抿紧，苍白的面颊上几不可察地掠过一阵肌肉因剧烈钝痛而产生的细微战栗。",
+      "next": "y4_n0568"
+    },
+    {
+      "id": "y4_n0568",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "寒冬暴雪的阴冷湿气，对于那道曾经深可见骨、淬过致命剧毒的陈年背刺旧伤而言，无异于一场无休止的噬骨凌迟。即便她平日里在风月场与地下交易中如何八面玲珑、谈笑风生，当所有的伪装与喧嚣退去，骨髓深处的阴寒恶疾便会如千万根冰针般反复扎入神经。",
+      "next": "y4_n0569"
+    },
+    {
+      "id": "y4_n0569",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "就在她深吸了一口气、准备咬牙直起腰身时，吧台旁侧的布帘被轻轻掀开，一道挺拔沉稳的身影无声地走了过来。雷文手里拎着一只装满柴火的铜铁铁桶，动作利落地将几块干燥的粗红松木添入壁炉，随后拿起铁钳将余烬轻轻拨旺，赤红温暖的火光重新在大理石地面上摇曳荡漾开来。",
+      "next": "y4_n0570"
+    },
+    {
+      "id": "y4_n0570",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "伊芙蕾丝神色微怔，随即眼角眉梢再次浮现出那抹惯常的娇媚戏谑，手里的白布漫不经心地拂过杯口：「哎呀……庆功宴都散了，我们的红披风大队长怎么还不回那温柔乡里搂着小姑娘安歇，反倒跑来替老娘这半老徐娘当劈柴杂役了？莫不是喝了两杯热酒，脑子被外面的风雪冻糊涂了？」",
+      "next": "y4_n0571"
+    },
+    {
+      "id": "y4_n0571",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "男人解开外袍的皮扣，伸手自厚实保暖的羊绒内衬贴身口袋中，掏出了一只用油纸仔细包裹、巴掌大小的扁平白瓷圆罐。他的指掌宽厚坚硬，布满厚茧，然而将那只瓷罐从怀中取出并轻轻推到伊芙蕾丝面前的吧台台面上时，动作却沉稳平缓得没有发出一丝声响。",
+      "next": "y4_n0572"
+    },
+    {
+      "id": "y4_n0572",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "瓷罐表面还带着男人胸口温热滚烫的体温，油纸边缘被折叠得极严谨。伊芙蕾丝低头看了一眼那只毫无花纹装饰的普通药罐，眼神微微一凝：「这是什么？蒙汗药？还是上个月黑雾海峡战利品里缴获的劣质鼻烟？」",
+      "next": "y4_n0573"
+    },
+    {
+      "id": "y4_n0573",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文抬起深邃的眼眸，目光平静而直率地迎向女人的紫眸，嗓音低沉沙哑，却字字清晰：",
+      "next": "y4_n0574"
+    },
+    {
+      "id": "y4_n0574",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「上次秋雨夜看见你背过身老按后腰。这罐是活血散瘀的温经暖膏，上个月我特意请安妮玛按‘陈年风湿刀伤、阴雪夜隐痛’的药理偷偷配制的。她剔除了所有刺鼻的草药异味，抹上去无色无味，不会影响你平日在前厅应酬见客。」",
+      "next": "y4_n0575"
+    },
+    {
+      "id": "y4_n0575",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文顿了顿，目光掠过吧台上的药罐，语气平缓自然得宛如在交代明日的巡逻路线：",
+      "next": "y4_n0576"
+    },
+    {
+      "id": "y4_n0576",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「今晚风雪极大，待会儿睡前用热水把帕子敷透了，再将膏子化开揉进后腰伤处。下雪天……能少受点罪。」",
+      "next": "y4_n0577"
+    },
+    {
+      "id": "y4_n0577",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "说完，男人既没有追问十年前政变背叛的血腥细节，也没有任何居高临下的怜悯与表功，只是微微颔首，转身便要走向地窖暗门。",
+      "next": "y4_n0578"
+    },
+    {
+      "id": "y4_n0578",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "吧台后的空气在这一瞬间陷入了绝对的凝固。",
+      "next": "y4_n0579"
+    },
+    {
+      "id": "y4_n0579",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "伊芙蕾丝整个人僵立在原地，手中的擦杯布悄无声息地滑落在大理石台面上。她那双修长白皙、向来在生死危机与金币交锋中毫无颤抖的手指，此刻在触碰上那只温热瓷罐的一刹那，竟几不可察地剧烈颤动了一下。",
+      "next": "y4_n0580"
+    },
+    {
+      "id": "y4_n0580",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "瓷罐的陶壁温热灼人，那是隔着衣服紧贴在男人心口捂了一整晚的滚烫体温。自十年前血洗王廷的那场惨剧发生以来，在暗无天日的泥潭里挣扎爬行的这整整十年间，她见识了太多贪婪的窥伺、虚伪的誓言、残忍的背叛与居高临下的施舍。在这座吃人不吐骨头的王都地下暗巷里，人人都以为她是无坚不摧、冷酷圆滑的风月老手，从不会有哪怕一个人会去在意她每次下雨天按压后腰时的隐忍冷汗，更不会有人替她暗中记挂着这道腐蚀透骨的狰狞旧伤。",
+      "next": "y4_n0581"
+    },
+    {
+      "id": "y4_n0581",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "一层厚重得坚不可摧的心防铁壁，在这一刻，被这只温热无声的药罐轰然击得粉碎。",
+      "next": "y4_n0582"
+    },
+    {
+      "id": "y4_n0582",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "良久，伊芙蕾丝没有抬头。她缓缓垂下眼帘，浓密的睫毛在眼睑处投下一片微颤的阴影，唇角微弯，发发出声极轻、极低沉、却带着一丝沙哑鼻音的失笑：「……真是个无可救药的死脑筋。」",
+      "next": "y4_n0583"
+    },
+    {
+      "id": "y4_n0583",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "她长长地吐出一口带着微醺酒气的热息，修长如玉的指尖合拢，将那只犹带体温的白瓷小罐紧紧扣在掌心，随后动作极轻却无比珍重地顺着宽大的深绿羊绒袖口，稳稳滑入了最贴近心口的暗袋内衬中。",
+      "next": "y4_n0584"
+    },
+    {
+      "id": "y4_n0584",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "当她再次抬眸看向雷文离去的挺拔背影时，眼底原本深藏的风尘与防备彻底退散殆尽，只余下一片如秋水般深沉剔透的温柔波光。",
+      "next": "y4_n0585"
+    },
+    {
+      "id": "y4_n0585",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "Scene I7-3｜深夜十点半：苦铁草毒清之日与铅墙暗室的秘密锻造",
+      "next": "y4_n0586"
+    },
+    {
+      "id": "y4_n0586",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "穿过酒馆幽暗的后堂暗门，盘旋向下的石阶尽头，厚达半尺的高密度浇筑铅门在三把钥匙的转动下缓缓敞开。",
+      "next": "y4_n0587"
+    },
+    {
+      "id": "y4_n0587",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "地底数十尺的密室之中，阴冷沉闷的气息已被墙角铜炉内缓缓升起的干燥暖烟驱散。",
+      "next": "y4_n0588"
+    },
+    {
+      "id": "y4_n0588",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "安妮玛早已提着药箱静候在侧，纤细的手指正从一只透明的水晶量筒中抽出一枚极细的银质探针。",
+      "next": "y4_n0589"
+    },
+    {
+      "id": "y4_n0589",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "在她对面的石凳上，十八岁的努尔穿着整洁厚实的灰呢常服，两只单薄的衣袖高高挽起，露出苍白却已初具弹性的双臂。",
+      "next": "y4_n0590"
+    },
+    {
+      "id": "y4_n0590",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "安妮玛那张向来清冷无波的秀美面庞上，罕见地漾开了一抹如春水消融般的柔和微笑。她用浸了烈酒的棉布轻轻替女孩拭净指尖，转头向走进密室的雷文温声宣布：",
+      "next": "y4_n0591"
+    },
+    {
+      "id": "y4_n0591",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「残留在经络脏腑深处的苦铁草麻痹药性已彻底拔除干净。自今日起，神经反射完全归位，肌肉萎缩与痛觉迟滞不再复发。她的身体……已经彻底自由了。」",
+      "next": "y4_n0592"
+    },
+    {
+      "id": "y4_n0592",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "听到「彻底自由」四个字，努尔那娇小的身躯猛地一震。",
+      "next": "y4_n0593"
+    },
+    {
+      "id": "y4_n0593",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "她缓缓低下头，抬起自己的双手，修长纤细的十指在昏黄的油灯光芒下反复紧握又松开。",
+      "next": "y4_n0594"
+    },
+    {
+      "id": "y4_n0594",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "曾经死寂麻木、宛如枯木假肢般冰冷的末梢神经，此刻正清晰无误地传来血液奔流的温热脉动，甚至连空气中微弱气流划过指纹的触感都这般真实。",
+      "next": "y4_n0595"
+    },
+    {
+      "id": "y4_n0595",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "女孩抬起头，那只未戴黑皮眼罩的浅灰色右眼，在经历了大半年的调理后，瞳孔深处的灰白阴霾彻底烟消云散，显露出一抹唯独属于活人神志的明澈光彩。她直视着停在石桌旁的雷文，虽然言语依然维持着军用汇报般的简洁平直，但那原本冷硬僵死的声音里，却第一次带上了由衷的笃定与清晰的情感波动：",
+      "next": "y4_n0596"
+    },
+    {
+      "id": "y4_n0596",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「……报告长官。末梢痛觉与触觉反应全面校准完毕，身体机能评估达成常态化战备标准。此前约定的三个月临时观察收容协议……至今日已正式期满。」",
+      "next": "y4_n0597"
+    },
+    {
+      "id": "y4_n0597",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "女孩微微吸了一口气，小巧苍白的鼻尖轻轻抽动了一下，背脊挺得笔直，目光没有丝毫躲闪，一字一顿地清晰说道：",
+      "next": "y4_n0598"
+    },
+    {
+      "id": "y4_n0598",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「……但我不想再回影鸦了。雷文·卢普长官，请允许我……继续留在这个作战序列中。」",
+      "next": "y4_n0599"
+    },
+    {
+      "id": "y4_n0599",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "密室内回荡着女孩坚决的话语。尽管她左眼黑色皮质眼罩之下，科尔沃亲手烙下的深层奴役咒印依然沉睡在皮肤深处，唯有在日后彻底斩断源头方能终极破除，但此刻在这具瘦弱的躯壳里，那颗曾经被剧毒与杀戮彻底麻痹的心脏，已然不可逆转地重新跳动起来。",
+      "next": "y4_n0600"
+    },
+    {
+      "id": "y4_n0600",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文看着女孩眼底那点真正亮起的光焰，沉声道：「准许归队。从今往后，这里就是你的驻地。」",
+      "next": "y4_n0601"
+    },
+    {
+      "id": "y4_n0601",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「……遵命，长官！」努尔紧绷的小脸上极罕见地浮现出一丝如释重负的红晕，规规矩矩地向雷文立正敬礼。",
+      "next": "y4_n0602"
+    },
+    {
+      "id": "y4_n0602",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "安妮玛收拾好药箱，掩门退至外间长廊警戒。片刻后，铅门再次开了一条缝隙，蒂克塔娇小灵巧的身躯像一只松鼠般敏捷钻了进来，棕卷丸子头上还插着两把黄铜小扳手。工装少女怀中死死抱着一只沉甸甸的精钢密封工具箱，圆框镜片上沾着机油，神色是从未有过的严峻与警惕：",
+      "next": "y4_n0603"
+    },
+    {
+      "id": "y4_n0603",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「把铅门扣死！三道簧片全锁上！西翼那个女人给的萨布里埃古重工图纸太邪门了，任何一丝高频谐振泄露出去，王都高塔上的搜寻法阵瞬间就会像闻到血腥味的苍蝇一样扑过来！」",
+      "next": "y4_n0604"
+    },
+    {
+      "id": "y4_n0604",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "厚达半尺的高密度铅墙拥有隔绝一切魔力探针与精神窥视的绝对物理屏障，正是在此地进行绝密操作的唯一避风港。蒂克塔将工具箱重重拍在石桌上，利索地揭开防震毛毡。",
+      "next": "y4_n0605"
+    },
+    {
+      "id": "y4_n0605",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "箱内赫然端端正正地摆放着两件散发着幽微光华的特异核心材料：左侧是一枚通体剔透、内部宛如熔岩烈火般脉动着赤金微光的晶体，正是八月自赤晶裂谷矿脉深处斩获的【高纯度赤晶共鸣核】；右侧则是一枚毫无接缝与焊痕、宛如整块深海陨铁雕琢而成的暗银色曲面合金片，正是十一月在黑雾海峡走私战舰主指挥台中截获的【无焊缝古合金共振片】！",
+      "next": "y4_n0606"
+    },
+    {
+      "id": "y4_n0606",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "在四周铅壁的幽暗光线下，蒂克塔戴上特制的加厚鹿皮手套，取出数柄小巧精密的秘银微调螺丝刀与微型冷锻冲压钳。",
+      "next": "y4_n0607"
+    },
+    {
+      "id": "y4_n0607",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "结合梅莫莉亚在岁末便笺暗码中提供的古萨布里埃第三频率反向谐振公式，这位年轻的工匠少女屏气凝神，双手沉稳得宛如磐石：",
+      "next": "y4_n0608"
+    },
+    {
+      "id": "y4_n0608",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「咔嚓——嗡——」",
+      "next": "y4_n0609"
+    },
+    {
+      "id": "y4_n0609",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "这正是历经大半年深谋远虑、两座高阶远征副本连续攻坚方能汇聚而成的终极密钥：【逆频谐振楔子】！",
+      "next": "y4_n0610"
+    },
+    {
+      "id": "y4_n0610",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "蒂克塔用细鹿皮仔细将器械表面擦拭干净，小心翼翼地交到雷文手中，长长舒了一口气，眼底满是惊叹：「完成了！有这玩意儿在手，管他什么上古神裔法阵还是灵魂烙印子盘，只要一楔子扎进核心受力点，任凭它再怎么坚不可摧，内部的共振逻辑也会在瞬息间全盘崩解碎裂！雷文，收好它，这可是能改写命运的底牌！」",
+      "next": "y4_n0611"
+    },
+    {
+      "id": "y4_n0611",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文掌心摩挲着那冰冷坚硬的暗金器械，感受着其中沉凝潜伏的恐怖逆频伟力，面色冷峻地将其贴身收纳于武装带内侧特制的铅丝皮套之中。",
+      "next": "y4_n0612"
+    },
+    {
+      "id": "y4_n0612",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "Scene I7-4｜深夜十一点五十分：骤然响起的圣殿午夜钟声",
+      "next": "y4_n0613"
+    },
+    {
+      "id": "y4_n0613",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "深夜将尽，时针距离子夜仅剩十分钟。狂暴的暴风雪依然呼啸在整座寂静的王城上空，街市上的灯火尽数熄灭，整座城市宛如一具沉睡在厚重白雪下的远古巨兽。",
+      "next": "y4_n0614"
+    },
+    {
+      "id": "y4_n0614",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文顶着凛冽的夜风与满肩冰雪，穿过厚厚积雪的庭院小径，快步返回城郊安全屋。推开主门，屋内依然维持着宜人的暖意，壁炉里的炭火被厚厚一层干柴灰覆盖，散发着持久平稳的余温。",
+      "next": "y4_n0615"
+    },
+    {
+      "id": "y4_n0615",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "在炉火边的矮桌旁，十五岁的米蕾身上披着那件柔软的厚羊毛披肩，正双手托腮坐在小板凳上打着微盹。听到门扉关合与拍落积雪的声音，少女猛地惊醒，揉了揉有些惺忪的睡眼，立刻欢快地站起身迎了上来：「雷文先生，您回来了！」",
+      "next": "y4_n0616"
+    },
+    {
+      "id": "y4_n0616",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "她熟练地上前接过雷文沾着雪粒的厚斗篷，转身从壁炉边的铁支架上端下一只小巧的粗陶奶锅。浓稠雪白的热牛奶在温火慢煨下表面结着一层金黄微皱的奶皮，散发出香甜醇厚的麦香与蜂蜜甜气：「知道您在风雪里赶路冷，我一直替您温着呢，趁热喝了祛祛寒气吧。」",
+      "next": "y4_n0617"
+    },
+    {
+      "id": "y4_n0617",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文接过温热沉实的陶碗，将滚烫香甜的牛奶一饮而尽，胃腑内的严寒瞬间被彻底驱散。看着少女眼中毫不掩饰的关心与依恋，雷文抬手轻轻揉了揉她头顶柔软的发丝，语气格外低缓温和：「夜深了，早些歇息吧，米蕾。晚安。」",
+      "next": "y4_n0618"
+    },
+    {
+      "id": "y4_n0618",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「嗯！雷文先生也晚安！」米蕾眉眼弯弯，端起空陶碗，脚步轻快地向后院起居厢房走去。",
+      "next": "y4_n0619"
+    },
+    {
+      "id": "y4_n0619",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "然而，就在安全屋内的最后一盏油灯刚刚熄灭、子夜零点的时刻即将降临的刹那——",
+      "next": "y4_n0620"
+    },
+    {
+      "id": "y4_n0620",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「咚————！！」",
+      "next": "y4_n0621"
+    },
+    {
+      "id": "y4_n0621",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "一声极其低沉、宏大、宛如巨锤猛击胸口般的沉闷钟鸣，毫无征兆地自王都最核心的纯白高塔方向轰然炸响！",
+      "next": "y4_n0622"
+    },
+    {
+      "id": "y4_n0622",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「咚！咚！咚！咚！咚！咚！咚！咚！咚！咚！咚！咚！」",
+      "next": "y4_n0623"
+    },
+    {
+      "id": "y4_n0623",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "整整十二声高亢刺耳、沉重如铅的丧钟式连击！那是唯有在王畿遭遇灭顶之灾、或圣殿教廷全域发布最高阶战备动员时方会敲响的【圣殿大警钟】！洪亮肃杀的音浪混杂着神圣法阵的强烈魔力激荡，即便相隔数十里之遥，依然震得安全屋的琉璃窗框发出一阵密集的「咯吱」颤响！",
+      "next": "y4_n0624"
+    },
+    {
+      "id": "y4_n0624",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文瞳孔瞬间收缩如针，右手在千分之一秒内稳稳按上了腰间的大剑剑柄。熟睡中的卡莲猛地从地毯上惊醒弹起，头顶赤红双耳炸毛般竖立；米蕾亦惊慌地从厢房门内探出头来。",
+      "next": "y4_n0625"
+    },
+    {
+      "id": "y4_n0625",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「砰！砰！砰！」",
+      "next": "y4_n0626"
+    },
+    {
+      "id": "y4_n0626",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "安全屋那扇刚落栓的栎木大门忽然传来了极其急促有力的叩击声！",
+      "next": "y4_n0627"
+    },
+    {
+      "id": "y4_n0627",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "雷文欺身而上拉开大门。门外呼啸的风雪席卷而入，一道身披深蓝军用防雪斗篷的干练身影撞破风帘跨步而入——来人竟是菲德莉娅！",
+      "next": "y4_n0628"
+    },
+    {
+      "id": "y4_n0628",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "这位年轻的白银骑士团长浑身覆盖着尚未融化的冰屑，连精钢臂甲与狮鹫胸甲都未来得及卸下，腰间佩剑随着她急促的步伐发出清脆的金铁撞击声。她摘下沾满飞雪的军用皮手套，那双平日里坚毅冷静的冰蓝眼眸中，此刻满是前所未有的剧烈震动与彻骨凝重：",
+      "next": "y4_n0629"
+    },
+    {
+      "id": "y4_n0629",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「雷文！出大事了！」",
+      "next": "y4_n0630"
+    },
+    {
+      "id": "y4_n0630",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "菲德莉娅一把反手将门闩死死扣上，压低了嗓音，胸膛因长途疾驰而急剧起伏：",
+      "next": "y4_n0631"
+    },
+    {
+      "id": "y4_n0631",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「就在半个时辰前，王廷最高御前会议在枢密院紧急闭门签署了最高特赦戒严令！圣殿大主教多米尼克携教廷审判厅全员入驻王都近卫统帅部，以‘防范早春魔潮全域异动’为名，正秘密拟定一份覆盖全王畿的『全域魔潮总攻与下城全面清查令』！」",
+      "next": "y4_n0632"
+    },
+    {
+      "id": "y4_n0632",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「就在半个时辰前，王廷最高御前会议在枢密院紧急闭门签署了最高特赦戒严令！圣殿大主教多米尼克携教廷审判厅全员入驻王都近卫统帅部，以‘防范早春魔潮全域异动’为名，正秘密拟定一份覆盖全王畿的【全域魔潮总攻与下城全面清查令】！」",
+      "next": "y4_n0633"
+    },
+    {
+      "id": "y4_n0633",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "菲德莉娅冰蓝的眸光如刀锋般扫过厅内众人，字字沉重如山：",
+      "next": "y4_n0634"
+    },
+    {
+      "id": "y4_n0634",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "「白银骑士团已被剥夺了下城区的日常防务管辖权，由教廷神圣裁决军与王室重装禁卫联手全面接管！最迟等到下个月初春雪融之时……全城大清洗的战火，就将全面烧遍下城区的每一寸石板路！」",
+      "next": "y4_n0635"
+    },
+    {
+      "id": "y4_n0635",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "屋外狂暴的风雪疯狂拍打着屋檐，远方高塔上的圣殿丧钟依然在黑夜深处沉闷悲鸣。雷文静静地立在门厅中央，肩头的绯红斗篷在灌入的寒风中猎猎翻卷。",
+      "next": "y4_n0636"
+    },
+    {
+      "id": "y4_n0636",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "漫长而压抑的蛰伏与温存，在此刻终于彻底画下了句点。一场席卷王城每一具血肉与灵魂的毁灭风暴，已然拉开了血腥的铁幕！",
+      "next": "y4_n0637"
+    },
+    {
+      "id": "y4_n0637",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "系统结算与节点状态更新",
+      "next": "y4_n0638"
+    },
+    {
+      "id": "y4_n0638",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "{",
+      "next": "y4_n0639"
+    },
+    {
+      "id": "y4_n0639",
+      "section": "EXPEDITION_Y4",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "\"system_type\"",
+      "text": "\"Intermission_Evaluation\",",
+      "next": "y4_n0640"
+    },
+    {
+      "id": "y4_n0640",
+      "section": "EXPEDITION_Y4",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "\"node_id\"",
+      "text": "\"INT_Y5_WINTER_07\",",
+      "next": "y4_n0641"
+    },
+    {
+      "id": "y4_n0641",
+      "section": "EXPEDITION_Y4",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "\"calendar_date\"",
+      "text": "\"Year 5 - January 18\",",
+      "next": "y4_n0642"
+    },
+    {
+      "id": "y4_n0642",
+      "section": "EXPEDITION_Y4",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "\"rewards\"",
+      "text": "{",
+      "next": "y4_n0643"
+    },
+    {
+      "id": "y4_n0643",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "\"favorability_change\": 0,",
+      "next": "y4_n0644"
+    },
+    {
+      "id": "y4_n0644",
+      "section": "EXPEDITION_Y4",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "\"trust_change\"",
+      "text": "0,",
+      "next": "y4_n0645"
+    },
+    {
+      "id": "y4_n0645",
+      "section": "EXPEDITION_Y4",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "\"funds_change\"",
+      "text": "0,",
+      "next": "y4_n0646"
+    },
+    {
+      "id": "y4_n0646",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "\"soul_wear_recovery\": -10",
+      "next": "y4_n0647"
+    },
+    {
+      "id": "y4_n0647",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "},",
+      "next": "y4_n0648"
+    },
+    {
+      "id": "y4_n0648",
+      "section": "EXPEDITION_Y4",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "\"flags_updated\"",
+      "text": "{",
+      "next": "y4_n0649"
+    },
+    {
+      "id": "y4_n0649",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "\"metaState.seen_scenes\": [",
+      "next": "y4_n0650"
+    },
+    {
+      "id": "y4_n0650",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "\"INT_Y5_WINTER_07\"",
+      "next": "y4_n0651"
+    },
+    {
+      "id": "y4_n0651",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "],",
+      "next": "y4_n0652"
+    },
+    {
+      "id": "y4_n0652",
+      "section": "EXPEDITION_Y4",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "\"intel_flags\"",
+      "text": "[",
+      "next": "y4_n0653"
+    },
+    {
+      "id": "y4_n0653",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "\"mille_15yo_new_cape_lining\",",
+      "next": "y4_n0654"
+    },
+    {
+      "id": "y4_n0654",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "\"yvresse_past_scar_warm_ointment_delivered\",",
+      "next": "y4_n0655"
+    },
+    {
+      "id": "y4_n0655",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "\"yvresse_heart_barrier_pierced\",",
+      "next": "y4_n0656"
+    },
+    {
+      "id": "y4_n0656",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "\"nuer_bitter_iron_herb_cleansed\",",
+      "next": "y4_n0657"
+    },
+    {
+      "id": "y4_n0657",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "\"nuer_pledge_not_return_shadow_raven\",",
+      "next": "y4_n0658"
+    },
+    {
+      "id": "y4_n0658",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "\"reverse_frequency_resonance_wedge_forged\",",
+      "next": "y4_n0659"
+    },
+    {
+      "id": "y4_n0659",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "\"sanctuary_midnight_alarm_bell_sounded\",",
+      "next": "y4_n0660"
+    },
+    {
+      "id": "y4_n0660",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "\"archbishop_dominic_subcity_purge_decree\"",
+      "next": "y4_n0661"
+    },
+    {
+      "id": "y4_n0661",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "],",
+      "next": "y4_n0662"
+    },
+    {
+      "id": "y4_n0662",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "\"key_items_acquired\": [",
+      "next": "y4_n0663"
+    },
+    {
+      "id": "y4_n0663",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "\"Reverse_Frequency_Resonance_Wedge\"",
+      "next": "y4_n0664"
+    },
+    {
+      "id": "y4_n0664",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "]",
+      "next": "y4_n0665"
+    },
+    {
+      "id": "y4_n0665",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "},",
+      "next": "y4_n0666"
+    },
+    {
+      "id": "y4_n0666",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "\"next_progression\": {",
+      "next": "y4_n0667"
+    },
+    {
+      "id": "y4_n0667",
+      "section": "EXPEDITION_Y4",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "\"target_node\"",
+      "text": "\"CHAPTER_04_SHATTERED_FILTER_AND_DUNGEON_MOON\",",
+      "next": "y4_n0668"
+    },
+    {
+      "id": "y4_n0668",
+      "section": "EXPEDITION_Y4",
+      "type": "dialogue",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "speaker": "\"scheduled_date\"",
+      "text": "\"Year 5 - Late February\",",
+      "next": "y4_n0669"
+    },
+    {
+      "id": "y4_n0669",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "\"preparation_state\": \"Fourth_Chapter_Storm_Preparation\"",
+      "next": "y4_n0670"
+    },
+    {
+      "id": "y4_n0670",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "}",
+      "next": "y4_n0671"
+    },
+    {
+      "id": "y4_n0671",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "}",
+      "next": "y4_n0672"
+    },
+    {
+      "id": "y4_n0672",
+      "section": "EXPEDITION_Y4",
+      "type": "narration",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "",
+      "next": "y4_n0672_end"
+    },
+    {
+      "id": "y4_n0672_end",
+      "section": "EXPEDITION_Y4",
+      "type": "chapter_end",
+      "bg": "BG-25_snowy_road_camp.webp",
+      "bgm": "BGM-04",
+      "text": "第 4 年远征间章完结",
+      "next": null
+    }
+  ]
+}

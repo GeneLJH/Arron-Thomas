@@ -16,7 +16,13 @@ import {
   FRONTLINE_HEROES,
   SUPPORT_CARD_CATALOG,
 } from '../data/gameCatalog';
-import { CHARACTER_REGISTRY, MOB_REGISTRY, isRealAssetAvailable, resolveBgAsset } from '../config/assetRegistry';
+import {
+  CHARACTER_REGISTRY,
+  isRealAssetAvailable,
+  resolveBgAsset,
+  resolveCharacterBySpeakerId,
+  resolveMobAsset,
+} from '../config/assetRegistry';
 import {
   DEFAULT_BATTLE_TUTORIAL_STEPS,
   createBattleState,
@@ -31,6 +37,8 @@ import { ParticleCanvas } from './ParticleCanvas';
 import { BaroqueFrame } from './BaroqueFrame';
 import { BreakAttrIcon, ItemSvgIcon, SilverCoinIcon } from './SvgIcons';
 import { PocketWatchBadge } from './PocketWatchBadge';
+import { TopAudioControl } from './TopAudioControl';
+import { audioManager } from '../utils/AudioManager';
 import { ANDROID_BACK_MODAL_EVENT } from '../utils/androidBackHandler';
 import type {
   BattleResultSummary,
@@ -112,6 +120,11 @@ export const BattleStage: React.FC<BattleStageProps> = ({
   const [ngSnowFlash, setNgSnowFlash] = useState(false);
   const [lungeActorId, setLungeActorId] = useState<string | null>(null);
   const [hitUnitId, setHitUnitId] = useState<string | null>(null);
+
+  // Trigger encounter BGM via AudioManager (crossfades smoothly, preserves same-track continuity)
+  useEffect(() => {
+    void audioManager.playBgm(battle.encounter.bgm || 'BGM-06');
+  }, [battle.encounter.id, battle.encounter.bgm]);
   const [damageFloat, setDamageFloat] = useState<{ unitId: string; val: number } | null>(null);
 
   const tutorialSteps =
@@ -305,7 +318,11 @@ export const BattleStage: React.FC<BattleStageProps> = ({
         <div className="flex items-center gap-1.5" data-testid="ct-action-bar">
           {battle.turnOrderPreview.slice(0, 8).map((slot, idx) => {
             const isEnemy = slot.side === 'enemy';
-            const charEntry = CHARACTER_REGISTRY[slot.unitId];
+            const charEntry =
+              CHARACTER_REGISTRY[slot.unitId] ||
+              (slot.unitId.toLowerCase().startsWith('boss_')
+                ? resolveCharacterBySpeakerId(slot.unitId, false, slot.name)
+                : null);
             return (
               <div
                 key={`${slot.unitId}_${idx}`}
@@ -365,6 +382,7 @@ export const BattleStage: React.FC<BattleStageProps> = ({
               <span>撤离</span>
             </button>
           )}
+          <TopAudioControl compact />
         </div>
       </div>
 
@@ -521,8 +539,12 @@ export const BattleStage: React.FC<BattleStageProps> = ({
             const hpPct = Math.max(0, Math.min(100, (enemy.hp / enemy.maxHp) * 100));
             const isBossOrElite = enemy.archetype === 'boss' || enemy.archetype === 'elite';
 
-            const charAsset = CHARACTER_REGISTRY[enemy.id];
-            const mobAsset = MOB_REGISTRY[enemy.id];
+            const charAsset =
+              CHARACTER_REGISTRY[enemy.id] ||
+              (enemy.id.toLowerCase().startsWith('boss_')
+                ? resolveCharacterBySpeakerId(enemy.id, false, enemy.name)
+                : null);
+            const mobAsset = resolveMobAsset(enemy.id);
             const hasRealEnemyCutout = Boolean(
               (charAsset?.hasRealPortrait && isRealAssetAvailable(charAsset.src)) ||
                 (mobAsset && isRealAssetAvailable(mobAsset.src))

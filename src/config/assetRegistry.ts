@@ -1,3 +1,5 @@
+import { ALL_EXPRESSION_ASSET_PATHS } from './expressionRegistry';
+
 export type ParticlePreset =
   | 'THRONE_BURNING'
   | 'SLUM_RAIN'
@@ -35,6 +37,8 @@ export interface CharacterAssetEntry {
   id: string;
   src: string;
   hasRealPortrait?: boolean;
+  /** True when the WebP asset is an opaque rectangular portrait (no alpha cutout) and should be framed in a Baroque portrait card on VN stage. */
+  isOpaquePortrait?: boolean;
   name: string;
   moniker: string;
   faction: string;
@@ -53,6 +57,9 @@ export interface CgAssetEntry {
   gradient: string;
   accentColor: string;
   differentialGroup?: string;
+  /** Optional NG+ (loop >= 2 or ng_plus_active) cognitive-rift reality CG shown as a brief glitch flash over the illusion CG. */
+  ngPlusRealityId?: string;
+  ngPlusRealitySrc?: string;
 }
 
 export interface MobAssetEntry {
@@ -85,10 +92,11 @@ export const UI_ASSETS = {
 export const DIFFERENTIAL_CG_PAIRS: ReadonlyArray<readonly [string, string]> = [
   ['CG-P01a', 'CG-P01b'],
   ['CG-P02a', 'CG-P02b'],
+  ['CG-M03_FILTER', 'CG-M03_REALITY'],
 ];
 
-// Exact manifest of all 64 real WebP assets verified under public/assets/{ui,sprites,bg,mobs,cg}/
-// Guarantees 100% accurate URLs and ZERO 404 probes for not-yet-uploaded future Ch3-5 placeholder slots.
+// Exact manifest of all verified real WebP assets under public/assets/{ui,sprites,bosses,bg,mobs,cg}/
+// Guarantees 100% accurate URLs and ZERO 404 probes for not-yet-uploaded friendly NPC / future CG slots.
 export const AVAILABLE_REAL_ASSETS: ReadonlySet<string> = new Set([
   // UI & 8-Frame SD (11)
   './assets/ui/ui_dialogue_box_crimson_gold.webp',
@@ -122,20 +130,61 @@ export const AVAILABLE_REAL_ASSETS: ReadonlySet<string> = new Set([
   './assets/sprites/14_索莱尔_白金太阳圣女袍.webp',
   './assets/sprites/15_露娜_白薄纱囚服.webp',
 
-  // 5 Prologue Event CGs (1920x1080)
+  // 25 Character Expression Differential Sprites (01_米蕾_幼年, 02_菲德莉娅, 05_布兰琪)
+  ...ALL_EXPRESSION_ASSET_PATHS,
+
+  // 16 Villain & Expedition Boss Portraits (public/assets/bosses/*.webp)
+  './assets/bosses/boss_01_scar.webp',
+  './assets/bosses/boss_02_jager.webp',
+  './assets/bosses/boss_03_victor.webp',
+  './assets/bosses/boss_04_marcus.webp',
+  './assets/bosses/boss_05_ignaz.webp',
+  './assets/bosses/boss_06_gold.webp',
+  './assets/bosses/boss_07_judas.webp',
+  './assets/bosses/boss_08_corvo.webp',
+  './assets/bosses/boss_09_dominic.webp',
+  './assets/bosses/boss_10_mors.webp',
+  './assets/bosses/boss_11_balk.webp',
+  './assets/bosses/boss_12_king_rex.webp',
+  './assets/bosses/boss_exp01_frost_behemoth.webp',
+  './assets/bosses/boss_exp02_swamp_captain.webp',
+  './assets/bosses/boss_exp03_crystal_golem.webp',
+  './assets/bosses/boss_exp04_militia_commander.webp',
+
+  // 8 Prologue Event CGs (including M03 illusion/NG+ reality pair & P02c kill-Milia branch)
   './assets/cg/CG-P01a_throne_king_base.webp',
   './assets/cg/CG-P01b_throne_king_toast.webp',
   './assets/cg/CG-P02a_alley_milia_bread.webp',
   './assets/cg/CG-P02b_alley_cloak_armor.webp',
   './assets/cg/CG-P03_safehouse_toast_bun.webp',
+  './assets/aistudio/Anima______00130__e0f61360.png',
+  './assets/aistudio/CG_Diff_Base_00004__e9ff5646.png',
+  './assets/aistudio/Anima______00133__d7797b85.png',
 
-  // 6 Demo Battle Mobs (1024x1024 Transparent Left-Facing)
+  // Full 23 Battle Mobs (Transparent Left-Facing WebP under public/assets/mobs/)
   './assets/mobs/mob_grain_shadow.webp',
   './assets/mobs/mob_thug.webp',
   './assets/mobs/mob_crossbow.webp',
   './assets/mobs/mob_bomber.webp',
   './assets/mobs/mob_arson_merc.webp',
   './assets/mobs/mob_victor_guard.webp',
+  './assets/mobs/mob_snow_wolf.webp',
+  './assets/mobs/mob_iron_borer.webp',
+  './assets/mobs/mob_frost_golem.webp',
+  './assets/mobs/mob_spore_bat.webp',
+  './assets/mobs/mob_rift_wraith.webp',
+  './assets/mobs/mob_heavy_shield.webp',
+  './assets/mobs/mob_chain_hunter.webp',
+  './assets/mobs/mob_royal_halberdier.webp',
+  './assets/mobs/mob_obsidian_guard.webp',
+  './assets/mobs/mob_flag_bearer.webp',
+  './assets/mobs/mob_royal_lancer.webp',
+  './assets/mobs/mob_temple_monk.webp',
+  './assets/mobs/mob_temple_priest.webp',
+  './assets/mobs/mob_poison_agent.webp',
+  './assets/mobs/mob_rogue_crow.webp',
+  './assets/mobs/mob_crystal_mage.webp',
+  './assets/mobs/mob_arcane_turret.webp',
 
   // 27 Scene Backgrounds (BG-01 through BG-26 + BG-20b, 1920x1080)
   './assets/bg/BG-01_slum_alley_rain.webp',
@@ -233,7 +282,7 @@ export function preloadCoreAndChapterAssets(chapterId?: string): string[] {
   }
 
   if (!chapterId || chapterId === 'PROLOGUE') {
-    for (const cgId of ['CG-P02a', 'CG-P02b', 'CG-P03']) {
+    for (const cgId of ['CG-P02a', 'CG-P02b', 'CG-P02c', 'CG-P03', 'CG-M03_FILTER', 'CG-M03_REALITY']) {
       const cg = CG_REGISTRY[cgId];
       if (cg?.src) urls.add(cg.src);
     }
@@ -575,6 +624,19 @@ const BG_ALIAS_MAP: Record<string, { key: keyof typeof BG_REGISTRY; titleOverrid
   'BG-14_riverside_snow_night.webp': { key: 'BG-10', titleOverride: '雪夜河岸货道', particleOverride: 'WINTER_SNOW' },
   'BG-15_north_warehouse_snow.webp': { key: 'BG-11', titleOverride: '城外北仓雪原 · 官粮大仓', particleOverride: 'WINTER_SNOW' },
   'BG-16_garrison_courtyard_snow.webp': { key: 'BG-19', titleOverride: '近卫团卫戍庭院 · 飞雪石阶', particleOverride: 'WINTER_SNOW' },
+
+  // v2.0 Full-Script Semantic BG Filenames (33 imported JSONs under public/data/)
+  'BG-01_throne_hall_intact.webp': { key: 'BG-20', titleOverride: '艾尔登王座大殿' },
+  'BG-02_rainy_alley.webp': { key: 'BG-01', titleOverride: '冷雨死胡同 · 贫民窟暗巷', particleOverride: 'SLUM_RAIN' },
+  'BG-03_safehouse_attic.webp': { key: 'BG-05', titleOverride: '贫民窟安全屋 · 暖灯阁楼', particleOverride: 'SAFEHOUSE_WARM' },
+  'BG-05_town_tavern_warm.webp': { key: 'BG-07', titleOverride: '黑夜地下酒馆 · 绯酿吧台', particleOverride: 'SAFEHOUSE_WARM' },
+  'BG-06_forge_workshop.webp': { key: 'BG-09', titleOverride: '地下魔导工坊 · 齿轮与熔炉', particleOverride: 'THRONE_BURNING' },
+  'BG-07_underground_clinic.webp': { key: 'BG-03', titleOverride: '半地下医馆 · 苦艾烛光', particleOverride: 'SAFEHOUSE_WARM' },
+  'BG-10_riverbank_dock.webp': { key: 'BG-06', titleOverride: '河岸码头与暗巷', particleOverride: 'BLACKMARKET_DUSK' },
+  'BG-12_palace_rose_greenhouse.webp': { key: 'BG-22', titleOverride: '纯白玫瑰温室', particleOverride: 'SAFEHOUSE_WARM' },
+  'BG-14_cathedral_hall.webp': { key: 'BG-16', titleOverride: '圣辉大教堂 · 穹顶正厅', particleOverride: 'SAFEHOUSE_WARM' },
+  'BG-16_forbidden_library_tower.webp': { key: 'BG-21', titleOverride: '王宫禁书馆 · 秘录高塔', particleOverride: 'SAFEHOUSE_WARM' },
+  'BG-25_snowy_road_camp.webp': { key: 'BG-25', titleOverride: '风雪官道 · 远征营地', particleOverride: 'WINTER_SNOW' },
 };
 
 export function resolveBgAsset(bgId?: string): BgAssetEntry {
@@ -837,10 +899,26 @@ export const CHARACTER_REGISTRY: Record<string, CharacterAssetEntry> = {
     crestKind: 'bell',
     poseDefault: '白薄纱囚服 · 低眸静候',
   },
+  // 16 Real Villain & Expedition Boss Portraits (public/assets/bosses/*.webp)
+  boss_01_scar: {
+    id: 'boss_01_scar',
+    src: './assets/bosses/boss_01_scar.webp',
+    hasRealPortrait: true,
+    isOpaquePortrait: true,
+    name: '斯卡尔·布鲁特',
+    moniker: '黑牙恶霸 · 碎骨斧',
+    faction: '黑牙帮',
+    roleTag: '第一章 BOSS',
+    primaryColor: '#7F1D1D',
+    secondaryColor: '#B45309',
+    crestKind: 'skull',
+    poseDefault: '巨斧蓄力 · 狰狞狂笑',
+  },
   boss_skar: {
     id: 'boss_skar',
-    src: './assets/sprites/boss_skar.webp',
-    hasRealPortrait: false,
+    src: './assets/bosses/boss_01_scar.webp',
+    hasRealPortrait: true,
+    isOpaquePortrait: true,
     name: '斯卡尔·布鲁特',
     moniker: '黑牙恶霸 · 碎骨斧',
     faction: '黑牙帮',
@@ -863,10 +941,11 @@ export const CHARACTER_REGISTRY: Record<string, CharacterAssetEntry> = {
     crestKind: 'flame',
     poseDefault: '大剑横肩 · 灼烈战意',
   },
-  boss_jager: {
-    id: 'boss_jager',
-    src: './assets/sprites/boss_jager.webp',
-    hasRealPortrait: false,
+  boss_02_jager: {
+    id: 'boss_02_jager',
+    src: './assets/bosses/boss_02_jager.webp',
+    hasRealPortrait: true,
+    isOpaquePortrait: true,
     name: '耶格·冯·胡特',
     moniker: '雪夜猎弩 · 捕奴头子',
     faction: '马库斯雇佣暗线',
@@ -876,10 +955,25 @@ export const CHARACTER_REGISTRY: Record<string, CharacterAssetEntry> = {
     crestKind: 'spear',
     poseDefault: '倒钩重弩 · 阴冷瞄准',
   },
-  boss_victor: {
-    id: 'boss_victor',
-    src: './assets/sprites/boss_victor.webp',
-    hasRealPortrait: false,
+  boss_jager: {
+    id: 'boss_jager',
+    src: './assets/bosses/boss_02_jager.webp',
+    hasRealPortrait: true,
+    isOpaquePortrait: true,
+    name: '耶格·冯·胡特',
+    moniker: '雪夜猎弩 · 捕奴头子',
+    faction: '马库斯雇佣暗线',
+    roleTag: '第二章 精英',
+    primaryColor: '#4C1D24',
+    secondaryColor: '#94A3B8',
+    crestKind: 'spear',
+    poseDefault: '倒钩重弩 · 阴冷瞄准',
+  },
+  boss_03_victor: {
+    id: 'boss_03_victor',
+    src: './assets/bosses/boss_03_victor.webp',
+    hasRealPortrait: true,
+    isOpaquePortrait: true,
     name: '维克多·德·凡特',
     moniker: '镀金圣壁 · 近卫副团长',
     faction: '王城第二近卫队',
@@ -889,23 +983,24 @@ export const CHARACTER_REGISTRY: Record<string, CharacterAssetEntry> = {
     crestKind: 'shield',
     poseDefault: '鎏金塔盾 · 傲慢俯视',
   },
-  king_rex: {
-    id: 'king_rex',
-    src: './assets/sprites/npc_rex.webp',
-    hasRealPortrait: false,
-    name: '雷克斯',
-    moniker: '伪金王座 · 国王',
-    faction: '艾尔登王室',
-    roleTag: '王室暴君',
-    primaryColor: '#7A1219',
-    secondaryColor: '#D4AF37',
-    crestKind: 'crown',
-    poseDefault: '高踞王座 · 醉态狂妄',
+  boss_victor: {
+    id: 'boss_victor',
+    src: './assets/bosses/boss_03_victor.webp',
+    hasRealPortrait: true,
+    isOpaquePortrait: true,
+    name: '维克多·德·凡特',
+    moniker: '镀金圣壁 · 近卫副团长',
+    faction: '王城第二近卫队',
+    roleTag: '第二章 BOSS',
+    primaryColor: '#B8860B',
+    secondaryColor: '#7C1D28',
+    crestKind: 'shield',
+    poseDefault: '鎏金塔盾 · 傲慢俯视',
   },
-  marcus: {
-    id: 'marcus',
-    src: './assets/sprites/npc_marcus.webp',
-    hasRealPortrait: false,
+  boss_04_marcus: {
+    id: 'boss_04_marcus',
+    src: './assets/bosses/boss_04_marcus.webp',
+    hasRealPortrait: true,
     name: '马库斯',
     moniker: '囤粮黑手 · 巨商',
     faction: '马库斯商行',
@@ -915,6 +1010,244 @@ export const CHARACTER_REGISTRY: Record<string, CharacterAssetEntry> = {
     crestKind: 'scale',
     poseDefault: '摩挲银戒 · 阴鸷冷笑',
   },
+  marcus: {
+    id: 'marcus',
+    src: './assets/bosses/boss_04_marcus.webp',
+    hasRealPortrait: true,
+    name: '马库斯',
+    moniker: '囤粮黑手 · 巨商',
+    faction: '马库斯商行',
+    roleTag: '商会反派',
+    primaryColor: '#6B421B',
+    secondaryColor: '#C82333',
+    crestKind: 'scale',
+    poseDefault: '摩挲银戒 · 阴鸷冷笑',
+  },
+  boss_05_ignaz: {
+    id: 'boss_05_ignaz',
+    src: './assets/bosses/boss_05_ignaz.webp',
+    hasRealPortrait: true,
+    isOpaquePortrait: true,
+    name: '伊格纳茨',
+    moniker: '白衣之毒 · 宫廷炼金师',
+    faction: '内务秘药署',
+    roleTag: '反派 BOSS',
+    primaryColor: '#4D7C0F',
+    secondaryColor: '#D4AF37',
+    crestKind: 'skull',
+    poseDefault: '执毒药瓶 · 诡谲微笑',
+  },
+  boss_06_gold: {
+    id: 'boss_06_gold',
+    src: './assets/bosses/boss_06_gold.webp',
+    hasRealPortrait: true,
+    isOpaquePortrait: true,
+    name: '戈尔德',
+    moniker: '贪婪账房 · 财政督办',
+    faction: '艾尔登税署',
+    roleTag: '反派 BOSS',
+    primaryColor: '#A16207',
+    secondaryColor: '#F3D98B',
+    crestKind: 'scale',
+    poseDefault: '金秤在握 · 唯利是图',
+  },
+  boss_07_judas: {
+    id: 'boss_07_judas',
+    src: './assets/bosses/boss_07_judas.webp',
+    hasRealPortrait: true,
+    isOpaquePortrait: true,
+    name: '犹大',
+    moniker: '伪圣审判官',
+    faction: '圣辉审讯庭',
+    roleTag: '反派 BOSS',
+    primaryColor: '#991B1B',
+    secondaryColor: '#F3D98B',
+    crestKind: 'spear',
+    poseDefault: '高举圣印 · 狂热肃清',
+  },
+  boss_08_corvo: {
+    id: 'boss_08_corvo',
+    src: './assets/bosses/boss_08_corvo.webp',
+    hasRealPortrait: true,
+    name: '科尔沃',
+    moniker: '黑鸦暗探首领',
+    faction: '王室密探署',
+    roleTag: '反派 BOSS',
+    primaryColor: '#1E293B',
+    secondaryColor: '#C82333',
+    crestKind: 'blade',
+    poseDefault: '黑鸦斗篷 · 影刃出鞘',
+  },
+  boss_09_dominic: {
+    id: 'boss_09_dominic',
+    src: './assets/bosses/boss_09_dominic.webp',
+    hasRealPortrait: true,
+    name: '多米尼克',
+    moniker: '圣辉大主教',
+    faction: '圣辉大教堂',
+    roleTag: '教廷 BOSS',
+    primaryColor: '#B45309',
+    secondaryColor: '#FEF3C7',
+    crestKind: 'crown',
+    poseDefault: '白金法杖 · 虚伪神恩',
+  },
+  boss_10_mors: {
+    id: 'boss_10_mors',
+    src: './assets/bosses/boss_10_mors.webp',
+    hasRealPortrait: true,
+    name: '莫尔斯',
+    moniker: '深渊执行官',
+    faction: '禁塔深处',
+    roleTag: '反派 BOSS',
+    primaryColor: '#4C1D95',
+    secondaryColor: '#C82333',
+    crestKind: 'skull',
+    poseDefault: '黑雾缭绕 · 死寂降临',
+  },
+  boss_11_balk: {
+    id: 'boss_11_balk',
+    src: './assets/bosses/boss_11_balk.webp',
+    hasRealPortrait: true,
+    name: '巴尔克',
+    moniker: '铁血禁军统帅',
+    faction: '王宫禁军',
+    roleTag: '王城 BOSS',
+    primaryColor: '#7C2D12',
+    secondaryColor: '#D4AF37',
+    crestKind: 'shield',
+    poseDefault: '重铠巨戟 · 镇守王门',
+  },
+  boss_12_king_rex: {
+    id: 'boss_12_king_rex',
+    src: './assets/bosses/boss_12_king_rex.webp',
+    hasRealPortrait: true,
+    name: '雷克斯',
+    moniker: '伪金王座 · 国王',
+    faction: '艾尔登王室',
+    roleTag: '王室暴君',
+    primaryColor: '#7A1219',
+    secondaryColor: '#D4AF37',
+    crestKind: 'crown',
+    poseDefault: '高踞王座 · 醉态狂妄',
+  },
+  king_rex: {
+    id: 'king_rex',
+    src: './assets/bosses/boss_12_king_rex.webp',
+    hasRealPortrait: true,
+    name: '雷克斯',
+    moniker: '伪金王座 · 国王',
+    faction: '艾尔登王室',
+    roleTag: '王室暴君',
+    primaryColor: '#7A1219',
+    secondaryColor: '#D4AF37',
+    crestKind: 'crown',
+    poseDefault: '高踞王座 · 醉态狂妄',
+  },
+  boss_exp01_frost_behemoth: {
+    id: 'boss_exp01_frost_behemoth',
+    src: './assets/bosses/boss_exp01_frost_behemoth.webp',
+    hasRealPortrait: true,
+    name: '寒岩巨兽 · 霜脊暴熊',
+    moniker: '融雪商道关底 BOSS',
+    faction: '冰谷魔物',
+    roleTag: '远征关底 BOSS',
+    primaryColor: '#1D4ED8',
+    secondaryColor: '#93C5FD',
+    crestKind: 'skull',
+    poseDefault: '霜晶披甲 · 咆哮震谷',
+  },
+  boss_frost_ridge_bear: {
+    id: 'boss_frost_ridge_bear',
+    src: './assets/bosses/boss_exp01_frost_behemoth.webp',
+    hasRealPortrait: true,
+    name: '寒岩巨兽 · 霜脊暴熊',
+    moniker: '融雪商道关底 BOSS',
+    faction: '冰谷魔物',
+    roleTag: '远征关底 BOSS',
+    primaryColor: '#1D4ED8',
+    secondaryColor: '#93C5FD',
+    crestKind: 'skull',
+    poseDefault: '霜晶披甲 · 咆哮震谷',
+  },
+  boss_exp02_swamp_captain: {
+    id: 'boss_exp02_swamp_captain',
+    src: './assets/bosses/boss_exp02_swamp_captain.webp',
+    hasRealPortrait: true,
+    name: '黑沼流寇大统领',
+    moniker: '黑沼泽商路关底 BOSS',
+    faction: '黑沼流寇',
+    roleTag: '远征关底 BOSS',
+    primaryColor: '#14532D',
+    secondaryColor: '#86EFAC',
+    crestKind: 'blade',
+    poseDefault: '魔气缠身 · 毒刃横挥',
+  },
+  boss_swamp_bandit_chief: {
+    id: 'boss_swamp_bandit_chief',
+    src: './assets/bosses/boss_exp02_swamp_captain.webp',
+    hasRealPortrait: true,
+    name: '黑沼流寇大统领',
+    moniker: '黑沼泽商路关底 BOSS',
+    faction: '黑沼流寇',
+    roleTag: '远征关底 BOSS',
+    primaryColor: '#14532D',
+    secondaryColor: '#86EFAC',
+    crestKind: 'blade',
+    poseDefault: '魔气缠身 · 毒刃横挥',
+  },
+  boss_exp03_crystal_golem: {
+    id: 'boss_exp03_crystal_golem',
+    src: './assets/bosses/boss_exp03_crystal_golem.webp',
+    hasRealPortrait: true,
+    name: '失控古魔导晶核巨像',
+    moniker: '赤晶废矿关底 BOSS',
+    faction: '古代遗构',
+    roleTag: '远征关底 BOSS',
+    primaryColor: '#9F1239',
+    secondaryColor: '#FDE047',
+    crestKind: 'gear',
+    poseDefault: '赤晶过载 · 重锤轰鸣',
+  },
+  boss_ancient_crystal_colossus: {
+    id: 'boss_ancient_crystal_colossus',
+    src: './assets/bosses/boss_exp03_crystal_golem.webp',
+    hasRealPortrait: true,
+    name: '失控古魔导晶核巨像',
+    moniker: '赤晶废矿关底 BOSS',
+    faction: '古代遗构',
+    roleTag: '远征关底 BOSS',
+    primaryColor: '#9F1239',
+    secondaryColor: '#FDE047',
+    crestKind: 'gear',
+    poseDefault: '赤晶过载 · 重锤轰鸣',
+  },
+  boss_exp04_militia_commander: {
+    id: 'boss_exp04_militia_commander',
+    src: './assets/bosses/boss_exp04_militia_commander.webp',
+    hasRealPortrait: true,
+    name: '北境溃军前锋统领',
+    moniker: '北境荒原关底 BOSS',
+    faction: '北境溃军',
+    roleTag: '远征关底 BOSS',
+    primaryColor: '#7F1D1D',
+    secondaryColor: '#E5E7EB',
+    crestKind: 'spear',
+    poseDefault: '残甲染血 · 死战不退',
+  },
+  boss_north_vanguard_commander: {
+    id: 'boss_north_vanguard_commander',
+    src: './assets/bosses/boss_exp04_militia_commander.webp',
+    hasRealPortrait: true,
+    name: '北境溃军前锋统领',
+    moniker: '北境荒原关底 BOSS',
+    faction: '北境溃军',
+    roleTag: '远征关底 BOSS',
+    primaryColor: '#7F1D1D',
+    secondaryColor: '#E5E7EB',
+    crestKind: 'spear',
+    poseDefault: '残甲染血 · 死战不退',
+  },
+  // Friendly NPC Baroque Placeholder Cards (unproduced portraits stay dark crimson-gold cards)
   volt: {
     id: 'volt',
     src: './assets/sprites/npc_volt.webp',
@@ -956,8 +1289,49 @@ export const CHARACTER_REGISTRY: Record<string, CharacterAssetEntry> = {
   },
 };
 
+/**
+ * Resolve character portrait strictly by `speakerId` (v2.0 JSON schema).
+ * - Whenever `speakerId` starts with `"boss_"`, prioritizes `./assets/bosses/${speakerId}.webp`.
+ */
+export function resolveCharacterBySpeakerId(
+  speakerId?: string,
+  adultAwakened = false,
+  speakerDisplayName?: string
+): CharacterAssetEntry | null {
+  if (!speakerId) return null;
+  const raw = speakerId.trim();
+  if (!raw) return null;
+  const lower = raw.toLowerCase();
+
+  if (lower.startsWith('boss_')) {
+    if (CHARACTER_REGISTRY[lower]) return CHARACTER_REGISTRY[lower];
+    const bossSrc = `./assets/bosses/${lower}.webp`;
+    const available = isRealAssetAvailable(bossSrc);
+    return {
+      id: lower,
+      src: bossSrc,
+      hasRealPortrait: available,
+      name: speakerDisplayName || raw,
+      moniker: '反派强敌',
+      faction: '敌对阵营',
+      roleTag: 'BOSS',
+      primaryColor: '#7F1D1D',
+      secondaryColor: '#D4AF37',
+      crestKind: 'skull',
+      poseDefault: '威压逼近',
+    };
+  }
+
+  if (CHARACTER_REGISTRY[lower]) return CHARACTER_REGISTRY[lower];
+  return resolveCharacterBySpriteId(raw, adultAwakened);
+}
+
 export function resolveCharacterBySpriteId(spriteId?: string, adultAwakened = false): CharacterAssetEntry | null {
   if (!spriteId) return null;
+  const lower = spriteId.trim().toLowerCase();
+  if (lower.startsWith('boss_') && CHARACTER_REGISTRY[lower]) {
+    return CHARACTER_REGISTRY[lower];
+  }
   const u = spriteId.toUpperCase();
   if (u.includes('REVEN')) return CHARACTER_REGISTRY.reven;
   if (u.includes('MILIA_CHILD')) return CHARACTER_REGISTRY.milia;
@@ -970,25 +1344,45 @@ export function resolveCharacterBySpriteId(spriteId?: string, adultAwakened = fa
   if (u.includes('ANIMA')) return CHARACTER_REGISTRY.anima;
   if (u.includes('KAREN')) return CHARACTER_REGISTRY.karen;
   if (u.includes('AURELIA')) return CHARACTER_REGISTRY.aurelia;
-  if (u.includes('NOOR')) return CHARACTER_REGISTRY.noor;
-  if (u.includes('TICTA')) return CHARACTER_REGISTRY.ticta;
+  if (u.includes('NOOR') || u.includes('NULL')) return CHARACTER_REGISTRY.noor;
+  if (u.includes('TICTA') || u.includes('TICKTA')) return CHARACTER_REGISTRY.ticta;
   if (u.includes('IVRESSE') || u.includes('YVRESSE')) return CHARACTER_REGISTRY.ivresse;
   if (u.includes('ELENA')) return CHARACTER_REGISTRY.elena;
   if (u.includes('CLAIRE')) return CHARACTER_REGISTRY.claire;
   if (u.includes('SOLEIL')) return CHARACTER_REGISTRY.soleil;
   if (u.includes('LUNA')) return CHARACTER_REGISTRY.luna;
   if (u.includes('REX')) return CHARACTER_REGISTRY.king_rex;
-  if (u.includes('SKAR')) return CHARACTER_REGISTRY.boss_skar;
+  if (u.includes('SKAR') || u.includes('SCAR')) return CHARACTER_REGISTRY.boss_skar;
   if (u.includes('JAGER')) return CHARACTER_REGISTRY.boss_jager;
   if (u.includes('VICTOR')) return CHARACTER_REGISTRY.boss_victor;
   if (u.includes('MARCUS')) return CHARACTER_REGISTRY.marcus;
+  if (u.includes('IGNAZ')) return CHARACTER_REGISTRY.boss_05_ignaz;
+  if (u.includes('GOLD')) return CHARACTER_REGISTRY.boss_06_gold;
+  if (u.includes('JUDAS')) return CHARACTER_REGISTRY.boss_07_judas;
+  if (u.includes('CORVO')) return CHARACTER_REGISTRY.boss_08_corvo;
+  if (u.includes('DOMINIC')) return CHARACTER_REGISTRY.boss_09_dominic;
+  if (u.includes('MORS')) return CHARACTER_REGISTRY.boss_10_mors;
+  if (u.includes('BALK')) return CHARACTER_REGISTRY.boss_11_balk;
+  if (u.includes('FROST_BEHEMOTH') || u.includes('FROST_RIDGE_BEAR')) return CHARACTER_REGISTRY.boss_exp01_frost_behemoth;
+  if (u.includes('SWAMP_CAPTAIN') || u.includes('SWAMP_BANDIT_CHIEF')) return CHARACTER_REGISTRY.boss_exp02_swamp_captain;
+  if (u.includes('CRYSTAL_GOLEM') || u.includes('CRYSTAL_COLOSSUS')) return CHARACTER_REGISTRY.boss_exp03_crystal_golem;
+  if (u.includes('MILITIA_COMMANDER') || u.includes('VANGUARD_COMMANDER')) return CHARACTER_REGISTRY.boss_exp04_militia_commander;
   if (u.includes('VOLT')) return CHARACTER_REGISTRY.volt;
   if (u.includes('BRUNO')) return CHARACTER_REGISTRY.bruno;
   if (u.includes('ABEL')) return CHARACTER_REGISTRY.abel;
   return null;
 }
 
-export function resolveCharacterBySpeaker(speaker?: string, adultAwakened = false): CharacterAssetEntry | null {
+export function resolveCharacterBySpeaker(
+  speaker?: string,
+  adultAwakened = false,
+  speakerId?: string
+): CharacterAssetEntry | null {
+  // Priority 1: Explicit speakerId (e.g. boss_03_victor -> ./assets/bosses/boss_03_victor.webp)
+  if (speakerId) {
+    const byId = resolveCharacterBySpeakerId(speakerId, adultAwakened, speaker);
+    if (byId) return byId;
+  }
   if (!speaker || speaker === '旁白' || speaker === '公文大意') return null;
   const s = speaker.trim();
   if (s.includes('雷文')) return CHARACTER_REGISTRY.reven;
@@ -1022,12 +1416,19 @@ export function resolveCharacterBySpeaker(speaker?: string, adultAwakened = fals
   if (s.includes('斯卡尔')) return CHARACTER_REGISTRY.boss_skar;
   if (s.includes('耶格')) return CHARACTER_REGISTRY.boss_jager;
   if (s.includes('维克多')) return CHARACTER_REGISTRY.boss_victor;
-  if (s.includes('雷克斯')) return CHARACTER_REGISTRY.king_rex;
   if (s.includes('马库斯')) return CHARACTER_REGISTRY.marcus;
+  if (s.includes('伊格纳茨')) return CHARACTER_REGISTRY.boss_05_ignaz;
+  if (s.includes('戈尔德')) return CHARACTER_REGISTRY.boss_06_gold;
+  if (s.includes('犹大')) return CHARACTER_REGISTRY.boss_07_judas;
+  if (s.includes('科尔沃')) return CHARACTER_REGISTRY.boss_08_corvo;
+  if (s.includes('多米尼克')) return CHARACTER_REGISTRY.boss_09_dominic;
+  if (s.includes('莫尔斯')) return CHARACTER_REGISTRY.boss_10_mors;
+  if (s.includes('巴尔克')) return CHARACTER_REGISTRY.boss_11_balk;
+  if (s.includes('雷克斯')) return CHARACTER_REGISTRY.king_rex;
   if (s.includes('伏特')) return CHARACTER_REGISTRY.volt;
   if (s.includes('布鲁诺')) return CHARACTER_REGISTRY.bruno;
   if (s.includes('阿贝尔')) return CHARACTER_REGISTRY.abel;
-  // Generic NPC baroque card fallback (no real portrait)
+  // Generic NPC baroque card fallback (no real portrait — never misassign another character!)
   return {
     id: `npc_${s}`,
     src: '',
@@ -1044,10 +1445,35 @@ export function resolveCharacterBySpeaker(speaker?: string, adultAwakened = fals
 }
 
 // ============================================================
-// 4. BATTLE MOBS (6 REAL LEFT-FACING WEBP + RESERVED CH3-5 SLOTS)
+// 4. FULL 23 BATTLE MOBS (TRANSPARENT LEFT-FACING WEBP + EXPEDITION ALIASES)
 // ============================================================
 export const MOB_REGISTRY: Record<string, MobAssetEntry> = {
-  // 11 Demo encounters wired to 6 real transparent WebPs under public/assets/mobs/
+  // Canonical 23 Transparent Left-Facing Mob WebPs under public/assets/mobs/
+  mob_grain_shadow: { id: 'mob_grain_shadow', src: './assets/mobs/mob_grain_shadow.webp', name: '低阶劫粮魔影', faction: '贫民窟暗影', stance: '佝偻扑击', accentColor: '#9E1B32' },
+  mob_thug: { id: 'mob_thug', src: './assets/mobs/mob_thug.webp', name: '黑牙帮打手', faction: '黑牙帮', stance: '铁棍挥砸', accentColor: '#B45309' },
+  mob_crossbow: { id: 'mob_crossbow', src: './assets/mobs/mob_crossbow.webp', name: '暗巷连弩手', faction: '黑牙帮', stance: '高威胁狙击', accentColor: '#DC2626' },
+  mob_bomber: { id: 'mob_bomber', src: './assets/mobs/mob_bomber.webp', name: '黑市炼金掷弹手', faction: '黑牙帮', stance: '背负火药桶 · 殉爆破盾', accentColor: '#EA580C' },
+  mob_arson_merc: { id: 'mob_arson_merc', src: './assets/mobs/mob_arson_merc.webp', name: '纵火雇佣兵', faction: '马库斯暗线', stance: '火把突袭', accentColor: '#C2410C' },
+  mob_victor_guard: { id: 'mob_victor_guard', src: './assets/mobs/mob_victor_guard.webp', name: '副团长亲信护卫', faction: '第二近卫队', stance: '长矛列阵', accentColor: '#CA8A04' },
+  mob_snow_wolf: { id: 'mob_snow_wolf', src: './assets/mobs/mob_snow_wolf.webp', name: '雪原饿狼', faction: '北境雪原', stance: '群狼扑袭', accentColor: '#60A5FA' },
+  mob_iron_borer: { id: 'mob_iron_borer', src: './assets/mobs/mob_iron_borer.webp', name: '地底噬铁虫', faction: '赤晶废矿', stance: '钻甲啃蚀', accentColor: '#B45309' },
+  mob_frost_golem: { id: 'mob_frost_golem', src: './assets/mobs/mob_frost_golem.webp', name: '冰霜岩傀', faction: '寒谷魔物', stance: '重冰砸击', accentColor: '#38BDF8' },
+  mob_spore_bat: { id: 'mob_spore_bat', src: './assets/mobs/mob_spore_bat.webp', name: '毒孢翼蝠', faction: '黑沼魔群', stance: '低空毒雾', accentColor: '#4ADE80' },
+  mob_rift_wraith: { id: 'mob_rift_wraith', src: './assets/mobs/mob_rift_wraith.webp', name: '裂隙怨灵', faction: '时空裂隙', stance: '精神侵蚀', accentColor: '#A855F7' },
+  mob_heavy_shield: { id: 'mob_heavy_shield', src: './assets/mobs/mob_heavy_shield.webp', name: '重盾步兵', faction: '黑盾军团', stance: '铁壁推进', accentColor: '#64748B' },
+  mob_chain_hunter: { id: 'mob_chain_hunter', src: './assets/mobs/mob_chain_hunter.webp', name: '锁链捕奴手', faction: '黑市暗线', stance: '铁链束缚', accentColor: '#9F1239' },
+  mob_royal_halberdier: { id: 'mob_royal_halberdier', src: './assets/mobs/mob_royal_halberdier.webp', name: '王城重戟卫', faction: '王宫禁军', stance: '重甲列阵', accentColor: '#B8860B' },
+  mob_obsidian_guard: { id: 'mob_obsidian_guard', src: './assets/mobs/mob_obsidian_guard.webp', name: '黑曜石矿坑守卫', faction: '古代矿卫', stance: '黑曜重斧', accentColor: '#7C3AED' },
+  mob_flag_bearer: { id: 'mob_flag_bearer', src: './assets/mobs/mob_flag_bearer.webp', name: '禁军旗手', faction: '王城近卫', stance: '振旗鼓舞', accentColor: '#DC2626' },
+  mob_royal_lancer: { id: 'mob_royal_lancer', src: './assets/mobs/mob_royal_lancer.webp', name: '王室长枪卫', faction: '王城禁军', stance: '长枪突刺', accentColor: '#D97706' },
+  mob_temple_monk: { id: 'mob_temple_monk', src: './assets/mobs/mob_temple_monk.webp', name: '圣辉苦修士', faction: '圣辉大教堂', stance: '铁杖戒律', accentColor: '#EAB308' },
+  mob_temple_priest: { id: 'mob_temple_priest', src: './assets/mobs/mob_temple_priest.webp', name: '圣辉审讯祭司', faction: '圣辉大教堂', stance: '伪圣祷言', accentColor: '#F59E0B' },
+  mob_poison_agent: { id: 'mob_poison_agent', src: './assets/mobs/mob_poison_agent.webp', name: '白衣毒剂密探', faction: '内务秘药署', stance: '剧毒飞针', accentColor: '#65A30D' },
+  mob_rogue_crow: { id: 'mob_rogue_crow', src: './assets/mobs/mob_rogue_crow.webp', name: '黑鸦暗杀者', faction: '王室密探署', stance: '双刃背刺', accentColor: '#475569' },
+  mob_crystal_mage: { id: 'mob_crystal_mage', src: './assets/mobs/mob_crystal_mage.webp', name: '赤晶魔导师', faction: '赤晶秘团', stance: '晶核射线', accentColor: '#E11D48' },
+  mob_arcane_turret: { id: 'mob_arcane_turret', src: './assets/mobs/mob_arcane_turret.webp', name: '魔导浮游炮台', faction: '宫廷铸造署', stance: '充能炮击', accentColor: '#0284C7' },
+
+  // Numbered Demo & Expedition Encounter Aliases
   mob_grain_shadow_a: { id: 'mob_grain_shadow_a', src: './assets/mobs/mob_grain_shadow.webp', name: '低阶劫粮魔影 A', faction: '贫民窟暗影', stance: '佝偻扑击', accentColor: '#9E1B32' },
   mob_grain_shadow_b: { id: 'mob_grain_shadow_b', src: './assets/mobs/mob_grain_shadow.webp', name: '低阶劫粮魔影 B', faction: '贫民窟暗影', stance: '侧翼骚扰', accentColor: '#9E1B32' },
   mob_thug_1: { id: 'mob_thug_1', src: './assets/mobs/mob_thug.webp', name: '黑牙帮打手', faction: '黑牙帮', stance: '铁棍挥砸', accentColor: '#B45309' },
@@ -1059,17 +1485,47 @@ export const MOB_REGISTRY: Record<string, MobAssetEntry> = {
   mob_arson_merc_2: { id: 'mob_arson_merc_2', src: './assets/mobs/mob_arson_merc.webp', name: '纵火雇佣兵 B', faction: '马库斯暗线', stance: '纵火断后', accentColor: '#C2410C' },
   mob_victor_guard_1: { id: 'mob_victor_guard_1', src: './assets/mobs/mob_victor_guard.webp', name: '副团长亲信护卫 A', faction: '第二近卫队', stance: '长矛列阵', accentColor: '#CA8A04' },
   mob_victor_guard_2: { id: 'mob_victor_guard_2', src: './assets/mobs/mob_victor_guard.webp', name: '副团长亲信护卫 B', faction: '第二近卫队', stance: '圆盾掩护', accentColor: '#CA8A04' },
-  // Reserved generic mob slots (12–20) for Ch3–Ch5 hot-plug expansion
-  mob_tax_enforcer: { id: 'mob_tax_enforcer', src: './assets/mobs/mob_tax_enforcer.webp', name: '苛税督察兵', faction: '内务署', stance: '长戟压迫', accentColor: '#7C2D12' },
-  mob_royal_halberdier: { id: 'mob_royal_halberdier', src: './assets/mobs/mob_royal_halberdier.webp', name: '王城重戟卫', faction: '王宫禁军', stance: '重甲列阵', accentColor: '#B8860B' },
-  mob_inquisitor_acolyte: { id: 'mob_inquisitor_acolyte', src: './assets/mobs/mob_inquisitor_acolyte.webp', name: '圣辉审讯侍从', faction: '圣辉大教堂', stance: '圣光束缚', accentColor: '#D4AF37' },
-  mob_magitech_hound: { id: 'mob_magitech_hound', src: './assets/mobs/mob_magitech_hound.webp', name: '发条猎犬', faction: '宫廷铸造署', stance: '高速扑咬', accentColor: '#0284C7' },
-  mob_snow_bandit: { id: 'mob_snow_bandit', src: './assets/mobs/mob_snow_bandit.webp', name: '商道劫匪', faction: '雪原流寇', stance: '伏击截粮', accentColor: '#64748B' },
-  mob_guild_enforcer: { id: 'mob_guild_enforcer', src: './assets/mobs/mob_guild_enforcer.webp', name: '黑市讨债打手', faction: '黑市行会', stance: '重锤逼债', accentColor: '#991B1B' },
-  mob_shadow_stalker: { id: 'mob_shadow_stalker', src: './assets/mobs/mob_shadow_stalker.webp', name: '暗巷刺客', faction: '未知暗影', stance: '潜行背刺', accentColor: '#6B21A8' },
-  mob_siege_sapper: { id: 'mob_siege_sapper', src: './assets/mobs/mob_siege_sapper.webp', name: '爆破工兵', faction: '雇佣兵团', stance: '黑火药爆破', accentColor: '#D97706' },
-  mob_corrupted_sentinel: { id: 'mob_corrupted_sentinel', src: './assets/mobs/mob_corrupted_sentinel.webp', name: '裂隙残影哨兵', faction: '时空裂隙', stance: '异相斩击', accentColor: '#881337' },
 };
+
+const EXPEDITION_MOB_KEYWORD_MAP: Array<{ pattern: RegExp; key: string }> = [
+  { pattern: /snow_wolf|waste_wolf|silver_spine_wolf/i, key: 'mob_snow_wolf' },
+  { pattern: /iron_worm|iron_borer|ironjaw/i, key: 'mob_iron_borer' },
+  { pattern: /ice_bear|frost_golem|ice_boar/i, key: 'mob_frost_golem' },
+  { pattern: /spore_bat|swamp_slime|acid_frog|venom_croc/i, key: 'mob_spore_bat' },
+  { pattern: /rift_wraith|corrupted_sentinel/i, key: 'mob_rift_wraith' },
+  { pattern: /heavy_shield|heavy_blackshield|blackshield_centurion/i, key: 'mob_heavy_shield' },
+  { pattern: /chain_hunter|mire_ambusher|swamp_bandit/i, key: 'mob_chain_hunter' },
+  { pattern: /royal_halberdier|north_deserter|tax_enforcer/i, key: 'mob_royal_halberdier' },
+  { pattern: /obsidian_guard/i, key: 'mob_obsidian_guard' },
+  { pattern: /flag_bearer/i, key: 'mob_flag_bearer' },
+  { pattern: /royal_lancer|spear_bandit/i, key: 'mob_royal_lancer' },
+  { pattern: /temple_monk/i, key: 'mob_temple_monk' },
+  { pattern: /temple_priest|inquisitor/i, key: 'mob_temple_priest' },
+  { pattern: /poison_agent/i, key: 'mob_poison_agent' },
+  { pattern: /rogue_crow|shadow_stalker/i, key: 'mob_rogue_crow' },
+  { pattern: /crystal_mage|crystal_golem|crystal_drone/i, key: 'mob_crystal_mage' },
+  { pattern: /arcane_turret|crystal_lamp/i, key: 'mob_arcane_turret' },
+  { pattern: /crossbow|shadow_archer|crimson_crossbow/i, key: 'mob_crossbow' },
+  { pattern: /bomber|siege_sapper/i, key: 'mob_bomber' },
+  { pattern: /arson/i, key: 'mob_arson_merc' },
+  { pattern: /thug|bandit|guild_enforcer|ferry_bandit/i, key: 'mob_thug' },
+  { pattern: /victor_guard/i, key: 'mob_victor_guard' },
+  { pattern: /grain_shadow/i, key: 'mob_grain_shadow' },
+];
+
+export function resolveMobAsset(mobId?: string): MobAssetEntry | null {
+  if (!mobId) return null;
+  if (MOB_REGISTRY[mobId]) return MOB_REGISTRY[mobId];
+  // Strip trailing instance suffixes like "_1", "_2", "_a", "_b"
+  const stripped = mobId.replace(/_(?:[0-9]+|[a-z])$/i, '');
+  if (MOB_REGISTRY[stripped]) return MOB_REGISTRY[stripped];
+  for (const rule of EXPEDITION_MOB_KEYWORD_MAP) {
+    if (rule.pattern.test(mobId) && MOB_REGISTRY[rule.key]) {
+      return MOB_REGISTRY[rule.key];
+    }
+  }
+  return null;
+}
 
 // ============================================================
 // 5. EVENT CG REGISTRY (5 REAL 1920x1080 PROLOGUE CGs + CH1/2 PLACEHOLDERS)
@@ -1112,6 +1568,15 @@ export const CG_REGISTRY: Record<string, CgAssetEntry> = {
     accentColor: '#C82333',
     differentialGroup: 'P02',
   },
+  'CG-P02c': {
+    id: 'CG-P02c',
+    src: './assets/aistudio/Anima______00133__d7797b85.png',
+    title: 'CG-P02c · 泪眼拔剑 · 暗巷弑幼',
+    caption: '冷雨顺着眼角滑落，雷文紧握剑柄俯视着蜷缩在木巷积水中的幼年米蕾，做出了最残酷的抉择。',
+    gradient: 'linear-gradient(135deg, #3A0A12 0%, #14060A 55%, #080406 100%)',
+    accentColor: '#DC2626',
+    differentialGroup: 'P02',
+  },
   'CG-P03': {
     id: 'CG-P03',
     src: './assets/cg/CG-P03_safehouse_toast_bun.webp',
@@ -1121,15 +1586,28 @@ export const CG_REGISTRY: Record<string, CgAssetEntry> = {
     accentColor: '#F5C469',
   },
 
-  // Unproduced Prologue / Ch1 / Ch2 CGs (Baroque Crimson-Gold Horizontal Placeholder Cards)
   'CG-M03_FILTER': {
     id: 'CG-M03_FILTER',
-    src: './assets/cg/cg_m03_filter.webp',
-    title: 'CG-M03 · 贫民窟劫粮暗影',
+    src: './assets/aistudio/Anima______00130__e0f61360.png',
+    title: 'CG-M03 · 贫民窟劫粮魔影',
     caption: '泥泞街角杂粮散落一地，扭曲的黑影在雨雾中扑向护住儿子的灰发妇人。',
     gradient: 'radial-gradient(ellipse at 50% 42%, #4A1420 0%, #1D0A10 56%, #0A0406 100%)',
     accentColor: '#C82333',
+    differentialGroup: 'M03',
+    ngPlusRealityId: 'CG-M03_REALITY',
+    ngPlusRealitySrc: './assets/aistudio/CG_Diff_Base_00004__e9ff5646.png',
   },
+  'CG-M03_REALITY': {
+    id: 'CG-M03_REALITY',
+    src: './assets/aistudio/CG_Diff_Base_00004__e9ff5646.png',
+    title: 'CG-M03（真实）· 王室士兵夜袭贫民窟',
+    caption: '认知滤镜裂开的刹那，扭曲魔影露出真容——那竟是高举火把、挥舞钢剑劫掠民粮的王室红披风士兵。',
+    gradient: 'radial-gradient(ellipse at 50% 42%, #5C1420 0%, #1D0A10 56%, #0A0406 100%)',
+    accentColor: '#E11D48',
+    differentialGroup: 'M03',
+  },
+
+  // Unproduced Ch1 / Ch2 CGs (Baroque Crimson-Gold Horizontal Placeholder Cards)
   'CG-E01': {
     id: 'CG-E01',
     src: './assets/cg/cg_e01_ash_boy.webp',
@@ -1195,5 +1673,26 @@ export function resolveCgAsset(cgId?: string, fallbackCaption?: string): CgAsset
     caption: fallbackCaption || '命运的指针在这一瞬留下难以磨灭的绯红刻痕。',
     gradient: 'radial-gradient(ellipse at 50% 42%, #6E1826 0%, #220A0F 58%, #0B0406 100%)',
     accentColor: '#D4AF37',
+  };
+}
+
+/**
+ * Pure helper: resolve the NG+ cognitive-rift reality CG overlay for a differential illusion CG.
+ * Returns null on Playthrough 1 (ng_plus_active=false and loop_count <= 1) or when no real asset exists.
+ */
+export function resolveNgPlusRealityCg(
+  cgEntry: CgAssetEntry | null | undefined,
+  metaState: { ng_plus_active?: boolean; loop_count?: number } | null | undefined
+): { id: string; src: string; title: string } | null {
+  if (!cgEntry?.ngPlusRealitySrc) return null;
+  const isNgPlusLoop = Boolean(metaState?.ng_plus_active || (metaState?.loop_count ?? 1) >= 2);
+  if (!isNgPlusLoop) return null;
+  if (!isRealAssetAvailable(cgEntry.ngPlusRealitySrc)) return null;
+  const realityId = cgEntry.ngPlusRealityId || `${cgEntry.id}_REALITY`;
+  const realityEntry = CG_REGISTRY[realityId];
+  return {
+    id: realityId,
+    src: cgEntry.ngPlusRealitySrc,
+    title: realityEntry?.title || cgEntry.title,
   };
 }

@@ -1,0 +1,4703 @@
+{
+  "schemaVersion": "2.0-aistudio-baroque-crimson",
+  "version": "2.0.0-latest",
+  "chapterId": "PROLOGUE",
+  "title": "序章：【绯红王座的余烬与逆时怀表】",
+  "sourceFile": "prologue_latest.txt",
+  "entryNode": "p0_n0001",
+  "nodes": [
+    {
+      "id": "p0_n0001",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "《绯红刻痕 ～逆时勇者与幼年魔王的弑王谭～》",
+      "next": "p0_n0002"
+    },
+    {
+      "id": "p0_n0002",
+      "section": "PROLOGUE",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "speaker": "序章",
+      "text": "【绯红之刻与燃烧王座】—— 第一节：火海王座与赤金密令",
+      "next": "p0_n0003"
+    },
+    {
+      "id": "p0_n0003",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "【剧本元信息】",
+      "next": "p0_n0004"
+    },
+    {
+      "id": "p0_n0004",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "* 节点编号：PROLOGUE_01",
+      "next": "p0_n0005"
+    },
+    {
+      "id": "p0_n0005",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "* 对应时间线：第 7 年 · 命运的攻城日（未来终局起点）",
+      "next": "p0_n0006"
+    },
+    {
+      "id": "p0_n0006",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "* 调用美术资产：BG-20_throne_burning.webp、CG-M01（燃烧王座与肥王授命）、SPR_REVEN（雷文·战损常态）、SPR_REX（胖国王雷克斯）",
+      "next": "p0_n0007"
+    },
+    {
+      "id": "p0_n0007",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "* 调用音频资产：BGM-01《王座上的谎言》、SE_BELL_ALARM（丧钟/警钟）、SE_FIRE_ROAR（烈火轰鸣）、SE_GLASS_SHATTER（琉璃碎裂）、SE_WATCH_TICK（怀表逆转）",
+      "next": "p0_n0008"
+    },
+    {
+      "id": "p0_n0008",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "* 叙事红线：一周目完全隐藏\"双向认知滤镜\"概念，仅通过细微的感官细节与窗外魔王的一瞬眼神埋下二周目伏笔。",
+      "next": "p0_n0009"
+    },
+    {
+      "id": "p0_n0009",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "【Scene 0-1-1｜坠落的穹顶与劣酒味】",
+      "next": "p0_n0010"
+    },
+    {
+      "id": "p0_n0010",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "【特效】纯黑屏幕，缓速渐显一行暗红小字：——王历 742 年 · 霜月 · 王城陷落之夜",
+      "next": "p0_n0011"
+    },
+    {
+      "id": "p0_n0011",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "【SE】SE_BELL_ALARM（沉重而杂乱的王城警钟由远及近，夹杂着城墙坍塌的闷响）",
+      "next": "p0_n0012"
+    },
+    {
+      "id": "p0_n0012",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "【SE】SE_FIRE_ROAR（烈火呼啸声低频铺底）",
+      "next": "p0_n0013"
+    },
+    {
+      "id": "p0_n0013",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "旁白：",
+      "next": "p0_n0014"
+    },
+    {
+      "id": "p0_n0014",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "黑烟是从东南侧的穹顶先灌进来的。",
+      "next": "p0_n0015"
+    },
+    {
+      "id": "p0_n0015",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "紧接着，是一声像是要将整座山脉拦腰劈断的轰鸣。",
+      "next": "p0_n0016"
+    },
+    {
+      "id": "p0_n0016",
+      "section": "PROLOGUE",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "【特效】剧烈震屏（SHAKE_HEAVY, 0.6s）+ 画面骤亮，切入场景",
+      "next": "p0_n0017"
+    },
+    {
+      "id": "p0_n0017",
+      "section": "PROLOGUE",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "【场景 / BG】BG-20_throne_burning.webp（黄金王座大殿·燃烧版：高耸的彩绘玻璃窗已被火光映成流动的熔岩，暗红火星顺着穹顶裂缝簌簌飘落，昂贵的绯红织金长毯上落满碎石与墙灰）",
+      "next": "p0_n0018"
+    },
+    {
+      "id": "p0_n0018",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "【立绘】左中：SPR_REVEN_KNEEL（雷文·单膝跪地，银灰轻甲满是烟熏与刮痕，肩头那件标志性的绯红披风边缘焦卷）",
+      "next": "p0_n0019"
+    },
+    {
+      "id": "p0_n0019",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "雷文（内心独白）：",
+      "next": "p0_n0020"
+    },
+    {
+      "id": "p0_n0020",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "（……咳、咳咳！热浪连盔甲的缝隙都能钻进来。外城防线撑了不到半个小时，连近卫团的圣盾方阵都在一瞬间被那片火海吞没了。）",
+      "next": "p0_n0021"
+    },
+    {
+      "id": "p0_n0021",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "（我这种守在二线东门、连铁匠铺油烟味都还没洗干净的平民小队长，居然会被一路押进王座厅……这算哪门子的「最后希望」？）",
+      "next": "p0_n0022"
+    },
+    {
+      "id": "p0_n0022",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "（老子辛辛苦苦守东门攒军饷，原本只图明年退下来回老街盘一间带后院的小铁匠铺、找个顺眼的姑娘过安稳日子，谁他娘的稀罕当什么救世勇者？可眼下火都烧到城里平民头上了，不接这烫手山芋，怕是连条活路都没得走。）",
+      "next": "p0_n0023"
+    },
+    {
+      "id": "p0_n0023",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "【SE】SE_FOOTSTEP_PANIC（杂乱的脚步声与贵族侍女压抑的抽泣声）",
+      "next": "p0_n0024"
+    },
+    {
+      "id": "p0_n0024",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "旁白：",
+      "next": "p0_n0025"
+    },
+    {
+      "id": "p0_n0025",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "哪怕整座王城都在烈焰中发出垂死的呻吟，这座黄金大殿里依然弥漫着一股令人胃部翻涌的古怪气味——",
+      "next": "p0_n0026"
+    },
+    {
+      "id": "p0_n0026",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "焦糊的木料、滚烫的铁锈，以及某种浓烈到发腻的玫瑰脂粉、烤鹅油脂和陈年红酒混在一起的甜腥味。",
+      "next": "p0_n0027"
+    },
+    {
+      "id": "p0_n0027",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "雷文单膝跪在碎裂的大理石红毯上，左手死死按住腰间那柄卷了刃的制式长剑，缓缓抬起头。",
+      "next": "p0_n0028"
+    },
+    {
+      "id": "p0_n0028",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "【Scene 0-1-2｜黄金王座上的肥猪与窗外烈焰】",
+      "next": "p0_n0029"
+    },
+    {
+      "id": "p0_n0029",
+      "section": "PROLOGUE",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "【BGM】淡入 BGM-01《王座上的谎言》（华丽浮夸的巴洛克宫廷交响，大键琴与铜管交织出一种近乎荒诞的油腻与傲慢）",
+      "next": "p0_n0030"
+    },
+    {
+      "id": "p0_n0030",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "【CG切入】CG-M01（燃烧王座与肥王授命：肥胖奢靡的国王雷克斯斜倚在巨大的黄金王座上，左拥右抱两个吓得面如土色的年轻侍女，油亮的手指还捏着一只盛满红酒的镶钻金杯；而他背后那扇残破的巨型落地窗外，漫天冲起的蓝红烈焰中，一道纤细却令人窒息的冷酷剪影正静静悬浮在半空）",
+      "next": "p0_n0031"
+    },
+    {
+      "id": "p0_n0031",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "雷克斯（厌恶、尖着嗓子咆哮）：",
+      "next": "p0_n0032"
+    },
+    {
+      "id": "p0_n0032",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "「吵死了！都给我闭嘴！不就是外城塌了两堵破墙吗，哭丧什么？滚下去，别把眼泪蹭脏了本王的丝绸袖子！」",
+      "next": "p0_n0033"
+    },
+    {
+      "id": "p0_n0033",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "【SE】SE_SLAP_LIGHT（一把推开侍女的闷响，紧接着是银盘打翻、葡萄滚落台阶的清脆声）",
+      "next": "p0_n0034"
+    },
+    {
+      "id": "p0_n0034",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "旁白：",
+      "next": "p0_n0035"
+    },
+    {
+      "id": "p0_n0035",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "王座上的男人有着一张被酒精与膏脂泡得浮肿发亮的圆脸，双下巴叠在镶满宝石的貂皮领口上，随着剧烈的喘息一颤一颤。",
+      "next": "p0_n0036"
+    },
+    {
+      "id": "p0_n0036",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "他狠狠灌了一大口红酒，暗红的酒液顺着油腻的嘴角淌进胡须里，随即一双浑浊的小眼睛居高临下地剐向阶下的雷文。",
+      "next": "p0_n0037"
+    },
+    {
+      "id": "p0_n0037",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "雷克斯（傲慢、满嘴牢骚）：",
+      "next": "p0_n0038"
+    },
+    {
+      "id": "p0_n0038",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "「废物……统统都是废物！本王养了那么多年近卫骑士，花光国库打造镀金板甲，结果那个疯女人一挥手，一个个跑得比下水道里的老鼠还快！」",
+      "next": "p0_n0039"
+    },
+    {
+      "id": "p0_n0039",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "「到头来，居然只能从二线守备队里拎出你这么个铁匠窝里爬出来的泥腿子顶缸……啧，瞧瞧你这身寒酸甲片，连给本王擦靴子都嫌刮手！」",
+      "next": "p0_n0040"
+    },
+    {
+      "id": "p0_n0040",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "【特效】窗外骤然掠过一道炽白的火浪，将大殿照得惨白；震屏（SHAKE_MEDIUM, 0.4s）",
+      "next": "p0_n0041"
+    },
+    {
+      "id": "p0_n0041",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "【SE】SE_FIRE_BLAST（远处塔楼在魔焰中炸裂的轰鸣）",
+      "next": "p0_n0042"
+    },
+    {
+      "id": "p0_n0042",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "旁白：",
+      "next": "p0_n0043"
+    },
+    {
+      "id": "p0_n0043",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "火光撕裂夜幕的一瞬，雷文下意识越过肥胖的王座，望向落地窗外。",
+      "next": "p0_n0044"
+    },
+    {
+      "id": "p0_n0044",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "百米外的钟楼残垣之上，那个被称作「魔王」的女人正俯瞰着燃烧的王都。",
+      "next": "p0_n0045"
+    },
+    {
+      "id": "p0_n0045",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "隔着翻涌的热浪，看不清她的五官，只能看见一头在狂风中猎猎飞舞的淡蓝紫色长发，额角那只泛着冰冷微光的晶蓝独角——以及她瘦削肩头披着的一块残破暗红布料，在漫天火星中像干涸的血迹一样刺眼。",
+      "next": "p0_n0046"
+    },
+    {
+      "id": "p0_n0046",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "雷文（低声、呼吸微滞）：",
+      "next": "p0_n0047"
+    },
+    {
+      "id": "p0_n0047",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "「……那就是，毁掉王城的魔王吗。」",
+      "next": "p0_n0048"
+    },
+    {
+      "id": "p0_n0048",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "雷克斯（吓得浑身肥肉一抖，猛地缩回王座扶手后）：",
+      "next": "p0_n0049"
+    },
+    {
+      "id": "p0_n0049",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "「看什么看！就是那个不知感恩的恶魔！仗着一身邪门魔力，把城外那些吃饱了撑的愚民全蛊惑成了疯魔！本王仁慈地赐给他们土地和活路，他们倒好，跟着那个蓝发的灾星怪物来烧本王的宫殿！",
+      "next": "p0_n0050"
+    },
+    {
+      "id": "p0_n0050",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "喂，泥腿子！别在那儿像块木头一样杵着，本王问你话呢——让你去替王国力挽狂澜，你到底接不接旨？！」【RPG 互动分支｜雷文的初衷】",
+      "next": "p0_n0051"
+    },
+    {
+      "id": "p0_n0051",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "* 选项 1：垂下视线攥紧剑柄，沉声应诺：「属下雷文·卢普，愿为王国效死。」",
+      "next": "p0_n0052"
+    },
+    {
+      "id": "p0_n0052",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "* （系统暗记：flag_loyal_seed +1 / loyal_tendency +5 / royal_alert -5% / awakening -5（受底色保护））",
+      "next": "p0_n0053"
+    },
+    {
+      "id": "p0_n0053",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "* 选项 2：迎着热浪抬头直视王座，冷声反问：「陛下，那些平日里领双倍军饷的贵族骑士团，现在都在哪儿？」",
+      "next": "p0_n0054"
+    },
+    {
+      "id": "p0_n0054",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "* （系统暗记：flag_awake_seed +1 / awakening +5 / loyal_tendency -5（若>0）/ royal_alert +5%）",
+      "next": "p0_n0055"
+    },
+    {
+      "id": "p0_n0055",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "【若选择 选项 1】",
+      "next": "p0_n0056"
+    },
+    {
+      "id": "p0_n0056",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "雷文（握紧剑柄、声音低沉而坚定）：",
+      "next": "p0_n0057"
+    },
+    {
+      "id": "p0_n0057",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "「……如果我的命能换城里还没逃出去的普通人活下来，那不管我是铁匠的儿子还是二线小队长，这趟差事，我接了。」",
+      "next": "p0_n0058"
+    },
+    {
+      "id": "p0_n0058",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "雷克斯（嗤笑一声，得意地拍了拍肚子）：",
+      "next": "p0_n0059"
+    },
+    {
+      "id": "p0_n0059",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "「哈！算你这平民小子还有点脑子，懂得忠君爱国！放心，等事成归来，少不了赏你一袋金币和一个男爵虚衔！」",
+      "next": "p0_n0060"
+    },
+    {
+      "id": "p0_n0060",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "【若选择 选项 2】",
+      "next": "p0_n0061"
+    },
+    {
+      "id": "p0_n0061",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "雷文（抬眸直视王座、嗓音沙哑却不卑不亢）：",
+      "next": "p0_n0062"
+    },
+    {
+      "id": "p0_n0062",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "「陛下骂我是铁匠窝里出来的泥腿子，那确实是实话。可我倒想问一句——平时在白石大道上威风凛凛的贵族骑士们，这会儿怎么连半个影子都看不见？」",
+      "next": "p0_n0063"
+    },
+    {
+      "id": "p0_n0063",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "【SE】SE_CUP_SMASH（镶钻金杯狠狠砸在雷文脚边大理石上，红酒四溅）",
+      "next": "p0_n0064"
+    },
+    {
+      "id": "p0_n0064",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "雷克斯（恼羞成怒、满脸涨成猪肝色）：",
+      "next": "p0_n0065"
+    },
+    {
+      "id": "p0_n0065",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "「放肆！你算什么东西，也配质问本王的封臣？！要不是现在没人可用，本王早就让人把你的舌头拔下来喂狗！少废话，城破了你家里那帮贱民也得跟着陪葬，不想死就老老实实听命！」",
+      "next": "p0_n0066"
+    },
+    {
+      "id": "p0_n0066",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "雷文（盯着脚边像血一样散开的红酒渍，沉默半秒，重新按住剑柄）：",
+      "next": "p0_n0067"
+    },
+    {
+      "id": "p0_n0067",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "「……明白了。陛下请下令吧。」",
+      "next": "p0_n0068"
+    },
+    {
+      "id": "p0_n0068",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "【Scene 0-1-3｜子盘怀表与赤金密令】",
+      "next": "p0_n0069"
+    },
+    {
+      "id": "p0_n0069",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "【CG切换】切回 BG-20_throne_burning.webp",
+      "next": "p0_n0070"
+    },
+    {
+      "id": "p0_n0070",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "【立绘】右：SPR_REX_SNEER（雷克斯·神色焦躁而得意）｜左：SPR_REVEN_SERIOUS（雷文·神色凝重）",
+      "next": "p0_n0071"
+    },
+    {
+      "id": "p0_n0071",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "旁白：",
+      "next": "p0_n0072"
+    },
+    {
+      "id": "p0_n0072",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "大殿之外，木梁折断的脆响越来越近，那片蓝红色的火海眼看就要顺着破碎的拱门涌进来。",
+      "next": "p0_n0073"
+    },
+    {
+      "id": "p0_n0073",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "雷克斯再也装不出从容，肥硕的手指慌乱地在锦缎礼袍内袋里摸索半天，猛地拽出两件沉甸甸的物件，像丢骨头一样朝雷文脚边抛了过来。",
+      "next": "p0_n0074"
+    },
+    {
+      "id": "p0_n0074",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "【SE】SE_METAL_DROP（两声清脆厚重的金属撞击大理石声）",
+      "next": "p0_n0075"
+    },
+    {
+      "id": "p0_n0075",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "旁白：",
+      "next": "p0_n0076"
+    },
+    {
+      "id": "p0_n0076",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "一件，是一枚通体暗金、边缘雕着王室双头狮纹章的沉重令牌。",
+      "next": "p0_n0077"
+    },
+    {
+      "id": "p0_n0077",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "另一件，是一只巴掌大小、造型古怪的黄铜怀表。表盖敞开着，里面并非普通的齿轮，而是一圈泛着幽微紫光的星轨刻盘——最诡异的是，那根细长的绯红表针，正发出极轻的「咔哒、咔哒」声，一格一格地逆向跳动。",
+      "next": "p0_n0078"
+    },
+    {
+      "id": "p0_n0078",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "雷文（拾起怀表，眉头微皱）：",
+      "next": "p0_n0079"
+    },
+    {
+      "id": "p0_n0079",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "「这是……王室秘宝？」",
+      "next": "p0_n0080"
+    },
+    {
+      "id": "p0_n0080",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "雷克斯（压低声音，眼底闪过一丝贪婪的狂热）：",
+      "next": "p0_n0081"
+    },
+    {
+      "id": "p0_n0081",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "「睁大你的狗眼看清楚了！这是先祖传下来的时空秘宝【子盘】，而本王手里握着的是掌控它回归的【母盘】！",
+      "next": "p0_n0082"
+    },
+    {
+      "id": "p0_n0082",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "正面硬拼，城里现在没人是那疯女人的对手。但只要启动子盘，它就能把你送回七年前——趁那个小杂种还没长出爪牙、还是个躲在阴沟里的弱小幼崽时，一剑捅穿她的喉咙！」",
+      "next": "p0_n0083"
+    },
+    {
+      "id": "p0_n0083",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "雷文（指尖触碰到冰凉的表壳，心脏莫名漏跳一拍）：",
+      "next": "p0_n0084"
+    },
+    {
+      "id": "p0_n0084",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "「七年前……可王都这么大，我怎么在一堆普通孩子里认出谁是未来的魔王？」",
+      "next": "p0_n0085"
+    },
+    {
+      "id": "p0_n0085",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "雷克斯（不耐烦地挥挥手）：",
+      "next": "p0_n0086"
+    },
+    {
+      "id": "p0_n0086",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "「蠢货，子盘已经锁定了窗外那头怪物的灵魂波长！等你落地七年前，只要离她足够近，这怀表就会发烫震动，像猎犬闻见血腥味一样把你带到她面前！」",
+      "next": "p0_n0087"
+    },
+    {
+      "id": "p0_n0087",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "【SE】SE_WATCH_HUM（怀表突然发出一声极细微的蜂鸣）",
+      "next": "p0_n0088"
+    },
+    {
+      "id": "p0_n0088",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "旁白：",
+      "next": "p0_n0089"
+    },
+    {
+      "id": "p0_n0089",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "话音未落，雷文掌心的黄铜怀表骤然传来一阵针扎似的冰凉。",
+      "next": "p0_n0090"
+    },
+    {
+      "id": "p0_n0090",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "紧接着，一道几乎难以察觉的微弱电流顺着掌纹直冲眉心——耳畔原本令人心烦意乱的火焰呼啸与国王尖利的叫骂，竟然在刹那间变得柔和、遥远。",
+      "next": "p0_n0091"
+    },
+    {
+      "id": "p0_n0091",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "取而代之的，是一种奇异的、近乎灼热的清明感涌上心头。刚刚还盘旋在心底的那点对王室的怨怼与迟疑，被一只无形的手彻底抹平了。",
+      "next": "p0_n0092"
+    },
+    {
+      "id": "p0_n0092",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "雷文（微微一怔，下意识按了按太阳穴）：",
+      "next": "p0_n0093"
+    },
+    {
+      "id": "p0_n0093",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "（……奇怪。刚才心里还乱糟糟的，怎么一握紧这只怀表，反而觉得头脑异常清醒？是错觉吗……不管怎么说，拯救王国、阻止这场屠杀，确实是我唯一该做的事。）",
+      "next": "p0_n0094"
+    },
+    {
+      "id": "p0_n0094",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "雷克斯（探身指着另一枚赤金令牌，语气突然变得严厉）：",
+      "next": "p0_n0095"
+    },
+    {
+      "id": "p0_n0095",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "「还有，竖起耳朵记牢一件事！回去之后，绝不准在七年前的本王面前暴露你是从未来穿越过去的！ 省得惊动宫里那些多嘴的法师闹出什么时空乱子！",
+      "next": "p0_n0096"
+    },
+    {
+      "id": "p0_n0096",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "拿着那枚【赤金密令】，对外你就是本王暗中钦点的**【王室秘令特派官（绯红督察使）】**。凭这块牌子，不管是近卫骑士团、各地商会还是旧贵族，都得乖乖配合你查案和清剿魔物。七年前的本王日理万机，压根懒得细查一个特派官的底细，你只管放手去干！",
+      "next": "p0_n0097"
+    },
+    {
+      "id": "p0_n0097",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "只要幼年魔王一断气，子盘感应到灵魂波长熄灭，就会自动把你拽回大殿——到时候，这场火海连同那些该死的魔物都会从历史上彻底抹掉！」",
+      "next": "p0_n0098"
+    },
+    {
+      "id": "p0_n0098",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "雷文（郑重将【赤金密令】贴身收好，深吸一口滚烫的烟气）：",
+      "next": "p0_n0099"
+    },
+    {
+      "id": "p0_n0099",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "「王室秘令特派官……七年前，斩除幼年魔王。」",
+      "next": "p0_n0100"
+    },
+    {
+      "id": "p0_n0100",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "「我记住了，陛下。」",
+      "next": "p0_n0101"
+    },
+    {
+      "id": "p0_n0101",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "【Scene 0-1-4｜逆时之刻】",
+      "next": "p0_n0102"
+    },
+    {
+      "id": "p0_n0102",
+      "section": "PROLOGUE",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "【BGM】BGM-01 骤停",
+      "next": "p0_n0103"
+    },
+    {
+      "id": "p0_n0103",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "【SE】SE_GLASS_SHATTER（整面彩绘落地玻璃在高温与冲击波下彻底轰然炸碎！）",
+      "next": "p0_n0104"
+    },
+    {
+      "id": "p0_n0104",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "【特效】全屏红白强光闪爆 + 剧烈震屏（SHAKE_HEAVY, 0.8s）",
+      "next": "p0_n0105"
+    },
+    {
+      "id": "p0_n0105",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "旁白：",
+      "next": "p0_n0106"
+    },
+    {
+      "id": "p0_n0106",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "狂暴的火龙顺着破碎的窗棂咆哮着灌入王座厅，昂贵的丝绸帷幔在半秒内化作飞灰。",
+      "next": "p0_n0107"
+    },
+    {
+      "id": "p0_n0107",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "雷克斯（连滚带爬缩到黄金王座背面，声嘶力竭地尖叫）：",
+      "next": "p0_n0108"
+    },
+    {
+      "id": "p0_n0108",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "「来了！她冲进来了！快按下去！你这废物还愣着干什么，快给本王滚回七年前去啊——！！」",
+      "next": "p0_n0109"
+    },
+    {
+      "id": "p0_n0109",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "旁白：",
+      "next": "p0_n0110"
+    },
+    {
+      "id": "p0_n0110",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "烈火扑面而来，灼痛了雷文的脸颊与睫毛。",
+      "next": "p0_n0111"
+    },
+    {
+      "id": "p0_n0111",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "他没有再看躲在王座后瑟瑟发抖的国王，而是握紧左手的佩剑，右手拇指抵住黄铜怀表顶端的铜钮，用尽全力按了下去。",
+      "next": "p0_n0112"
+    },
+    {
+      "id": "p0_n0112",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "【SE】SE_WATCH_CLICK（一声清脆到穿透火海的金属脆响——\"咔哒！\"）",
+      "next": "p0_n0113"
+    },
+    {
+      "id": "p0_n0113",
+      "section": "PROLOGUE",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "【特效】画面时间骤停（TIME_FREEZE）：半空中飞溅的红酒水滴、碎裂的彩绘玻璃碴、翻卷的火星全部凝固在视野里，紧接着开始缓缓倒流！",
+      "next": "p0_n0114"
+    },
+    {
+      "id": "p0_n0114",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "旁白：",
+      "next": "p0_n0115"
+    },
+    {
+      "id": "p0_n0115",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "世界失去了声音。",
+      "next": "p0_n0116"
+    },
+    {
+      "id": "p0_n0116",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "火焰缩回破碎的窗外，坠落的石块违背重力升回穹顶。",
+      "next": "p0_n0117"
+    },
+    {
+      "id": "p0_n0117",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "一阵几乎要将灵魂连根拔起的失重感攥住了雷文的胸口，绯红与幽紫交织的裂隙在他脚下轰然张开。",
+      "next": "p0_n0118"
+    },
+    {
+      "id": "p0_n0118",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "就在意识被时空漩涡彻底吞没前的最后一瞬——",
+      "next": "p0_n0119"
+    },
+    {
+      "id": "p0_n0119",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "雷文隔着扭曲变形的光晕，最后望了一眼窗外高塔上的那道身影。",
+      "next": "p0_n0120"
+    },
+    {
+      "id": "p0_n0120",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "【特效】局部慢镜头特写闪烁（0.8s）：蓝紫长发飞舞的剪影骤然侧首，一双冰凉却深不见底的蓝眸穿过漫天火海，精准地撞上了雷文的视线。",
+      "next": "p0_n0121"
+    },
+    {
+      "id": "p0_n0121",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "旁白：",
+      "next": "p0_n0122"
+    },
+    {
+      "id": "p0_n0122",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "那不是怪物看待猎物的残忍。",
+      "next": "p0_n0123"
+    },
+    {
+      "id": "p0_n0123",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "在雷文坠入漆黑时空裂隙的刹那，他心中掠过一个荒诞至极的念头——",
+      "next": "p0_n0124"
+    },
+    {
+      "id": "p0_n0124",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "那双冰冷的眼睛，在看见他胸口怀表亮起绯红光芒的一瞬，竟像是被什么彻底刺痛了一般，极轻、极哀伤地颤动了一下。",
+      "next": "p0_n0125"
+    },
+    {
+      "id": "p0_n0125",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "【SE】SE_TIME_WARP（尖锐的时钟高速倒转与时空撕裂长音）",
+      "next": "p0_n0126"
+    },
+    {
+      "id": "p0_n0126",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "【特效】画面彻底白光淹没 → 渐黑（FADE_OUT_BLACK, 2.0s）",
+      "next": "p0_n0127"
+    },
+    {
+      "id": "p0_n0127",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "【字幕】黑屏中央缓缓浮现冷白色的手写体字幕：",
+      "next": "p0_n0128"
+    },
+    {
+      "id": "p0_n0128",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "——七年前 · 艾尔登王都",
+      "next": "p0_n0129"
+    },
+    {
+      "id": "p0_n0129",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "【SE】隐约传来连绵冰冷的淅沥雨声（SE_RAIN_LOOP 缓入，衔接第二节）",
+      "next": "p0_n0130"
+    },
+    {
+      "id": "p0_n0130",
+      "section": "PROLOGUE",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "【序章 · 第一节 完】",
+      "next": "p0_n0131"
+    },
+    {
+      "id": "p0_n0131",
+      "section": "PROLOGUE",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "speaker": "序章",
+      "text": "【绯红之刻与燃烧王座】—— 第二节：纯白天街与贫民窟的寒雨",
+      "next": "p0_n0132"
+    },
+    {
+      "id": "p0_n0132",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "【剧本元信息】",
+      "next": "p0_n0133"
+    },
+    {
+      "id": "p0_n0133",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "* 节点编号：PROLOGUE_02",
+      "next": "p0_n0134"
+    },
+    {
+      "id": "p0_n0134",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "* 对应时间线：第 0 年 · 7 年前的艾尔登王都（霜月 · 阴雨初降）",
+      "next": "p0_n0135"
+    },
+    {
+      "id": "p0_n0135",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "* 调用美术资产：BG-19_white_skyway.webp（纯白天街）、BG-24_capital_cliff_overview.webp（王都全景断崖）、BG-02_slum_street.webp（贫民窟主街）、CG-M03（版本 A：一周目滤镜版强征口粮）、SPR_REVEN（雷文·常态/警觉/困惑）、SPR_GUARD（王城近卫兵）、SPR_MARTHA_NOAH（玛莎与诺亚母子）",
+      "next": "p0_n0136"
+    },
+    {
+      "id": "p0_n0136",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "* 调用音频资产：BGM-02《白昼王都的巡礼》、BGM-06《绯红讨伐曲》（短促切入）、SE_TOWN_BUSTLE（繁华集市人声）、SE_RAIN_LOOP（冰冷寒雨）、SE_SWORD_SLASH（拔剑斩击）、SE_WATCH_PULSE（子盘怀表发烫脉动）",
+      "next": "p0_n0137"
+    },
+    {
+      "id": "p0_n0137",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "* 叙事红线：充分铺陈七年前上城区与下城区的极端割裂，扎实落地【王室秘令特派官】身份；所有异常反应（百姓惊逃、诺亚充满恨意的眼神）在一周目均保持悬疑与合理自洽，不戳破滤镜真相。",
+      "next": "p0_n0138"
+    },
+    {
+      "id": "p0_n0138",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "【Scene 0-2-1｜纯白天街：光鲜得刺眼的七年前】",
+      "next": "p0_n0139"
+    },
+    {
+      "id": "p0_n0139",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-01",
+      "text": "【特效】白光退散，视野伴随着轻微的失重眩晕逐渐聚焦（FADE_IN_BLUR, 1.5s）",
+      "next": "p0_n0140"
+    },
+    {
+      "id": "p0_n0140",
+      "section": "PROLOGUE",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-02",
+      "text": "【BGM】缓入 BGM-02《白昼王都的巡礼》（明亮、轻快、充满正统王道奇幻感的木管与弦乐合奏）",
+      "next": "p0_n0141"
+    },
+    {
+      "id": "p0_n0141",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-02",
+      "text": "【SE】SE_TOWN_BUSTLE（清脆的马蹄声、远处喷泉水声与欢快的人声交谈）",
+      "next": "p0_n0142"
+    },
+    {
+      "id": "p0_n0142",
+      "section": "PROLOGUE",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-02",
+      "text": "【场景 / BG】BG-19_white_skyway.webp（纯白天街大道：洁白无瑕的大理石石柱高耸入云，金边王旗在湛蓝天幕下舒展飘扬，日光毫无保留地洒在光可鉴人的白石路面上）",
+      "next": "p0_n0143"
+    },
+    {
+      "id": "p0_n0143",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-02",
+      "text": "【立绘】左：SPR_REVEN_DAZED（雷文·扶着墙面轻喘，缓缓直起身）",
+      "next": "p0_n0144"
+    },
+    {
+      "id": "p0_n0144",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-02",
+      "text": "旁白：",
+      "next": "p0_n0145"
+    },
+    {
+      "id": "p0_n0145",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-02",
+      "text": "没有滚烫的浓烟，没有坍塌的穹顶，也没有刺鼻的焦糊味。",
+      "next": "p0_n0146"
+    },
+    {
+      "id": "p0_n0146",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-02",
+      "text": "涌入鼻腔的，是刚出炉的蜂蜜白面包香气，夹杂着街角花摊沾着晨露的铃兰芬芳。",
+      "next": "p0_n0147"
+    },
+    {
+      "id": "p0_n0147",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-02",
+      "text": "雷文扶着冰凉光滑的大理石拱廊柱缓了足足五秒，才终于从时空撕裂的眩晕里稳住身形。他抬手摸了摸胸口——那只黄铜【子盘怀表】此刻安静得像一块普通废铁，只剩微不可查的凉意。",
+      "next": "p0_n0148"
+    },
+    {
+      "id": "p0_n0148",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-02",
+      "text": "雷文（低声喃喃，眼神里透着一丝恍惚）：",
+      "next": "p0_n0149"
+    },
+    {
+      "id": "p0_n0149",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-02",
+      "text": "「……真的回来了。这就是七年前的王都上城区吗。」",
+      "next": "p0_n0150"
+    },
+    {
+      "id": "p0_n0150",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-02",
+      "text": "旁白：",
+      "next": "p0_n0151"
+    },
+    {
+      "id": "p0_n0151",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-02",
+      "text": "街道宽阔得足以让四辆鎏金马车并行。",
+      "next": "p0_n0152"
+    },
+    {
+      "id": "p0_n0152",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-02",
+      "text": "身穿绸缎礼裙的贵族小姐摇着蕾丝折扇从喷泉边笑语走过，精致的皮靴甚至不会沾上一点尘土；路旁面包房的玻璃橱窗里，烤得金黄蓬松的白面包像小山一样堆叠着，店员正随手把几块卖相稍差的面包扫进后巷木桶。",
+      "next": "p0_n0153"
+    },
+    {
+      "id": "p0_n0153",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-02",
+      "text": "就在雷文打量街景的片刻，两道清脆整齐的金属甲叶碰撞声由近及远。",
+      "next": "p0_n0154"
+    },
+    {
+      "id": "p0_n0154",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-02",
+      "text": "【SE】SE_ARMOR_STEP（整齐沉重的铁靴踏步声）",
+      "next": "p0_n0155"
+    },
+    {
+      "id": "p0_n0155",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-02",
+      "text": "【立绘】右：SPR_GUARD_SERIOUS（两名身着锃亮银甲的王城近卫巡逻兵）",
+      "next": "p0_n0156"
+    },
+    {
+      "id": "p0_n0156",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-02",
+      "text": "近卫甲（按住剑柄，皱眉上下打量雷文）：",
+      "next": "p0_n0157"
+    },
+    {
+      "id": "p0_n0157",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-02",
+      "text": "「站住！你是哪个卫队的？没见过你的脸——而且你这身甲片上怎么全是烟灰和刮痕？上城纯白天街可不是给流浪佣兵闲逛的地方！」",
+      "next": "p0_n0158"
+    },
+    {
+      "id": "p0_n0158",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-02",
+      "text": "旁白：",
+      "next": "p0_n0159"
+    },
+    {
+      "id": "p0_n0159",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-02",
+      "text": "雷文神色不动，脑中掠过临行前胖国王雷克斯的叮嘱。他伸手探入绯红披风内侧，干脆利落地亮出那枚刻着双头狮纹章的暗金令牌。",
+      "next": "p0_n0160"
+    },
+    {
+      "id": "p0_n0160",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-02",
+      "text": "【SE】SE_ITEM_SHOW（沉重令牌亮出的金属清鸣）",
+      "next": "p0_n0161"
+    },
+    {
+      "id": "p0_n0161",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-02",
+      "text": "雷文（语气沉稳，刻意压出几分官场威仪）：",
+      "next": "p0_n0162"
+    },
+    {
+      "id": "p0_n0162",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-02",
+      "text": "「王室直属秘令特派官，奉陛下密旨行事。这两日王都内外不太平，我有要务在身，劳烦行个方便。」",
+      "next": "p0_n0163"
+    },
+    {
+      "id": "p0_n0163",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-02",
+      "text": "近卫甲（瞳孔微缩，瞬间松开剑柄立正敬礼）：",
+      "next": "p0_n0164"
+    },
+    {
+      "id": "p0_n0164",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-02",
+      "text": "「赤、赤金密令？！失敬了，绯红督察使大人！下官有眼不识泰山！」",
+      "next": "p0_n0165"
+    },
+    {
+      "id": "p0_n0165",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-02",
+      "text": "近卫乙（连忙凑上前半步，压低嗓音带着几分讨好）：",
+      "next": "p0_n0166"
+    },
+    {
+      "id": "p0_n0166",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-02",
+      "text": "「大人您是冲着下城区那档子事来的吧？啧，最近贫民窟那边可真是乌烟瘴气，魔气滋生得厉害，连上城区的贵人们晚上开宴会都嫌晦气。您要是打算下去巡查，千万多带几瓶驱魔药水，别脏了靴子。」",
+      "next": "p0_n0167"
+    },
+    {
+      "id": "p0_n0167",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-02",
+      "text": "雷文（微微颔首，将令牌收回怀中）：",
+      "next": "p0_n0168"
+    },
+    {
+      "id": "p0_n0168",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-02",
+      "text": "「知道了。我会去看看的。」",
+      "next": "p0_n0169"
+    },
+    {
+      "id": "p0_n0169",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-02",
+      "text": "旁白：",
+      "next": "p0_n0170"
+    },
+    {
+      "id": "p0_n0170",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-02",
+      "text": "两名近卫毕恭毕敬地侧身让开道路。",
+      "next": "p0_n0171"
+    },
+    {
+      "id": "p0_n0171",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-02",
+      "text": "雷文暗暗松了口气——特派官的身份比想象中还要好用。他下意识再次隔着胸甲按了按怀表：整条洁白耀眼的天街上，子盘毫无动静。",
+      "next": "p0_n0172"
+    },
+    {
+      "id": "p0_n0172",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-02",
+      "text": "雷文（内心独白）：",
+      "next": "p0_n0173"
+    },
+    {
+      "id": "p0_n0173",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-02",
+      "text": "（上城区没有反应……也是，未来的魔王要是真藏在这片金碧辉煌的地方，早就被宫廷法师揪出来了。去下城区看看吧。）",
+      "next": "p0_n0174"
+    },
+    {
+      "id": "p0_n0174",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-02",
+      "text": "【Scene 0-2-2｜断崖石阶：一道铁门隔开的两个世界】",
+      "next": "p0_n0175"
+    },
+    {
+      "id": "p0_n0175",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-02",
+      "text": "【特效】转场黑幕渐出（FADE_TRANSITION, 1.0s）",
+      "next": "p0_n0176"
+    },
+    {
+      "id": "p0_n0176",
+      "section": "PROLOGUE",
+      "type": "subtitle",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-02",
+      "text": "【场景 / BG】BG-24_capital_cliff_overview.webp（王都全景断崖俯瞰：上方是云雾缭绕、刺目洁白的王城高塔；脚下却是漫长陡峭、湿滑发黑的石阶，直通笼罩在灰暗云层下的破败下城区）",
+      "next": "p0_n0177"
+    },
+    {
+      "id": "p0_n0177",
+      "section": "PROLOGUE",
+      "type": "subtitle",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-02",
+      "text": "【BGM】BGM-02《白昼王都的巡礼》 音量渐弱 40%，低频混入连绵细密的雨声 SE_RAIN_LOOP",
+      "next": "p0_n0178"
+    },
+    {
+      "id": "p0_n0178",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-02",
+      "text": "旁白：",
+      "next": "p0_n0179"
+    },
+    {
+      "id": "p0_n0179",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-02",
+      "text": "只需要穿过一道雕满蔷薇花纹的锻铁闸门，阳光就如同被人用黑布一把捂死了。",
+      "next": "p0_n0180"
+    },
+    {
+      "id": "p0_n0180",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-02",
+      "text": "石阶湿滑得长满青苔。越往下走，天色越沉，原本温暖的微风骤然变成刺骨的湿冷寒风。高耸入云的纯白王城像一头优雅而冷漠的巨兽，将整片低洼的贫民窟死死压在自己的阴影之下。",
+      "next": "p0_n0181"
+    },
+    {
+      "id": "p0_n0181",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-02",
+      "text": "空气里的蜂蜜面包香彻底消失了。",
+      "next": "p0_n0182"
+    },
+    {
+      "id": "p0_n0182",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-16_forbidden_library_tower.webp",
+      "bgm": "BGM-02",
+      "text": "取而代之的，是腐烂菜叶、发霉稻草、黑泥污水，以及某种在阴雨天里发酵不散的酸腐气味。",
+      "next": "p0_n0183"
+    },
+    {
+      "id": "p0_n0183",
+      "section": "PROLOGUE",
+      "type": "subtitle",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-02",
+      "text": "【场景 / BG】BG-02_slum_street.webp（贫民窟主街：东倒西歪的烂木窝棚挤在一起，雨水顺着破洞屋顶滴进泥坑，街道泥泞不堪）",
+      "next": "p0_n0184"
+    },
+    {
+      "id": "p0_n0184",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-02",
+      "text": "【SE】SE_RAIN_LOOP（雨点敲打木板与积水的声音清晰起来）",
+      "next": "p0_n0185"
+    },
+    {
+      "id": "p0_n0185",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-02",
+      "text": "【立绘】左：SPR_REVEN_FROWN（雷文·眉头紧锁，绯红披风被雨水打湿了边缘）",
+      "next": "p0_n0186"
+    },
+    {
+      "id": "p0_n0186",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-02",
+      "text": "旁白：",
+      "next": "p0_n0187"
+    },
+    {
+      "id": "p0_n0187",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-02",
+      "text": "脚下刚踩进贫民窟的泥泞土路，雷文的脚步便微微一顿。",
+      "next": "p0_n0188"
+    },
+    {
+      "id": "p0_n0188",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-02",
+      "text": "街边破败的屋檐下，原本蜷缩着七八个瘦得只剩一把骨头的男女老少。可当他们看清雷文身上那件鲜艳刺眼的绯红披风、以及腰间王室制式长剑的瞬间——",
+      "next": "p0_n0189"
+    },
+    {
+      "id": "p0_n0189",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-02",
+      "text": "贫民甲（脸色骤白，死死捂住身旁孩童的嘴）：",
+      "next": "p0_n0190"
+    },
+    {
+      "id": "p0_n0190",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-02",
+      "text": "「……是、是官爷！穿红披风的大官爷下来了！快躲进屋里！」",
+      "next": "p0_n0191"
+    },
+    {
+      "id": "p0_n0191",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-02",
+      "text": "贫民乙（手里的破木碗啪嗒一声掉进泥水里，连捡都不敢捡，连滚带爬缩回阴影）：",
+      "next": "p0_n0192"
+    },
+    {
+      "id": "p0_n0192",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-02",
+      "text": "「别看他！千万别对上眼！前几天隔壁巷子才刚被抄过一轮……」",
+      "next": "p0_n0193"
+    },
+    {
+      "id": "p0_n0193",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-02",
+      "text": "【SE】SE_DOOR_SLAM（几扇破旧木门接连慌乱合上的闷响）",
+      "next": "p0_n0194"
+    },
+    {
+      "id": "p0_n0194",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-02",
+      "text": "旁白：",
+      "next": "p0_n0195"
+    },
+    {
+      "id": "p0_n0195",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-02",
+      "text": "眨眼间，原本就死气沉沉的街口空了大半，只剩雨水在黑泥坑里砸出一圈圈浑浊的涟漪。",
+      "next": "p0_n0196"
+    },
+    {
+      "id": "p0_n0196",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-02",
+      "text": "雷文（立在雨中，神色满是不解）：",
+      "next": "p0_n0197"
+    },
+    {
+      "id": "p0_n0197",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-02",
+      "text": "「……怎么回事？我明明穿着王室卫队的制式甲，是来帮他们清剿魔物的……为什么他们看见我，比看见怪物还害怕？」",
+      "next": "p0_n0198"
+    },
+    {
+      "id": "p0_n0198",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-02",
+      "text": "旁白：",
+      "next": "p0_n0199"
+    },
+    {
+      "id": "p0_n0199",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-02",
+      "text": "街角一处勉强搭着油布的破棚下，只有一位断了半条左袖、脸上带着旧刀疤的灰发老汉没有逃，正靠着湿漉漉的木柱冷冷盯着雷文的背影，手里攥着一截生锈的铁烟斗。",
+      "next": "p0_n0200"
+    },
+    {
+      "id": "p0_n0200",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-02",
+      "text": "【RPG 互动分支｜下城区的问询】",
+      "next": "p0_n0201"
+    },
+    {
+      "id": "p0_n0201",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-02",
+      "text": "* 选项 1：放缓脚步走近棚檐，温和地向老汉打听近况。",
+      "next": "p0_n0202"
+    },
+    {
+      "id": "p0_n0202",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-02",
+      "text": "* （系统暗记：flag_awake_seed +1 / awakening +5 / slum_morale +5 / loyal_tendency -5（若>0）/ royal_alert +5%）",
+      "next": "p0_n0203"
+    },
+    {
+      "id": "p0_n0203",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-02",
+      "text": "* 选项 2：无暇多问，循着前街隐约传来的骚动径直快步赶去。",
+      "next": "p0_n0204"
+    },
+    {
+      "id": "p0_n0204",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-02",
+      "text": "* （系统暗记：flag_loyal_seed +1 / loyal_tendency +5 / slum_morale -5 / royal_alert -5% / awakening -5（受底色保护））",
+      "next": "p0_n0205"
+    },
+    {
+      "id": "p0_n0205",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-02",
+      "text": "【若选择 选项 1】",
+      "next": "p0_n0206"
+    },
+    {
+      "id": "p0_n0206",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-02",
+      "text": "雷文（收起手按剑柄的动作，尽量放轻声音）：",
+      "next": "p0_n0207"
+    },
+    {
+      "id": "p0_n0207",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-02",
+      "text": "「老人家，别紧张，我不是来找麻烦的。我只是想问一句——最近贫民窟里，是不是有魔物频繁出没，把大家吓坏了？」",
+      "next": "p0_n0208"
+    },
+    {
+      "id": "p0_n0208",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-02",
+      "text": "旁白：",
+      "next": "p0_n0209"
+    },
+    {
+      "id": "p0_n0209",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-02",
+      "text": "老汉叼着空烟斗的手指猛地僵了一下。他浑浊的眼睛像是听见了什么极其荒唐又极其危险的话，从头到脚把雷文打量了一遍，喉结艰难地滚动两下，嘴角扯出一个比哭还难看的冷笑。",
+      "next": "p0_n0210"
+    },
+    {
+      "id": "p0_n0210",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-02",
+      "text": "断袖老汉（嗓音沙哑低沉，带着压抑的戒备）：",
+      "next": "p0_n0211"
+    },
+    {
+      "id": "p0_n0211",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-02",
+      "text": "「……呵，大人物的嘴里说出来的话，果然跟我们这些泥巴里刨食的不一样。闹不闹事的，小老儿哪敢议论？前头集市口这会儿正‘热闹’着呢——官爷您长着眼睛，自己去瞧瞧不就知道了！」",
+      "next": "p0_n0212"
+    },
+    {
+      "id": "p0_n0212",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-02",
+      "text": "雷文（愣了一下，正欲再问）：",
+      "next": "p0_n0213"
+    },
+    {
+      "id": "p0_n0213",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-02",
+      "text": "「前头集市口？那里已经出事了吗？！」",
+      "next": "p0_n0214"
+    },
+    {
+      "id": "p0_n0214",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-02",
+      "text": "【若选择 选项 2】",
+      "next": "p0_n0215"
+    },
+    {
+      "id": "p0_n0215",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-02",
+      "text": "雷文（听见前街隐约传来刺耳的哭喊，心头一紧）：",
+      "next": "p0_n0216"
+    },
+    {
+      "id": "p0_n0216",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-02",
+      "text": "「来不及细问了——前面好像有动静！」",
+      "next": "p0_n0217"
+    },
+    {
+      "id": "p0_n0217",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-02",
+      "text": "【Scene 0-2-3｜泥泞街头的“魔物劫粮”】",
+      "next": "p0_n0218"
+    },
+    {
+      "id": "p0_n0218",
+      "section": "PROLOGUE",
+      "type": "subtitle",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "【BGM】骤切 BGM-06《绯红讨伐曲》（紧凑激昂的电小提琴与军鼓节奏瞬间拉起）",
+      "next": "p0_n0219"
+    },
+    {
+      "id": "p0_n0219",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "【SE】SE_CROWD_SCREAM（木车掀翻的巨响、妇人凄厉的哭喊与某种尖锐刺耳的嘶吼声混作一团）",
+      "next": "p0_n0220"
+    },
+    {
+      "id": "p0_n0220",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "【特效】画面快速推近 + 轻微震屏（SHAKE_LIGHT, 0.3s）",
+      "next": "p0_n0221"
+    },
+    {
+      "id": "p0_n0221",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "旁白：",
+      "next": "p0_n0222"
+    },
+    {
+      "id": "p0_n0222",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "转过泥泞的街角，眼前的景象让雷文的血液瞬间冲上头顶。",
+      "next": "p0_n0223"
+    },
+    {
+      "id": "p0_n0223",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "【CG切入】CG-M03（版本 A · 一周目滤镜版：大雨倾盆的贫民窟空地上，几袋粗糙的杂粮被撕开撒了一地；两头浑身缠绕着漆黑浓雾、肢体扭曲狰狞的低阶魔物正发出刺耳的怪啸，张牙舞爪地扑向缩在泥墙角落里的灰发妇人与瘦小男孩；不远处几名身穿王室征税披风的官兵正大声呼喝）",
+      "next": "p0_n0224"
+    },
+    {
+      "id": "p0_n0224",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "旁白：",
+      "next": "p0_n0225"
+    },
+    {
+      "id": "p0_n0225",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "在雷文眼里，两团扭曲黑影缠满浓雾，尖爪狠狠拍向泥地里滚落的最后半块黑面包。",
+      "next": "p0_n0226"
+    },
+    {
+      "id": "p0_n0226",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "旁白：",
+      "next": "p0_n0227"
+    },
+    {
+      "id": "p0_n0227",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "墙角那名瘦骨嶙峋的灰发妇人，正拿脊背死死护住怀里发抖的黑发男孩。",
+      "next": "p0_n0228"
+    },
+    {
+      "id": "p0_n0228",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "灰发母亲·玛莎（声嘶力竭）：",
+      "next": "p0_n0229"
+    },
+    {
+      "id": "p0_n0229",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "「求求你们！孩子三天没吃东西了，放过他吧！」",
+      "next": "p0_n0230"
+    },
+    {
+      "id": "p0_n0230",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "黑发男孩·诺亚（满脸泥水，死死抱住母亲）：",
+      "next": "p0_n0231"
+    },
+    {
+      "id": "p0_n0231",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "「别碰我妈妈！滚开！」",
+      "next": "p0_n0232"
+    },
+    {
+      "id": "p0_n0232",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "雷文（眼神一沉，按住剑柄）：",
+      "next": "p0_n0233"
+    },
+    {
+      "id": "p0_n0233",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "「光天化日，在王都街口抢粮伤人？」",
+      "next": "p0_n0234"
+    },
+    {
+      "id": "p0_n0234",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "【SE】SE_SWORD_DRAW（清越凌厉的拔剑声）",
+      "next": "p0_n0235"
+    },
+    {
+      "id": "p0_n0235",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "【特效】画面快切推近 + 轻震（SHAKE_LIGHT, 0.2s）",
+      "next": "p0_n0236"
+    },
+    {
+      "id": "p0_n0236",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "旁白：",
+      "next": "p0_n0237"
+    },
+    {
+      "id": "p0_n0237",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "雷文大步冲进雨幕，脚步在烂泥里微微一滑，勉强稳住下盘，横剑挡在母子身前。",
+      "next": "p0_n0238"
+    },
+    {
+      "id": "p0_n0238",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "雷文（咬紧牙关，双手攥紧剑柄）：",
+      "next": "p0_n0239"
+    },
+    {
+      "id": "p0_n0239",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "「退后！有我在，它们碰不到你们！」",
+      "next": "p0_n0240"
+    },
+    {
+      "id": "p0_n0240",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "【战斗切换】切入横版左右对峙战斗界面（BATTLE_VIEW_HORIZONTAL）",
+      "next": "p0_n0241"
+    },
+    {
+      "id": "p0_n0241",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "* 战斗背景：BG-02_slum_street.webp（雨夜泥泞主街）",
+      "next": "p0_n0242"
+    },
+    {
+      "id": "p0_n0242",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "* 我方阵型（左）：前排 1 号位 雷文（HP 120/120，初始战术点数 TP 1/5；此时后排支援槽暂未解锁，呈暗锁态）",
+      "next": "p0_n0243"
+    },
+    {
+      "id": "p0_n0243",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "* 敌方阵型（右）：低阶劫粮魔影 A（HP 60，护盾 2 格，弱点：【斩击】）、低阶劫粮魔影 B（HP 60，护盾 2 格，弱点：【斩击】）",
+      "next": "p0_n0244"
+    },
+    {
+      "id": "p0_n0244",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "* （开发备注：一周目固定加载 enemies_monster/ 贴图；二周目起受击瞬间叠 0.2s CG-UI03 雪花帧短暂露出 enemies_human/ 轮廓）",
+      "next": "p0_n0245"
+    },
+    {
+      "id": "p0_n0245",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "【特效】红闪 + 轻震（SHAKE_LIGHT）",
+      "next": "p0_n0246"
+    },
+    {
+      "id": "p0_n0246",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "【SE】SE_WIND_CUT（尖锐爪风撕开雨幕）",
+      "next": "p0_n0247"
+    },
+    {
+      "id": "p0_n0247",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "旁白：",
+      "next": "p0_n0248"
+    },
+    {
+      "id": "p0_n0248",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "左侧魔影 A 嘶吼暴起，黑雾裹着利爪直劈雷文面门。",
+      "next": "p0_n0249"
+    },
+    {
+      "id": "p0_n0249",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "旁白：",
+      "next": "p0_n0250"
+    },
+    {
+      "id": "p0_n0250",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "雷文全部注意力都钉在正面，完全没留意右侧魔影 B 正贴着翻倒的粮车绕向他左肋盲区！",
+      "next": "p0_n0251"
+    },
+    {
+      "id": "p0_n0251",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "【系统教学弹窗 · 1/3：护盾与弱点属性】",
+      "next": "p0_n0252"
+    },
+    {
+      "id": "p0_n0252",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "* 画面高亮：用金色光圈框住右侧魔影头顶的【白色护盾格】与【绯红交叉双刃（斩击）图标】。",
+      "next": "p0_n0253"
+    },
+    {
+      "id": "p0_n0253",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "* 教学文案：",
+      "next": "p0_n0254"
+    },
+    {
+      "id": "p0_n0254",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "“欢迎进入战斗！在本作中，敌人除生命值（HP）外，均拥有独立的【士气 / 护盾槽】。",
+      "next": "p0_n0255"
+    },
+    {
+      "id": "p0_n0255",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "当护盾存在时，敌人受到的伤害会大幅减免。请留意敌人头顶的弱点图标——当前魔影的弱点为【斩击】，正好与雷文的武器属性相克！”",
+      "next": "p0_n0256"
+    },
+    {
+      "id": "p0_n0256",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "雷文（硬着头皮迎剑）：",
+      "next": "p0_n0257"
+    },
+    {
+      "id": "p0_n0257",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "「管它多硬，先劈开正面这个！」",
+      "next": "p0_n0258"
+    },
+    {
+      "id": "p0_n0258",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "【系统教学弹窗 · 2/3：普攻攒点与弱点战技】",
+      "next": "p0_n0259"
+    },
+    {
+      "id": "p0_n0259",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "* 画面高亮：框住底部【普通攻击（+1 TP）】按钮与【战术点数槽（TP）】。",
+      "next": "p0_n0260"
+    },
+    {
+      "id": "p0_n0260",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "* 教学文案：",
+      "next": "p0_n0261"
+    },
+    {
+      "id": "p0_n0261",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "“使用【普通攻击】不仅能造成基础斩击伤害、削减 1 格护盾，还能为全队积攒 +1 点【战术点数（TP）】。",
+      "next": "p0_n0262"
+    },
+    {
+      "id": "p0_n0262",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "积攒足够 TP 后，即可消耗 TP 释放强力【弱点战技】，一次性削减大量护盾！",
+      "next": "p0_n0263"
+    },
+    {
+      "id": "p0_n0263",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "——请先点击【普通攻击】，攻击「低阶劫粮魔影 A」。”",
+      "next": "p0_n0264"
+    },
+    {
+      "id": "p0_n0264",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "【强制引导演出 · 回合 1】",
+      "next": "p0_n0265"
+    },
+    {
+      "id": "p0_n0265",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "【SE】SE_METAL_CLASH（刺耳金铁刮擦声，火星在雨里炸开）",
+      "next": "p0_n0266"
+    },
+    {
+      "id": "p0_n0266",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "【特效】闪白 + 轻震（SHAKE_LIGHT）",
+      "next": "p0_n0267"
+    },
+    {
+      "id": "p0_n0267",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "旁白：",
+      "next": "p0_n0268"
+    },
+    {
+      "id": "p0_n0268",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "雷文带出在铁匠铺抡八磅锤的沉劲，踏步就是一记直来直去的重劈！",
+      "next": "p0_n0269"
+    },
+    {
+      "id": "p0_n0269",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "旁白：",
+      "next": "p0_n0270"
+    },
+    {
+      "id": "p0_n0270",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "刃口磕在黑雾底下硬得硌手的东西上，火星四溅，反震顺着剑柄顶得他虎口一阵发麻。",
+      "next": "p0_n0271"
+    },
+    {
+      "id": "p0_n0271",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "旁白：",
+      "next": "p0_n0272"
+    },
+    {
+      "id": "p0_n0272",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "魔影 A 被这股蛮力震退两步，护盾裂开一格（护盾 2 → 1，全队 TP 1 → 2）。",
+      "next": "p0_n0273"
+    },
+    {
+      "id": "p0_n0273",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "雷文（暗暗吸气，收剑慢了半拍）：",
+      "next": "p0_n0274"
+    },
+    {
+      "id": "p0_n0274",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "「……好硬！力道使太满了，收不住势——」",
+      "next": "p0_n0275"
+    },
+    {
+      "id": "p0_n0275",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "【SE】SE_FLESH_IMPACT（利爪撕开皮甲的闷响，泥水飞溅）",
+      "next": "p0_n0276"
+    },
+    {
+      "id": "p0_n0276",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "【特效】红闪 + 轻震（SHAKE_LIGHT）",
+      "next": "p0_n0277"
+    },
+    {
+      "id": "p0_n0277",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "旁白：",
+      "next": "p0_n0278"
+    },
+    {
+      "id": "p0_n0278",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "就在他收势不及的刹那，左侧粮车后突然扑出魔影 B！",
+      "next": "p0_n0279"
+    },
+    {
+      "id": "p0_n0279",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "旁白：",
+      "next": "p0_n0280"
+    },
+    {
+      "id": "p0_n0280",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "雷文仓促抬肘去挡，左臂护甲仍被狠狠刮开一道血口（HP 120 → 112），火辣辣的刺痛顺着雨水钻进皮肉。",
+      "next": "p0_n0281"
+    },
+    {
+      "id": "p0_n0281",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "雷文（踉跄滑退半步，捂住左臂咬牙暗骂）：",
+      "next": "p0_n0282"
+    },
+    {
+      "id": "p0_n0282",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "「该死……光顾着盯前面，把左侧全漏空了！」",
+      "next": "p0_n0283"
+    },
+    {
+      "id": "p0_n0283",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "旁白：",
+      "next": "p0_n0284"
+    },
+    {
+      "id": "p0_n0284",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "他急退两步，后背撞上湿冷的砖墙，反倒把两头逼近的黑影收进了同一片窄视野里。",
+      "next": "p0_n0285"
+    },
+    {
+      "id": "p0_n0285",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "雷文（喘着粗气，把剑横在胸前）：",
+      "next": "p0_n0286"
+    },
+    {
+      "id": "p0_n0286",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "「不能再乱抡了……趁它们挤在一块，一口气扫开！」",
+      "next": "p0_n0287"
+    },
+    {
+      "id": "p0_n0287",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "【系统教学弹窗 · 3/3：BREAK 溃散与追击】",
+      "next": "p0_n0288"
+    },
+    {
+      "id": "p0_n0288",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "* 画面高亮：框住雷文战技【绯红断斩（消耗 2 TP｜全体斩击｜削盾 2 格）】。",
+      "next": "p0_n0289"
+    },
+    {
+      "id": "p0_n0289",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "* 教学文案：",
+      "next": "p0_n0290"
+    },
+    {
+      "id": "p0_n0290",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "“战术点数已就绪！当敌人的护盾槽被清空归零时，将立刻触发【BREAK（溃散）】状态：",
+      "next": "p0_n0291"
+    },
+    {
+      "id": "p0_n0291",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "1. 敌人强制跳过下一行动回合；",
+      "next": "p0_n0292"
+    },
+    {
+      "id": "p0_n0292",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "2. 溃散期间敌人承受 150% 暴击伤害，且后续队友入队后还将自动触发合体追击技！",
+      "next": "p0_n0293"
+    },
+    {
+      "id": "p0_n0293",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "——现在，点击释放战技【绯红断斩】，一口气击溃所有魔影的护盾吧！”",
+      "next": "p0_n0294"
+    },
+    {
+      "id": "p0_n0294",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "【强制引导演出 · 回合 2】",
+      "next": "p0_n0295"
+    },
+    {
+      "id": "p0_n0295",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "【SE】SE_SWORD_SLASH + FX_SLASH_CRIMSON_WIDE（长剑撕开雨幕的沉重破风声）",
+      "next": "p0_n0296"
+    },
+    {
+      "id": "p0_n0296",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "【特效】全屏闪白 + 微定格 0.2s + 重震（SHAKE_MEDIUM）+ 护盾爆裂为光片 + 斜向红白撞色大字 BREAK!!（SE_SHIELD_BREAK）",
+      "next": "p0_n0297"
+    },
+    {
+      "id": "p0_n0297",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "旁白：",
+      "next": "p0_n0298"
+    },
+    {
+      "id": "p0_n0298",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "雷文这次没往前猛扑，右脚死死抵住砖墙借力，压低肩膀，借腰背蛮劲横拉出一道半圆绯红剑弧！",
+      "next": "p0_n0299"
+    },
+    {
+      "id": "p0_n0299",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "旁白：",
+      "next": "p0_n0300"
+    },
+    {
+      "id": "p0_n0300",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "剑锋先磕飞魔影 A 抬起的爪子，顺着惯性重重拍在刚扑到近前的魔影 B 胸口。",
+      "next": "p0_n0301"
+    },
+    {
+      "id": "p0_n0301",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "旁白：",
+      "next": "p0_n0302"
+    },
+    {
+      "id": "p0_n0302",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "两道白盾同时炸成漫天碎光，两团黑影重心失衡，齐齐仰面摔进泥水里！",
+      "next": "p0_n0303"
+    },
+    {
+      "id": "p0_n0303",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "【SE】SE_BODY_THUD（重物砸进积水的闷响）",
+      "next": "p0_n0304"
+    },
+    {
+      "id": "p0_n0304",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "旁白：",
+      "next": "p0_n0305"
+    },
+    {
+      "id": "p0_n0305",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "雷文没敢大意，咬牙忍着左臂刺痛上前一步，双手握剑照着它们爬起的方向又是一记重拍。",
+      "next": "p0_n0306"
+    },
+    {
+      "id": "p0_n0306",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "旁白：",
+      "next": "p0_n0307"
+    },
+    {
+      "id": "p0_n0307",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "闷哼混在尖啸里戛然而止，两道黑影滚进雨雾深处，连滚带爬逃得没了影。",
+      "next": "p0_n0308"
+    },
+    {
+      "id": "p0_n0308",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "雷文（拄着膝盖喘气，低头看了眼左臂渗血的破口）：",
+      "next": "p0_n0309"
+    },
+    {
+      "id": "p0_n0309",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "「……实战跟在院子里练靶完全是两码事。下次绝不能再漏侧面了。」",
+      "next": "p0_n0310"
+    },
+    {
+      "id": "p0_n0310",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "【战斗结算】VICTORY（获得经验值 +15，教学提示：“基础破防教学完成！当新同伴加入后排支援位时，将解锁更多弱点属性、战术支援卡与合体追击技。”）",
+      "next": "p0_n0311"
+    },
+    {
+      "id": "p0_n0311",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "【战斗退出】切回剧情画面",
+      "next": "p0_n0312"
+    },
+    {
+      "id": "p0_n0312",
+      "section": "PROLOGUE",
+      "type": "subtitle",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "【BGM】BGM-06 迅速淡出，重新只剩下淅沥冰冷的雨声 SE_RAIN_LOOP",
+      "next": "p0_n0313"
+    },
+    {
+      "id": "p0_n0313",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "【CG退出】切回 BG-02_slum_street.webp",
+      "next": "p0_n0314"
+    },
+    {
+      "id": "p0_n0314",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "旁白：",
+      "next": "p0_n0315"
+    },
+    {
+      "id": "p0_n0315",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "「呼……」",
+      "next": "p0_n0316"
+    },
+    {
+      "id": "p0_n0316",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "雷文甩去剑锋上的雨水，归剑入鞘。他松了口气，转过身，想伸手扶起墙角浑身湿透的母子俩，顺便从行囊里摸出一块干粮递过去。",
+      "next": "p0_n0317"
+    },
+    {
+      "id": "p0_n0317",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "雷文（放柔声音，半蹲下身）：",
+      "next": "p0_n0318"
+    },
+    {
+      "id": "p0_n0318",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "「没事了，怪物已经被我赶跑了。你们没受伤吧？我这里还有点干粮……」",
+      "next": "p0_n0319"
+    },
+    {
+      "id": "p0_n0319",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "旁白：",
+      "next": "p0_n0320"
+    },
+    {
+      "id": "p0_n0320",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "然而，伸到半空的手，却硬生生停住了。",
+      "next": "p0_n0321"
+    },
+    {
+      "id": "p0_n0321",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "【立绘】右：SPR_MARTHA_NOAH_TERRIFIED（玛莎浑身剧烈发抖、脸色惨白地死死搂住儿子；而怀里那个九岁的黑发男孩诺亚，正透过湿漉漉的刘海死死盯着雷文）",
+      "next": "p0_n0322"
+    },
+    {
+      "id": "p0_n0322",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "旁白：",
+      "next": "p0_n0323"
+    },
+    {
+      "id": "p0_n0323",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "男孩的眼睛里没有劫后余生的感激，甚至不只是单纯的恐惧。",
+      "next": "p0_n0324"
+    },
+    {
+      "id": "p0_n0324",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "那是一种沉重得几乎不属于九岁孩童的、滚烫而冰冷的刻骨憎恨——他的目光死死钉在雷文肩头那片刺眼的绯红披风上，牙齿咬得咯咯作响。",
+      "next": "p0_n0325"
+    },
+    {
+      "id": "p0_n0325",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "黑发男孩·诺亚（喉咙里挤出沙哑到近乎泣血的低吼）：",
+      "next": "p0_n0326"
+    },
+    {
+      "id": "p0_n0326",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "「……别碰我们！别拿你那双脏手碰我妈妈！！总有一天……我一定会把你们全烧成灰——！！」",
+      "next": "p0_n0327"
+    },
+    {
+      "id": "p0_n0327",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "灰发母亲·玛莎（吓得魂飞魄散，死死捂住儿子的嘴，拼命朝雷文磕头）：",
+      "next": "p0_n0328"
+    },
+    {
+      "id": "p0_n0328",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "「对不起！大人饶命！孩子吓糊涂了、胡说八道呢！求大人高抬贵手放我们走吧！！」",
+      "next": "p0_n0329"
+    },
+    {
+      "id": "p0_n0329",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "【SE】SE_FOOTSTEP_RUN_MUD（母子俩连滚带爬踩过泥水、逃命般钻进岔路深处的仓皇脚步声）",
+      "next": "p0_n0330"
+    },
+    {
+      "id": "p0_n0330",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "旁白：",
+      "next": "p0_n0331"
+    },
+    {
+      "id": "p0_n0331",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "雷文僵在原地，掌心托着那块被雨水打湿一半的干粮，许久没有收回。",
+      "next": "p0_n0332"
+    },
+    {
+      "id": "p0_n0332",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "雷文（缓缓起身，望着空荡荡的泥泞雨街，眉头越皱越紧）：",
+      "next": "p0_n0333"
+    },
+    {
+      "id": "p0_n0333",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "「……什么情况？我刚才明明救了他们啊……」",
+      "next": "p0_n0334"
+    },
+    {
+      "id": "p0_n0334",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "「难道说，魔物的诅贼连普通人的神智都会侵蚀，让他们连恩人和敌人都分不清了吗……可恶，必须尽快找到那个幼年魔王，绝不能再让这种惨剧继续下去了！」",
+      "next": "p0_n0335"
+    },
+    {
+      "id": "p0_n0335",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "【Scene 0-2-4｜胸口的灼热：暗巷尽头的低泣】",
+      "next": "p0_n0336"
+    },
+    {
+      "id": "p0_n0336",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "【SE】SE_RAIN_LOOP（雨势渐大，密集的雨点砸在屋檐与积水上）",
+      "next": "p0_n0337"
+    },
+    {
+      "id": "p0_n0337",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "【SE】SE_WATCH_PULSE（贴身处突然传来一声低沉而急促的金属共鸣——“嗡……咔哒、咔哒！”）",
+      "next": "p0_n0338"
+    },
+    {
+      "id": "p0_n0338",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "【特效】画面边缘泛起一圈极其微弱的暗红心跳晕影（VIGNETTE_CRIMSON_PULSE）",
+      "next": "p0_n0339"
+    },
+    {
+      "id": "p0_n0339",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "旁白：",
+      "next": "p0_n0340"
+    },
+    {
+      "id": "p0_n0340",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "就在雷文收回干粮、准备转身离开泥泞主街的刹那——",
+      "next": "p0_n0341"
+    },
+    {
+      "id": "p0_n0341",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "贴在左胸护心甲内侧的【子盘怀表】，猛地传来一阵几乎要烫穿布料的剧烈灼热！",
+      "next": "p0_n0342"
+    },
+    {
+      "id": "p0_n0342",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "雷文（猛地捂住胸口，瞳孔骤然收缩）：",
+      "next": "p0_n0343"
+    },
+    {
+      "id": "p0_n0343",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "「唔……！好烫——！」",
+      "next": "p0_n0344"
+    },
+    {
+      "id": "p0_n0344",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "旁白：",
+      "next": "p0_n0345"
+    },
+    {
+      "id": "p0_n0345",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "他飞快扯出怀表。只见原本安静沉寂的黄铜表盘上，那圈星轨刻痕正亮起妖异的蓝紫色微光，细长的绯红表针像疯了一样剧烈震颤，最后“咔”地一声死死停住，笔直地指向斜前方。",
+      "next": "p0_n0346"
+    },
+    {
+      "id": "p0_n0346",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "【特效】镜头缓缓推向街尾那条被倾颓木屋夹在中间、狭窄阴暗得几乎透不进一丝天光的死胡同。",
+      "next": "p0_n0347"
+    },
+    {
+      "id": "p0_n0347",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "旁白：",
+      "next": "p0_n0348"
+    },
+    {
+      "id": "p0_n0348",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "那是贫民窟最肮脏偏僻的垃圾暗巷。",
+      "next": "p0_n0349"
+    },
+    {
+      "id": "p0_n0349",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "发黑的烂木箱横七竖八地堆在墙根，发酸的雨水顺着破瓦沟渠哗啦啦地淌进巷底的污水沟里。",
+      "next": "p0_n0350"
+    },
+    {
+      "id": "p0_n0350",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "而在密集的雨声间隙中——",
+      "next": "p0_n0351"
+    },
+    {
+      "id": "p0_n0351",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "雷文敏锐的耳朵，捕捉到了从木箱阴影深处传来的、一阵极其压抑、生怕被人听见的微弱抽泣声，以及某种干硬物被纤细手指死死攥紧的沙沙声。",
+      "next": "p0_n0352"
+    },
+    {
+      "id": "p0_n0352",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "雷文（缓缓将滚烫的怀表塞回胸口，右手无声按上剑柄，一步步踩碎积水走向暗巷）：",
+      "next": "p0_n0353"
+    },
+    {
+      "id": "p0_n0353",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "「……灵魂波长锁定了。」",
+      "next": "p0_n0354"
+    },
+    {
+      "id": "p0_n0354",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "「就在这垃圾堆的后面吗……未来的魔王。」",
+      "next": "p0_n0355"
+    },
+    {
+      "id": "p0_n0355",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "【SE】SE_FOOTSTEP_WATER_SLOW（沉重而缓慢的铁靴踏水声，一步，两步，越来越近）",
+      "next": "p0_n0356"
+    },
+    {
+      "id": "p0_n0356",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "【特效】暗巷深处的阴影在雨幕中逐渐拉近，画面渐暗（FADE_OUT_BLACK, 1.2s）",
+      "next": "p0_n0357"
+    },
+    {
+      "id": "p0_n0357",
+      "section": "PROLOGUE",
+      "type": "subtitle",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "【序章 · 第二节 完】",
+      "next": "p0_n0358"
+    },
+    {
+      "id": "p0_n0358",
+      "section": "PROLOGUE",
+      "type": "dialogue",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "speaker": "序章",
+      "text": "【绯红之刻与燃烧王座】—— 第三节：发霉面包与命运的四选一",
+      "next": "p0_n0359"
+    },
+    {
+      "id": "p0_n0359",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "【剧本元信息】",
+      "next": "p0_n0360"
+    },
+    {
+      "id": "p0_n0360",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "* 节点编号：PROLOGUE_03",
+      "next": "p0_n0361"
+    },
+    {
+      "id": "p0_n0361",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "* 对应时间线：第 0 年 · 7 年前霜月雨夜（序章终局分水岭）",
+      "next": "p0_n0362"
+    },
+    {
+      "id": "p0_n0362",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "* 调用美术资产：BG-01_slum_alley_rain.webp（雨夜泥泞暗巷）、CG-M04（幼年米蕾与发霉面包，含惊恐/怔住/暗红警告三差分）、BG-05_safehouse_attic.webp（隐蔽安全屋阁楼）、CG-E01（愚忠短结局：换皮的火海）、CG-UI03（雪花噪点覆层）",
+      "next": "p0_n0363"
+    },
+    {
+      "id": "p0_n0363",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "* 调用音频资产：SE_RAIN_LOOP、SE_WATCH_PULSE、BGM-12《未曾听见的哭声》（轻柔切入）、BGM-05《红披风下的暖阳》（安全屋收尾）、BGM-10《空壳的加冕》（选 C 结局）、SE_GLITCH_BUZZ（选 D 乱码死锁）",
+      "next": "p0_n0364"
+    },
+    {
+      "id": "p0_n0364",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "* 系统节点：包含本作标志性【漫画四选一（A/B/C/D）】；选 A/B 正式收留米蕾（解锁首位后排支援位）进入第一章；选 C 触发速通短结局【换皮的火海】并直接开启携带记忆的二周目。",
+      "next": "p0_n0365"
+    },
+    {
+      "id": "p0_n0365",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "【Scene 0-3-1｜暗巷深处：发抖的蓝发少女】",
+      "next": "p0_n0366"
+    },
+    {
+      "id": "p0_n0366",
+      "section": "PROLOGUE",
+      "type": "subtitle",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "【场景 / BG】BG-01_slum_alley_rain.webp（雨夜泥泞暗巷：两侧歪斜的木墙几乎合拢，只留一线灰暗天光，雨水顺着腐朽木箱滴入混浊污水）",
+      "next": "p0_n0367"
+    },
+    {
+      "id": "p0_n0367",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "【SE】SE_RAIN_LOOP（雨声在狭窄巷道里回荡）+ SE_WATCH_PULSE（怀表脉动已急促到几乎连成一片蜂鸣）",
+      "next": "p0_n0368"
+    },
+    {
+      "id": "p0_n0368",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "【立绘】左：SPR_REVEN_TENSE（雷文·神色紧绷，右手按紧剑柄）",
+      "next": "p0_n0369"
+    },
+    {
+      "id": "p0_n0369",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "旁白：",
+      "next": "p0_n0370"
+    },
+    {
+      "id": "p0_n0370",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "越往死胡同深处走，胸口那只黄铜怀表就越烫，烫得几乎要透过衬衣烙进皮肉里。",
+      "next": "p0_n0371"
+    },
+    {
+      "id": "p0_n0371",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "雨水顺着雷文的下颌不断滑落。他在一堆发黑腐烂的空木箱前停下脚步，空气里弥漫着酸腐的霉味，还有那阵近在咫尺、压抑到近乎窒息的微弱抽泣。",
+      "next": "p0_n0372"
+    },
+    {
+      "id": "p0_n0372",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "雷文屏住呼吸，左手猛地掀开最外侧那块朽烂的木板——",
+      "next": "p0_n0373"
+    },
+    {
+      "id": "p0_n0373",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "【SE】SE_WOOD_CREAK（湿木板掀开的咯吱声）",
+      "next": "p0_n0374"
+    },
+    {
+      "id": "p0_n0374",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-06",
+      "text": "【CG切入】CG-M04（差分 1 · 惊恐哭泣：倾盆大雨的破败巷角，雷文俯身一把扣住一名瘦小女孩细弱的手腕。她看起来不过十一二岁，瘦弱得一阵风就能吹倒；凌乱滴水的淡蓝紫色短发贴在苍白带淤青的脸颊上，左额发丝间隐约露出一只小小的蓝紫色独角；单薄的破麻布片早已湿透，冻得发紫的赤脚缩在积水里，怀里却像护着性命一样死死抱紧半块长了绿毛的发霉黑面包）",
+      "next": "p0_n0375"
+    },
+    {
+      "id": "p0_n0375",
+      "section": "PROLOGUE",
+      "type": "subtitle",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "【BGM】极轻地淡入 BGM-12《未曾听见的哭声》（克制、脆弱的单钢琴高音）",
+      "next": "p0_n0376"
+    },
+    {
+      "id": "p0_n0376",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "旁白：",
+      "next": "p0_n0377"
+    },
+    {
+      "id": "p0_n0377",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "时间在雷文扣住她手腕的那一刹那彻底停滞。",
+      "next": "p0_n0378"
+    },
+    {
+      "id": "p0_n0378",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "手心里传来的触感，让这位常年抡大锤的铁匠之子猛地僵住了身体。",
+      "next": "p0_n0379"
+    },
+    {
+      "id": "p0_n0379",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "太细了。",
+      "next": "p0_n0380"
+    },
+    {
+      "id": "p0_n0380",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "那截手腕细得几乎只剩一层包着骨头的冰凉皮肤，还在他掌心里剧烈地、不受控制地颤抖着。",
+      "next": "p0_n0381"
+    },
+    {
+      "id": "p0_n0381",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "没有翻涌的魔焰，没有毁灭王城的压迫感，甚至连一点反抗的力气都没有。",
+      "next": "p0_n0382"
+    },
+    {
+      "id": "p0_n0382",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "胸口烫得发疼的子盘怀表，指向的未来魔王——竟然只是这样一个蜷缩在垃圾堆里、连双草鞋都没有的孩子。",
+      "next": "p0_n0383"
+    },
+    {
+      "id": "p0_n0383",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "幼年米蕾（吓得浑身缩成一团，大颗大颗的眼泪混着雨水滚落，声音细弱发颤）：",
+      "next": "p0_n0384"
+    },
+    {
+      "id": "p0_n0384",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "「呜……长、长官大人……对不起、对不起……」",
+      "next": "p0_n0385"
+    },
+    {
+      "id": "p0_n0385",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "「我以为扔在垃圾桶里的面包没人要……我真的不是故意偷东西的……呜呜，我真的没东西再上交了……求求您别打我……」",
+      "next": "p0_n0386"
+    },
+    {
+      "id": "p0_n0386",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "旁白：",
+      "next": "p0_n0387"
+    },
+    {
+      "id": "p0_n0387",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "她甚至没有抬头直视雷文的勇气，只是本能地弓起瘦小的背脊，把那半块发黑长毛的面包往破麻布里藏得更深了一点，那是她在这个冷雨夜里唯一能抓住的活路。",
+      "next": "p0_n0388"
+    },
+    {
+      "id": "p0_n0388",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "雷文（喉结艰难地滚动了一下，握着剑柄的右手青筋微微暴起）：",
+      "next": "p0_n0389"
+    },
+    {
+      "id": "p0_n0389",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "「……你就是，七年后会烧毁整座王都的魔王吗。」",
+      "next": "p0_n0390"
+    },
+    {
+      "id": "p0_n0390",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "幼年米蕾（听不懂他在说什么，只是被那冰冷的字眼吓得哭声一滞，小声抽噎）：",
+      "next": "p0_n0391"
+    },
+    {
+      "id": "p0_n0391",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "「……魔、魔王？不是的……我叫米蕾……我只是太饿了，呜……」",
+      "next": "p0_n0392"
+    },
+    {
+      "id": "p0_n0392",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "旁白：",
+      "next": "p0_n0393"
+    },
+    {
+      "id": "p0_n0393",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "胖国王在火海王座上狰狞的咆哮还在耳畔回响——「趁她弱小，一剑捅穿她的喉咙，这场火海就会从历史上彻底抹掉！」",
+      "next": "p0_n0394"
+    },
+    {
+      "id": "p0_n0394",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "可掌心下这具冰冷发抖的幼小躯体，却烫得比胸口的怀表还要灼人。",
+      "next": "p0_n0395"
+    },
+    {
+      "id": "p0_n0395",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "冰冷的雨水顺着剑柄滑进雷文的掌纹。",
+      "next": "p0_n0396"
+    },
+    {
+      "id": "p0_n0396",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "这一刻，悬在命运天平上的剑锋，落在了你的手中。",
+      "next": "p0_n0397"
+    },
+    {
+      "id": "p0_n0397",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "【Scene 0-3-2｜命运的四选一】",
+      "next": "p0_n0398"
+    },
+    {
+      "id": "p0_n0398",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "【特效】画面微微压暗，弹出本作标志性纵向四选一决策框（还原漫画经典 UI）：",
+      "next": "p0_n0399"
+    },
+    {
+      "id": "p0_n0399",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "【命运决策｜雨夜巷口的抉择】",
+      "next": "p0_n0400"
+    },
+    {
+      "id": "p0_n0400",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "* A：对话 —— 松开手腕、放低姿态，听听这个孩子到底经历了什么。",
+      "next": "p0_n0401"
+    },
+    {
+      "id": "p0_n0401",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "* B：帮助 —— 解下温暖的绯红披风裹住她，把干净的干粮递给她。",
+      "next": "p0_n0402"
+    },
+    {
+      "id": "p0_n0402",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "* C：完成任务 —— 闭上眼睛，挥剑终结七年后的火海。",
+      "next": "p0_n0403"
+    },
+    {
+      "id": "p0_n0403",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "* D：请输入文本 —— █▓▒░[权限不足 · 认知回路锁定]░▒▓█ （暗红乱码死锁状态）",
+      "next": "p0_n0404"
+    },
+    {
+      "id": "p0_n0404",
+      "section": "PROLOGUE",
+      "type": "subtitle",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "【分支 D 触发演出（一周目死锁态）】",
+      "next": "p0_n0405"
+    },
+    {
+      "id": "p0_n0405",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "【SE】SE_GLITCH_BUZZ（刺耳短促的电流爆音）",
+      "next": "p0_n0406"
+    },
+    {
+      "id": "p0_n0406",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "【特效】选项 D 按钮剧烈左右震颤 + 全屏闪现 0.2s 透明雪花噪点 CG-UI03",
+      "next": "p0_n0407"
+    },
+    {
+      "id": "p0_n0407",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "【系统弹窗（暗红故障字体）】：",
+      "next": "p0_n0408"
+    },
+    {
+      "id": "p0_n0408",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "[ERROR 0x07] 检测到未授权的干涉指令。当前觉醒度不足，无法改写既定因果。",
+      "next": "p0_n0409"
+    },
+    {
+      "id": "p0_n0409",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "（提示消失后，自动返回上述四选一界面；开发备注：多周目累积满额觉醒点后，此选项解除乱码锁定，开放输入/确认指令直通【真·反叛破局线】。）",
+      "next": "p0_n0410"
+    },
+    {
+      "id": "p0_n0410",
+      "section": "PROLOGUE",
+      "type": "subtitle",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "【分支 A 触发演出：对话】",
+      "next": "p0_n0411"
+    },
+    {
+      "id": "p0_n0411",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "（系统记录：米蕾好感度 +10 / 觉醒度 +5 / 底层民心 slum_morale +5 / 腐化度 corruption -5（若>0）/ 王室忠诚 loyal_tendency -5（若>0）/ 王室警戒度 royal_alert +5%）",
+      "next": "p0_n0412"
+    },
+    {
+      "id": "p0_n0412",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "【SE】SE_SWORD_SHEATHE（雷文松开剑柄，金属护手轻叩剑鞘归位）",
+      "next": "p0_n0413"
+    },
+    {
+      "id": "p0_n0413",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "旁白：",
+      "next": "p0_n0414"
+    },
+    {
+      "id": "p0_n0414",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "雷文长长呼出一口白气，慢慢松开扣住女孩手腕的手，干脆单膝跪进了冰冷的泥水里，让自己高大的身影不再居高临下地压迫着她。",
+      "next": "p0_n0415"
+    },
+    {
+      "id": "p0_n0415",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "雷文（刻意放轻了原本粗哑的嗓音）：",
+      "next": "p0_n0416"
+    },
+    {
+      "id": "p0_n0416",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "「别怕，我不打你，也不抢你的面包。你刚才说……你叫米蕾？」",
+      "next": "p0_n0417"
+    },
+    {
+      "id": "p0_n0417",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "【CG差分切换】CG-M04（差分 2 · 抬头怔住：米蕾止住哭声，泪眼朦胧地从蓝紫乱发缝隙里小心翼翼偷看雷文）",
+      "next": "p0_n0418"
+    },
+    {
+      "id": "p0_n0418",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "幼年米蕾（小声吸了吸鼻子，怯生生点头）：",
+      "next": "p0_n0419"
+    },
+    {
+      "id": "p0_n0419",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "「……嗯。长官大人……您不抓我吗？」",
+      "next": "p0_n0420"
+    },
+    {
+      "id": "p0_n0420",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "雷文（看着她怀里那块绿毛斑驳的黑面包，心口像被钝器狠狠撞了一下）：",
+      "next": "p0_n0421"
+    },
+    {
+      "id": "p0_n0421",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "「你的家人呢？为什么一个人躲在垃圾巷里吃这种发了霉的东西？」",
+      "next": "p0_n0422"
+    },
+    {
+      "id": "p0_n0422",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "幼年米蕾（低下头，冻红的手指揪着破麻布衣角，声音轻得几乎被雨声淹没）：",
+      "next": "p0_n0423"
+    },
+    {
+      "id": "p0_n0423",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "「……爸爸去年交不上税被抓去修高塔，再也没回来。妈妈前个月生病没钱买药，也睡着醒不过来了……上个月征税官又来收了两次人头税，巷子里大家都快饿死了，人人自危，哪还有多余的口粮和好心收留我这个拖油瓶……我就只能躲来垃圾巷里……」",
+      "next": "p0_n0424"
+    },
+    {
+      "id": "p0_n0424",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "旁白：",
+      "next": "p0_n0425"
+    },
+    {
+      "id": "p0_n0425",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "说到这里，她像是忽然想起了什么，小心翼翼地把怀里那半块发霉面包往前递了半寸，声音发着抖却异常认真。",
+      "next": "p0_n0426"
+    },
+    {
+      "id": "p0_n0426",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "幼年米蕾：",
+      "next": "p0_n0427"
+    },
+    {
+      "id": "p0_n0427",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "「长、长官大人……您身上也淋湿了，是不是也饿了？这半块虽然长了绿毛……但把外面抠掉一点，里面还是能吃的……」",
+      "next": "p0_n0428"
+    },
+    {
+      "id": "p0_n0428",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "雷文（呼吸猛地一窒，眼眶微微发酸，伸手轻轻把那块发霉面包按回她怀里）：",
+      "next": "p0_n0429"
+    },
+    {
+      "id": "p0_n0429",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "「……笨蛋。那种东西吃了会生病的，留着别吃，扔了吧。」",
+      "next": "p0_n0430"
+    },
+    {
+      "id": "p0_n0430",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "雷文（内心独白）：",
+      "next": "p0_n0431"
+    },
+    {
+      "id": "p0_n0431",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "（……见鬼。就算七年后的她真的毁了王城，现在的她也不过是个连饭都吃不饱、还会把发霉面包分给陌生人的孩子。要是连我都对这样的孩子拔剑……那我救下来的王国，到底还算什么东西？）",
+      "next": "p0_n0432"
+    },
+    {
+      "id": "p0_n0432",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "（……对，没错！怀表既然锁定了她，放她流落在外才容易被邪恶力量侵蚀！以王室特派官的名义把她带回安全屋“就近监视”，既能防止她变成魔王，又不用对无辜的孩子下手——这才是两全其美的办法！）",
+      "next": "p0_n0433"
+    },
+    {
+      "id": "p0_n0433",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "（跳转至 【Scene 0-3-3｜安全屋的微弱炭火】）",
+      "next": "p0_n0434"
+    },
+    {
+      "id": "p0_n0434",
+      "section": "PROLOGUE",
+      "type": "subtitle",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "【分支 B 触发演出：帮助】",
+      "next": "p0_n0435"
+    },
+    {
+      "id": "p0_n0435",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "（系统记录：米蕾好感度 +15 / 觉醒度 +5 / 底层民心 slum_morale +5 / 腐化度 corruption -5（若>0）/ 王室忠诚 loyal_tendency -5（若>0）/ 王室警戒度 royal_alert +5%）",
+      "next": "p0_n0436"
+    },
+    {
+      "id": "p0_n0436",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "【SE】SE_CLOTH_RUSTLE（厚重披风解开、抖落雨水的清脆衣料声）",
+      "next": "p0_n0437"
+    },
+    {
+      "id": "p0_n0437",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "旁白：",
+      "next": "p0_n0438"
+    },
+    {
+      "id": "p0_n0438",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "雷文什么也没问。",
+      "next": "p0_n0439"
+    },
+    {
+      "id": "p0_n0439",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "他松开按在剑柄上的右手，干脆利落地解开颈间锁扣，将自己身上那件宽大厚实、内衬还带着体温的绯红披风一把抖开，轻轻罩在了米蕾冰冷发抖的瘦小肩头。",
+      "next": "p0_n0440"
+    },
+    {
+      "id": "p0_n0440",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "【CG差分切换】CG-M04（差分 2 · 抬头怔住：宽大得拖地的红披风把娇小的米蕾整个人裹了进去，她愕然睁大泛红的眼睛，呆呆望着递到眼前的干净干粮）",
+      "next": "p0_n0441"
+    },
+    {
+      "id": "p0_n0441",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "雷文（把行囊里用油纸包好的最后一块松软麦饼塞进她冻僵的小手里）：",
+      "next": "p0_n0442"
+    },
+    {
+      "id": "p0_n0442",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "「别吃发霉的垃圾了。吃这个。」",
+      "next": "p0_n0443"
+    },
+    {
+      "id": "p0_n0443",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "幼年米蕾（双手捧着还带点干爽温度的麦饼，眼泪却比刚才掉得更凶，声音哽咽）：",
+      "next": "p0_n0444"
+    },
+    {
+      "id": "p0_n0444",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "「好、好暖和……长官大人……这是给我的吗？您……您不是来抓我去砍头的吗？」",
+      "next": "p0_n0445"
+    },
+    {
+      "id": "p0_n0445",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "雷文（看着她被红披风裹得只露出一张巴掌大的小脸，忍不住抬手轻轻揉了揉她湿透的发顶——下意识温柔地避开了左额那只小独角）：",
+      "next": "p0_n0446"
+    },
+    {
+      "id": "p0_n0446",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "「哪有长官专门淋着大雨来砍一个小丫头的。行了，别哭了，再在雨里蹲下去非得烧出肺炎不可。」",
+      "next": "p0_n0447"
+    },
+    {
+      "id": "p0_n0447",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "雷文（一边利落地把她连人带披风打横抱起，一边在心里给自己找了个稳妥的理由）：",
+      "next": "p0_n0448"
+    },
+    {
+      "id": "p0_n0448",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "（先带回隐蔽落脚点把身子暖过来。反正子盘说她是未来隐患，由我亲自把她带在身边“就近看管”，把她好好教导成人，七年后的灾祸自然也就不会发生了。）",
+      "next": "p0_n0449"
+    },
+    {
+      "id": "p0_n0449",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "幼年米蕾（吓得轻轻“呀”了一声，随即本能地把冰凉的小脸埋进雷文温暖的胸甲前，小声呜咽）：",
+      "next": "p0_n0450"
+    },
+    {
+      "id": "p0_n0450",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "「……大人身上，有打铁的烟火味……好像爸爸的味道……」",
+      "next": "p0_n0451"
+    },
+    {
+      "id": "p0_n0451",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "（跳转至 【Scene 0-3-3｜安全屋的微弱炭火】）",
+      "next": "p0_n0452"
+    },
+    {
+      "id": "p0_n0452",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "【Scene 0-3-3｜安全屋的微弱炭火（A / B 线汇合收尾）】",
+      "next": "p0_n0453"
+    },
+    {
+      "id": "p0_n0453",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-02_rainy_alley.webp",
+      "bgm": "BGM-12",
+      "text": "【特效】转场黑幕渐出（FADE_TRANSITION, 1.2s）",
+      "next": "p0_n0454"
+    },
+    {
+      "id": "p0_n0454",
+      "section": "PROLOGUE",
+      "type": "subtitle",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-12",
+      "text": "【场景 / BG】BG-05_safehouse_attic.webp（隐蔽安全屋阁楼：狭小却干爽的木屋，窗外寒雨依旧，屋内炭盆燃着温暖的橘红微光）",
+      "next": "p0_n0455"
+    },
+    {
+      "id": "p0_n0455",
+      "section": "PROLOGUE",
+      "type": "subtitle",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-05",
+      "text": "【BGM】缓入 BGM-05《红披风下的暖阳》（轻柔治愈的八音盒与木吉他拨弦，驱散雨夜寒意）",
+      "next": "p0_n0456"
+    },
+    {
+      "id": "p0_n0456",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-05",
+      "text": "【立绘】左：SPR_REVEN_SOFT（雷文·卸下护甲，神情温和）｜右：SPR_MILIA_CHILD_CLOAK（幼年米蕾·披着大号红披风，手里捧着热汤与麦饼，脸颊微微泛红）",
+      "next": "p0_n0457"
+    },
+    {
+      "id": "p0_n0457",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-05",
+      "text": "旁白：",
+      "next": "p0_n0458"
+    },
+    {
+      "id": "p0_n0458",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-05",
+      "text": "炭火发出轻微的噼啪声。",
+      "next": "p0_n0459"
+    },
+    {
+      "id": "p0_n0459",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-05",
+      "text": "洗掉脸上泥污后，裹在超大号红披风里的米蕾看起来乖巧得像一只终于找到屋檐的流浪小猫。她小口小口啃完半块麦饼，眼皮终于敌不过连日饥寒与突如其来的安心感，脑袋一点一点地栽倒在雷文身旁的旧毯子上。",
+      "next": "p0_n0460"
+    },
+    {
+      "id": "p0_n0460",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-05",
+      "text": "临睡前，她冰凉的小手依然无意识地死死攥着雷文红披风的一角，仿佛生怕一闭眼，这份温暖就会像梦一样消失。",
+      "next": "p0_n0461"
+    },
+    {
+      "id": "p0_n0461",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-05",
+      "text": "幼年米蕾（含糊不清的梦呓）：",
+      "next": "p0_n0462"
+    },
+    {
+      "id": "p0_n0462",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-05",
+      "text": "「……长官哥哥……别丢下米蕾……」",
+      "next": "p0_n0463"
+    },
+    {
+      "id": "p0_n0463",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-05",
+      "text": "雷文（替她拉好披风边缘，低声叹了口气，望向窗外漆黑的雨夜）：",
+      "next": "p0_n0464"
+    },
+    {
+      "id": "p0_n0464",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-05",
+      "text": "「放心吧，我不走。」",
+      "next": "p0_n0465"
+    },
+    {
+      "id": "p0_n0465",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-05",
+      "text": "「……明天一早，王城近卫团派来对接特派官的骑士长就该上门了。得趁天亮前先把这小丫头安顿妥当，别刚落地就露了马脚。」",
+      "next": "p0_n0466"
+    },
+    {
+      "id": "p0_n0466",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-05",
+      "text": "【系统提示｜新同伴加入】",
+      "next": "p0_n0467"
+    },
+    {
+      "id": "p0_n0467",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-05",
+      "text": "* 米蕾·桑德尔（幼年态） 已加入队伍！",
+      "next": "p0_n0468"
+    },
+    {
+      "id": "p0_n0468",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-05",
+      "text": "* 解锁首位【后排支援位】：战斗中可发动微弱魔力回复与命中干扰支援技能。",
+      "next": "p0_n0469"
+    },
+    {
+      "id": "p0_n0469",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-05",
+      "text": "* 【王都六区沙盘】 将于第一章正式开启！",
+      "next": "p0_n0470"
+    },
+    {
+      "id": "p0_n0470",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-05",
+      "text": "【特效】画面缓缓淡出至纯黑（FADE_OUT_BLACK, 2.0s）",
+      "next": "p0_n0471"
+    },
+    {
+      "id": "p0_n0471",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-05",
+      "text": "【字幕】黑屏中央浮现鎏金衬线字幕：",
+      "next": "p0_n0472"
+    },
+    {
+      "id": "p0_n0472",
+      "section": "PROLOGUE",
+      "type": "dialogue",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-05",
+      "speaker": "序章",
+      "text": "【绯红之刻与燃烧王座】 —— 完",
+      "next": "p0_n0473"
+    },
+    {
+      "id": "p0_n0473",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-05",
+      "text": "Next Chapter —— 第一章：【红披风与黑夜集市】",
+      "next": "p0_n0474"
+    },
+    {
+      "id": "p0_n0474",
+      "section": "PROLOGUE",
+      "type": "subtitle",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-05",
+      "text": "【分支 C 触发演出｜速通短结局：《SHORT END 01：换皮的火海》】",
+      "next": "p0_n0475"
+    },
+    {
+      "id": "p0_n0475",
+      "section": "PROLOGUE",
+      "type": "subtitle",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-12",
+      "text": "【BGM】BGM-12 骤停",
+      "next": "p0_n0476"
+    },
+    {
+      "id": "p0_n0476",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-12",
+      "text": "（系统记录：王室忠诚 loyal_tendency +20 / 王室警戒度 royal_alert -15% / 觉醒度 -10（受底色保护）/ 米蕾好感度 affection['milia'] -20 / 底层民心 slum_morale -15）",
+      "next": "p0_n0477"
+    },
+    {
+      "id": "p0_n0477",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-12",
+      "text": "【CG差分切换】CG-M04（差分 3 · 暗红警告压暗：雷文眼神晦暗，缓缓抽出了腰间长剑）",
+      "next": "p0_n0478"
+    },
+    {
+      "id": "p0_n0478",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-12",
+      "text": "雷文（咬紧牙关，指节攥得发白，声音干涩得像砂纸摩擦）：",
+      "next": "p0_n0479"
+    },
+    {
+      "id": "p0_n0479",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-12",
+      "text": "「……对不起。」",
+      "next": "p0_n0480"
+    },
+    {
+      "id": "p0_n0480",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-12",
+      "text": "「如果放过你，七年后整座王都成千上万的人都要葬身火海……我是勇者，我只能这么选。」",
+      "next": "p0_n0481"
+    },
+    {
+      "id": "p0_n0481",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-12",
+      "text": "幼年米蕾（看着举起的冰冷剑锋，甚至忘了尖叫，只是用满是泪水的眼睛呆呆望向他，怀里还紧紧抱着那半块发霉面包）：",
+      "next": "p0_n0482"
+    },
+    {
+      "id": "p0_n0482",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-12",
+      "text": "「……长官大人？对不……」",
+      "next": "p0_n0483"
+    },
+    {
+      "id": "p0_n0483",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-12",
+      "text": "【特效】画面瞬间切入纯黑！（CUT_TO_BLACK）",
+      "next": "p0_n0484"
+    },
+    {
+      "id": "p0_n0484",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-12",
+      "text": "【SE】SE_SWORD_PIERCE（一声沉闷而决绝的利刃刺入声，紧接着是发霉面包滚落泥水的轻响，一切声音戛然而止）",
+      "next": "p0_n0485"
+    },
+    {
+      "id": "p0_n0485",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-12",
+      "text": "旁白：",
+      "next": "p0_n0486"
+    },
+    {
+      "id": "p0_n0486",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-12",
+      "text": "没有魔气爆发，没有恶魔临死前的诅咒。",
+      "next": "p0_n0487"
+    },
+    {
+      "id": "p0_n0487",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-12",
+      "text": "温热的液体溅在雷文冰冷的铁甲上，和普通人类的血没有任何区别。",
+      "next": "p0_n0488"
+    },
+    {
+      "id": "p0_n0488",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-12",
+      "text": "下一秒，贴在胸口的【子盘怀表】骤然由滚烫转为死寂般的冰冷——灵魂波长彻底熄灭了。",
+      "next": "p0_n0489"
+    },
+    {
+      "id": "p0_n0489",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-12",
+      "text": "【SE】SE_TIME_WARP（刺耳尖锐的时空强行抽离长音）",
+      "next": "p0_n0490"
+    },
+    {
+      "id": "p0_n0490",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-03_safehouse_attic.webp",
+      "bgm": "BGM-12",
+      "text": "【特效】耀眼白光撕裂黑屏，剧烈眩晕后画面骤然重现！",
+      "next": "p0_n0491"
+    },
+    {
+      "id": "p0_n0491",
+      "section": "PROLOGUE",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-12",
+      "text": "【场景 / BG】切入 CG-E01（愚忠线【换皮的火海】：未来燃烧的黄金王座大殿，烈火比雷文出发前烧得更加狂暴绝望；破碎的落地窗外，悬浮在火海之上的不再是蓝发独角少女，而是一名黑发凌乱、双目燃烧着刻骨仇恨烈焰的 16 岁少年魔王——诺亚！）",
+      "next": "p0_n0492"
+    },
+    {
+      "id": "p0_n0492",
+      "section": "PROLOGUE",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-10",
+      "text": "【BGM】切入 BGM-10《空壳的加冕》（微走音的诡异八音盒与低频心跳压迫音）",
+      "next": "p0_n0493"
+    },
+    {
+      "id": "p0_n0493",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-10",
+      "text": "旁白：",
+      "next": "p0_n0494"
+    },
+    {
+      "id": "p0_n0494",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-10",
+      "text": "滚烫的热浪瞬间重新吞没了雷文的肺叶。",
+      "next": "p0_n0495"
+    },
+    {
+      "id": "p0_n0495",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-10",
+      "text": "他踉跄着摔跪在王座厅的红毯上，大口喘息着猛然抬头——",
+      "next": "p0_n0496"
+    },
+    {
+      "id": "p0_n0496",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-10",
+      "text": "可映入眼帘的，根本不是什么和平安宁的盛世王都！",
+      "next": "p0_n0497"
+    },
+    {
+      "id": "p0_n0497",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-10",
+      "text": "王城依然在熊熊烈火中崩塌，哀嚎声比他离开前更加凄厉！",
+      "next": "p0_n0498"
+    },
+    {
+      "id": "p0_n0498",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-10",
+      "text": "雷文（瞳孔骤缩，手脚冰凉地扑向破碎的落地窗前）：",
+      "next": "p0_n0499"
+    },
+    {
+      "id": "p0_n0499",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-10",
+      "text": "「怎么可能……？！为什么王城还在烧？！那个家伙是谁——那个站在火海里的黑发少年……不是刚才贫民窟里的那个男孩吗？！」",
+      "next": "p0_n0500"
+    },
+    {
+      "id": "p0_n0500",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-10",
+      "text": "旁白：",
+      "next": "p0_n0501"
+    },
+    {
+      "id": "p0_n0501",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-10",
+      "text": "他猛地回头看向王座，声音嘶哑到破音。",
+      "next": "p0_n0502"
+    },
+    {
+      "id": "p0_n0502",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-10",
+      "text": "雷文（失控大喊）：",
+      "next": "p0_n0503"
+    },
+    {
+      "id": "p0_n0503",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-10",
+      "text": "「陛下！到底怎么回事？！我明明已经按你的命令、在七年前亲手杀了那个蓝发长角的小女孩啊！！」",
+      "next": "p0_n0504"
+    },
+    {
+      "id": "p0_n0504",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-10",
+      "text": "雷克斯（正惊恐地缩在黄金王座后，闻言一脸荒谬与暴怒，浑浊的小眼睛里写满了纯粹的茫然）：",
+      "next": "p0_n0505"
+    },
+    {
+      "id": "p0_n0505",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-10",
+      "text": "「蓝发小女孩？！长角？！你这泥腿子穿越把脑子摔进下水道了吗？！」",
+      "next": "p0_n0506"
+    },
+    {
+      "id": "p0_n0506",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-10",
+      "text": "「外面那个把本王宫殿烧成废墟的疯子魔王，从头到尾不就是贫民窟里爬出来的那个黑发野小子吗！哪来什么蓝发小丫头？！」",
+      "next": "p0_n0507"
+    },
+    {
+      "id": "p0_n0507",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-10",
+      "text": "「废物！蠢货！你到底回七年前杀了个寂寞啊？！害得本王白白浪费一次母盘充能——来人！把这个骗子拖下去砍了！！」",
+      "next": "p0_n0508"
+    },
+    {
+      "id": "p0_n0508",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-10",
+      "text": "旁白：",
+      "next": "p0_n0509"
+    },
+    {
+      "id": "p0_n0509",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-10",
+      "text": "历史就像一张被随手擦掉错字的羊皮纸，瞬间抹去了那个名叫“米蕾”的女孩存在过的一切痕迹——连手握母盘的国王，都彻底遗忘了她。",
+      "next": "p0_n0510"
+    },
+    {
+      "id": "p0_n0510",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-10",
+      "text": "杀掉一个绝望的孩子，只会有另一个在泥泞里被夺走一切的孩子，接过那顶燃烧的魔王桂冠。",
+      "next": "p0_n0511"
+    },
+    {
+      "id": "p0_n0511",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-10",
+      "text": "【SE】SE_FIRE_BLAST（整座王座厅穹顶轰然砸落！）",
+      "next": "p0_n0512"
+    },
+    {
+      "id": "p0_n0512",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-10",
+      "text": "【特效】怀中子盘怀表在烈火吞噬视野的最后一瞬，爆发出刺耳的逆转悲鸣 → 全屏渐黑。",
+      "next": "p0_n0513"
+    },
+    {
+      "id": "p0_n0513",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-10",
+      "text": "【结局结算界面】：",
+      "next": "p0_n0514"
+    },
+    {
+      "id": "p0_n0514",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-10",
+      "text": "【SHORT END 01：换皮的火海】",
+      "next": "p0_n0515"
+    },
+    {
+      "id": "p0_n0515",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-10",
+      "text": "“你斩断了一株发抖的幼苗，却没看见孕育火海的整片焦土。”",
+      "next": "p0_n0516"
+    },
+    {
+      "id": "p0_n0516",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-10",
+      "text": "【多周目时空回环激活】",
+      "next": "p0_n0517"
+    },
+    {
+      "id": "p0_n0517",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-10",
+      "text": "* 系统提示：检测到时空闭环严重悖论 · 本次轮回记忆已刻录至【灵魂残片】",
+      "next": "p0_n0518"
+    },
+    {
+      "id": "p0_n0518",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-10",
+      "text": "* 永久解锁：二周目认知裂隙标记（NG_PLUS_ACTIVE = true）",
+      "next": "p0_n0519"
+    },
+    {
+      "id": "p0_n0519",
+      "section": "PROLOGUE",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-10",
+      "text": "* 按钮：【逆转怀表 · 带着记忆重返七年前的雨夜】",
+      "next": "p0_n0520"
+    },
+    {
+      "id": "p0_n0520",
+      "section": "PROLOGUE",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-10",
+      "text": "【序章 · 全篇完】",
+      "next": "p0_n0520_end"
+    },
+    {
+      "id": "p0_n0520_end",
+      "section": "PROLOGUE",
+      "type": "chapter_end",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-10",
+      "text": "序章完结",
+      "next": null
+    }
+  ]
+}

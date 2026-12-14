@@ -27,6 +27,7 @@ import { ParticleCanvas } from './ParticleCanvas';
 import { BaroqueFrame } from './BaroqueFrame';
 import { ItemSvgIcon, LandmarkCrestIcon, SilverCoinIcon } from './SvgIcons';
 import { PocketWatchBadge } from './PocketWatchBadge';
+import { TopAudioControl } from './TopAudioControl';
 import { ANDROID_BACK_MODAL_EVENT } from '../utils/androidBackHandler';
 import type { RunState, SandboxSpotDef, SandboxTurnConfig } from '../types/game';
 
@@ -229,6 +230,7 @@ export const EldonMapHub: React.FC<EldonMapHubProps> = ({
             <Save className="h-3.5 w-3.5" />
             <span>存档</span>
           </button>
+          <TopAudioControl compact />
           <button
             type="button"
             onClick={onReturnTitle}

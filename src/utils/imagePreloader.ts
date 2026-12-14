@@ -141,7 +141,11 @@ export function extractNodeAssetUrls(node: StoryNode | null | undefined, adultAw
     pushIfReal(resolveBgAsset(node.bg).src);
   }
   if (node.cgId) {
-    pushIfReal(resolveCgAsset(node.cgId, node.cgCaption).src);
+    const cg = resolveCgAsset(node.cgId, node.cgCaption);
+    pushIfReal(cg.src);
+    if (cg.ngPlusRealitySrc) {
+      pushIfReal(cg.ngPlusRealitySrc);
+    }
   }
   if (Array.isArray(node.sprites)) {
     for (const sp of node.sprites) {
@@ -149,8 +153,8 @@ export function extractNodeAssetUrls(node: StoryNode | null | undefined, adultAw
       if (char?.hasRealPortrait) pushIfReal(char.src);
     }
   }
-  if (node.speaker) {
-    const char = resolveCharacterBySpeaker(node.speaker, adultAwakened);
+  if (node.speaker || node.speakerId) {
+    const char = resolveCharacterBySpeaker(node.speaker, adultAwakened, node.speakerId);
     if (char?.hasRealPortrait) pushIfReal(char.src);
   }
   return urls;

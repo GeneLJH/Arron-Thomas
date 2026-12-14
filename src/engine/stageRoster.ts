@@ -47,6 +47,7 @@ export interface StageRosterUpdateInput {
   exitCharKeys?: string[];
   sprites?: Array<{ id: string; pos?: StagePos }>;
   speaker?: string;
+  speakerId?: string;
   adultAwakened?: boolean;
   /** True for non-dialogue screens like choice/system_notice where roster should persist unless bg/scene changes. */
   preserveOnly?: boolean;
@@ -76,6 +77,14 @@ export function getSlotLeftPercent(index: number, totalCount: number): number {
   return layout[index] ?? 50;
 }
 
+const BOSS_ALIAS_CANONICAL_KEY: Record<string, string> = {
+  boss_01_scar: 'boss_skar',
+  boss_02_jager: 'boss_jager',
+  boss_03_victor: 'boss_victor',
+  boss_04_marcus: 'marcus',
+  boss_12_king_rex: 'king_rex',
+};
+
 /**
  * Extract a stable canonical character key from sprite IDs (e.g. "SPR_KAREN_ANGRY" -> "karen",
  * "CHAR_MILIA_CHILD" -> "milia") so switching expressions NEVER remounts the DOM node.
@@ -85,10 +94,14 @@ export function extractCanonicalCharKey(
   adultAwakened = false
 ): string {
   if (typeof rawIdOrChar !== 'string') {
-    return rawIdOrChar.id;
+    return BOSS_ALIAS_CANONICAL_KEY[rawIdOrChar.id] || rawIdOrChar.id;
+  }
+  const lower = rawIdOrChar.trim().toLowerCase();
+  if (BOSS_ALIAS_CANONICAL_KEY[lower]) {
+    return BOSS_ALIAS_CANONICAL_KEY[lower];
   }
   const resolved = resolveCharacterBySpriteId(rawIdOrChar, adultAwakened);
-  if (resolved) return resolved.id;
+  if (resolved) return BOSS_ALIAS_CANONICAL_KEY[resolved.id] || resolved.id;
 
   // Fallback stripping common SPR_/CHAR_ prefixes and trailing expression suffixes
   const cleaned = rawIdOrChar
@@ -158,7 +171,7 @@ export function updateStageRoster(
 
   // Remove any characters explicitly exiting on this beat (e.g. retreating inside and slamming the gate)
   if (Array.isArray(input.exitCharKeys) && input.exitCharKeys.length > 0 && entries.length > 0) {
-    const exitSet = new Set(input.exitCharKeys);
+    const exitSet = new Set(input.exitCharKeys.map((k) => extractCanonicalCharKey(k, adultAwakened)));
     entries = entries.filter((e) => !exitSet.has(e.charKey));
   }
 
@@ -180,7 +193,7 @@ export function updateStageRoster(
   }> = [];
   const seenIncoming = new Set<string>();
 
-  const activeSpeakerChar = resolveCharacterBySpeaker(input.speaker, adultAwakened);
+  const activeSpeakerChar = resolveCharacterBySpeaker(input.speaker, adultAwakened, input.speakerId);
   const activeSpeakerKey = activeSpeakerChar ? extractCanonicalCharKey(activeSpeakerChar, adultAwakened) : null;
 
   if (Array.isArray(input.sprites) && input.sprites.length > 0) {

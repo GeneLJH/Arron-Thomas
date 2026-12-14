@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import {
   Flame,
   Shield,
@@ -22,7 +22,9 @@ import { SmartAsset } from './SmartAsset';
 import { ParticleCanvas } from './ParticleCanvas';
 import { BaroqueFrame } from './BaroqueFrame';
 import { SilverCoinIcon } from './SvgIcons';
+import { TopAudioControl } from './TopAudioControl';
 import { BattleStage, type BattleAllySnapshot } from './BattleStage';
+import { audioManager } from '../utils/AudioManager';
 import type {
   BattleResultSummary,
   CampBuffOption,
@@ -107,6 +109,12 @@ export const ExpeditionStage: React.FC<ExpeditionStageProps> = ({
   const expectedFelisBonus = felisActive
     ? Math.min(expedition.rewards.funds, expedition.rewards.felisSilverBonusCap)
     : 0;
+
+  useEffect(() => {
+    if (phase !== 'fighting') {
+      void audioManager.playBgm(expedition.bgm || 'BGM-04');
+    }
+  }, [phase, expedition.expeditionId, expedition.bgm]);
 
   const handleStartExpedition = () => {
     setActivePlanIdx(0);
@@ -226,6 +234,7 @@ export const ExpeditionStage: React.FC<ExpeditionStageProps> = ({
               <span>编队与支援卡（3+3）</span>
             </button>
           )}
+          <TopAudioControl compact />
           <button
             type="button"
             onClick={onReturnTitle}

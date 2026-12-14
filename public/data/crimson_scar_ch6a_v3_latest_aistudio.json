@@ -1,0 +1,4728 @@
+{
+  "schemaVersion": "2.0-aistudio-baroque-crimson",
+  "version": "2.0.0-latest",
+  "chapterId": "CHAPTER_06A",
+  "title": "终章 6-A（真结局）：【白玉长阶与绯红破晓】",
+  "sourceFile": "ch6a_verified.txt",
+  "entryNode": "c6a_n0001",
+  "nodes": [
+    {
+      "id": "c6a_n0001",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "终章 · 轨道 A【真·反叛破局线：绯红破晓】（完整版）",
+      "next": "c6a_n0002"
+    },
+    {
+      "id": "c6a_n0002",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "章节定位",
+      "text": "主线终章 · 真·反叛破局线最终大决战（完整版：第一至三节）入轨前提：已完成第五章 · 轨道 A【群星汇聚】（五爪尽断、装备【子盘残剑 · 逆时破妄刃】、【母盘逆向频率干扰器 · 完全体】就绪、米蕾完成光明改命觉醒、全员 15 位女主角满编集结、王宫外围结界防御永久 -15%）。时间跨度：第 6 年 · 4 月 2 日破晓总攻 — 第 7 年 · 4 月 2 日破晓一周年纪念日（无缝衔接第五章 5-A 第四节《黑夜酒馆 · 破晓之誓》推门出击）本卷核心节点：",
+      "next": "c6a_n0003"
+    },
+    {
+      "id": "c6a_n0003",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "1. 六区总攻与全阵营连携：圣殿双子内外逆祷破界、王女布兰琪开启正殿秘道、白玉长阶菲德莉娅决战恩师巴尔克大元帅。",
+      "next": "c6a_n0004"
+    },
+    {
+      "id": "c6a_n0004",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "2. 王座大厅推进死斗与全作最高燃个人高光——【冻结的瞬间：时停排除与三个不同时间线的自己 1v3 死斗】；雷文力竭破局后交棒光明觉醒的米蕾亲手摧毁时间母盘，假独角消散，并正面展开暴君雷克斯的终局清算与双处置抉择。",
+      "next": "c6a_n0005"
+    },
+    {
+      "id": "c6a_n0005",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "3. 终局矩阵全四条结局完整收录：【孤军末路】【冰冷的胜利】【以命换命】【绯红破晓 · 真结局 & 15 人光明后宫终极完全体 End】。",
+      "next": "c6a_n0006"
+    },
+    {
+      "id": "c6a_n0006",
+      "section": "CHAPTER_06A",
+      "type": "subtitle",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "第一节 · 《破晓总攻：六区合围、圣殿逆祷与铁血师徒对决》",
+      "next": "c6a_n0007"
+    },
+    {
+      "id": "c6a_n0007",
+      "section": "CHAPTER_06A",
+      "type": "subtitle",
+      "bg": "BG-14_cathedral_hall.webp",
+      "bgm": "BGM-04",
+      "text": "【时间】 第 6 年 · 4 月 2 日 · 凌晨四点 — 五点",
+      "next": "c6a_n0008"
+    },
+    {
+      "id": "c6a_n0008",
+      "section": "CHAPTER_06A",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "【地点】 王都六区外城 → 圣辉大教堂高台 → 王宫正殿白玉长阶",
+      "next": "c6a_n0009"
+    },
+    {
+      "id": "c6a_n0009",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "【背景氛围】 黎明前最深沉的墨蓝夜空被漫天火把与绯红信号烟花撕开。沉睡了十年的王都六区在这一刻彻底苏醒，铁锤撞击铜锣的怒吼声、吊桥铁链放下的轰鸣声、以及漫天飘落的油印实录声浪，自下城一路滚向高耸的纯白王城。",
+      "next": "c6a_n0010"
+    },
+    {
+      "id": "c6a_n0010",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "场景一",
+      "text": "六区齐燃、双子破界与王女引路",
+      "next": "c6a_n0011"
+    },
+    {
+      "id": "c6a_n0011",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "凌晨四点整，钟楼屋脊上，菲莉丝反手点亮第三枚绯红烟花，迎着冷风吹了声清脆的口哨：「信号到位！底下的伙计们，该开门迎客啦！」",
+      "next": "c6a_n0012"
+    },
+    {
+      "id": "c6a_n0012",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "南城门与西城门同时传来沉重的绞盘声。老军士汉斯带着三十余名早已忍无可忍的城防军弟兄，干脆利落地卸下两门守将兵刃，亲手放下了跨河吊桥。",
+      "next": "c6a_n0013"
+    },
+    {
+      "id": "c6a_n0013",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "桥外，布鲁诺高举赤铁锻锤，与老兵加雷斯并肩率领着由工匠、矿工与下城青壮汇聚而成的【绯红民兵团】如潮水般涌入内城主道；街头巷尾，阿贝尔手下的报童与印刷工把三千份《十年税银实录》撒满了贵族区的石板路。",
+      "next": "c6a_n0014"
+    },
+    {
+      "id": "c6a_n0014",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "商业区主干道上，奥蕾莉亚立于马车顶棚，塞巴斯蒂安横杖而立，将准备抄后路的残余商团私兵牢牢钉死；旧贵族区入口，埃琳娜与克莱尔手持联署中立文书稳住观望的贵族府邸；广场背风处，安妮玛已经撑起白色医帐，随时接应前线伤员。",
+      "next": "c6a_n0015"
+    },
+    {
+      "id": "c6a_n0015",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "王宫外廊的铁栅前，火光骤起！卡莲火红高马尾如烈焰般划破夜色，兽耳敏锐地捕捉着箭矢破空声，手中双手大剑卷起一道狂暴赤风，三两下便将第一队仓促集结的王室重甲近卫撕开一道缺口！",
+      "next": "c6a_n0016"
+    },
+    {
+      "id": "c6a_n0016",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "然而，就在反叛军先锋踏上王宫前庭的刹那——",
+      "next": "c6a_n0017"
+    },
+    {
+      "id": "c6a_n0017",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "嗡——！！",
+      "next": "c6a_n0018"
+    },
+    {
+      "id": "c6a_n0018",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "一道高耸入云、泛着刺目白金光晕的半圆弧光幕轰然升起，将整座王宫主城死死罩在其中！尽管第 5 年沉星旧垒一战已让王宫外围结界防御永久衰减了 15%，但主殿这道依托圣殿法阵构筑的最后一道【纯白护城结界】，依然震得冲在最前面的赤锤会重锤火星四溅。",
+      "next": "c6a_n0019"
+    },
+    {
+      "id": "c6a_n0019",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「强撞太耗时间了！」布鲁诺抹了把脸上的汗大吼。",
+      "next": "c6a_n0020"
+    },
+    {
+      "id": "c6a_n0020",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「不用撞。」雷文抬头望向教廷区方向那座高耸的钟楼，嘴角扬起一抹笃定的弧度，「时间到了。」",
+      "next": "c6a_n0021"
+    },
+    {
+      "id": "c6a_n0021",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "当——！当——！当——！",
+      "next": "c6a_n0022"
+    },
+    {
+      "id": "c6a_n0022",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "圣辉大教堂的晨钟，在距离天亮还有两个时辰的深夜里骤然敲响！",
+      "next": "c6a_n0023"
+    },
+    {
+      "id": "c6a_n0023",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "高台之上，圣洁的火把将整座广场照得如同白昼。身披白金圣袍的太阳圣女索莱尔独自立于高台最边缘。面对台下无数仰头张望的市民、神官与震惊的圣殿骑士，这个私下里连说话都会紧张结巴的温柔姑娘，此刻却挺直了脊背。",
+      "next": "c6a_n0024"
+    },
+    {
+      "id": "c6a_n0024",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "她抬起双手，在数千双眼睛的注视下，当众扯下了戴了整整十年的白金圣女头纱！",
+      "next": "c6a_n0025"
+    },
+    {
+      "id": "c6a_n0025",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "头纱随风飘落高台。索莱尔高举双手，声音借着圣殿扩音法阵响彻全城，清澈而决绝：",
+      "next": "c6a_n0026"
+    },
+    {
+      "id": "c6a_n0026",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「我以圣辉双子之姊索莱尔之名宣告——篡位暴君雷克斯窃国虐民、苛征圣晶血税、亵渎神明与生灵！今日起，圣殿不再为暴政祈福，我等以逆祷之名，收回赋予王座的一切光辉！」",
+      "next": "c6a_n0027"
+    },
+    {
+      "id": "c6a_n0027",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "几乎在同一息，王宫外城高坡的阴影里，露娜轻盈地跃上一块青石。彻底康复的少女眼眸中左金右紫的异色流光大盛，她唇角扬起一抹直球而畅快的坏笑，双手轻轻合十：",
+      "next": "c6a_n0028"
+    },
+    {
+      "id": "c6a_n0028",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「姐姐都这么拼了，我这当妹妹的可不能掉链子呀——给我碎吧！」",
+      "next": "c6a_n0029"
+    },
+    {
+      "id": "c6a_n0029",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "太阳的逆祷辉光自教廷高台倾泻而下，月亮的阴性逆流自城外高坡冲天而起！两股曾被多米尼克用铁链生生锁死十年的双子血脉之力，此刻跨越半座王都完美共振，化作一柄无形的日月巨剪，狠狠剪断了王宫护城结界的核心供能节点！",
+      "next": "c6a_n0030"
+    },
+    {
+      "id": "c6a_n0030",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "咔嚓——轰隆！！",
+      "next": "c6a_n0031"
+    },
+    {
+      "id": "c6a_n0031",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "笼罩王宫的纯白圣光结界应声碎裂，化作漫天柔和的金银光雨缓缓飘落。",
+      "next": "c6a_n0032"
+    },
+    {
+      "id": "c6a_n0032",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「结界破了！冲啊！！」布鲁诺振臂高呼，六区义军与赤锤会顺势涌入外庭，将王室残余兵力死死拖在外围广场。",
+      "next": "c6a_n0033"
+    },
+    {
+      "id": "c6a_n0033",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "与此同时，王宫东翼一处被常春藤遮蔽的暗门悄然滑开。",
+      "next": "c6a_n0034"
+    },
+    {
+      "id": "c6a_n0034",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "王女布兰琪一身素雅绯裙外罩轻便短斗篷，手持正殿侧廊青铜钥匙，回身向雷文递来一个冷静的眼神：「外庭交给布鲁诺和卡莲他们。跟我走侧廊秘道，直插王座正殿——沿途的警报暗槽，我已经用毒丝全部封死了。」",
+      "next": "c6a_n0035"
+    },
+    {
+      "id": "c6a_n0035",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "雷文重重点头，立刻率领核心突击队——米蕾、菲德莉娅、梅莫莉亚、蒂克塔、努尔紧随王女布兰琪钻入秘道，如一柄锋利无比的匕首，绕开所有外围炮火，在短短半刻钟内直抵王宫正殿那座九十九级白玉长阶之下！",
+      "next": "c6a_n0036"
+    },
+    {
+      "id": "c6a_n0036",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "场景二",
+      "text": "白玉长阶 · 菲德莉娅决战恩师【巴尔克大元帅】",
+      "next": "c6a_n0037"
+    },
+    {
+      "id": "c6a_n0037",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "正殿前的白玉长阶寂静得近乎压抑。",
+      "next": "c6a_n0038"
+    },
+    {
+      "id": "c6a_n0038",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "九十九级洁白石阶的尽头，没有密密麻麻的弓箭手，也没有慌乱溃逃的贵族卫队。只有一道高大如山岳般的铁灰色身影，独自一人横枪立在镀金殿门前。",
+      "next": "c6a_n0039"
+    },
+    {
+      "id": "c6a_n0039",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "帝国军神、近卫军最高统帅——巴尔克大元帅。",
+      "next": "c6a_n0040"
+    },
+    {
+      "id": "c6a_n0040",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "老人今年已近六十，满头花白短发修剪得一丝不苟，身披一身布满旧日刀痕的黑铁重铠，左手提着那面曾守住北境十年的巨型塔盾，右手横握一杆精钢长枪。他没有穿戴那些华而不实的镀金礼服，就像当年在尸山血海里一样，独自挡在通往王座的最后一道门槛前。",
+      "next": "c6a_n0041"
+    },
+    {
+      "id": "c6a_n0041",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "看见从秘道中走出的突击队，巴尔克如鹰隼般锐利的目光越过雷文、越过王女布兰琪，最后稳稳落在了队伍最前方那道银白高马尾的挺拔身影上。",
+      "next": "c6a_n0042"
+    },
+    {
+      "id": "c6a_n0042",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "老人沉默了足足三息，声音低沉冷硬：",
+      "next": "c6a_n0043"
+    },
+    {
+      "id": "c6a_n0043",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「菲德莉娅。西门根本没有敌袭。那份换防表，是你故意改的。」",
+      "next": "c6a_n0044"
+    },
+    {
+      "id": "c6a_n0044",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "菲德莉娅没有躲避恩师的视线。她摘下肩头用来伪装的灰斗篷，露出左肩那块一年多前演苦肉计时留下的清晰剑痕白银肩甲，一步步踏上白玉台阶。",
+      "next": "c6a_n0045"
+    },
+    {
+      "id": "c6a_n0045",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「是，老师。」",
+      "next": "c6a_n0046"
+    },
+    {
+      "id": "c6a_n0046",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "菲德莉娅声音清晰而平稳，右手稳稳按上腰间圣银长剑的剑柄：「西门没有敌袭，真正的敌人在殿门后面。」",
+      "next": "c6a_n0047"
+    },
+    {
+      "id": "c6a_n0047",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "巴尔克缓缓抬起精钢长枪，枪尖斜指白玉石阶，眼底闪过一丝被铁血纪律死死压住的沉痛：「雷克斯荒淫无道，老夫比任何人都清楚。但老夫穿了四十年军装，受的是先王的铁律——军人不得干涉王座更替，更不得在背后把刀捅向自己发誓效忠的王城。」",
+      "next": "c6a_n0048"
+    },
+    {
+      "id": "c6a_n0048",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "老元帅的声音低沉而滞重",
+      "text": "「你十二岁那年饿晕在营门外，是我把你抱起来、亲手教你握第一柄木剑。如今你带着叛军打到殿门前……是在逼老夫亲手清理门户吗？」",
+      "next": "c6a_n0049"
+    },
+    {
+      "id": "c6a_n0049",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "雷文脚步微动，刚想提剑上前分担，菲德莉娅却微微侧过头，向他递来一个极坚定、甚至带着一丝笑意的眼神：「雷文，这一关交给我。如果连老师这一枪都接不住，我就没资格站在你身边去掀翻后面的王座。」",
+      "next": "c6a_n0050"
+    },
+    {
+      "id": "c6a_n0050",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "雷文停住脚步，郑重颔首",
+      "text": "「好。我们在台阶下面看着你。」",
+      "speakerId": "reven",
+      "next": "c6a_n0051"
+    },
+    {
+      "id": "c6a_n0051",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "菲德莉娅深吸一口气，转回身面对亦师亦父的帝国军神。",
+      "next": "c6a_n0052"
+    },
+    {
+      "id": "c6a_n0052",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "[音效",
+      "text": "长剑出鞘清鸣]",
+      "next": "c6a_n0053"
+    },
+    {
+      "id": "c6a_n0053",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "圣银长剑出鞘，寒光映亮她眉眼。银白高马尾在破晓前的疾风中猎猎扬起。",
+      "next": "c6a_n0054"
+    },
+    {
+      "id": "c6a_n0054",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「老师，您当年把第一柄木剑交给我时说过——骑士的剑，不是为了替高坐云端的人清道，而是要横在手无寸铁的百姓和冰冷的刀刃之间。」",
+      "next": "c6a_n0055"
+    },
+    {
+      "id": "c6a_n0055",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "她的目光直直落在巴尔克左手那面布满刀痕的黑铁塔盾上，字字铿锵：「您守了一辈子死规矩，拿那面塔盾挡住了北境的外敌，却挡不住这十年里王座背后碾向百姓的刀！今天我不是来背叛您的——我是来用您教我的剑，劈开您身上这道死墙！」",
+      "next": "c6a_n0056"
+    },
+    {
+      "id": "c6a_n0056",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「……好大的口气。」",
+      "next": "c6a_n0057"
+    },
+    {
+      "id": "c6a_n0057",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "巴尔克苍老却依旧刚猛的眼底，骤然燃起一簇久违的战意。",
+      "next": "c6a_n0058"
+    },
+    {
+      "id": "c6a_n0058",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "[音效",
+      "text": "重甲踏碎石阶 / 重震]",
+      "next": "c6a_n0059"
+    },
+    {
+      "id": "c6a_n0059",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "老人双足轰然踏裂白玉石阶，黑铁塔盾前压封死中路，精钢长枪破空直刺：「那就让老夫看看，你这一年多在外面，究竟长进了多少！」",
+      "next": "c6a_n0060"
+    },
+    {
+      "id": "c6a_n0060",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "【强制 BOSS 战｜铁血大元帅·巴尔克（Lv 29｜HP 3,600｜护盾 4｜弱点：破甲/雷电｜击败 +8,000 EXP｜菲德莉娅单挑）】",
+      "next": "c6a_n0061"
+    },
+    {
+      "id": "c6a_n0061",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "[音效",
+      "text": "金铁爆响 / 闪白 / 重震]",
+      "next": "c6a_n0062"
+    },
+    {
+      "id": "c6a_n0062",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "第一枪毫无花哨，直取咽喉——帝国北境破阵三连枪的起手式！",
+      "next": "c6a_n0063"
+    },
+    {
+      "id": "c6a_n0063",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "菲德莉娅本能地按军营教范沉肩举剑，横格枪锋。",
+      "next": "c6a_n0064"
+    },
+    {
+      "id": "c6a_n0064",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「锵——！」",
+      "next": "c6a_n0065"
+    },
+    {
+      "id": "c6a_n0065",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "狂暴的冲劲顺着圣银剑脊炸开，震得她虎口发麻！她铁靴在光滑的白玉阶面连擦出两道刺耳白痕，硬生生被逼退三级台阶，左肩那块带旧痕的银甲都在剧烈发颤！",
+      "next": "c6a_n0066"
+    },
+    {
+      "id": "c6a_n0066",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "巴尔克枪尖一抖，第二枪紧随而至，根本不给喘息空档。",
+      "next": "c6a_n0067"
+    },
+    {
+      "id": "c6a_n0067",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「步子慢了半寸。」老人枪势不收，冷喝压过风啸，「收势太板。就这点长进？」",
+      "next": "c6a_n0068"
+    },
+    {
+      "id": "c6a_n0068",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "[音效",
+      "text": "枪风撕裂空气 / 轻震]",
+      "next": "c6a_n0069"
+    },
+    {
+      "id": "c6a_n0069",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "枪尖距面门只剩三寸。退，就会彻底掉下长阶失去地利。",
+      "next": "c6a_n0070"
+    },
+    {
+      "id": "c6a_n0070",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "菲德莉娅眼神一凛，没有再往后退半步。",
+      "next": "c6a_n0071"
+    },
+    {
+      "id": "c6a_n0071",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "她骤然散去帝国骑士笔挺死板的迎敌架势，重心猛地压低，圣银长剑斜垂身侧——不再守，而是把全身重量压进前脚脚尖，顺着台阶斜角迎枪疾冲！",
+      "next": "c6a_n0072"
+    },
+    {
+      "id": "c6a_n0072",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「锵——滋啦！！」",
+      "next": "c6a_n0073"
+    },
+    {
+      "id": "c6a_n0073",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "[音效",
+      "text": "金属长刮火星飞溅 / 闪白]",
+      "next": "c6a_n0074"
+    },
+    {
+      "id": "c6a_n0074",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "她没有硬架枪尖，而是用剑脊斜贴冰冷的精钢枪杆，借巧劲将十成直刺重压偏往左侧！火星一路顺着枪杆从枪尖炸到枪托！",
+      "next": "c6a_n0075"
+    },
+    {
+      "id": "c6a_n0075",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "不过半息，她已抢进长枪无法发力的贴身内圈！",
+      "next": "c6a_n0076"
+    },
+    {
+      "id": "c6a_n0076",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "巴尔克眼神微凝，左手黑铁塔盾顺势横拍过来，势要将她连人带剑砸飞。",
+      "next": "c6a_n0077"
+    },
+    {
+      "id": "c6a_n0077",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "菲德莉娅不避反迎，左掌在冰冷盾面精准一按，借着塔盾横拍的巨力腾身翻跃半级台阶，圣银长剑在半空划出一道极刁钻的逆弧，直削老元帅右肩甲缝！",
+      "next": "c6a_n0078"
+    },
+    {
+      "id": "c6a_n0078",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "[音效",
+      "text": "重刃斩甲闷响 / 轻震]",
+      "next": "c6a_n0079"
+    },
+    {
+      "id": "c6a_n0079",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "巴尔克仓促沉肩硬扛，肩甲被斩出一道深白裂痕，厚重的黑铁战靴竟在白玉阶上向后滑了半寸！",
+      "next": "c6a_n0080"
+    },
+    {
+      "id": "c6a_n0080",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "老元帅瞳孔骤缩",
+      "text": "「……这不是帝国军营的剑！」",
+      "next": "c6a_n0081"
+    },
+    {
+      "id": "c6a_n0081",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "菲德莉娅落地稳住身形，胸口微喘，眼底却亮得惊人：「这是在冻土、矿坑和烂泥里，为了护住身后的人活下来的剑！」",
+      "next": "c6a_n0082"
+    },
+    {
+      "id": "c6a_n0082",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「好！」",
+      "next": "c6a_n0083"
+    },
+    {
+      "id": "c6a_n0083",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "巴尔克收起最后一丝试探与留手，花白眉峰彻底压低。",
+      "next": "c6a_n0084"
+    },
+    {
+      "id": "c6a_n0084",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "[音效",
+      "text": "塔盾重砸阶面 / 重震]",
+      "next": "c6a_n0085"
+    },
+    {
+      "id": "c6a_n0085",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "帝国军神真正动了真格。黑铁塔盾向前碾压推进，每一步都震得阶两侧青铜火盆火星乱溅；精钢长枪改握中段，化刺为砸，枪尾与盾缘交替封死所有闪避角度！",
+      "next": "c6a_n0086"
+    },
+    {
+      "id": "c6a_n0086",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "[音效",
+      "text": "密集金铁交鸣 / 连续轻震]",
+      "next": "c6a_n0087"
+    },
+    {
+      "id": "c6a_n0087",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「铛！铛！铛！铛！」",
+      "next": "c6a_n0088"
+    },
+    {
+      "id": "c6a_n0088",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "眨眼之间，长阶之上剑光与枪影连撞十余记！",
+      "next": "c6a_n0089"
+    },
+    {
+      "id": "c6a_n0089",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "白玉碎石四下崩飞，一道石屑擦过菲德莉娅脸颊，拉出一道细血痕。她手腕剧震，却寸步不让——每一记格挡都带着巴尔克亲授的沉稳筋骨，每一次反撩却狠辣刁钻，专攻老元帅重甲换气的半拍间隙！",
+      "next": "c6a_n0090"
+    },
+    {
+      "id": "c6a_n0090",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「轰——！」",
+      "next": "c6a_n0091"
+    },
+    {
+      "id": "c6a_n0091",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "[音效",
+      "text": "重盾压剑 / 持续震动]",
+      "next": "c6a_n0092"
+    },
+    {
+      "id": "c6a_n0092",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "塔盾边缘死死咬住了圣银长剑的剑身！",
+      "next": "c6a_n0093"
+    },
+    {
+      "id": "c6a_n0093",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "两人近在咫尺。刺眼的火星在双方眼睫前噼啪炸开。黑铁塔盾沉重得顶死前路，压得菲德莉娅膝盖微弯，左肩旧伤处渗出一抹殷红。",
+      "next": "c6a_n0094"
+    },
+    {
+      "id": "c6a_n0094",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「规矩若破，天下必乱！」巴尔克双臂青筋暴起，声音从牙缝里挤出来，「老夫这面盾，就是挡住乱世的最后一道墙！你斩不断它！」",
+      "next": "c6a_n0095"
+    },
+    {
+      "id": "c6a_n0095",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「可墙后面的人，早就被王座逼得活不下去了！」",
+      "next": "c6a_n0096"
+    },
+    {
+      "id": "c6a_n0096",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "菲德莉娅咬紧牙关，双臂发力死死顶住塔盾，眼底没有半点动摇：「老师，您教我握第一柄木剑那天，教我守的是人，不是那把烂透了的椅子！」",
+      "next": "c6a_n0097"
+    },
+    {
+      "id": "c6a_n0097",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「如果您非要用这面盾替暴君挡刀——」",
+      "next": "c6a_n0098"
+    },
+    {
+      "id": "c6a_n0098",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "她猛然吸气，借腰胯发力狠狠一震剑身！",
+      "next": "c6a_n0099"
+    },
+    {
+      "id": "c6a_n0099",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「那学生今天，就替您把这道死墙劈开！」",
+      "next": "c6a_n0100"
+    },
+    {
+      "id": "c6a_n0100",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "[音效",
+      "text": "气浪爆开 / 闪白 / 重震]",
+      "next": "c6a_n0101"
+    },
+    {
+      "id": "c6a_n0101",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "双兵震开！",
+      "next": "c6a_n0102"
+    },
+    {
+      "id": "c6a_n0102",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "巴尔克借势倒退两步，黑铁战靴重重钉死在最高一级台阶上。老人长长吐出一口白气，紧绷的嘴角竟浮出一丝极淡、近乎欣慰的弧度。",
+      "next": "c6a_n0103"
+    },
+    {
+      "id": "c6a_n0103",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「……既然如此，接下老夫最后一枪。」",
+      "next": "c6a_n0104"
+    },
+    {
+      "id": "c6a_n0104",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "他左臂塔盾轰然前立，彻底封死长阶左右两翼；右手精钢长枪收至腰侧，枪身因极致的发力发出低沉嗡鸣——帝国军神纵横北境四十年的成名绝技，【铁壁断岳枪】！",
+      "next": "c6a_n0105"
+    },
+    {
+      "id": "c6a_n0105",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "[音效",
+      "text": "破空厉啸 / 重震]",
+      "next": "c6a_n0106"
+    },
+    {
+      "id": "c6a_n0106",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "狂暴气浪卷起满地碎石，精钢枪锋挟着摧枯拉朽之势，顺阶贯下！",
+      "next": "c6a_n0107"
+    },
+    {
+      "id": "c6a_n0107",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "台阶下方，雷文按在剑柄上的手指微微一紧，却强忍着没有迈步。他知道，这一剑只能由她自己斩出去。",
+      "next": "c6a_n0108"
+    },
+    {
+      "id": "c6a_n0108",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "风声撕耳。",
+      "next": "c6a_n0109"
+    },
+    {
+      "id": "c6a_n0109",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "菲德莉娅不退反进，迎着扑面而来的碎石与枪风踏阶疾冲！",
+      "next": "c6a_n0110"
+    },
+    {
+      "id": "c6a_n0110",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "毫秒之间，所有杂念褪去——她看清了塔盾前压时右下侧必然露出的半尺视野盲区，也算准了老元帅全力贯枪时，左膝旧伤那微不可察的半拍迟滞！",
+      "next": "c6a_n0111"
+    },
+    {
+      "id": "c6a_n0111",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "就是这里！",
+      "next": "c6a_n0112"
+    },
+    {
+      "id": "c6a_n0112",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "[音效",
+      "text": "急促踏步 / 闪白]",
+      "next": "c6a_n0113"
+    },
+    {
+      "id": "c6a_n0113",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "她借白玉石阶的高低差猛然矮身错步，银白马尾贴地扫过，整个人几乎擦着黑铁塔盾冰冷的边缘滑入死角！",
+      "next": "c6a_n0114"
+    },
+    {
+      "id": "c6a_n0114",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "凌厉的枪风擦着她左耳掠过，削断几缕银丝。下一瞬，圣银长剑逆撩而上！",
+      "next": "c6a_n0115"
+    },
+    {
+      "id": "c6a_n0115",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「锵——！！」",
+      "next": "c6a_n0116"
+    },
+    {
+      "id": "c6a_n0116",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "[音效",
+      "text": "金属锁死脆响]",
+      "next": "c6a_n0117"
+    },
+    {
+      "id": "c6a_n0117",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "圣银剑格分毫不差，死死卡死了精钢枪缨下方的发力死角！",
+      "next": "c6a_n0118"
+    },
+    {
+      "id": "c6a_n0118",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「破晓——震剑！！」",
+      "next": "c6a_n0119"
+    },
+    {
+      "id": "c6a_n0119",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "[音效",
+      "text": "清越剑鸣爆响 / 全屏闪白 / 极重震]",
+      "next": "c6a_n0120"
+    },
+    {
+      "id": "c6a_n0120",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "菲德莉娅腰背拧转，将冲锋的惯性与全身气力尽数灌进剑身，顺着枪杆悍然一绞一震！",
+      "next": "c6a_n0121"
+    },
+    {
+      "id": "c6a_n0121",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "清越的剑鸣压过了黎明前的寒风。霸道无匹的巧劲顺着精钢枪杆倒灌而回，硬生生震麻了老元帅布满老茧的虎口！",
+      "next": "c6a_n0122"
+    },
+    {
+      "id": "c6a_n0122",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「当啷——！」",
+      "next": "c6a_n0123"
+    },
+    {
+      "id": "c6a_n0123",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "精钢长枪脱手飞旋，重重摔落两级白玉台阶。",
+      "next": "c6a_n0124"
+    },
+    {
+      "id": "c6a_n0124",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "寒光一闪。圣银长剑穿过黑铁塔盾的侧隙，冰冷的剑尖稳稳停在了巴尔克咽喉前三寸。",
+      "next": "c6a_n0125"
+    },
+    {
+      "id": "c6a_n0125",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "风声骤停。",
+      "next": "c6a_n0126"
+    },
+    {
+      "id": "c6a_n0126",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "老元帅喘着粗气，低头看了一眼近在咫尺的雪亮剑尖，又抬眼看向养女那双毫无恨意、却比雪更亮更硬的眼睛。",
+      "next": "c6a_n0127"
+    },
+    {
+      "id": "c6a_n0127",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "紧绷了四十年的铁肩，终于缓缓松了下来。",
+      "next": "c6a_n0128"
+    },
+    {
+      "id": "c6a_n0128",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "巴尔克撤去塔盾，单膝触地，发出一声极长、仿佛卸下千斤铁枷的叹息：",
+      "next": "c6a_n0129"
+    },
+    {
+      "id": "c6a_n0129",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「……老夫输了。你的剑，比老夫当年握得更正。」",
+      "next": "c6a_n0130"
+    },
+    {
+      "id": "c6a_n0130",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "【互动分支：白玉长阶 · 骑士的新生】",
+      "next": "c6a_n0131"
+    },
+    {
+      "id": "c6a_n0131",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "巴尔克大元帅已败，殿门近在眼前。请选择此刻的处理方式：",
+      "next": "c6a_n0132"
+    },
+    {
+      "id": "c6a_n0132",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "* 【选项 A】 雷文大步走上台阶，与菲德莉娅一同扶起单膝跪地的巴尔克，郑重告诉老人「您守了一辈子国门，剩下的路交给菲德莉娅和我们」（菲德莉娅好感 +6、巴尔克下令内廷残余近卫军全员卸甲归降，总攻后方彻底稳固）",
+      "next": "c6a_n0133"
+    },
+    {
+      "id": "c6a_n0133",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "* 【选项 B】 停在台阶下方，把这一刻完全留给菲德莉娅，由她亲手接过恩师的元帅佩剑，完成帝国骑士精神的正式传承（菲德莉娅信赖 +8、觉醒值 +5、获赠纪念装备【巴尔克的元帅佩剑】）",
+      "next": "c6a_n0134"
+    },
+    {
+      "id": "c6a_n0134",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "▶ 分支 A 剧场：《卸下铁枷的老将》（选【选项 A】触发）",
+      "next": "c6a_n0135"
+    },
+    {
+      "id": "c6a_n0135",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "雷文收剑入鞘，几步跨上白玉长阶，走到菲德莉娅身旁，没有半点胜者的居高临下，而是弯下腰，向单膝跪地的巴尔克大元帅伸出了双手。",
+      "next": "c6a_n0136"
+    },
+    {
+      "id": "c6a_n0136",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "菲德莉娅也迅速收剑归鞘，眼眶微微泛红，伸手扶住恩师另一侧布满划痕的黑铁臂甲：「老师，起来吧。」",
+      "next": "c6a_n0137"
+    },
+    {
+      "id": "c6a_n0137",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "巴尔克抬头看了一眼雷文。这个曾经在他眼里不过是走后门空降的平民特派官，如今眉宇沉稳、手掌满是实打实拼出来的老茧与伤疤，身上没有一丝投机者的轻浮。",
+      "next": "c6a_n0138"
+    },
+    {
+      "id": "c6a_n0138",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「大元帅，」雷文扶着老人站稳，声音诚恳而沉重，「您守了这片土地四十年的北境与城墙，没人能抹杀您的功绩。只是高台后面坐着的那个人，配不上您的死忠。您守了一辈子国门，剩下的脏活和破局的路，交给菲德莉娅和我们吧。」",
+      "next": "c6a_n0139"
+    },
+    {
+      "id": "c6a_n0139",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "巴尔克静静凝视着雷文，又转头看了一眼身后那扇紧闭的镀金殿门，浑浊却依然锐利的眼底闪过一丝复杂。良久，老人伸手解下腰间象征近卫军最高指挥权的黑铁兵符，重重按进菲德莉娅掌心。",
+      "next": "c6a_n0140"
+    },
+    {
+      "id": "c6a_n0140",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「……蠢丫头，眼光倒比老夫毒。」巴尔克转身面向闻声赶来、正紧张举枪围拢上来的数十名内廷近卫精锐，声音洪亮如钟，「全部放下武器！传老夫军令——今日殿前之战，近卫军全员退守外墙维护百姓秩序，不得向市民与反叛军放一箭！」",
+      "next": "c6a_n0141"
+    },
+    {
+      "id": "c6a_n0141",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "数十名近卫士兵面面相觑，随即齐刷刷收枪单膝跪地。通往王座正殿的最后一道铁血屏障，彻底向着黎明敞开了大门。",
+      "next": "c6a_n0142"
+    },
+    {
+      "id": "c6a_n0142",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "(数值结算：菲德莉娅好感 +6、内廷近卫全员放下武器)",
+      "next": "c6a_n0143"
+    },
+    {
+      "id": "c6a_n0143",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "▶ 分支 B 剧场：《接过那柄铁剑》（选【选项 B】触发）",
+      "next": "c6a_n0144"
+    },
+    {
+      "id": "c6a_n0144",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "雷文没有上前打扰，只是安静地站在台阶下方，向身旁的米蕾和王女布兰琪轻轻摇了摇头。",
+      "next": "c6a_n0145"
+    },
+    {
+      "id": "c6a_n0145",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "这是属于菲德莉娅与她恩师的时刻。",
+      "next": "c6a_n0146"
+    },
+    {
+      "id": "c6a_n0146",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "白玉长阶之上，冷风吹拂着银白高马尾与老元帅花白的鬓角。菲德莉娅缓缓收回长剑，对着单膝跪地的巴尔克，行了一个标准得无可挑剔的帝国骑士礼。",
+      "next": "c6a_n0147"
+    },
+    {
+      "id": "c6a_n0147",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「老师，」菲德莉娅的声音不再像刚才那般紧绷，而是透出一丝久违的柔软与敬重，「当年您把我从雪地里捡回来，给了我姓氏、佩剑和活下去的尊严。我从来没有一天后悔做您的学生——哪怕今天拔剑对着您，我用的也是您教我的规矩。」",
+      "next": "c6a_n0148"
+    },
+    {
+      "id": "c6a_n0148",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "巴尔克沉默地看着她，苍老的脸上难得露出一抹极淡、却真切欣慰的笑意。老人缓缓抬手，将腰间那柄跟了自己三十年、从未沾过无辜者鲜血的元帅佩剑解了下来，双手托起，郑重递到菲德莉娅面前。",
+      "next": "c6a_n0149"
+    },
+    {
+      "id": "c6a_n0149",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「规矩是死的，人是活的。」巴尔克低沉道，「老夫年纪大了，脑子转不过弯，总怕掀翻了旧椅子会天下大乱。既然你和那个红披风小子敢把椅子砸了重造一张——这把剑，老夫交给你。若是日后新世道也敢欺压百姓，老夫就算拼了这把老骨头，也会亲自来替百姓讨回公道。」",
+      "next": "c6a_n0150"
+    },
+    {
+      "id": "c6a_n0150",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "菲德莉娅眼底泛起晶莹的水光，双手郑重接过那柄沉甸甸的元帅佩剑，用力点头：「您放心，老师。只要我还在，绝不会再有下一个雷克斯。」",
+      "next": "c6a_n0151"
+    },
+    {
+      "id": "c6a_n0151",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "她转身走下台阶，站在雷文身侧，目光炯炯地望向近在咫尺的镀金殿门——从这一刻起，帝国最锋利的守护之剑，真正完成了属于自己的新生。",
+      "next": "c6a_n0152"
+    },
+    {
+      "id": "c6a_n0152",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "(数值结算：菲德莉娅信赖 +8、觉醒值 +5、获赠纪念装备【巴尔克的元帅佩剑】)",
+      "next": "c6a_n0153"
+    },
+    {
+      "id": "c6a_n0153",
+      "section": "CHAPTER_06A",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "第二节 · 《王座死斗、时停排除与暴君终末》",
+      "next": "c6a_n0154"
+    },
+    {
+      "id": "c6a_n0154",
+      "section": "CHAPTER_06A",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "【时间】 第 6 年 · 4 月 2 日 · 凌晨五点半 — 破晓",
+      "next": "c6a_n0155"
+    },
+    {
+      "id": "c6a_n0155",
+      "section": "CHAPTER_06A",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "【地点】 王宫核心 · 黄金王座大殿",
+      "next": "c6a_n0156"
+    },
+    {
+      "id": "c6a_n0156",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "【参战核心】 雷文、米蕾、蒂克塔、梅莫莉亚、王女布兰琪、菲德莉娅、努尔（核心突击队）",
+      "next": "c6a_n0157"
+    },
+    {
+      "id": "c6a_n0157",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "场景一",
+      "text": "六十步血路——大殿推进战与干扰器强行架设",
+      "next": "c6a_n0158"
+    },
+    {
+      "id": "c6a_n0158",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "轰——！！",
+      "next": "c6a_n0159"
+    },
+    {
+      "id": "c6a_n0159",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "两扇高达三丈的镀金殿门在雷文与菲德莉娅合力撞击下轰然向内砸开，震落了穹顶浮雕上积攒多年的金粉。",
+      "next": "c6a_n0160"
+    },
+    {
+      "id": "c6a_n0160",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "扑面而来的，是一股浓得发腻的陈年葡萄酒与燃尽香料味。大殿纵深足有六十步，两侧立着八根合抱粗的猩红大理石柱，柱间横七竖八倒着翻覆的银质宴席长桌。高台尽头，那张堆满金饰的黄金王座上，年逾半百的胖国王雷克斯锦袍凌乱、满头冷汗，肥硕的身躯正死死缩在王座扶手后。",
+      "next": "c6a_n0161"
+    },
+    {
+      "id": "c6a_n0161",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「滚出去！你们这群下贱的泥腿子！全给我宰了！！一个活口不留！！」",
+      "next": "c6a_n0162"
+    },
+    {
+      "id": "c6a_n0162",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "雷克斯嘶声尖叫着，肥厚的手掌狠狠拍下王座左侧的铜铃暗钮！",
+      "next": "c6a_n0163"
+    },
+    {
+      "id": "c6a_n0163",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "两侧廊柱阴影里骤然涌出十二名身披全封闭暗金重甲、手持两米长重戟的【王室近卫死士】，瞬间在大殿中段排成两道密不透风的铁墙！与此同时，雷克斯已掀开王座右侧暗格，捧出了那块直径两尺、由古青铜与暗金晶石锻造、三层同心圆环正缓缓转动的【时间母盘本体】！",
+      "next": "c6a_n0164"
+    },
+    {
+      "id": "c6a_n0164",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "他狠狠咬破拇指将鲜血抹进母盘凹槽，癫狂大笑：「来啊！不是要掀翻我的椅子吗？！只要老子把这七年重新洗白，你们拼命凑起来的一切全都会化作泡影！你们全都会忘得一干二净，乖乖滚回七年前继续给我当狗！！」",
+      "next": "c6a_n0165"
+    },
+    {
+      "id": "c6a_n0165",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "嗡——！！",
+      "next": "c6a_n0166"
+    },
+    {
+      "id": "c6a_n0166",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "一圈暗红与刺金交织的高频震波自母盘轰然荡开！距离高台最近的几张实木长桌瞬间被震得木屑纷飞，空气沉重得像灌满了水银！",
+      "next": "c6a_n0167"
+    },
+    {
+      "id": "c6a_n0167",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「别停下！距离王座还差三十步——不把干扰器架进五十步以内，晶柱咬不住母盘的外环！」蒂克塔背着那具沉重的星银复合机箱，被震波逼得连退两步，护目镜片上倒映着跳动的红光，咬牙大喊。",
+      "next": "c6a_n0168"
+    },
+    {
+      "id": "c6a_n0168",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「我来开路！」菲德莉娅大喝一声，将圣银长剑往身前一横，整个人如铁塔般迎着正面六柄刺来的重戟轰然撞了上去！",
+      "next": "c6a_n0169"
+    },
+    {
+      "id": "c6a_n0169",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "铛！铛！铛！",
+      "next": "c6a_n0170"
+    },
+    {
+      "id": "c6a_n0170",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "长戟铁尖在圣银剑脊上擦出刺目火星，巨大的反震力压得菲德莉娅靴底在红毯上硬生生犁出两道深沟，她却寸步未退，反手长剑挑断右侧戟杆，硬生生在铁壁正中撕开了一道两步宽的血口！",
+      "next": "c6a_n0171"
+    },
+    {
+      "id": "c6a_n0171",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「左侧交给我。」已彻底摘下黑眼罩的努尔声线冷静得近乎冰凉。她脚尖点在翻覆的银质长桌边缘借力纵跃，浅银灰双眸在明暗交错的火光里毫无死角地锁定了两名正欲夹击菲德莉娅的重甲死士——",
+      "next": "c6a_n0172"
+    },
+    {
+      "id": "c6a_n0172",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "半空中双手齐甩，四柄淬了破甲星银粉的短刃如银线般精准钻进重甲面甲呼吸缝！两名死士闷哼着捂脸踉跄，努尔落地贴身滑过，反手刃柄重重敲在两人颈侧铁环缝隙，瞬间放倒！",
+      "next": "c6a_n0173"
+    },
+    {
+      "id": "c6a_n0173",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "右侧石柱后，四名手持连弩的死士刚冒出头，数十道几乎肉眼难辨的暗红魔化毒丝便已悄无声息地绕柱收紧！王女布兰琪冷冷立在殿门内侧的石阶上，十指微勾，连弩机括连同射手的手腕当场被勒断，箭矢齐刷刷射歪在半空。",
+      "next": "c6a_n0174"
+    },
+    {
+      "id": "c6a_n0174",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「蒂克塔，跟我冲过去！」梅莫莉亚黑金长袍猎猎翻飞，双手在身前交叠，撑起一道深邃凝实的黑紫星辉屏障，硬生生替蒂克塔扛下了母盘轰出的第二轮高频震波！星辉剧烈震颤，梅莫莉亚唇角溢出一丝浅血，脚步却稳如磐石。",
+      "next": "c6a_n0175"
+    },
+    {
+      "id": "c6a_n0175",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "右翼斜刺里，一名漏网的重甲死士嘶吼着举斧直劈蒂克塔后背！",
+      "next": "c6a_n0176"
+    },
+    {
+      "id": "c6a_n0176",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "还没等雷文回身，一缕温暖却炽烈无比的绯红光焰已横切而至！身披旧红披风的米蕾踏步挡在蒂克塔侧后方，双掌前推，清澈凝实的【绯红晨曦光盾】硬生生震飞了重斧，紧接着反手一记灼热光流将重甲死士掀翻撞碎了石柱底座！",
+      "next": "c6a_n0177"
+    },
+    {
+      "id": "c6a_n0177",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「雷文！前面清出来了！」米蕾回头冲他大喊，眼底没有丝毫退缩。",
+      "next": "c6a_n0178"
+    },
+    {
+      "id": "c6a_n0178",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "雷文一步跨过倒地的死士，【子盘残剑】横扫劈断最后两杆拦路长戟，与菲德莉娅一左一右护着蒂克塔冲上白玉阶中段！",
+      "next": "c6a_n0179"
+    },
+    {
+      "id": "c6a_n0179",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "距离黄金王座三十步！",
+      "next": "c6a_n0180"
+    },
+    {
+      "id": "c6a_n0180",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "蒂克塔双膝重重砸进大理石地板，将沉重的【母盘逆向频率干扰器 · 完全体】狠狠楔进石板缝隙，沾满机油的十指飞快拨开十二枚保险阀，用尽全身气力猛地压下中央激发杆！",
+      "next": "c6a_n0181"
+    },
+    {
+      "id": "c6a_n0181",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "滋——轰隆！！",
+      "next": "c6a_n0182"
+    },
+    {
+      "id": "c6a_n0182",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "十二枚微调晶柱骤然爆发出刺目蓝白电弧！一道粗壮的星银逆频波呼啸而出，精准撞上了母盘外围狂转的暗金光环！",
+      "next": "c6a_n0183"
+    },
+    {
+      "id": "c6a_n0183",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "高台上的雷克斯脸色骤变！他眼睁睁看着掌中原本顺畅运转的时空光环剧烈痉挛起来，发出令人牙酸的金属卡壳声。",
+      "next": "c6a_n0184"
+    },
+    {
+      "id": "c6a_n0184",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「咬住外环了！！」蒂克塔死死按住剧烈震颤的机箱，嘶声大喊，「只要再等最后三秒，干扰器就能彻底锁死母盘的重启回路——」",
+      "next": "c6a_n0185"
+    },
+    {
+      "id": "c6a_n0185",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "话音未落。",
+      "next": "c6a_n0186"
+    },
+    {
+      "id": "c6a_n0186",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "察觉到毁灭危机的【时间母盘本体】，骤然启动了最高级底层保护机制——",
+      "next": "c6a_n0187"
+    },
+    {
+      "id": "c6a_n0187",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "大范围绝对时停！",
+      "next": "c6a_n0188"
+    },
+    {
+      "id": "c6a_n0188",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "场景二",
+      "text": "【冻结的瞬间 · 时停排除与三个不同时间线的自己】",
+      "next": "c6a_n0189"
+    },
+    {
+      "id": "c6a_n0189",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "没有巨响，也没有狂风。",
+      "next": "c6a_n0190"
+    },
+    {
+      "id": "c6a_n0190",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "一圈无声、冰冷、令人骨髓发凉的灰白涟漪，自时间母盘中心轰然席卷了整座黄金大殿！",
+      "next": "c6a_n0191"
+    },
+    {
+      "id": "c6a_n0191",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "刹那之间，大殿里的一切声音与色彩被硬生生抽空。",
+      "next": "c6a_n0192"
+    },
+    {
+      "id": "c6a_n0192",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "半空中飞溅的葡萄酒滴成了灰白的冰珠；",
+      "next": "c6a_n0193"
+    },
+    {
+      "id": "c6a_n0193",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "蒂克塔张嘴呐喊的脸、她护目镜上倒映的湛蓝电弧，彻底定格；",
+      "next": "c6a_n0194"
+    },
+    {
+      "id": "c6a_n0194",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "梅莫莉亚指尖翻涌的星辉、菲德莉娅横剑的臂膀、努尔跃在半空的银白短发、王女布兰琪指间绷紧的暗红毒丝，全都凝固成了毫无声息的黑白雕塑；",
+      "next": "c6a_n0195"
+    },
+    {
+      "id": "c6a_n0195",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "就连站在台阶下方、正担忧抬头望向雷文的米蕾，那双清澈的眼睛与被风吹起的红披风一角，也在这一毫秒被死死冻成了静止的黑白画面。",
+      "next": "c6a_n0196"
+    },
+    {
+      "id": "c6a_n0196",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "整个世界彻底停摆了。连干扰器机箱上跳动的电弧都僵在了半空。",
+      "next": "c6a_n0197"
+    },
+    {
+      "id": "c6a_n0197",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "唯有大殿白玉阶正中，一只沾满泥污与尘土的战靴，沉沉地向前迈了半步。",
+      "next": "c6a_n0198"
+    },
+    {
+      "id": "c6a_n0198",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "踏。",
+      "next": "c6a_n0199"
+    },
+    {
+      "id": "c6a_n0199",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "孤绝的脚步声在死寂的黑白大殿里显得格外清晰。",
+      "next": "c6a_n0200"
+    },
+    {
+      "id": "c6a_n0200",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "雷文没有被冻住。他掌中紧握的【子盘残剑 · 逆时破妄刃】此刻正发出一阵低沉急促的金属嗡鸣，剑脊正中那道由青铜子盘残片熔铸的星纹微微发烫，在他周身三尺撑开了一层极薄、却顽强抵住灰白死寂的微暖波纹。",
+      "next": "c6a_n0201"
+    },
+    {
+      "id": "c6a_n0201",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "雷文立刻提剑冲向高台，可刚迈出两步，剑尖便狠狠撞在了一堵看不见的透明壁障上——高台与母盘被死死隔绝在外，连母盘本身的齿轮也停在半空，仿佛整个时停空间都在等待着某道指令的执行。",
+      "next": "c6a_n0202"
+    },
+    {
+      "id": "c6a_n0202",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "下一瞬，雷文脊背猛地一寒。",
+      "next": "c6a_n0203"
+    },
+    {
+      "id": "c6a_n0203",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "前方的白玉长阶之上，空气剧烈扭曲。母盘的保护机制锁定了这片时停空间里唯一尚未被冻结的「当前子盘异数」——为了彻底排除他，三道与雷文身高、面容一模一样，却穿着截然不同衣甲、散发着截然不同杀意的虚影，缓缓自不同时间线的裂隙中踏步而出，呈品字形封死了整座白玉长阶！",
+      "next": "c6a_n0204"
+    },
+    {
+      "id": "c6a_n0204",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "那是三条不同时间线里的三个自己。",
+      "next": "c6a_n0205"
+    },
+    {
+      "id": "c6a_n0205",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "* 站在右侧低阶的，身着一尘不染的笔挺赤金特派官服，面孔冷漠空洞，手中握着一柄王室制式骑士长剑——【愚忠清洗线的自己】。「服从指令就能安稳活到明天，」他声音毫无起伏，「把剑放下，或者死在这里。」",
+      "next": "c6a_n0206"
+    },
+    {
+      "id": "c6a_n0206",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "* 蹲伏在左侧碎石阴影里的，披着一件焦黑破烂的红披风，左肩与后背插着两截折断的骑士长矛，眼底燃烧着近乎疯魔的血丝与绝望，双手拖着一柄布满崩口的断剑——【孤勇守护线的自己】。「你救不了她！」他喉咙里发出野兽般的嘶哑低吼，「你一个人扛不起高塔，你只会像我一样死在乱军刀下，把她逼成怪物！」",
+      "next": "c6a_n0207"
+    },
+    {
+      "id": "c6a_n0207",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "* 而居高临下立在最高一级白玉阶上的，身披猩红与黑金交织的暴君王袍，眼眸一片死寂血红，周身缠绕着沉重刺骨的黑雾，双手提着一柄漆黑巨剑——【Chaos 暗黑暴君线的自己】。「何必装出一副大义凛然的蠢样子？」他冷笑着抬起巨剑，指向台阶下方静止不动的米蕾，「把所有人都锁在王座底下，就没人能背叛你，也没人能再伤到她分毫。」",
+      "next": "c6a_n0208"
+    },
+    {
+      "id": "c6a_n0208",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "雷文扫了一眼身后纹丝不动的蒂克塔与干扰器，又看了一眼高台上那层纹丝不动的透明壁障，瞬间明白了母盘的规则——",
+      "next": "c6a_n0209"
+    },
+    {
+      "id": "c6a_n0209",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "只要这三道用来排除自己的虚影还在，这座黑白大殿的时间就永远不会向前走动哪怕一息。",
+      "next": "c6a_n0210"
+    },
+    {
+      "id": "c6a_n0210",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "想让时间重新前进，想让干扰器锁死母盘，他必须在这里，一个人战胜这三个不同时间线的自己。",
+      "next": "c6a_n0211"
+    },
+    {
+      "id": "c6a_n0211",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「……来吧。」雷文吐出一口白气，反手紧了紧缠满汗渍与旧血的剑柄缠布，双脚微微错开半步。",
+      "next": "c6a_n0212"
+    },
+    {
+      "id": "c6a_n0212",
+      "section": "CHAPTER_06A",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "【终局机制战｜冻结的三秒·三影斩断（Lv 30｜愚忠/狂乱/孤勇三影联战｜雷文单人持子盘残剑突围｜HP 3×1,800｜破盾斩断即破时停）】",
+      "next": "c6a_n0213"
+    },
+    {
+      "id": "c6a_n0213",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "▸ 第一幕 · 抢位：三秒内，绝不能被包成三角形",
+      "next": "c6a_n0214"
+    },
+    {
+      "id": "c6a_n0214",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "雷文反手勒紧剑柄缠布，目光飞快扫过三人的站位与脚尖朝向。",
+      "next": "c6a_n0215"
+    },
+    {
+      "id": "c6a_n0215",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「……三个我？」",
+      "next": "c6a_n0216"
+    },
+    {
+      "id": "c6a_n0216",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "（不行。三个人全懂我的出剑习惯，一旦让他们合围成三角，三秒内我就得被分尸。）",
+      "next": "c6a_n0217"
+    },
+    {
+      "id": "c6a_n0217",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "（唯一的活路，是抢先动脚——逼他们自己撞到一条直线上！）",
+      "next": "c6a_n0218"
+    },
+    {
+      "id": "c6a_n0218",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "[音效",
+      "text": "靴底擦砖急冲 / 轻震]",
+      "next": "c6a_n0219"
+    },
+    {
+      "id": "c6a_n0219",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "雷文没等三影起手，反而率先压低重心，贴着右侧大理石柱斜插前冲！目标不是正中的暴君，而是最右侧、站姿最规矩的愚忠之影！",
+      "next": "c6a_n0220"
+    },
+    {
+      "id": "c6a_n0220",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "[音效",
+      "text": "制式长剑出鞘]",
+      "next": "c6a_n0221"
+    },
+    {
+      "id": "c6a_n0221",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "愚忠反应极快，几乎在雷文动脚的同一毫秒沉腰抬剑——标准到教科书般的王室骑士「中门守势」，剑尖稳稳指着雷文喉结。",
+      "next": "c6a_n0222"
+    },
+    {
+      "id": "c6a_n0222",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "（果然。走这条愚忠路的我，到死都还迷信操典——起手必护中门、见敌前冲必先刺三寸试探。）",
+      "next": "c6a_n0223"
+    },
+    {
+      "id": "c6a_n0223",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "[音效",
+      "text": "短促交击「铛！」]",
+      "next": "c6a_n0224"
+    },
+    {
+      "id": "c6a_n0224",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "雷文根本没打算接实这一剑！残剑贴着愚忠的剑身向外轻拨半寸，左手五指同时抓起脚边一块崩碎的石渣，顺手甩向左侧扑来的孤勇眼眶！",
+      "next": "c6a_n0225"
+    },
+    {
+      "id": "c6a_n0225",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "孤勇之影偏头硬吃石渣，崩口重剑丝毫不停：「这种下三滥的脏手——我早就用烂了！」",
+      "next": "c6a_n0226"
+    },
+    {
+      "id": "c6a_n0226",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "话音未落，头顶陡然一暗！",
+      "next": "c6a_n0227"
+    },
+    {
+      "id": "c6a_n0227",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "暴君影借着三级白玉阶的落差凌空下压，黑雾巨剑根本不管底下站着两个「自己」，连人带柱一并劈落！",
+      "next": "c6a_n0228"
+    },
+    {
+      "id": "c6a_n0228",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "（好狠！他连另外两个虚影都当消耗品——但我等的就是这一剑！）",
+      "next": "c6a_n0229"
+    },
+    {
+      "id": "c6a_n0229",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "▸ 第二幕 · 破愚忠：铁匠卸力劲 × 窄道贴柱杀",
+      "next": "c6a_n0230"
+    },
+    {
+      "id": "c6a_n0230",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "[音效",
+      "text": "巨剑撕风 / 重震]",
+      "next": "c6a_n0231"
+    },
+    {
+      "id": "c6a_n0231",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "硬架必断双腕。雷文双手握柄斜举成四十五度，没有向上顶，而是顺着巨剑砸落的弧度，手腕猛地向外一旋——",
+      "next": "c6a_n0232"
+    },
+    {
+      "id": "c6a_n0232",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "（就像在铁匠铺接歪了的重锤！力不能往死里扛，要顺着剑脊往旁侧导！）",
+      "next": "c6a_n0233"
+    },
+    {
+      "id": "c6a_n0233",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "[音效",
+      "text": "刺耳金铁摩擦爆鸣 / 画面闪白]",
+      "next": "c6a_n0234"
+    },
+    {
+      "id": "c6a_n0234",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "火星炸亮黑白大殿！虎口瞬间震裂渗血，可巨剑七成砸力被雷文硬生生斜卸进身后的大理石柱！",
+      "next": "c6a_n0235"
+    },
+    {
+      "id": "c6a_n0235",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "[音效",
+      "text": "石柱轰然崩裂 / 碎石飞溅]",
+      "next": "c6a_n0236"
+    },
+    {
+      "id": "c6a_n0236",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "碎石暴雨般炸开，正好糊住左侧孤勇的视线，逼得他不得不横剑护脸！",
+      "next": "c6a_n0237"
+    },
+    {
+      "id": "c6a_n0237",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "可左肩还是慢了半寸——愚忠趁着雷文单手卸力的空档，制式长剑刁钻地顺着肋下斜挑，生生割开护肩，带出一溜血花！",
+      "next": "c6a_n0238"
+    },
+    {
+      "id": "c6a_n0238",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "雷文借反震后背贴死石柱，呼吸压到极低：「啧……下手比我当年还黑。」",
+      "next": "c6a_n0239"
+    },
+    {
+      "id": "c6a_n0239",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "愚忠得势不饶人，踏步追刺咽喉；暴君巨剑自柱身拔出，横扫封死雷文左侧退路！",
+      "next": "c6a_n0240"
+    },
+    {
+      "id": "c6a_n0240",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "背靠死柱，左有巨剑，前有直刺——彻底的绝境。",
+      "next": "c6a_n0241"
+    },
+    {
+      "id": "c6a_n0241",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "（愚忠的骑士直刺只练过平地对决，剑身递满后有零点三秒收不回来。）",
+      "next": "c6a_n0242"
+    },
+    {
+      "id": "c6a_n0242",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "（只要我贴着石柱弧面绕半步，他的剑尖就会自己扎进石头里！）",
+      "next": "c6a_n0243"
+    },
+    {
+      "id": "c6a_n0243",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "[音效",
+      "text": "靴跟贴壁急滑]",
+      "next": "c6a_n0244"
+    },
+    {
+      "id": "c6a_n0244",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "雷文脚踝外拧，肩背紧擦冰冷石柱滑出半步窄道侧步——那是钻过无数狭窄矿坑与暗道才磨出的本能！",
+      "next": "c6a_n0245"
+    },
+    {
+      "id": "c6a_n0245",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "[音效",
+      "text": "剑尖钉石「咔！」]",
+      "next": "c6a_n0246"
+    },
+    {
+      "id": "c6a_n0246",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "愚忠的直刺偏了半寸，剑尖擦破雷文颈侧皮肉，死死楔进石柱裂缝！",
+      "next": "c6a_n0247"
+    },
+    {
+      "id": "c6a_n0247",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "愚忠之影瞳孔一震，手腕急抽",
+      "text": "「卡住了——？！」",
+      "next": "c6a_n0248"
+    },
+    {
+      "id": "c6a_n0248",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「操典里，可没教你贴墙打架。」",
+      "next": "c6a_n0249"
+    },
+    {
+      "id": "c6a_n0249",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "雷文左手按柱借力前弹，左肘狠砸愚忠腋下死角，震麻他整条持剑臂！",
+      "next": "c6a_n0250"
+    },
+    {
+      "id": "c6a_n0250",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "[音效",
+      "text": "残剑斜斩 / 银白斩光撕屏]",
+      "next": "c6a_n0251"
+    },
+    {
+      "id": "c6a_n0251",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "右手残剑顺势自锁骨一劈到底，青铜星纹在黑白世界里撕开一道刺目血线！",
+      "next": "c6a_n0252"
+    },
+    {
+      "id": "c6a_n0252",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "愚忠之影动作骤停，空洞眼底闪过一丝短暂的解脱：「……原来，也能不听命么。」",
+      "next": "c6a_n0253"
+    },
+    {
+      "id": "c6a_n0253",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "[音效",
+      "text": "黑烟溃散]",
+      "next": "c6a_n0254"
+    },
+    {
+      "id": "c6a_n0254",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "▸ 第三幕 · 破孤勇：听风辨位 × 重心骗招",
+      "next": "c6a_n0255"
+    },
+    {
+      "id": "c6a_n0255",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "愚忠刚碎，烟尘里骤然炸出一股滚烫的焦糊血气！",
+      "next": "c6a_n0256"
+    },
+    {
+      "id": "c6a_n0256",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "孤勇之影左肩插着断矛，双目赤红",
+      "text": "「少得意！死了三个也一样——跟我留在这儿吧！！」",
+      "next": "c6a_n0257"
+    },
+    {
+      "id": "c6a_n0257",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "崩口重剑根本没有起手式，贴着雷文流血的左肩旧伤疯劈而至！",
+      "next": "c6a_n0258"
+    },
+    {
+      "id": "c6a_n0258",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "（全是破绽，但也全是陷阱！这疯子巴不得我一剑捅进他胸口，好顺势拿命换我一条胳膊！）",
+      "next": "c6a_n0259"
+    },
+    {
+      "id": "c6a_n0259",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "[音效",
+      "text": "双刃急促连碰「铛！铛！铛！」]",
+      "next": "c6a_n0260"
+    },
+    {
+      "id": "c6a_n0260",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "雷文连退三级石阶，剑尖连续三记小幅度点拨，全敲在孤勇重剑发力最薄弱的剑肚三寸处，逼得对方三剑全斩空！",
+      "next": "c6a_n0261"
+    },
+    {
+      "id": "c6a_n0261",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "可第四步刚要往后撤——耳后陡然刮来一阵无声的阴风！",
+      "next": "c6a_n0262"
+    },
+    {
+      "id": "c6a_n0262",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "（不对！暴君没在正面！他借着孤勇的身形遮挡，绕去我背后封退路了！）",
+      "next": "c6a_n0263"
+    },
+    {
+      "id": "c6a_n0263",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "前是疯狗般的横斩，后是无声抹向后颈的黑雾巨剑！退，后颈分家；架，左肩废掉。",
+      "next": "c6a_n0264"
+    },
+    {
+      "id": "c6a_n0264",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "（既然他们俩一前一后夹成一条线——那就让你们自己接招！）",
+      "next": "c6a_n0265"
+    },
+    {
+      "id": "c6a_n0265",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "[音效",
+      "text": "右膝重砸石阶「咚！」 / 轻震]",
+      "next": "c6a_n0266"
+    },
+    {
+      "id": "c6a_n0266",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "雷文陡然撤掉半边支撑力，右膝狠狠砸跪在白玉阶棱上！膝盖瞬间磕破渗血，可整个人上身重心在电光石火间凭空矮了三寸！",
+      "next": "c6a_n0267"
+    },
+    {
+      "id": "c6a_n0267",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "[音效",
+      "text": "双剑贴耳爆鸣「铿——！！」 / 画面闪白]",
+      "next": "c6a_n0268"
+    },
+    {
+      "id": "c6a_n0268",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "孤勇的崩口重剑贴着雷文头皮削断一缕黑发，结结实实撞上背后暴君偷袭而来的漆黑巨剑！",
+      "next": "c6a_n0269"
+    },
+    {
+      "id": "c6a_n0269",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "暴君之影首次微蹙眉头",
+      "text": "「蠢货，挡路！」",
+      "next": "c6a_n0270"
+    },
+    {
+      "id": "c6a_n0270",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "巨剑反震瞬间震麻了孤勇的虎口，前扑的重心彻底失控！",
+      "next": "c6a_n0271"
+    },
+    {
+      "id": "c6a_n0271",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "就是这半息错位！跪地的雷文不顾左肩撕裂剧痛，左手五指死扣孤勇右腕，右肩狠顶对方小腹，腰背拧转借力一掀——",
+      "next": "c6a_n0272"
+    },
+    {
+      "id": "c6a_n0272",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "[音效",
+      "text": "重摔崩阶 / 重震]",
+      "next": "c6a_n0273"
+    },
+    {
+      "id": "c6a_n0273",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "沉重的过肩摔将孤勇狠狠砸在三级白玉阶棱角上！",
+      "next": "c6a_n0274"
+    },
+    {
+      "id": "c6a_n0274",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "石阶崩裂的同一毫秒，雷文贴地前滚半圈避开暴君补刀，残剑反握，自下而上精准贯穿孤勇心口！",
+      "next": "c6a_n0275"
+    },
+    {
+      "id": "c6a_n0275",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "雷文喘着粗气，按着淌血的膝盖缓缓抬头：「……这次，我不是一个人。」",
+      "next": "c6a_n0276"
+    },
+    {
+      "id": "c6a_n0276",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "孤勇之影眼底疯狂一点点褪去，焦黑披风化作漫天火星：「……真羡慕你啊。」",
+      "next": "c6a_n0277"
+    },
+    {
+      "id": "c6a_n0277",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "▸ 第四幕 · 破暴君：读透重剑死角 × 贴身三寸绝杀",
+      "next": "c6a_n0278"
+    },
+    {
+      "id": "c6a_n0278",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "长阶上只剩最后一道黑影。雷文拄着残剑站起身，每一次呼吸都刮得肺叶生疼，满嘴铁锈血味。",
+      "next": "c6a_n0279"
+    },
+    {
+      "id": "c6a_n0279",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "暴君之影迈下两级台阶，黑雾巨剑斜指地面：「动作还算利落。可惜，你左肩废了，右膝裂了，虎口连剑都快握不稳。跟我比剑，你拿什么赢？」",
+      "next": "c6a_n0280"
+    },
+    {
+      "id": "c6a_n0280",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "雷文吐出一口带血的唾沫，反手把残剑换成低位逆刃架势：「……你那把破剑，太重了。」",
+      "next": "c6a_n0281"
+    },
+    {
+      "id": "c6a_n0281",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "暴君之影冷笑，双手巨剑骤然高举过顶：「重，才压得死一切反抗！」",
+      "next": "c6a_n0282"
+    },
+    {
+      "id": "c6a_n0282",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "[音效",
+      "text": "黑雾压缩轰鸣 / 画面压暗]",
+      "next": "c6a_n0283"
+    },
+    {
+      "id": "c6a_n0283",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "巨剑携着撕裂空气的沉闷呼啸，自高阶向低阶悍然斩落！",
+      "next": "c6a_n0284"
+    },
+    {
+      "id": "c6a_n0284",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "（不能架，架必断腕；不能侧闪，黑雾剑气覆盖两步宽。）",
+      "next": "c6a_n0285"
+    },
+    {
+      "id": "c6a_n0285",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "（重剑越长、砸得越狠，剑柄前三寸的「内围死角」就越空——那是唯一没有剑刃、只有刃背的地方！）",
+      "next": "c6a_n0286"
+    },
+    {
+      "id": "c6a_n0286",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "（拿我这条快废掉的左肩，换你半息收不住手的空档……够本了！）",
+      "next": "c6a_n0287"
+    },
+    {
+      "id": "c6a_n0287",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "[音效",
+      "text": "砖石蹬碎 / 极速贴身]",
+      "next": "c6a_n0288"
+    },
+    {
+      "id": "c6a_n0288",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "巨剑黑雾压到头顶不到两尺的刹那——雷文完好的左脚蹬碎脚下阶砖，不退反进！整个人贴着暴君剑风最狂暴的中心，硬生生钻进他怀前三寸！",
+      "next": "c6a_n0289"
+    },
+    {
+      "id": "c6a_n0289",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "[音效",
+      "text": "沉重骨裂闷响 / 画面红闪+重震]",
+      "next": "c6a_n0290"
+    },
+    {
+      "id": "c6a_n0290",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "巨剑宽大的刃背狠狠拍碎雷文早已受伤的左肩！鲜血自嘴角呛出，眼前骤然一黑——可他双脚死死铆在碎石里，半步未退！",
+      "next": "c6a_n0291"
+    },
+    {
+      "id": "c6a_n0291",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "暴君之影瞳孔骤然缩成针尖",
+      "text": "「你疯了——？！」",
+      "next": "c6a_n0292"
+    },
+    {
+      "id": "c6a_n0292",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "太近了。巨剑太长，手臂被雷文贴胸顶死，根本抽不回来！",
+      "next": "c6a_n0293"
+    },
+    {
+      "id": "c6a_n0293",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "雷文沾血的嘴角猛地一扯",
+      "text": "「抓到你了。」",
+      "speakerId": "reven",
+      "next": "c6a_n0294"
+    },
+    {
+      "id": "c6a_n0294",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "[音效",
+      "text": "青铜星纹清鸣 + 逆刃拔斩 / 全屏斜向银白闪光]",
+      "next": "c6a_n0295"
+    },
+    {
+      "id": "c6a_n0295",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "早已沉在腰侧的残剑贴肋悍然逆撩，自下颌一剑贯顶！",
+      "next": "c6a_n0296"
+    },
+    {
+      "id": "c6a_n0296",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "暴君影脸上的冷笑彻底凝固。漆黑巨剑脱手坠地，庞大王袍在无声震颤中寸寸崩解，炸成漫天黑灰。",
+      "next": "c6a_n0297"
+    },
+    {
+      "id": "c6a_n0297",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "场景三",
+      "text": "力竭交棒——米蕾亲手摧毁母盘与假独角消散",
+      "next": "c6a_n0298"
+    },
+    {
+      "id": "c6a_n0298",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "三道虚影尽数消散。",
+      "next": "c6a_n0299"
+    },
+    {
+      "id": "c6a_n0299",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "雷文胸口紧绷的最后一根弦彻底松了。他双腿一软，再也撑不住摇摇欲坠的身体，单膝重重砸跪在布满血迹的白玉石阶上。右手五指剧烈痉挛，几乎握不住剑柄，只能靠着将剑尖斜插进大理石缝里，大口大口地喘着粗气，汗水混着血水顺着下巴不停往下滴。",
+      "next": "c6a_n0300"
+    },
+    {
+      "id": "c6a_n0300",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "他真的已经一滴力气都不剩了。",
+      "next": "c6a_n0301"
+    },
+    {
+      "id": "c6a_n0301",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "几乎就在他跪倒的同一毫秒——",
+      "next": "c6a_n0302"
+    },
+    {
+      "id": "c6a_n0302",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "咔嚓——轰隆隆隆隆！！！！",
+      "next": "c6a_n0303"
+    },
+    {
+      "id": "c6a_n0303",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "整座静止的黑白大殿骤然崩裂出无数道璀璨的裂纹！灰白如潮水般瞬间退去，色彩、火光、狂风、以及众人的惊呼在同一瞬间重新轰然涌回现实！",
+      "next": "c6a_n0304"
+    },
+    {
+      "id": "c6a_n0304",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "冻结的时间，重新开始向前流动！",
+      "next": "c6a_n0305"
+    },
+    {
+      "id": "c6a_n0305",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "台阶下方，蒂克塔面前的【母盘逆向频率干扰器 · 完全体】瞬间走完了最后一步充能，十二枚微调晶柱齐齐爆发出照亮整座王座大殿的湛蓝星辉，狂暴的逆频光束轰然贯入高台上的时间母盘！",
+      "next": "c6a_n0306"
+    },
+    {
+      "id": "c6a_n0306",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "滋嘎——！！",
+      "next": "c6a_n0307"
+    },
+    {
+      "id": "c6a_n0307",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "时间母盘发出凄厉无比的金属哀鸣，三层狂转的同心圆环彻底卡死停摆，周身那层无形的时空护盾瞬间碎裂！",
+      "next": "c6a_n0308"
+    },
+    {
+      "id": "c6a_n0308",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「重启回路彻底锁死了！！它再也回不了档了！！」蒂克塔激动得眼泪直流，声嘶力竭地大喊。",
+      "next": "c6a_n0309"
+    },
+    {
+      "id": "c6a_n0309",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「休想跑！」高台左侧，见势不妙想要连滚带爬钻进王座暗道的胖国王雷克斯，被骤然激射而至的数十道暗红魔化毒丝死死缠住四肢，重重甩翻在台阶下！王女布兰琪冷冷立于石阶边缘，十指微收，彻底锁死了暴君最后半寸退路。",
+      "next": "c6a_n0310"
+    },
+    {
+      "id": "c6a_n0310",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "与此同时，梅莫莉亚踏步上前，黑金长袍在烈风中翻飞，积蓄了近百年的禁书库星辉倾泻而出，化作十二道璀璨符文锁链，将半空中不断剧烈震颤、失去一切防护的【时间母盘本体】死死锚定在黄金王座正上方！",
+      "next": "c6a_n0311"
+    },
+    {
+      "id": "c6a_n0311",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「护盾全破了！快斩碎它！！」梅莫莉亚清越的声音在大殿里回荡。",
+      "next": "c6a_n0312"
+    },
+    {
+      "id": "c6a_n0312",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "菲德莉娅与努尔刚想冲上高台，却猛然僵住了脚步——",
+      "next": "c6a_n0313"
+    },
+    {
+      "id": "c6a_n0313",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "高台阶前，满身血污的雷文单膝跪在碎石里，左肩鲜血淋漓、双臂剧烈发颤，明明刚刚才独自一人打赢了谁都没看见的一场死斗，此刻却连把长剑再次举过头顶的力气都彻底耗尽了。",
+      "next": "c6a_n0314"
+    },
+    {
+      "id": "c6a_n0314",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「——雷文！！」",
+      "next": "c6a_n0315"
+    },
+    {
+      "id": "c6a_n0315",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "米蕾第一个不顾一切地冲上白玉长阶！她跪扑在雷文身旁，眼泪瞬间涌了出来，颤抖着双手扶住他摇摇欲坠的肩膀：「你怎么伤成这样……刚才那一瞬间到底发生了什么……」",
+      "next": "c6a_n0316"
+    },
+    {
+      "id": "c6a_n0316",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "雷文费力地抬起头。视线有些模糊，却依然清清楚楚地映出少女急得通红的眼眶。他沾满血污的嘴角极轻地扬起一抹既疲惫、又无比安心的笑意。",
+      "next": "c6a_n0317"
+    },
+    {
+      "id": "c6a_n0317",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "他慢慢松开那只因为死扣剑柄而几乎僵硬的右手，将那柄正发出清越嗡鸣、剑脊青铜星纹炽亮发烫的【子盘残剑 · 逆时破妄刃】，稳稳推到了米蕾掌心。",
+      "next": "c6a_n0318"
+    },
+    {
+      "id": "c6a_n0318",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「……没事。」雷文声音低沉沙哑，眼神却亮得惊人，「时间已经往前走了。我实在……举不动剑了。剩下的最后一剑，交给你了，米蕾。」",
+      "next": "c6a_n0319"
+    },
+    {
+      "id": "c6a_n0319",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "米蕾怔了半息。",
+      "next": "c6a_n0320"
+    },
+    {
+      "id": "c6a_n0320",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "她低头看着掌心这柄还带着雷文滚烫体温与鲜血的长剑，又抬头望了一眼高台上那块曾把她标记为「魔王」、把她和雷文困在七年炼狱里的青铜母盘。",
+      "next": "c6a_n0321"
+    },
+    {
+      "id": "c6a_n0321",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "少女用力抹掉脸上的眼泪，深吸一口气，双手稳稳握紧了剑柄。",
+      "next": "c6a_n0322"
+    },
+    {
+      "id": "c6a_n0322",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "米蕾站起身。肩头那件宽大褪色的旧红披风迎风扬起。她没有再回头寻求任何人的庇护，而是握着雷文的剑，一步一步，独自踏上了黄金王座的最高阶！",
+      "next": "c6a_n0323"
+    },
+    {
+      "id": "c6a_n0323",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "瘫倒在地的雷克斯惊恐万分地瞪大双眼，嘶声尖叫：「滚开！你这个蓝头发的小怪物！别碰我的母盘——！！」",
+      "next": "c6a_n0324"
+    },
+    {
+      "id": "c6a_n0324",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「我不是怪物。」",
+      "next": "c6a_n0325"
+    },
+    {
+      "id": "c6a_n0325",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "米蕾立于母盘之前，淡蓝紫色的清亮眸子里没有疯狂，没有仇恨，只有破晓前最纯粹的决意。她周身轰然燃起温暖而炽烈的【绯红晨曦】光焰，那股由【魔导共鸣核心】安全唤醒的纯净魔力毫无保留地奔涌进【子盘残剑】的青铜星纹，整柄长剑骤然化作一道撕裂黎明夜幕的绯红白金光柱！",
+      "next": "c6a_n0326"
+    },
+    {
+      "id": "c6a_n0326",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「这七年，这座永远不会天亮的牢笼，还有你加在雷文和大家身上的所有痛苦——」米蕾双手高举长剑，清亮的声音响彻整座黄金大殿，「由我亲手在这里，彻底终结！」",
+      "next": "c6a_n0327"
+    },
+    {
+      "id": "c6a_n0327",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "轰——————！！！！！！",
+      "next": "c6a_n0328"
+    },
+    {
+      "id": "c6a_n0328",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "璀璨到极致的绯红剑光自天而降，狠狠斩入【时间母盘本体】核心！",
+      "next": "c6a_n0329"
+    },
+    {
+      "id": "c6a_n0329",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "那块窃取了无数人时间、逼死了十三代反抗者、让这片土地在绝望里反复重演了十三次七年轮回的罪恶秘宝，在米蕾亲手斩落的这一剑下发出最后一声凄厉哀鸣，紧接着轰然炸裂！无数失去光泽的青铜碎屑与漫天金色光尘冲天而起，彻底化作随风飘散的尘埃！",
+      "next": "c6a_n0330"
+    },
+    {
+      "id": "c6a_n0330",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "终极泪点名场面演出",
+      "text": "【晨光中的真实面容 · 双重底牌坦白】",
+      "next": "c6a_n0331"
+    },
+    {
+      "id": "c6a_n0331",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "伴随着时间母盘彻底粉碎，一声极轻脆的琉璃碎裂声在每个人的耳畔悄然响起。",
+      "next": "c6a_n0332"
+    },
+    {
+      "id": "c6a_n0332",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "笼罩在这片天地与雷文视神经上最后一层无形的扭曲滤镜，彻底烟消云散。",
+      "next": "c6a_n0333"
+    },
+    {
+      "id": "c6a_n0333",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "就在同一刻，大殿东侧那扇高耸的破损彩绘玻璃窗外，墨蓝色的天际线骤然裂开一道滚烫的金红。",
+      "next": "c6a_n0334"
+    },
+    {
+      "id": "c6a_n0334",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "黎明的第一缕真实朝阳穿透漫天尚未落尽的光尘，笔直地洒进了满目疮痍的黄金王座大殿，洒在高台上大口喘息着的米蕾脸上。",
+      "next": "c6a_n0335"
+    },
+    {
+      "id": "c6a_n0335",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "大殿里所有人都安静了下来。靠在台阶上勉强撑起身子的雷文，目光死死望向朝阳里的少女，骤然屏住了呼吸。",
+      "next": "c6a_n0336"
+    },
+    {
+      "id": "c6a_n0336",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "在雷文自己的视野中，米蕾额间那只缠绕了他整整七年、曾被怀表锁定为「灭世魔王铁证」的蓝紫色独角光影，正在漫天金色光尘里一点点变得透明、淡化——三息之后，最后一点微光化作几缕星屑，彻底消散无踪。",
+      "next": "c6a_n0337"
+    },
+    {
+      "id": "c6a_n0337",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "没有魔角，没有诅咒，也没有任何属于「魔王」的靶标烙印。",
+      "next": "c6a_n0338"
+    },
+    {
+      "id": "c6a_n0338",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "站在朝阳里的，只有一位淡蓝紫色长发微乱、脸颊沾着硝烟灰、淡蓝紫眼眸清澈透亮的纯人类少女。",
+      "next": "c6a_n0339"
+    },
+    {
+      "id": "c6a_n0339",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "米蕾丢开长剑，跌跌撞撞地从高台上跑下来，一下子跪扑到台阶上满身血污的雷文身前，小心翼翼避开他受伤的左肩，声音发颤：「雷文！你的肩还在流血——别发呆了，快坐好，我叫安妮玛过来……」",
+      "next": "c6a_n0340"
+    },
+    {
+      "id": "c6a_n0340",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "雷文却没有动。他抬起完好的右手，指腹带着微不可察的颤抖，极轻极轻地拂开她额前被汗水黏住的几缕淡蓝紫发丝，触上了她光洁温热的额头。",
+      "next": "c6a_n0341"
+    },
+    {
+      "id": "c6a_n0341",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "那里干干净净，本就没有半点凸起。",
+      "next": "c6a_n0342"
+    },
+    {
+      "id": "c6a_n0342",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "雷文眼眶骤然一热，声音沙哑得几乎听不见：「……原来从头到尾，那里什么都没有。」",
+      "next": "c6a_n0343"
+    },
+    {
+      "id": "c6a_n0343",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "米蕾微微一怔，眨了眨挂着泪珠的眼睛，歪头不解地贴近他的掌心：「……雷文？我额头上沾了灰吗？」",
+      "next": "c6a_n0344"
+    },
+    {
+      "id": "c6a_n0344",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「不是灰。」雷文深吸一口气，终于不再隐瞒这个压在心底五年的秘密，目光死死锁住她清澈的蓝紫眸子，一字一句低声坦白，「米蕾，有件事我一直没敢告诉你——五年前那个雨夜，我并不是什么奉命巡查的王室督察使。我是从七年后的王城火海里，被雷克斯用怀表强行扔回来的。」",
+      "next": "c6a_n0345"
+    },
+    {
+      "id": "c6a_n0345",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "米蕾的呼吸猛地一滞，手指无意识地攥紧了他的衣襟。",
+      "next": "c6a_n0346"
+    },
+    {
+      "id": "c6a_n0346",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「他骗我说，七年后烧毁整座王都的灭世魔王就是你；而那块母盘在我的眼睛里扣了一层假滤镜，让我以为你额头上长着一只蓝紫色的魔角……」雷文喉结剧烈滚动了一下，唇角扯出一丝自嘲又后怕的笑，「那天夜里我掀开垃圾巷木箱的时候，其实我是带着杀意去的。可你瘦得只剩一把骨头，还把半块发霉的黑面包往我手里递……幸好，幸好我那天没有拔剑。」",
+      "next": "c6a_n0347"
+    },
+    {
+      "id": "c6a_n0347",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "大殿里只剩下窗外渐起的晨风。",
+      "next": "c6a_n0348"
+    },
+    {
+      "id": "c6a_n0348",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "米蕾愣愣地看着他，听完这番足以击垮任何人的残酷真相，眼眶里的泪水却没有带着半分怨恨，反而一颗接一颗滚落下来。她没有退开，反而伸出两只沾着灰尘的小手，死死捂住雷文贴在自己额头上的那只大手，把他的掌心用力按回自己滚烫的脸颊边，又哭又笑地哽咽起来：",
+      "next": "c6a_n0349"
+    },
+    {
+      "id": "c6a_n0349",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「……难怪。」",
+      "next": "c6a_n0350"
+    },
+    {
+      "id": "c6a_n0350",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「难怪那天晚上你在雨里握着剑柄一直在发抖，眼神吓人得要命，可最后还是把身上最暖和的红披风裹在了我身上……难怪这五年里，你老是盯着我额头出神，却从来不肯说为什么。」",
+      "next": "c6a_n0351"
+    },
+    {
+      "id": "c6a_n0351",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "米蕾吸了吸鼻子，倔强地仰起脸，额头轻轻抵上雷文的额角，眼里的蓝紫微光在朝阳下亮得惊人：「笨蛋雷文，从七年后掉回来也好，带着什么鬼任务也好——你当年没拔剑，还陪我把那个破母盘砸碎了，这就够了。我才不管什么未来的魔王，你既然把我从雨巷里捡回家，往后一辈子，就再也别想一个人扛着秘密把我推开了！」",
+      "next": "c6a_n0352"
+    },
+    {
+      "id": "c6a_n0352",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "雷文闭了闭眼，积攒了两段人生的重担在这一刻彻底松开。他用完好的右手把怀里发抖却滚烫的少女紧紧揽住，下巴抵在她散发着暖意的发顶，望着窗外再也不会倒回重来的盛大朝阳，轻声笑了出来：",
+      "next": "c6a_n0353"
+    },
+    {
+      "id": "c6a_n0353",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「嗯。再也不瞒你了，米蕾。这一次，真的天亮了。」",
+      "next": "c6a_n0354"
+    },
+    {
+      "id": "c6a_n0354",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "场景四",
+      "text": "暴君的终末——老国王雷克斯的正面清算",
+      "next": "c6a_n0355"
+    },
+    {
+      "id": "c6a_n0355",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "安妮玛很快提着急救药箱冲进大殿，第一时间替力竭脱力的雷文止血包扎左肩与右膝。",
+      "next": "c6a_n0356"
+    },
+    {
+      "id": "c6a_n0356",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "随着外城战事彻底平息，布鲁诺、加雷斯、卡莲、菲莉丝、奥蕾莉亚、埃琳娜、克莱尔，以及刚从圣殿赶来的索莱尔与露娜陆续步入黄金大殿；殿门之外，数百名高举火把与铁锤的下城百姓涌上了白玉长阶，愤怒而沉默地挤满了宽阔的殿门。",
+      "next": "c6a_n0357"
+    },
+    {
+      "id": "c6a_n0357",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "众人的目光，齐刷刷落在了破碎的黄金王座脚下。",
+      "next": "c6a_n0358"
+    },
+    {
+      "id": "c6a_n0358",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "那里，昔日不可一世的胖国王雷克斯被王女布兰琪的暗红毒丝死死反绑着双手，肥硕的身躯瘫在打翻的葡萄酒、碎玻璃与失去光泽的青铜母盘残渣里。金冠早已滚落在一旁，被布鲁诺一脚踩得变形。",
+      "next": "c6a_n0359"
+    },
+    {
+      "id": "c6a_n0359",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "看着高挂天际的真实朝阳，再看看地上那堆彻底失去魔力的青铜碎屑，雷克斯终于彻底意识到——这一次，不会再有七年前的逆转重来了。",
+      "next": "c6a_n0360"
+    },
+    {
+      "id": "c6a_n0360",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「不……不可能！那可是先祖留下的秘宝！你们这群贱民怎么可能砸得碎它？！」雷克斯脸色惨白如死灰，肥肉剧烈抖动，起初还色厉内荏地尖叫，「别过来！我是国王！你们敢动我一根汗毛，北境和南境的领主一定会起兵踏平王都——」",
+      "next": "c6a_n0361"
+    },
+    {
+      "id": "c6a_n0361",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「省省力气吧，雷克斯。」奥蕾莉亚冷哼一声，随手将一叠盖满旧贵族印鉴的中立保证书甩在他脸上，「你以为那些老狐狸还会替一条丧家之犬卖命吗？」",
+      "next": "c6a_n0362"
+    },
+    {
+      "id": "c6a_n0362",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "雷克斯浑身一颤，色厉内荏的面具彻底碎裂。他眼珠惊恐地乱转，连滚带爬地涕泪横流着跪爬了两步，一路爬到站在高台边缘的王女布兰琪脚边，嘶哑地哀求道：",
+      "next": "c6a_n0363"
+    },
+    {
+      "id": "c6a_n0363",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「布兰琪！我的好女儿！我是你亲生父亲啊！你快叫他们退下！父王错了，父王以后再也不碰那些秘宝、不收圣晶税了！王位我立刻禅让给你，你只要放父王一条生路，把我送到南境庄园养老就行——好不好？！」",
+      "next": "c6a_n0364"
+    },
+    {
+      "id": "c6a_n0364",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "大殿里一片令人作呕的死寂。",
+      "next": "c6a_n0365"
+    },
+    {
+      "id": "c6a_n0365",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "王女布兰琪居高临下地俯视着脚边涕泪横流的肥胖男人，精致的脸上没有半分波澜，只有沉淀了整整十年的彻骨寒意。她缓缓抬起脚，鞋尖稳稳踩住了雷克斯沾满酒污的王袍领口，将他死死按在青铜碎渣里。",
+      "next": "c6a_n0366"
+    },
+    {
+      "id": "c6a_n0366",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「亲生父亲？」王女布兰琪声音清冷如冰，响彻寂静的大殿，「十年前你为了抢夺先王的位子发动绯红政变，我母亲不过是劝了你一句别对旧部赶尽杀绝，你就让犹大配了慢毒，在东翼温室里活活毒死了她。那时候，你可曾记得自己是个丈夫、是个父亲？」",
+      "next": "c6a_n0367"
+    },
+    {
+      "id": "c6a_n0367",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "她每说一句，身后的众人便向前迈出一步：",
+      "next": "c6a_n0368"
+    },
+    {
+      "id": "c6a_n0368",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "* 埃琳娜与克莱尔走上前，将十年前抄没伯爵府满门、处决无辜家主的原始血令重重拍在雷克斯面前：「十年前你用一道假罪名砍了我父亲的头，吞光了旧贵族与商会的家产！」",
+      "next": "c6a_n0369"
+    },
+    {
+      "id": "c6a_n0369",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "* 露娜晃了晃手里从地牢带出来的一截沉重铁链，左金右紫的异色瞳冷得像冰：「为了修补你那块破铜盘，你纵容多米尼克把我锁在不见天日的地牢里当了整整四年活体减压阀！」",
+      "next": "c6a_n0370"
+    },
+    {
+      "id": "c6a_n0370",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "* 梅莫莉亚静静立于光尘之中，轻声开口：「你纵容莫尔斯用血脉结界囚禁我近百年，把整座王都几十万人的命运反复丢进七年炼狱里碾碎重来——只为了保住你屁股底下这张腐朽的椅子。」",
+      "next": "c6a_n0371"
+    },
+    {
+      "id": "c6a_n0371",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "* 殿门外，布鲁诺高举赤铁锻锤，数百名衣衫褴褛、眼中燃着怒火的贫民窟百姓齐声怒吼——那是无数个冻死在严冬、饿死在重税下的冤魂最后的呐喊！",
+      "next": "c6a_n0372"
+    },
+    {
+      "id": "c6a_n0372",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "雷克斯彻底瘫软在地上，抖得像一团待宰的肥肉，裤裆竟渗出一片浑浊的水渍，嘴里只剩下语无伦次的呜咽求饶。",
+      "next": "c6a_n0373"
+    },
+    {
+      "id": "c6a_n0373",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "王女布兰琪缓缓移开脚尖，转身望向靠在米蕾肩头、刚刚包扎好伤口的雷文，声音沉静而郑重：",
+      "next": "c6a_n0374"
+    },
+    {
+      "id": "c6a_n0374",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「雷文，这座牢笼是你和大家一起砸碎的。作为新政权的开端，这个暴君的最终下场——该由你来拍板。」",
+      "next": "c6a_n0375"
+    },
+    {
+      "id": "c6a_n0375",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "全殿所有人的目光，都汇聚到了雷文身上。",
+      "next": "c6a_n0376"
+    },
+    {
+      "id": "c6a_n0376",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "【互动分支：暴君的终局判决】",
+      "next": "c6a_n0377"
+    },
+    {
+      "id": "c6a_n0377",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "时间母盘已碎，暴君雷克斯已彻底伏法。请选择对他的最终处置：",
+      "next": "c6a_n0378"
+    },
+    {
+      "id": "c6a_n0378",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "* 【选项 A】 交由六区民众公开审判，送上王都中心广场昔日处决无辜者的绞刑架（slum_morale +10、flag_rex_executed = True）",
+      "next": "c6a_n0379"
+    },
+    {
+      "id": "c6a_n0379",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "* 【选项 B】 剥夺一切王室姓氏、财产与特权，当众游街示众后，永囚当年关押露娜的暗无天日地牢最底层（awakening +5、王女布兰琪 / 露娜好感 +5、flag_rex_imprisoned = True）",
+      "next": "c6a_n0380"
+    },
+    {
+      "id": "c6a_n0380",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "▶ 分支 A 剧场：《广场落槌 · 公开绞刑》（选【选项 A】触发）",
+      "next": "c6a_n0381"
+    },
+    {
+      "id": "c6a_n0381",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "雷文看着地上抖成一团的雷克斯，脑海里闪过贫民窟雪夜里抱着发霉面包发抖的小米蕾，闪过冻死在饥饿之冬街角的老人，也闪过埃琳娜母亲深夜摩挲旧家徽时无声落下的泪。",
+      "next": "c6a_n0382"
+    },
+    {
+      "id": "c6a_n0382",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「不私刑处决，也不留后患。」雷文迎着王女布兰琪与门外无数百姓的目光，声音沉稳而清晰，「把他押进王都中心广场，把阿贝尔印好的罪证、埃琳娜起出的密档、安妮玛的税银账册当着全城百姓的面一条一条念清楚——然后，送上他当年用来处决无辜者的绞刑架。」",
+      "next": "c6a_n0383"
+    },
+    {
+      "id": "c6a_n0383",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "三日后，4 月 5 日正午。",
+      "next": "c6a_n0384"
+    },
+    {
+      "id": "c6a_n0384",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "王都中心广场人山人海，从下城到商业区，数万名市民将高台围得水泄不通。十年前，埃琳娜的父亲与无数敢于顶撞暴政的前朝忠良曾在这座高台上倒下；今天，被剥去锦袍、只着粗布囚衣的雷克斯被两名新军士兵架上了同一座木台。",
+      "next": "c6a_n0385"
+    },
+    {
+      "id": "c6a_n0385",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "他再也喊不出半句「我是国王」，只能瘫软在木柱旁。",
+      "next": "c6a_n0386"
+    },
+    {
+      "id": "c6a_n0386",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "高台审判席上，王女布兰琪亲手宣读了由六区代表、旧贵族中立派与圣殿改革派共同签署的最终公审判决书。每一条罪状落地，广场上便爆发出一阵震耳欲聋的怒吼。",
+      "next": "c6a_n0387"
+    },
+    {
+      "id": "c6a_n0387",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "宣读完毕，王女布兰琪深深看了一眼台下并肩站立的雷文与米蕾，随后抬起右手，将沉重的红木法槌狠狠敲落！",
+      "next": "c6a_n0388"
+    },
+    {
+      "id": "c6a_n0388",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「罪人雷克斯，窃国虐民、毒杀亲眷、肆行暴政，罪证确凿——即刻行刑！」",
+      "next": "c6a_n0389"
+    },
+    {
+      "id": "c6a_n0389",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "绞索收紧，木板弹开。",
+      "next": "c6a_n0390"
+    },
+    {
+      "id": "c6a_n0390",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "随着一声沉闷的坠落声，困扰这片土地整整十年的噩梦彻底断绝。没有血腥的狂欢，广场上先是陷入了长达十秒的死寂，紧接着，压抑了十年的哭声、笑声与欢呼声爆发——人们互相拥抱着，仿佛直到这一刻，才敢确信那个吃人的旧时代真的永远结束了。",
+      "next": "c6a_n0391"
+    },
+    {
+      "id": "c6a_n0391",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "(数值结算：slum_morale +10、flag_rex_executed = True)",
+      "next": "c6a_n0392"
+    },
+    {
+      "id": "c6a_n0392",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "▶ 分支 B 剧场：《漫长余生 · 深牢永囚》（选【选项 B】触发）",
+      "next": "c6a_n0393"
+    },
+    {
+      "id": "c6a_n0393",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "雷文静静盯着地上涕泪横流、连裤子都尿湿了的胖国王，沉默了两秒，忽然轻声摇了摇头。",
+      "next": "c6a_n0394"
+    },
+    {
+      "id": "c6a_n0394",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「一刀杀了他，或者拉去绞死，对他来说未免太痛快了。」雷文抬头看向王女布兰琪，又看了一眼手里还提着半截地牢铁链的露娜，「他这一辈子最怕的从来不是死，是失去锦衣玉食、失去别人对他的跪拜、是在再也无法倒回重来的时间里一天天老死腐烂。」",
+      "next": "c6a_n0395"
+    },
+    {
+      "id": "c6a_n0395",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "露娜闻言，左金右紫的异色瞳骤然亮起一抹快意的小恶魔笑意：「哎呀，雷文你这个主意……可比直接砍头解气多了呢。」",
+      "next": "c6a_n0396"
+    },
+    {
+      "id": "c6a_n0396",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "王女布兰琪微微扬起下巴，眼底透出一丝冰冷的赞许：「准奏。那就让他亲口尝一尝，这十年里他端给别人喝的苦水。」",
+      "next": "c6a_n0397"
+    },
+    {
+      "id": "c6a_n0397",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "三日后，4 月 5 日清晨。",
+      "next": "c6a_n0398"
+    },
+    {
+      "id": "c6a_n0398",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "暴君雷克斯被当众剥夺一切王室姓氏、爵位与私有财产，身上那件价值连城的金线丝绸袍被扯得粉碎，换上一身粗糙扎人的麻布囚服，脖颈与双腕套上最沉重的黑铁镣铐。",
+      "next": "c6a_n0399"
+    },
+    {
+      "id": "c6a_n0399",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "在菲德莉娅率领的新军押解下，囚车缓缓驶过商业区、教廷区与下城贫民窟的主干道。一路上，无数曾被圣晶税逼得家破人亡的市民将烂菜叶、泥块与积攒了十年的唾骂砸满了囚车——雷克斯抱着头缩在角落里，曾经引以为傲的体面被踩得一文不剩。",
+      "next": "c6a_n0400"
+    },
+    {
+      "id": "c6a_n0400",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "傍晚时分，囚车停在昔日圣殿地下最阴冷潮湿的深牢入口。",
+      "next": "c6a_n0401"
+    },
+    {
+      "id": "c6a_n0401",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "那是过去四年里，用来关押露娜、终年不见一丝阳光的最底层石室。铁门轰然合拢、落上三道重锁的那一刻，布兰琪隔着巴掌大的铁窗，往漆黑的石室里丢进了一块发硬发干的黑麦面包。",
+      "next": "c6a_n0402"
+    },
+    {
+      "id": "c6a_n0402",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「慢慢吃吧，罪人雷克斯。」王女布兰琪声音平静无波，「往后的十年、二十年，时间再也不会替你重来了。你就在这间牢房里，睁着眼睛数着自己老死的每一天吧。」",
+      "next": "c6a_n0403"
+    },
+    {
+      "id": "c6a_n0403",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "铁窗合上，最后一线光亮彻底断绝。深牢里只剩下暴君绝望而嘶哑的抓门声，再也没有任何人会回头听他一眼。",
+      "next": "c6a_n0404"
+    },
+    {
+      "id": "c6a_n0404",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "(数值结算：awakening +5、王女布兰琪好感 +5、露娜好感 +5、flag_rex_imprisoned = True)",
+      "next": "c6a_n0405"
+    },
+    {
+      "id": "c6a_n0405",
+      "section": "CHAPTER_06A",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "第三节 · 《终局矩阵：残缺的黎明与绯红破晓》",
+      "next": "c6a_n0406"
+    },
+    {
+      "id": "c6a_n0406",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "分流说明",
+      "text": "终章王宫总攻与母盘决战将依据玩家前六年的民心经营（slum_morale）、米蕾羁绊（affection）、关键战备完成度（【子盘残剑】与【母盘逆向频率干扰器 · 完全体】）以及全员 15 位女主的满好感联动状态，收束至以下四条截然不同的终局分支。",
+      "next": "c6a_n0407"
+    },
+    {
+      "id": "c6a_n0407",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "残缺结局一",
+      "text": "【孤军末路】（Bad End · 跨周目记忆教训传承）",
+      "next": "c6a_n0408"
+    },
+    {
+      "id": "c6a_n0408",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "触发条件：slum_morale < 30，或未完成六区下城串联与城防军内应铺垫，强行发动王宫突袭。",
+      "next": "c6a_n0409"
+    },
+    {
+      "id": "c6a_n0409",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "没有赤锤会震天的锻锤声，没有汉斯提前放下的西门与南门吊桥，也没有飘满贵族区街道的《十年税银实录》。",
+      "next": "c6a_n0410"
+    },
+    {
+      "id": "c6a_n0410",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "4 月 2 日的黎明冷得刺骨。当雷文与米蕾血战着冲破外廊、踏上通往王座正殿的九十九级白玉长阶时，身后追来的并不是欢呼着推翻暴政的市民，而是被王室谣言彻底蒙蔽、惊恐着紧闭门窗的冷漠街道，以及源源不断从四面八方合围而来的贵族私兵与重甲近卫。",
+      "next": "c6a_n0411"
+    },
+    {
+      "id": "c6a_n0411",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「为什么……大家都不肯出来？」米蕾背靠着雷文，小脸惨白，指尖的绯红光焰在连番苦战中明灭不定，脚下已经堆满了折断的箭矢。",
+      "next": "c6a_n0412"
+    },
+    {
+      "id": "c6a_n0412",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「是我太急了……」雷文左肩中了一记重弩，咬紧牙关挥剑劈开迎面刺来的三柄长矛，鲜血顺着褪色的红披风不断滴落在白玉石阶上，「我以为只要把刀架到国王脖子上，大家就会醒过来——可高塔压了他们十年，没人替他们先推开那扇门，他们根本不敢信天会亮。」",
+      "next": "c6a_n0413"
+    },
+    {
+      "id": "c6a_n0413",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "重甲铁壁步步紧逼，长枪如林。雷文拼尽最后一丝气力挡在米蕾身前，手中的长剑在接下第五轮齐射后轰然崩断。",
+      "next": "c6a_n0414"
+    },
+    {
+      "id": "c6a_n0414",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "高台之上，镀金殿门大开。肥硕的胖国王雷克斯站在完好无损的黄金阶顶，手里慢条斯理地托着那块尚未受到半点干扰的【时间母盘】，发出一阵刺耳而轻蔑的狂笑：",
+      "next": "c6a_n0415"
+    },
+    {
+      "id": "c6a_n0415",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「就凭你们两个不知天高地厚的泥腿子，也想掀翻我的王座？回去吧——回到七年前那条发臭的贫民窟暗巷里，再好好学学什么叫绝望！」",
+      "next": "c6a_n0416"
+    },
+    {
+      "id": "c6a_n0416",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "嗡————！！",
+      "next": "c6a_n0417"
+    },
+    {
+      "id": "c6a_n0417",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "刺目欲盲的惨白强光瞬间吞没了整座白玉长阶。",
+      "next": "c6a_n0418"
+    },
+    {
+      "id": "c6a_n0418",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "在意识与肉身被强行撕碎、拽回七年前的最后一瞬，一道滚烫而沉痛的灵魂刻痕深深烙进了雷文的心底——",
+      "next": "c6a_n0419"
+    },
+    {
+      "id": "c6a_n0419",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "【跨周目记忆继承 · 教训刻痕已写入】",
+      "next": "c6a_n0420"
+    },
+    {
+      "id": "c6a_n0420",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「单靠一把剑砍不倒十年的高塔。下一次，去下城，去听那些活不下去的人的声音——先去黑夜酒馆找老兵加雷斯与赤锤会吧。」",
+      "next": "c6a_n0421"
+    },
+    {
+      "id": "c6a_n0421",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "(下周目开启时自动解锁贫民窟底层串联捷径提示与初期民心加成。)",
+      "next": "c6a_n0422"
+    },
+    {
+      "id": "c6a_n0422",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "残缺结局二",
+      "text": "【冰冷的胜利】（Normal End · 赢了天下却输了她）",
+      "next": "c6a_n0423"
+    },
+    {
+      "id": "c6a_n0423",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "触发条件：awakening ≥ 70、六区准备与双破局器完备、成功斩碎时间母盘并掀翻王座，但 米蕾好感度 < 50（全程只重革命大局与战术推演，始终把米蕾视作破局战力而忽略了她内心的恐惧与孤单）。",
+      "next": "c6a_n0424"
+    },
+    {
+      "id": "c6a_n0424",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "时间母盘彻底粉碎。暴君雷克斯被押下黄金王座，黎明真正的阳光照亮了欢呼沸腾的王都六区。",
+      "next": "c6a_n0425"
+    },
+    {
+      "id": "c6a_n0425",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "半个月后，4 月 18 日的黄昏。",
+      "next": "c6a_n0426"
+    },
+    {
+      "id": "c6a_n0426",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "新建立的市民议会与重建广场上人声鼎沸，布鲁诺、阿贝尔与城防军老兵们正忙着拆掉最后一座刻着王室徽记的税卡。每一个路过雷文身边的人，都会由衷地停下脚步向这位终结了十年暴政的红披风英雄鞠躬致谢。",
+      "next": "c6a_n0427"
+    },
+    {
+      "id": "c6a_n0427",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "雷文一一回礼，直到暮色四合、广场人群散尽，才拖着疲惫的步子推开黑夜酒馆二楼那间熟悉的木门。",
+      "next": "c6a_n0428"
+    },
+    {
+      "id": "c6a_n0428",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "屋里没有点灯，安静得出奇。",
+      "next": "c6a_n0429"
+    },
+    {
+      "id": "c6a_n0429",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "窗台上的水壶已经凉透了。简陋的木桌正中，整整齐齐地叠放着那件洗得发白、补着深红羊毛补丁的旧红披风。披风上面，压着一张折得方方正正的淡黄信纸。",
+      "next": "c6a_n0430"
+    },
+    {
+      "id": "c6a_n0430",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "雷文心口莫名一空，快步走上前展开信纸。上面是米蕾练了很久、写得工工整整却透着一丝疏离的清秀字迹：",
+      "next": "c6a_n0431"
+    },
+    {
+      "id": "c6a_n0431",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「雷文：",
+      "next": "c6a_n0432"
+    },
+    {
+      "id": "c6a_n0432",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "王座塌了，母盘碎了，我额头上那个讨厌的假独角也真的消失了。",
+      "next": "c6a_n0433"
+    },
+    {
+      "id": "c6a_n0433",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "谢谢你这六年一直教我战斗、帮我改命，把我从一个快饿死的小丫头，带成了能帮你打赢这场仗的伙伴。",
+      "next": "c6a_n0434"
+    },
+    {
+      "id": "c6a_n0434",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "你的任务完成了，我也终于不用再当谁的靶子、或者谁计划里最关键的一张底牌了。",
+      "next": "c6a_n0435"
+    },
+    {
+      "id": "c6a_n0435",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "新世界很大，我想自己出去走走，看看没有任务、也没有倒计时的地方长什么样。",
+      "next": "c6a_n0436"
+    },
+    {
+      "id": "c6a_n0436",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "披风还给你。以后，就别再找我了。」",
+      "next": "c6a_n0437"
+    },
+    {
+      "id": "c6a_n0437",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "窗外，王都六区亮起了十年来最安稳温暖的万家灯火。",
+      "next": "c6a_n0438"
+    },
+    {
+      "id": "c6a_n0438",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "雷文站在空荡荡的房间里，缓缓抱起桌上那件还留着一丝熟悉皂角香的旧红披风。手指收紧时，他才骤然发觉——自己赢下了整座城、赢下了所有人的明天，却唯独弄丢了最初在雪夜暗巷里，拼了命想要牵住的那只手。",
+      "next": "c6a_n0439"
+    },
+    {
+      "id": "c6a_n0439",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "【Normal End：冰冷的胜利 · 达成】",
+      "next": "c6a_n0440"
+    },
+    {
+      "id": "c6a_n0440",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "残缺结局三",
+      "text": "【以命换命】（悲壮真结局 · 独行于阳光废墟的红披风）",
+      "next": "c6a_n0441"
+    },
+    {
+      "id": "c6a_n0441",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "触发条件：awakening ≥ 70 且 米蕾满好感，但终章决战前关键战备欠缺（未集齐【母盘逆向频率干扰器 · 完全体】或未锻成【子盘残剑 · 逆时破妄刃】）。",
+      "next": "c6a_n0442"
+    },
+    {
+      "id": "c6a_n0442",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "黄金王座大殿的穹顶在狂暴的时空乱流中寸寸崩塌！",
+      "next": "c6a_n0443"
+    },
+    {
+      "id": "c6a_n0443",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "因为缺少完全体干扰器的彻底锁频，穷途末路的胖国王雷克斯在临死前狞笑着捏碎了母盘的核心保险——【时间母盘】没有重启，而是进入了不可逆的【时空自毁湮灭】！",
+      "next": "c6a_n0444"
+    },
+    {
+      "id": "c6a_n0444",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "漆黑泛金的恐怖坍缩漩涡自高台正中疯狂扩张，眼看三息之内就要把整座大殿、连同拼命冲上台阶想要拉住雷文的米蕾一起碾成虚无！",
+      "next": "c6a_n0445"
+    },
+    {
+      "id": "c6a_n0445",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「雷文！！快退出来！！梅莫莉亚小姐的护盾撑不住漩涡中心——！！」米蕾泪流满面，不顾一切地伸手去抓雷文的衣袖。",
+      "next": "c6a_n0446"
+    },
+    {
+      "id": "c6a_n0446",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "雷文看着近在咫尺的少女，又回头看了一眼那座正疯狂旋转、即将彻底吞噬整座王都的毁灭核心。",
+      "next": "c6a_n0447"
+    },
+    {
+      "id": "c6a_n0447",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "没有时间了。只要有人从内部把这枚失控的齿轮死死卡停，坍缩就会在王座之内自我抵消，外面的世界与米蕾，就都能活下来。",
+      "next": "c6a_n0448"
+    },
+    {
+      "id": "c6a_n0448",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "雷文忽然笑了，笑得一如五年前在贫民窟雪夜里递给她第一块热面包时那样温和。",
+      "next": "c6a_n0449"
+    },
+    {
+      "id": "c6a_n0449",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "他反手解下肩上那件宽大的旧红披风，迎着狂风猛地甩裹在米蕾单薄的肩头，随即双手稳稳按住她的双肩，用尽全身力气将她狠狠推向了后方梅莫莉亚展开的星辉护盾之内！",
+      "next": "c6a_n0450"
+    },
+    {
+      "id": "c6a_n0450",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「雷文——！！不要！！！」",
+      "next": "c6a_n0451"
+    },
+    {
+      "id": "c6a_n0451",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「好好活下去，米蕾。」雷文的声音隔着狂风清晰地传进她耳中，「去看看真正天亮以后的世界——替我也多看几眼。」",
+      "next": "c6a_n0452"
+    },
+    {
+      "id": "c6a_n0452",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "话音未落，他决然转身，迎着足以撕碎钢铁的时空漩涡大步扑进母盘核心，用残破的长剑与自己的血肉之躯，死死楔进了自毁齿轮的死穴！",
+      "next": "c6a_n0453"
+    },
+    {
+      "id": "c6a_n0453",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "轰——————！！！！",
+      "next": "c6a_n0454"
+    },
+    {
+      "id": "c6a_n0454",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "耀眼到极致的绯红与白光淹没了一切。",
+      "next": "c6a_n0455"
+    },
+    {
+      "id": "c6a_n0455",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "暴君灰飞烟灭，七年死循环彻底断裂，坍缩漩涡在王座高台之内轰然抵消，没有伤及大殿之外的分毫。",
+      "next": "c6a_n0456"
+    },
+    {
+      "id": "c6a_n0456",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "……",
+      "next": "c6a_n0457"
+    },
+    {
+      "id": "c6a_n0457",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "一年后。第 7 年 · 4 月 2 日 · 清晨。",
+      "next": "c6a_n0458"
+    },
+    {
+      "id": "c6a_n0458",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "昔日阴森压抑的王宫废墟已被民众改建成一座种满野蔷薇与向日葵的和平纪念花园。温暖的春风拂过青石板，远处传来新学堂里孩子们清脆的读书声。",
+      "next": "c6a_n0459"
+    },
+    {
+      "id": "c6a_n0459",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "花园尽头的无名英雄碑前，一位身姿舒展的纯人类少女安静地站着。她光洁的额间干干净净，身上却依然宽宽大大地裹着那件洗得泛白、缝着深红羊毛补丁的旧红披风。",
+      "next": "c6a_n0460"
+    },
+    {
+      "id": "c6a_n0460",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "米蕾蹲下身，把一块刚从街口烘培坊买来、还冒着热气的蜂蜜黑麦饼轻轻放在冰凉的石碑前，指尖温柔地拂过碑身上那道褪色的剑痕，仰起脸迎着温暖灿烂的朝阳，含着泪轻轻笑了起来：",
+      "next": "c6a_n0461"
+    },
+    {
+      "id": "c6a_n0461",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "「雷文，今天是破晓一周年，太阳很暖和呢。安妮玛姐姐的医馆搬进大教堂了，菲德莉娅把城防军带得很好，大家……全都好好活下来了。你放心吧，我也会连着你的份，一直好好走下去的。」",
+      "next": "c6a_n0462"
+    },
+    {
+      "id": "c6a_n0462",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "【悲壮真结局：以命换命 · 达成】",
+      "next": "c6a_n0463"
+    },
+    {
+      "id": "c6a_n0463",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "speaker": "终极真结局",
+      "text": "【绯红破晓 · 真结局 & 15 人光明后宫终极完全体 End】",
+      "next": "c6a_n0464"
+    },
+    {
+      "id": "c6a_n0464",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "触发条件：awakening ≥ 70、slum_morale ≥ 85、五爪尽断、装备【子盘残剑 · 逆时破妄刃】与【母盘逆向频率干扰器 · 完全体】、成功斩碎时间母盘并保留全员存活。",
+      "next": "c6a_n0465"
+    },
+    {
+      "id": "c6a_n0465",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "* 分流一（单女主 1v1 真结局入口）：若玩家仅与某一位特定女主角达成 affection = 100 满好感契约，则在战后一周年纪念日清晨自动切入对应女主的【1v1 破晓专属后日谈】（衔接各角色好感阶段 IV 终极专属剧场）。",
+      "next": "c6a_n0466"
+    },
+    {
+      "id": "c6a_n0466",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "* 分流二（终极完全体 · 15 人光明后宫 End）：若全员 15 位女主角 均已完成主线救赎并达成满好感联动，则正式触发本作光明轨道最高巅峰终幕——【绯红破晓 · 15 人光明后宫终极完全体 End】！",
+      "next": "c6a_n0467"
+    },
+    {
+      "id": "c6a_n0467",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-04",
+      "text": "尾声 · 《一年后的春天：再无轮回的清晨》",
+      "next": "c6a_n0468"
+    },
+    {
+      "id": "c6a_n0468",
+      "section": "CHAPTER_06A",
+      "type": "subtitle",
+      "bg": "BG-01_throne_hall_intact.webp",
+      "bgm": "BGM-05",
+      "text": "【时间】 第 7 年 · 4 月 2 日 · 清晨 → 暮春晚宴（破晓一周年纪念日）",
+      "next": "c6a_n0469"
+    },
+    {
+      "id": "c6a_n0469",
+      "section": "CHAPTER_06A",
+      "type": "subtitle",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "【地点】 新王都六区街道 → 黑夜酒馆露天春光庭院",
+      "next": "c6a_n0470"
+    },
+    {
+      "id": "c6a_n0470",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "整整一年过去了。",
+      "next": "c6a_n0471"
+    },
+    {
+      "id": "c6a_n0471",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "时间第一次没有在第七年的春分倒回原点，而是顺理成章、踏踏实实地流过了春夏秋冬，迎来了王都六区真正意义上的第一个自由春天。",
+      "next": "c6a_n0472"
+    },
+    {
+      "id": "c6a_n0472",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "清晨的阳光洒在干净热闹的商业区石板路上，空气里飘着刚出炉的白面麦香与青草露水味。",
+      "next": "c6a_n0473"
+    },
+    {
+      "id": "c6a_n0473",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "* 昔日阴森压抑的王宫主殿已对外敞开，篡位暴君雷克斯已按去年的终局判决彻底伏法（若选 A 则已于中心广场公开绞刑正法，若选 B 则已被剥夺姓氏与一切特权、永囚于当年关押露娜的暗无天日深牢之中）；",
+      "next": "c6a_n0474"
+    },
+    {
+      "id": "c6a_n0474",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "* 在旧贵族中立派与六区市民议会的共同推举下，布兰琪先出任过渡期摄政王女，废除了苛刻的「圣晶税」与一切旧世袭特权，颁布了第一部保护平民与商人的成文法典，并在法典生效后顺理成章加冕为新王国首任立宪女王。",
+      "next": "c6a_n0475"
+    },
+    {
+      "id": "c6a_n0475",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "* 菲德莉娅出任新军总长，与主动留任军事顾问的恩师巴尔克大元帅及老军士汉斯一道，将昔日欺压百姓的王室近卫彻底整编为守护国门与六区治安的新城防军。",
+      "next": "c6a_n0476"
+    },
+    {
+      "id": "c6a_n0476",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "* 圣辉大教堂拆掉了金碧辉煌的封闭高墙，在索莱尔、露娜与安妮玛的联手主持下，改建成了面向全城免费开放的公共医馆与济贫堂——索莱尔再也不用假装高高在上的冷漠圣女，露娜每天最爱做的事就是搬张藤椅坐在阳光花房里晒太阳。",
+      "next": "c6a_n0477"
+    },
+    {
+      "id": "c6a_n0477",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "* 商业区与下城之间修起了宽阔的新石桥。针对自由商会的重振，奥蕾莉亚联合埃琳娜与克莱尔重振了公平透明的自由商会；布鲁诺的赤锤会与伏特大宗师、蒂克塔的工坊合力建起了惠及下城的水利风车与免费工匠学堂；阿贝尔的地下印刷所搬上了阳光大街，办起了王都销量最高的《破晓日报》。",
+      "next": "c6a_n0478"
+    },
+    {
+      "id": "c6a_n0478",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "* 菲莉丝把灰石院的三十多个孩子全数迁进了城南带大草坪的阳光孤儿院；卡莲成了守护王都外围商路的自由游侠队长；",
+      "next": "c6a_n0479"
+    },
+    {
+      "id": "c6a_n0479",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "* 摘下黑眼罩的努尔彻底告别了「零号」的冰冷代号，成了雷文身边最安稳的护卫与同行者；而困在西翼高塔近百年的梅莫莉亚，终于把「时间盲区」里那些泛黄的轮回笔记悉数封存进了王都历史博物馆，头一次真正享受着每天都会向前翻页的四季。",
+      "next": "c6a_n0480"
+    },
+    {
+      "id": "c6a_n0480",
+      "section": "CHAPTER_06A",
+      "type": "dialogue",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "speaker": "巅峰终幕演出",
+      "text": "【绯红破晓 · 15 人光明后宫终极完全体 End】",
+      "next": "c6a_n0481"
+    },
+    {
+      "id": "c6a_n0481",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "傍晚时分，夕阳将整座王都染成一片温暖绚烂的绯红。",
+      "next": "c6a_n0482"
+    },
+    {
+      "id": "c6a_n0482",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "黑夜酒馆后方那座刚扩建好的露天庭院里，挂满了暖黄的风灯与迎风轻摆的绯红缎带。酒馆老板娘伊芙蕾丝兑现了去年的诺言——每年的 4 月 2 日破晓纪念日，黑夜酒馆摆开永不打烊的露天流水席，而今年最靠里侧那张铺着纯白桌布的长木桌，只留给了这片土地上最默契的一群人。",
+      "next": "c6a_n0483"
+    },
+    {
+      "id": "c6a_n0483",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "雷文刚帮伏特大宗师把最后两桶麦芽酒搬进庭院，一转身，一块还冒着香甜热气的蜂蜜烤麦饼便被一只纤细柔软的手轻轻递到了嘴边。",
+      "next": "c6a_n0484"
+    },
+    {
+      "id": "c6a_n0484",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "「张嘴，雷文——刚出炉的，我特地跟伊芙蕾丝姐姐学了整整三个月呢！」",
+      "next": "c6a_n0485"
+    },
+    {
+      "id": "c6a_n0485",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "雷文微微一怔，顺势咬下一口，唇齿间立刻溢满温暖的麦香与甜意。他抬起眼，望着面前笑意盈盈的少女，心底不由自主地软成一片。",
+      "next": "c6a_n0486"
+    },
+    {
+      "id": "c6a_n0486",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "如今的米蕾，已经彻底褪去了昔日的怯懦与瘦弱，健康抽条成了一位身姿匀称、眉眼舒展的清丽少女。",
+      "next": "c6a_n0487"
+    },
+    {
+      "id": "c6a_n0487",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "「怎么样，比六年前那块发霉的黑面包好吃多了吧？」米蕾歪着头，笑得眉眼弯弯，极其自然地挽住了雷文的右臂。",
+      "next": "c6a_n0488"
+    },
+    {
+      "id": "c6a_n0488",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "「好吃一万倍。」雷文笑着伸手揉了揉她的发顶。",
+      "next": "c6a_n0489"
+    },
+    {
+      "id": "c6a_n0489",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "「喂喂，米蕾你这丫头动作也太快了，怎么一转眼就先霸占了右边位置呀！」",
+      "next": "c6a_n0490"
+    },
+    {
+      "id": "c6a_n0490",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "清脆又带着几分傲娇的抗议声立刻从长桌另一侧响起——",
+      "next": "c6a_n0491"
+    },
+    {
+      "id": "c6a_n0491",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "* 奥蕾莉亚一身利落的香槟金洋装，扬起精致的下巴走到雷文面前，豪气干云地晃了晃手里一串黄铜房契钥匙：「听好了，雷文！本小姐已经把黑夜酒馆隔壁整条街带大花园的宅邸全都买下来了——反正以后大家总得有个宽敞点的地方一起住，你不许拒绝！」",
+      "next": "c6a_n0492"
+    },
+    {
+      "id": "c6a_n0492",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "* 一旁的克莱尔抱着手臂，金棕卷发随着她别扭的转身轻轻一甩，脸上泛起一层薄红，却悄悄把一块亲手绣着绯红剑纹的真丝手帕塞进了雷文外套口袋：「哼……别误会，只是看你平时擦剑总是拿袖子胡乱蹭，太丢人了而已！」",
+      "next": "c6a_n0493"
+    },
+    {
+      "id": "c6a_n0493",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "* 埃琳娜立在女儿身后，端着一盘刚切好的蜜桃甜点，对雷文露出一抹温婉而纵容的笑意：「克莱尔这几天晚上可是一直点着蜡烛绣到半夜呢，雷文先生可要好好收着。」",
+      "next": "c6a_n0494"
+    },
+    {
+      "id": "c6a_n0494",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "* 雷文刚笑着道谢，左臂便被人极轻、却无比稳当地挽住了。摘下眼罩后的努尔换了一身素净的浅灰长裙，一双澄澈通透的浅银灰眸子静静望着他，顺手帮他把领口略微歪掉的铜扣仔细扣好，嘴角弯起一抹极浅却真切温柔的弧度：「……今天没有任务，也没有敌人。所以，左边的位置归我。」",
+      "next": "c6a_n0495"
+    },
+    {
+      "id": "c6a_n0495",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "* 「真是的，大家手脚都好快呀……」换下了沉重白银铠甲、穿着一身干练白衬衣与修身长裤的菲德莉娅走上前，银白高马尾在晚风中轻晃，耳根却微微泛红。她将一柄新打好的星银礼仪短剑轻轻挂回雷文腰间，低声道，「城防军今晚交给汉斯轮值了。雷文……明早如果起得来，陪我去北门外骑马吹吹风吧？」",
+      "next": "c6a_n0496"
+    },
+    {
+      "id": "c6a_n0496",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "* 「菲德莉娅总长可别想独吞明早的时间哦。」一声清雅慵懒的轻笑传来，布兰琪女王暂且放下了新政的繁重卷宗，换回一袭明艳动人的暗绯礼裙，优雅地举起手中斟满红酒的玻璃杯，「今天不谈国事，只谈某位大英雄去年在温室里欠我的那顿下午茶。」",
+      "next": "c6a_n0497"
+    },
+    {
+      "id": "c6a_n0497",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "* 坐在花架阴影下的梅莫莉亚缓缓合上手中那本几乎全是空白页的新日记本。这位走出高塔整整一年的禁书库守护者，抬起那双再无百年孤寂的深紫眼眸，迎着晚风向雷文温柔举杯：「以前我的本子里记的全是遗憾和遗物；从去年 4 月 2 日起，每一页都是全新的、再也不会重来的好日子。谢谢你带我走出高塔，雷文。」",
+      "next": "c6a_n0498"
+    },
+    {
+      "id": "c6a_n0498",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "* 「雷文先生！我也泡了最新的安神洋甘菊茶给你！」安妮玛笑着端着茶盘走来，温柔的眉眼间满是安宁，「最近大家忙着重建都没好好睡过觉，今晚喝完酒可都要喝一杯热茶再歇息哦。」",
+      "next": "c6a_n0499"
+    },
+    {
+      "id": "c6a_n0499",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "* 紧接着，庭院里一阵清脆的银铃声由远及近——菲莉丝轻巧地从矮墙上翻身跳下来，晃了晃系在手腕上的银铃，眨着眼睛笑得像只偷到鱼的狡黠黑猫：「孤儿院那帮小鬼已经全哄睡着啦！大英雄，我以后金盆洗手不偷财宝了，不过——你的空闲时间我可是要天天偷的！」",
+      "next": "c6a_n0500"
+    },
+    {
+      "id": "c6a_n0500",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "* 「哈哈！那你得先排在老娘后面！」卡莲火红高马尾一甩，发间一对赤红兽耳愉快地轻轻一抖，豪爽地一巴掌拍在雷文肩上，震得他微微一晃，「雷文！趁今晚酒劲还没上来，待会儿晚饭后跟我去后院切磋三十招！赢了我请你吃全城最肥的烤鹿腿！」",
+      "next": "c6a_n0501"
+    },
+    {
+      "id": "c6a_n0501",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "* 「停停停！切磋归切磋，不许把我的宝贝试验台砸烂啊！」蒂克塔推了推额头上的护目镜，鼻尖难得洗得干干净净没沾半点机油，正兴奋地举着一卷蓝图冲过来，「雷文你看！不用再造干扰器和破甲弹了，我跟师父画出了第一艘真正能载着大家飞越云海的民用大飞空艇——等造好了，咱们全员一起去南境看海！」",
+      "next": "c6a_n0502"
+    },
+    {
+      "id": "c6a_n0502",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "* 人群笑闹声中，圣殿双子也并肩挤了过来。露娜左金右紫的异色瞳弯成两道狡黠的小恶魔月牙，一手勾住脸红得像熟透苹果的索莱尔，笑嘻嘻地把姐姐往前一推：「好啦姐姐，今天可是破晓纪念日，你偷偷练了一整个星期的那句告白，再不说可就要被她们十五个人抢光风头啦！」",
+      "next": "c6a_n0503"
+    },
+    {
+      "id": "c6a_n0503",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "* 「露、露娜！你别推我呀……！」索莱尔羞得连耳尖都透红，小手紧张地揪住雷文的衣角，鼓起全身勇气抬起碧蓝双眸，软糯却无比认真地小声开口，「雷、雷文先生……谢谢你把我和妹妹从地牢和锁链里带出来……以后、以后的每一个春天，我、我都想一直待在你身边……」",
+      "next": "c6a_n0504"
+    },
+    {
+      "id": "c6a_n0504",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "看着眼前这热闹得几乎要把庭院屋顶掀翻的一幕，倚在露天吧台后的伊芙蕾丝摇晃着手里澄红的葡萄酒，忍不住低头笑出了声。",
+      "next": "c6a_n0505"
+    },
+    {
+      "id": "c6a_n0505",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "她敲了敲酒杯，向全场高高举起手：",
+      "next": "c6a_n0506"
+    },
+    {
+      "id": "c6a_n0506",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "「行了行了，我说雷文大英雄——你把全王都十五朵最难摘、脾气最倔的花全都拐进我这破酒馆的后院里了，这辈子怕是别想清闲咯！」",
+      "next": "c6a_n0507"
+    },
+    {
+      "id": "c6a_n0507",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "哄堂大笑在暖黄的风灯下轰然炸开。",
+      "next": "c6a_n0508"
+    },
+    {
+      "id": "c6a_n0508",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "雷文被十五张鲜活、滚烫、再无半点阴霾与泪水的笑脸紧紧簇拥在春光正中，胸口被一种前所未有的踏实与滚烫填得满满当当。",
+      "next": "c6a_n0509"
+    },
+    {
+      "id": "c6a_n0509",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "晚风轻轻吹过黑夜酒馆的庭院。",
+      "next": "c6a_n0510"
+    },
+    {
+      "id": "c6a_n0510",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "不远处阳光最好的木架上，那件陪他走过七年轮回、洗得微微发白、下摆却缝着米蕾亲手补上的深红羊毛补丁的旧红披风，正随着暮春温暖的风轻轻摇曳。",
+      "next": "c6a_n0511"
+    },
+    {
+      "id": "c6a_n0511",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "他抬起头，望向头顶那片由绯红渐入澄澈星空的辽阔天幕。",
+      "next": "c6a_n0512"
+    },
+    {
+      "id": "c6a_n0512",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "耳边没有刺耳的齿轮咬合声，没有冰冷的倒计时，也没有永远走不出去的七年牢笼。",
+      "next": "c6a_n0513"
+    },
+    {
+      "id": "c6a_n0513",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "明天会如期而至。",
+      "next": "c6a_n0514"
+    },
+    {
+      "id": "c6a_n0514",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "后天、明年、以及往后数不清的每一个春天，都会在他们亲手夺回来的黎明里，自由地、热烈地继续向前走去。",
+      "next": "c6a_n0515"
+    },
+    {
+      "id": "c6a_n0515",
+      "section": "CHAPTER_06A",
+      "type": "subtitle",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "【终极真结局：绯红破晓 · 15 人光明后宫终极完全体 End —— 达成】",
+      "next": "c6a_n0516"
+    },
+    {
+      "id": "c6a_n0516",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "《绯红刻痕 ～逆时勇者与幼年魔王的弑王谭～》",
+      "next": "c6a_n0517"
+    },
+    {
+      "id": "c6a_n0517",
+      "section": "CHAPTER_06A",
+      "type": "narration",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "—— 全主线剧本 · 正式完结 ——",
+      "next": "c6a_n0517_end"
+    },
+    {
+      "id": "c6a_n0517_end",
+      "section": "CHAPTER_06A",
+      "type": "chapter_end",
+      "bg": "BG-09_merchant_plaza_snow.webp",
+      "bgm": "BGM-05",
+      "text": "真结局【绯红破晓】完结",
+      "next": null
+    }
+  ]
+}
