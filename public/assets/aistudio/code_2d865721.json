@@ -1,0 +1,245 @@
+{
+  "schema_version": "2.1.2",
+  "mode": "forbidden_library_hourglass_mirage",
+  "title": "《绯红刻痕》禁书库·沙漏幻境 V2.1 封板数值与工程配置表（含31角色护栏与扩展预留档位）",
+  "formulas": {
+    "def_constant": 120,
+    "damage_formula": "Actual = Base * 120 / (120 + EffectiveDEF)",
+    "aligned_with_mainline": true,
+    "original_weapon_quench_mult": 1.15,
+    "original_weapon_quench_scope": "base_weapon_atk_only",
+    "break_mult_shielded": 0.5,
+    "break_mult_broken": 1.65,
+    "crit_mult": 1.5,
+    "true_dmg_lens_mult": 1.6,
+    "true_dmg_lens_excludes_max_hp_pct": true,
+    "ult_tp_cost_min_floor": 2,
+    "timestop_immunity_rounds": 2
+  },
+  "combat_rules": {
+    "formation": "3_front_3_back",
+    "column_swap_limit_per_round": 1,
+    "cutin_ult_ambush_dmg_reduction": 0.25,
+    "cutin_ult_ambush_duration_rounds": 1,
+    "tp": {
+      "initial_default": 2,
+      "max_default": 10,
+      "backline_auto_gain_per_round": 1,
+      "on_hit_gain": 1,
+      "post_battle_carry_ratio": 0.5,
+      "post_battle_carry_floor": 2
+    },
+    "hp_sustain": {
+      "cross_battle_carry": 1.0,
+      "post_win_heal_missing_hp_t0_t6": 0.12,
+      "post_win_heal_missing_hp_t7_t10": 0.08,
+      "boss_clear_heal_max_hp_t0_t6": 0.35,
+      "boss_clear_heal_max_hp_t7_t10": 0.25
+    }
+  },
+  "relic_system": {
+    "total_relics": 420,
+    "archetype_count": 18,
+    "relics_per_archetype": 22,
+    "general_relics": 19,
+    "abyss_keys": 5,
+    "synergy_tiers": [4, 9, 15],
+    "main_path_weight_mult": 2.5,
+    "max_banned_paths": 6,
+    "post_battle_choices": 4,
+    "guaranteed_main_path_slots_per_run": 5,
+    "special_archetype_updates": {
+      "06_sin_abyss": {
+        "locked_at_low_tier": false,
+        "tier1_white_10": "universal_base_stats",
+        "tier2_blue_6_and_tier3_purple_4": "universal_floor_plus_double_on_curse",
+        "tier4_gold_2_and_synergy_4_9_15": "curse_bound_high_tier_specialist",
+        "tier_15_death_immunity_cap": "once_per_character_per_battle"
+      },
+      "11_swap_rotation": {
+        "tier_4": "swap_grants_20pct_max_hp_shield_to_incoming_and_1_stack_rotation_momentum_8pct_team_dmg_max_3; echo_dual_assault_backline_3_assist_attack_full_3_stacks",
+        "tier_9": "keeps_1_swap_per_column_per_round; cutin_ult_guaranteed_crit_and_40pct_dmg_reduction_1_round; outgoing_frontliner_triggers_100pct_cover_aoe_slash",
+        "tier_15": "2_distinct_column_swaps_in_1_round_triggers_resonance: next_core_or_ult_tp_minus_2_min_2_plus_team_15pct_shield_plus_20pct_action_advance"
+      },
+      "18_basic_attack_mastery": {
+        "tier_15": "basic_attack_adds_true_dmg_equal_to_current_tp_times_25pct_self_atk_split_half_per_hit_on_double_strike"
+      }
+    },
+    "character_guardrails": {
+      "sp_anima_rock": "basic_attack_self_plus_1_tp_and_1_random_adjacent_ally_plus_1_tp_net_2_tp",
+      "sp_elena_yacht": "backline_round_end_lowest_hp_1_frontliner_cleanse_heal_plus_1_tp",
+      "sp_soliel_bunny": {
+        "ult_max_extra_coin_spend": 180,
+        "max_extra_true_dmg_cards_from_coins": 12
+      },
+      "sp_felis_police": {
+        "handcuff_lock_boss_override": "push_action_bar_25pct"
+      },
+      "sp_evelys_jk": {
+        "ult_extend_debuffs_excludes_hard_cc": ["stun", "freeze", "bind"]
+      },
+      "sp_aurelia_idol": {
+        "passive_tp_gain_max_per_round": 4
+      },
+      "sp_tikta_redcarpet": {
+        "turret_counter_tp_gain_max_per_round": 4
+      }
+    }
+  },
+  "suppression_tiers": [
+    {"tier": 0,  "hp_mult": 1.00, "atk_mult": 1.00, "spd_mult": 1.00, "shop_mult": 1.00, "init_curses": 0, "distortions_per_floor": 0, "boss_lock_thresholds": [0.50]},
+    {"tier": 1,  "hp_mult": 1.15, "atk_mult": 1.10, "spd_mult": 1.00, "shop_mult": 1.00, "init_curses": 0, "distortions_per_floor": 0, "boss_lock_thresholds": [0.50]},
+    {"tier": 2,  "hp_mult": 1.30, "atk_mult": 1.20, "spd_mult": 1.00, "shop_mult": 1.10, "init_curses": 0, "distortions_per_floor": 0, "boss_lock_thresholds": [0.50]},
+    {"tier": 3,  "hp_mult": 1.45, "atk_mult": 1.30, "spd_mult": 1.00, "shop_mult": 1.10, "init_curses": 0, "distortions_per_floor": 0, "boss_lock_thresholds": [0.50]},
+    {"tier": 4,  "hp_mult": 1.65, "atk_mult": 1.40, "spd_mult": 1.05, "shop_mult": 1.10, "init_curses": 0, "distortions_per_floor": 0, "boss_lock_thresholds": [0.50]},
+    {"tier": 5,  "hp_mult": 1.85, "atk_mult": 1.50, "spd_mult": 1.08, "shop_mult": 1.10, "init_curses": 0, "distortions_per_floor": 1, "boss_lock_thresholds": [0.50]},
+    {"tier": 6,  "hp_mult": 2.10, "atk_mult": 1.60, "spd_mult": 1.10, "shop_mult": 1.10, "init_curses": 0, "distortions_per_floor": 1, "boss_lock_thresholds": [0.50]},
+    {"tier": 7,  "hp_mult": 2.40, "atk_mult": 1.65, "spd_mult": 1.12, "shop_mult": 1.10, "init_curses": 0, "distortions_per_floor": 1, "boss_lock_thresholds": [0.50]},
+    {"tier": 8,  "hp_mult": 2.75, "atk_mult": 1.75, "spd_mult": 1.14, "shop_mult": 1.10, "init_curses": 1, "distortions_per_floor": 1, "boss_lock_thresholds": [0.50]},
+    {"tier": 9,  "hp_mult": 3.15, "atk_mult": 1.85, "spd_mult": 1.16, "shop_mult": 1.10, "init_curses": 1, "distortions_per_floor": 2, "boss_lock_thresholds": [0.50]},
+    {"tier": 10, "hp_mult": 3.60, "atk_mult": 1.95, "spd_mult": 1.18, "shop_mult": 1.10, "init_curses": 2, "distortions_per_floor": 2, "boss_lock_thresholds": [0.66, 0.33]}
+  ],
+  "initial_curses": {
+    "blood_core_leak": {"round_end_hp_loss": "4pct_current_hp", "non_lethal_min_hp": 1},
+    "heavy_hourglass": {"team_spd_mod": -0.12, "shop_price_mod": 0.20},
+    "void_drain": {"battle_start_tp_delta": -2, "min_tp": 0, "preserves_50pct_carry": true},
+    "rift_lockdown": {"disable_pocket_watch_floors": [1, 2]}
+  },
+  "global_distortions": {
+    "hypothermia_ash_snow": {
+      "round_end_all_units_true_dmg_max_hp_pct": 0.04,
+      "player_heal_mod": -0.25,
+      "body_warmth_condition": "used_active_skill_or_triggered_break_this_round",
+      "body_warmth_frost_dmg_mult": 0.5
+    },
+    "scorched_echo": {"on_skill_self_and_random_enemy_burn_stacks": 2, "burn_dmg_mod": 1.0},
+    "time_turbulence": {"enemy_spd_mod": 0.35, "player_on_hit_extra_tp": 1},
+    "blood_tax": {"min_floor": 2, "skill_coin_cost": 8, "insufficient_coin_hp_cost_current_pct": 0.03, "enemy_normal_dmg_taken_mod": -0.20},
+    "toxic_miasma": {"battle_start_all_units_poison_stacks": 3, "attack_spread_chance": 0.40},
+    "fragile_space": {"on_swap_all_units_true_dmg_max_hp_pct": 0.08, "enemy_toughness_dmg_pct": 0.15, "natural_round_cap_via_3_columns": 3}
+  },
+  "floors_t0_baseline": [
+    {"floor": 1, "name": "灰雪贫民窟",     "mob_hp": 2200,  "elite_hp": 5800,  "boss_hp": 9500,  "boss_def": 100, "boss_shield": 5,  "boss_atk_norm": 500,  "boss_atk_skill": 820,  "coin_mob": 35, "coin_elite": 75,  "coin_boss": 120},
+    {"floor": 2, "name": "黑沼与旧矿坑",   "mob_hp": 3500,  "elite_hp": 9200,  "boss_hp": 15500, "boss_def": 130, "boss_shield": 6,  "boss_atk_norm": 620,  "boss_atk_skill": 1000, "coin_mob": 40, "coin_elite": 85,  "coin_boss": 140},
+    {"floor": 3, "name": "圣殿审判回廊",   "mob_hp": 5200,  "elite_hp": 13500, "boss_hp": 23000, "boss_def": 160, "boss_shield": 7,  "boss_atk_norm": 730,  "boss_atk_skill": 1180, "coin_mob": 45, "coin_elite": 95,  "coin_boss": 160},
+    {"floor": 4, "name": "王宫影鸦密道",   "mob_hp": 7200,  "elite_hp": 18500, "boss_hp": 33000, "boss_def": 185, "boss_shield": 8,  "boss_atk_norm": 840,  "boss_atk_skill": 1350, "coin_mob": 50, "coin_elite": 105, "coin_boss": 180},
+    {"floor": 5, "name": "燃烧艾尔登王座", "mob_hp": 9500,  "elite_hp": 24000, "boss_hp": 45000, "boss_def": 210, "boss_shield": 9,  "boss_atk_norm": 940,  "boss_atk_skill": 1520, "coin_mob": 55, "coin_elite": 115, "coin_boss": 200},
+    {"floor": 6, "name": "禁书库裂隙深渊", "mob_hp": 11500, "elite_hp": 29000, "boss_hp": 58000, "boss_def": 230, "boss_shield": 10, "boss_atk_norm": 1020, "boss_atk_skill": 1680, "coin_mob": 65, "coin_elite": 130, "coin_boss": 250}
+  ],
+  "economy_and_shop": {
+    "relic_prices": {"1_star_white": 70, "2_star_blue": 120, "3_star_purple": 190, "4_star_gold": 280},
+    "consumable_price": 55,
+    "anvil_upgrade_price": 65,
+    "purify_curse_price": 90,
+    "shop_reroll_base": 30,
+    "shop_reroll_step": 15,
+    "aurelia_vault": {
+      "deposit_cap_per_run": 300,
+      "withdraw_cap_per_run": 250,
+      "total_cap": 1000,
+      "leftover_to_pages_ratio": 0.1
+    }
+  },
+  "expansion_slots": {
+    "version_series": "V2.2+",
+    "heroine_sp_expansion": {
+      "current_roster_count": 31,
+      "id_convention": "sp{wave}_{heroine_slug} (e.g. sp2_blanche, sp2_anima)",
+      "reserved_waves": ["sp2_01..sp2_15", "sp3_01..sp3_15"],
+      "allow_same_heroine_dual_deploy": false,
+      "mandatory_guardrail_defaults": {
+        "basic_attack_net_tp_cap": 2,
+        "passive_or_counter_tp_triggers_per_round_cap": 4,
+        "ult_min_tp_cost_after_reduction": 2,
+        "boss_timestop_immunity_rounds": 2,
+        "boss_hard_lock_override": "push_action_bar_25pct",
+        "debuff_extension_excludes_hard_cc": ["stun", "freeze", "bind"],
+        "resource_to_true_dmg_single_cast_cap": "mandatory_explicit_cap",
+        "max_hp_pct_true_dmg_lens_exempt": true,
+        "weapon_quench_scope": "base_weapon_atk_only"
+      },
+      "pending_entries": [
+        {
+          "slot_id": "sp2_slot_01",
+          "status": "RESERVED",
+          "heroine_base_id": null,
+          "codename": null,
+          "recommended_archetypes": [],
+          "skill_kit_summary": null,
+          "guardrail_overrides": {}
+        },
+        {
+          "slot_id": "sp2_slot_02",
+          "status": "RESERVED",
+          "heroine_base_id": null,
+          "codename": null,
+          "recommended_archetypes": [],
+          "skill_kit_summary": null,
+          "guardrail_overrides": {}
+        },
+        {
+          "slot_id": "sp2_slot_03",
+          "status": "RESERVED",
+          "heroine_base_id": null,
+          "codename": null,
+          "recommended_archetypes": [],
+          "skill_kit_summary": null,
+          "guardrail_overrides": {}
+        }
+      ]
+    },
+    "relic_archetype_expansion": {
+      "current_archetype_ids": "01..18",
+      "reserved_archetype_ids": ["19", "20", "21", "22", "23", "24"],
+      "standard_pack_structure": {
+        "relics_per_new_archetype": 22,
+        "rarity_split": {"1_star_white": 10, "2_star_blue": 6, "3_star_purple": 4, "4_star_gold": 2},
+        "synergy_tiers": [4, 9, 15],
+        "conditional_archetype_dual_track_rule": "white_10_universal_base; blue_6_purple_4_universal_floor_plus_double_on_condition"
+      },
+      "anti_dilution_scaling": {
+        "target_active_archetypes_after_ban": 12,
+        "dynamic_ban_cap_formula": "max_banned_paths = archetype_count - 12",
+        "dynamic_main_weight_formula_if_active_gt_12": "w_main = 2.5 * (active_archetypes - 1) / 11",
+        "reference_table": [
+          {"archetype_count": 18, "max_banned_paths": 6,  "zero_ban_w_main": 2.50, "total_relics": 420},
+          {"archetype_count": 20, "max_banned_paths": 8,  "zero_ban_w_main": 2.79, "total_relics": 464},
+          {"archetype_count": 22, "max_banned_paths": 10, "zero_ban_w_main": 3.09, "total_relics": 508},
+          {"archetype_count": 24, "max_banned_paths": 12, "zero_ban_w_main": 3.38, "total_relics": 552}
+        ]
+      },
+      "pending_archetypes": [
+        {
+          "archetype_id": "19",
+          "status": "RESERVED",
+          "name": null,
+          "core_mechanic": null,
+          "synergy_4": null,
+          "synergy_9": null,
+          "synergy_15": null,
+          "synergy_heroine_tags": []
+        },
+        {
+          "archetype_id": "20",
+          "status": "RESERVED",
+          "name": null,
+          "core_mechanic": null,
+          "synergy_4": null,
+          "synergy_9": null,
+          "synergy_15": null,
+          "synergy_heroine_tags": []
+        },
+        {
+          "archetype_id": "21",
+          "status": "RESERVED",
+          "name": null,
+          "core_mechanic": null,
+          "synergy_4": null,
+          "synergy_9": null,
+          "synergy_15": null,
+          "synergy_heroine_tags": []
+        }
+      ]
+    }
+  }
+}

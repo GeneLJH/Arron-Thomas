@@ -69,6 +69,7 @@ import { MiliaWardrobeModal } from './components/MiliaWardrobeModal';
 import { EndingScreen } from './components/EndingScreen';
 import { BaroqueFrame } from './components/BaroqueFrame';
 import { MiliaSdSprite } from './components/MiliaSdSprite';
+import { RoguelikeMirageStage } from './components/RoguelikeMirageStage';
 import { TemporalGlitchOverlay } from './components/TemporalGlitchOverlay';
 import {
   isTemporalGlitchExempt,
@@ -1115,9 +1116,14 @@ export default function App() {
             onJumpChapter={startChapterFresh}
             onOpenMiliaWardrobe={() => setShowMiliaWardrobe(true)}
             onOpenDebugPanel={() => setShowDebugPanel(true)}
+            onOpenRoguelike={() => setScreen('roguelike')}
             onResetNgPlus={() => setMeta(resetMetaState())}
             onToggleMute={handleToggleMute}
           />
+        )}
+
+        {screen === 'roguelike' && (
+          <RoguelikeMirageStage onReturnTitle={() => setScreen('title')} />
         )}
 
         {screen === 'vn' && currentNode && (

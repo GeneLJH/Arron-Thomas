@@ -20,6 +20,7 @@ interface TitleScreenProps {
   onJumpChapter: (chapterId: ChapterId, sectionKeyOrIndex?: string | number) => void;
   onOpenMiliaWardrobe: () => void;
   onOpenDebugPanel: () => void;
+  onOpenRoguelike: () => void;
   onResetNgPlus: () => void;
   onToggleMute: () => void;
 }
@@ -36,6 +37,7 @@ export const TitleScreen: React.FC<TitleScreenProps> = ({
   onJumpChapter,
   onOpenMiliaWardrobe,
   onOpenDebugPanel,
+  onOpenRoguelike,
   onResetNgPlus,
   onToggleMute,
 }) => {
@@ -187,6 +189,15 @@ export const TitleScreen: React.FC<TitleScreenProps> = ({
                     读取本地存档槽位
                   </button>
                 )}
+
+                <button
+                  type="button"
+                  data-testid="open-roguelike-mirage-btn"
+                  onClick={onOpenRoguelike}
+                  className="baroque-interactive w-full rounded-sm border border-[#D4AF37]/80 bg-gradient-to-r from-[#260B14] via-[#3E1020] to-[#260B14] px-4 py-2.5 text-center font-display text-sm font-bold tracking-[0.16em] text-[#FFF1BE] hover:border-[#F3D98B] cursor-pointer"
+                >
+                  禁书库 · 沙漏幻境（肉鸽）
+                </button>
               </div>
 
               {autoSave && (

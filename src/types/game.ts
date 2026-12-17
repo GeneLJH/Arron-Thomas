@@ -22,7 +22,7 @@ export type ChapterId =
   | 'BE_AFTERSTORY_LOYAL'
   | 'BE_AFTERSTORY_LONE'
   | (string & {});
-export type ScreenMode = 'title' | 'vn' | 'map_hub' | 'battle' | 'expedition' | 'ending';
+export type ScreenMode = 'title' | 'vn' | 'map_hub' | 'battle' | 'expedition' | 'ending' | 'roguelike';
 
 export type BreakAttr = 'slash' | 'pierce' | 'magitech' | 'mental' | 'support';
 export type SkillModuleKey = 'A' | 'B';

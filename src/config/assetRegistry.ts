@@ -161,6 +161,24 @@ export const AVAILABLE_REAL_ASSETS: ReadonlySet<string> = new Set([
   './assets/aistudio/CG_Diff_Base_00004__e9ff5646.png',
   './assets/aistudio/Anima______00133__d7797b85.png',
 
+  // 16 Roguelike Widescreen Card Splashes (Awakened Reven + 15 SP1 Heroines)
+  './assets/aistudio/splash_16_reven_awakened_0378803b.webp',
+  './assets/aistudio/splash_01_milia_hollow_queen_a3a9ae95.webp',
+  './assets/aistudio/splash_02_fidelia_executioner_v2_0baacb22.webp',
+  './assets/aistudio/splash_03_memoria_teatime_0c591a56.webp',
+  './assets/aistudio/splash_04_felis_police_v2_f9e3a9b4.webp',
+  './assets/aistudio/splash_05_blanche_monster_v2_0d313630.webp',
+  './assets/aistudio/splash_06_karen_onsen_54090c5d.webp',
+  './assets/aistudio/splash_07_aurelia_idol_bb7a5032.webp',
+  './assets/aistudio/splash_08_tikta_star_81cb26e1.webp',
+  './assets/aistudio/splash_09_anima_rock_ed97671f.webp',
+  './assets/aistudio/splash_10_yvresse_jk_61fdfe99.webp',
+  './assets/aistudio/splash_11_elena_bikini_6b7d7941.webp',
+  './assets/aistudio/splash_12_claire_gothic_eb02f8b0.webp',
+  './assets/aistudio/splash_13_noor_maid_40a6177e.webp',
+  './assets/aistudio/splash_14_soleil_bunny_31792ffc.webp',
+  './assets/aistudio/splash_15_luna_overloaded_b04c7e70.webp',
+
   // Full 23 Battle Mobs (Transparent Left-Facing WebP under public/assets/mobs/)
   './assets/mobs/mob_grain_shadow.webp',
   './assets/mobs/mob_thug.webp',
@@ -1781,3 +1799,48 @@ export function resolveNgPlusRealityCg(
     title: realityEntry?.title || cgEntry.title,
   };
 }
+
+/**
+ * 16 Widescreen Splash Card Assets mounted for Forbidden Library Roguelike mode:
+ * Protagonist Reven (Awakened) + all 15 SP1 Heroine Alternate Forms.
+ */
+export const ROGUELIKE_CARD_SPLASH_ASSETS: Readonly<Record<string, string>> = {
+  reven: './assets/aistudio/splash_16_reven_awakened_0378803b.webp',
+  sp_milia_redcloak: './assets/aistudio/splash_01_milia_hollow_queen_a3a9ae95.webp',
+  sp_fidelia_casual: './assets/aistudio/splash_02_fidelia_executioner_v2_0baacb22.webp',
+  sp_memoria_starweaver: './assets/aistudio/splash_03_memoria_teatime_0c591a56.webp',
+  sp_felis_police: './assets/aistudio/splash_04_felis_police_v2_f9e3a9b4.webp',
+  sp_blanche_crimson_queen: './assets/aistudio/splash_05_blanche_monster_v2_0d313630.webp',
+  sp_karen_summer: './assets/aistudio/splash_06_karen_onsen_54090c5d.webp',
+  sp_aurelia_idol: './assets/aistudio/splash_07_aurelia_idol_bb7a5032.webp',
+  sp_tikta_redcarpet: './assets/aistudio/splash_08_tikta_star_81cb26e1.webp',
+  sp_anima_rock: './assets/aistudio/splash_09_anima_rock_ed97671f.webp',
+  sp_evelys_jk: './assets/aistudio/splash_10_yvresse_jk_61fdfe99.webp',
+  sp_elena_yacht: './assets/aistudio/splash_11_elena_bikini_6b7d7941.webp',
+  sp_claire_knight_dress: './assets/aistudio/splash_12_claire_gothic_eb02f8b0.webp',
+  sp_noor_shadow_blade: './assets/aistudio/splash_13_noor_maid_40a6177e.webp',
+  sp_soliel_bunny: './assets/aistudio/splash_14_soleil_bunny_31792ffc.webp',
+  sp_luna_midnight: './assets/aistudio/splash_15_luna_overloaded_b04c7e70.webp',
+};
+
+/**
+ * Resolve the display card art for any Roguelike character:
+ * - Uses mounted 16:9 widescreen splash art for Awakened Reven and all 15 SP1 heroines.
+ * - Falls back cleanly to the character's verified full-body WebP sprite for original heroines.
+ */
+export function resolveRoguelikeCharacterCardArt(
+  charId: string,
+  portraitCharKey: string,
+  explicitSplashUrl?: string
+): { src: string; isWidescreenSplash: boolean } {
+  const splash = explicitSplashUrl || ROGUELIKE_CARD_SPLASH_ASSETS[charId];
+  if (splash && isRealAssetAvailable(splash)) {
+    return { src: splash, isWidescreenSplash: true };
+  }
+  const baseEntry = resolveCharacterBySpeakerId(portraitCharKey);
+  if (baseEntry && isRealAssetAvailable(baseEntry.src)) {
+    return { src: baseEntry.src, isWidescreenSplash: false };
+  }
+  return { src: './assets/sprites/00_雷文_绯红披风单手剑.webp', isWidescreenSplash: false };
+}
+
